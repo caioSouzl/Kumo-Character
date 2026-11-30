@@ -669,7 +669,10 @@ def compositor(scene, *, boil=True, displace_px=3.0, bloom=0.37, kuwahara=4,
 
 
 # Materiais que ficam limpos (olhos precisam de leitura nítida).
-SKIP_MATERIALS = ("olho", "iris", "globo", "aro", "anel", "eye", "pupil", "cornea")
+SKIP_MATERIALS = ("olho", "iris", "globo", "aro", "anel", "eye", "pupil", "cornea", "palpebra")
+# Objetos que ficam sem o contorno automático: a casca cresce para fora e, em peças
+# finas escondidas sob a pele (pálpebras, tampas), fura a pele e vira uma faixa preta.
+SKIP_OUTLINE = ("palpebra", "tampa", "olho", "iris", "globo", "aro", "eye")
 # Materiais de contorno já existentes: nunca recebem luz nem pincelada.
 OUTLINE_NAMES = ("outline", "contorno")
 
@@ -769,7 +772,8 @@ def apply(scene=None, *, materials=True, shading=True, outlines=True, comp=True,
                 done["materials"] += painterly_material(m)
                 if shading:
                     paint_shading(m, **(shading_kw or {}))
-        if outlines and not _has_outline(ob):
+        if outlines and not _has_outline(ob) \
+                and not any(k in ob.name.lower() for k in SKIP_OUTLINE):
             done["outlines"] += add_outline(ob)
     if lights:
         light_rig(scene)

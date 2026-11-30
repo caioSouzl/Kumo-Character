@@ -145,6 +145,12 @@ O que o script faz sozinho num personagem:
   `outline`/`contorno` não ganham o contorno de Geometry Nodes.
 - **Contorno não faz sombra.** Cascas de contorno que envolvem o corpo escureciam
   o personagem inteiro; agora são transparentes para raios de sombra.
+- **Pálpebras ficam intactas.** A cor delas vem da emissão (verde escuro) e a base é
+  preta; a finalização só lê a cor base e as deixava pretas, com faixas escuras no olho.
+  Pálpebras, tampas e partes do olho também não recebem o contorno automático.
+- **Boca colada (`--fix-mouth`).** Na linha do lábio há ~50 faces sem largura que esticam
+  de 10 a 23 vezes quando a boca abre e viram uma parede de pele. `fix_mouth.py` apaga
+  essa faixa e fixa cada vértice da borda em um lábio. Roda em memória, sem salvar.
 - **`cel`** (0 a 1): quanto o lado claro mostra a cor da textura em vez da luz
   calculada. 0.3 no Kumo; 0.6 ou mais para um visual mais anime e chapado.
 

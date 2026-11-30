@@ -3,6 +3,7 @@
 blender kumo_v8_movimento.blend -b --python render_kumo.py -- \\
     --out <pasta> [--textures <pasta com os png>] [--action Caminhar] [--frame 6]
     [--anim]   (renderiza a ação inteira em vez de um quadro)
+    [--fix-mouth]  apaga a costura dos lábios (boca colada), ver fix_mouth.py
 """
 import os, sys, math
 import bpy
@@ -31,6 +32,14 @@ if tex_dir:
         if im.filepath and not os.path.exists(bpy.path.abspath(im.filepath)) and base in found:
             im.filepath = found[base]
             im.reload()
+
+if "--fix-mouth" in argv:
+    import fix_mouth
+    print("[iwaac] boca:", fix_mouth.open_mouth())
+
+for _n in (arg("--hide", "") or "").split(","):  # diagnóstico: esconde peças pelo nome
+    if _n and _n in bpy.data.objects:
+        bpy.data.objects[_n].hide_render = True
 
 # ação
 rig = next((o for o in sc.objects if o.type == "ARMATURE"), None)
