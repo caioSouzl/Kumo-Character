@@ -46,9 +46,6 @@ if tex_dir:
 if "--fix-mouth" in argv:
     import fix_mouth
     print("[iwaac] boca:", fix_mouth.open_mouth())
-if "--fix-chin" in argv:
-    import fix_chin
-    print("[iwaac] queixo com textura de pele:", fix_chin.apply())
 if "--fix-tongue" in argv:
     import fix_tongue
     print("[iwaac] língua:", fix_tongue.apply())
