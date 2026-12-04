@@ -36,6 +36,9 @@ if tex_dir:
 if "--fix-mouth" in argv:
     import fix_mouth
     print("[iwaac] boca:", fix_mouth.open_mouth())
+if "--fix-tongue" in argv:
+    import fix_tongue
+    print("[iwaac] língua:", fix_tongue.apply())
 
 for _n in (arg("--hide", "") or "").split(","):  # diagnóstico: esconde peças pelo nome
     if _n and _n in bpy.data.objects:
