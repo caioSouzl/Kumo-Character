@@ -54,6 +54,11 @@ for _n in (arg("--hide", "") or "").split(","):  # diagnóstico: esconde peças 
     if _n and _n in bpy.data.objects:
         bpy.data.objects[_n].hide_render = True
 
+_faltam = [im.filepath for im in bpy.data.images
+           if im.filepath and im.source == "FILE" and not os.path.exists(bpy.path.abspath(im.filepath))]
+if _faltam:  # sem isto o Blender renderiza tudo em rosa e ninguém percebe
+    sys.exit("[iwaac] ERRO: texturas ausentes (passe --repo ou --textures): " + ", ".join(_faltam))
+
 # ação
 rig = next((o for o in sc.objects if o.type == "ARMATURE"), None)
 action = arg("--action")
