@@ -111,6 +111,13 @@ As três são animadas no lugar (o jogo move o personagem), a 24 quadros por seg
 - **Ordem:** cauda → axila → dedos → maos → corretivos → ik → animacoes → exportar.
 - **Exportação:** GLB, FBX e Central reimportados com até 0,01 mm de diferença.
 
+## Limites das juntas (04/12, pedido do Caio)
+
+- **O que faz:** cada junta só gira até onde o corpo deixa. O joelho e o cotovelo não dobram para trás, a coxa não cruza a outra perna, os dedos não abrem ao contrário. Tabela em `central/limites.json` (35 ossos), feita por `src/limites.py`.
+- **Blender:** restrição Limit Rotation (espaço local, ordem ZYX) em 30 ossos. As pernas seguem o IK, que já guia o joelho; cabeça e ombros têm restrições próprias. As faixas foram alargadas para caber tudo o que as animações usam: as 6 animações ficaram iguais (0,001 mm).
+- **Central:** a mesma tabela, nos 35 ossos (pernas incluídas), ao girar pelo anel, pela régua, ao arrastar a mão ou o pé e nas poses prontas. Caixa "Limites do corpo" na aba de ajustes, ligada por padrão. As animações do arquivo tocam sem limite (já vêm do Blender). Conferido: joelho a 90° para trás para em 24° (perna reta); as poses prontas mudam no máximo 0,09°.
+- **Jogo:** as animações já saem dentro dos limites. Se o jogo girar ossos em tempo real, usa a mesma tabela.
+
 ## Para refazer (a partir de `movimento/`)
 
 ```
@@ -121,6 +128,7 @@ blender --background kumo_v8_movimento.blend --python src/maos.py -- $PWD/medico
 blender --background kumo_v8_movimento.blend --python src/corretivos.py -- $PWD/medicoes_corretivos.json
 blender --background kumo_v8_movimento.blend --python src/ik.py -- $PWD/medicoes_ik.json
 blender --background kumo_v8_movimento.blend --python src/animacoes.py -- $PWD/medicoes_animacoes.json
+blender --background kumo_v8_movimento.blend --python src/limites.py -- $PWD/central/limites.json $PWD/medicoes_limites.json
 blender --background kumo_v8_movimento.blend --python src/exportar.py -- $PWD/jogo $PWD/central
 ```
 

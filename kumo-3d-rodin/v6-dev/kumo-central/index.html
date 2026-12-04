@@ -454,6 +454,10 @@ button:disabled { opacity: 0.45; cursor: default; }
         <div class="group-label">Ombro automático</div>
         <label class="row"><input type="checkbox" id="ombroAuto" checked> Ligado: ao erguer o braço, o ombro acompanha (como no Blender e no jogo)</label>
       </div>
+      <div class="group">
+        <div class="group-label">Limites do corpo</div>
+        <label class="row"><input type="checkbox" id="limitesCorpo" checked> Ligado: cada junta só gira até onde o corpo deixa (o joelho e o cotovelo não dobram para trás)</label>
+      </div>
     </div>
   </aside>
 </div>
@@ -501,7 +505,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   const gizmo = new THREE.TransformControls(camP, canvas);
   gizmo.setMode('rotate'); gizmo.setSpace('local'); gizmo.setSize(window.matchMedia('(pointer: coarse)').matches ? 1.15 : 0.75);
   gizmo.addEventListener('dragging-changed', (e) => { orbit.enabled = !e.value; if (!e.value) { afterPose(); onPoseEdited(); } });   // o ombro automático entra ao soltar
-  gizmo.addEventListener('objectChange', () => { syncSliders(); updateMorphs(); });
+  gizmo.addEventListener('objectChange', () => { if (selected) limita(selected); syncSliders(); updateMorphs(); });
   scene.add(gizmo);
   const floor = new THREE.Mesh(new THREE.CircleGeometry(1.1, 64), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.08 }));
   floor.rotation.x = -Math.PI / 2; floor.position.y = 0.001; scene.add(floor);
@@ -656,6 +660,17 @@ button:disabled { opacity: 0.45; cursor: default; }
   }
 
   // ---------- ombro automático (mesma regra da ferramenta do Blender: acima de 30°, o ombro leva 45% de erguer e 65% de ir à frente)
+  // limites das juntas (gerados por movimento/src/limites.py; graus; giro em relação ao repouso, Euler 'XYZ' = Blender ZYX)
+  const LIMITES = {"spine":[[-30,45],[-30,30],[-30,30]],"chest":[[-30,45],[-30,30],[-30,30]],"neck":[[-40,45],[-50,50],[-35,35]],"head":[[-45,40],[-70,70],[-40,40]],"jaw":[[-40,2],[-3,3],[-3,3]],"upper_arm.L":[[-60,170],[-90,90],[-35,150]],"forearm.L":[[-33,145],[-80,80],[-25,25]],"hand.L":[[-70,70],[-60,60],[-40,40]],"metacarpo.L":[[-15,30],[-15,15],[-15,15]],"dedo1_1.L":[[-35,100],[-10,10],[-25,25]],"dedo1_2.L":[[-35,110],[-10,10],[-15,15]],"dedo2_1.L":[[-35,100],[-10,10],[-25,25]],"dedo2_2.L":[[-35,110],[-10,10],[-15,15]],"dedo3_1.L":[[-35,100],[-10,10],[-25,25]],"dedo3_2.L":[[-35,110],[-10,10],[-15,15]],"polegar_1.L":[[-35,70],[-30,30],[-30,40]],"polegar_2.L":[[-35,80],[-15,15],[-15,15]],"thigh.L":[[-40,120],[-40,40],[-25,70]],"shin.L":[[-150,34],[-30,30],[-15,15]],"foot.L":[[-50,40],[-25,25],[-30,30]],"upper_arm.R":[[-60,170],[-90,90],[-150,35]],"forearm.R":[[-18,145],[-80,80],[-25,25]],"hand.R":[[-70,70],[-60,60],[-40,40]],"metacarpo.R":[[-15,30],[-15,15],[-15,15]],"dedo1_1.R":[[-35,100],[-10,10],[-25,25]],"dedo1_2.R":[[-35,110],[-10,10],[-15,15]],"dedo2_1.R":[[-35,100],[-10,10],[-25,25]],"dedo2_2.R":[[-35,110],[-10,10],[-15,15]],"dedo3_1.R":[[-35,100],[-10,10],[-25,25]],"dedo3_2.R":[[-35,110],[-10,10],[-15,15]],"polegar_1.R":[[-35,70],[-30,30],[-30,40]],"polegar_2.R":[[-35,80],[-15,15],[-15,15]],"thigh.R":[[-40,120],[-40,40],[-70,25]],"shin.R":[[-150,24],[-30,30],[-15,15]],"foot.R":[[-50,40],[-25,25],[-30,30]]};
+  const LIM = { on: true };
+  function limita(n) {   // prende o osso dentro da faixa dele; devolve true se precisou prender
+    const L = LIMITES[n]; if (!LIM.on || !L || !bones[n]) return false;
+    const e = eulerOf(n), v = [e.x / DEG, e.y / DEG, e.z / DEG]; let mud = false;
+    for (let i = 0; i < 3; i++) { const c = Math.max(L[i][0], Math.min(L[i][1], v[i])); if (c !== v[i]) { v[i] = c; mud = true; } }
+    if (mud) { setEuler(n, v[0], v[1], v[2]); bones[n].updateWorldMatrix(false, true); }
+    return mud;
+  }
+  function limitaTudo() { if (!LIM.on) return; for (const n in LIMITES) limita(n); }
   const OMBRO = { on: true, kE: 0.45, kF: 0.65, lim: 30, eixos: {} };
   function prepararOmbro() {
     for (const sd of ['L', 'R']) {
@@ -1306,7 +1321,7 @@ ${fila}`;
         const qw = new THREE.Quaternion().setFromUnitVectors(a, b);
         bone.parent.getWorldQuaternion(pq);
         const ql = pq.clone().invert().multiply(qw).multiply(pq);
-        bone.quaternion.premultiply(ql);
+        bone.quaternion.premultiply(ql); limita(n);
       }
     }
     ombroAuto(); updateMorphs(); syncSliders();
@@ -1346,9 +1361,9 @@ ${fila}`;
   function setAxis(ax, deg) {
     if (!selected) return;
     const e = eulerOf(selected); const v = [e.x / DEG, e.y / DEG, e.z / DEG];
-    v[ax] = Math.max(-180, Math.min(180, deg)); setEuler(selected, v[0], v[1], v[2]); ombroAuto(); updateMorphs(); syncSliders();
+    v[ax] = Math.max(-180, Math.min(180, deg)); setEuler(selected, v[0], v[1], v[2]); limita(selected); ombroAuto(); updateMorphs(); syncSliders();
   }
-  function afterPose() { ombroAuto(); aplicaLingua(); corretivos(); updateMorphs(); olharOlhos(); syncSliders(); syncHands(); syncOlhos(); syncBoca(); }
+  function afterPose() { limitaTudo(); ombroAuto(); aplicaLingua(); corretivos(); updateMorphs(); olharOlhos(); syncSliders(); syncHands(); syncOlhos(); syncBoca(); }
 
   function buildUI() {
     const sel = $('boneSel');
@@ -1405,6 +1420,7 @@ ${fila}`;
     $('olhAbrir').onclick = () => { const g = ctrlGet('controle_olhar'); olhos(0, 0, g[0], g[1]); };
     $('olhPiscar').onclick = () => { const g = ctrlGet('controle_olhar'); olhos(1, 1, g[0], g[1]); };
     $('olhCentro').onclick = () => { const p = ctrlGet('controle_olhos'); olhos(p[0], p[1], 0, 0); };
+    $('limitesCorpo').onchange = () => { LIM.on = $('limitesCorpo').checked; if (LIM.on) { afterPose(); onPoseEdited(); } };
     $('ombroAuto').onchange = () => {
       OMBRO.on = $('ombroAuto').checked;
       if (!OMBRO.on) for (const sd of ['L', 'R']) { const ob = bones['shoulder.' + sd], ab = bones['upper_arm.' + sd]; if (!ob) continue; const w = ab.getWorldQuaternion(new THREE.Quaternion()); ob.quaternion.copy(rest['shoulder.' + sd]); ob.updateWorldMatrix(true, false); ab.quaternion.copy(ob.getWorldQuaternion(new THREE.Quaternion()).invert().multiply(w)); }

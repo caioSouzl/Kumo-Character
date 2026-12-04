@@ -62,6 +62,7 @@ Duas regras de lá que valem sempre:
 Três regras de rig que valem sempre:
 - **Pesos são relativos:** um osso com peso baixo sozinho move o vértice por inteiro. Defeito de deformação quase sempre é outro osso puxando junto.
 - **Só deformadores e shape keys vão para o jogo:** constraints, bendy bones e spline IK precisam ser assados antes de exportar.
+- **Limites nas juntas:** joelho, cotovelo e dedos só dobram para um lado. No Kumo, a tabela fica em `kumo-3d-rodin/v6-dev/movimento/central/limites.json` (Blender: Limit Rotation, espaço local, ordem ZYX = Euler 'XYZ' do three.js). Alargue a faixa para caber o que as animações usam, e confira que nada mudou.
 - **Pé no chão pede IK:** andar, correr e pular sem IK nos pés faz o pé escorregar.
 
 ## Ferramentas (`scripts/em_2s.py`)
