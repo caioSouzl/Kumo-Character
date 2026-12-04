@@ -46,6 +46,9 @@ if tex_dir:
 if "--fix-mouth" in argv:
     import fix_mouth
     print("[iwaac] boca:", fix_mouth.open_mouth())
+if "--seam-lip" in argv:  # use com o modelo ORIGINAL (costura ainda presente)
+    import fix_mouth
+    print("[iwaac] costura dos lábios:", fix_mouth.seam_lip())
 if "--fix-tongue" in argv:
     import fix_tongue
     print("[iwaac] língua:", fix_tongue.apply())
@@ -133,6 +136,13 @@ print("[iwaac]", fin.apply(sc, render=False, shading=("--no-shading" not in argv
                                   outlines=("--no-outline" not in argv),
                                   ring_kw=json.loads(arg("--ring", "{}")),
                                   shading_kw={**SOFT, **json.loads(arg("--shading", "{}"))}))
+if "--seam-lip" in argv:
+    import fix_mouth
+    print("[iwaac] costura some ao abrir:", fix_mouth.fade_seam())
+if "--chin-lit" in argv:
+    import fix_mouth
+    print("[iwaac] queixo sem sombra:", fix_mouth.chin_lit())
+
 if "--anim" in argv:
     sc.render.use_overwrite = False
     sc.render.filepath = os.path.join(out, "frames", "k_")
