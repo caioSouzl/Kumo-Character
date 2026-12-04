@@ -8,7 +8,8 @@ lábio de cima ao de baixo.
 
 Correção: apagar essa faixa na malha da pele e na do contorno. Os dois lábios
 viram bordas livres, uma presa à cabeça e outra à mandíbula, e o interior da
-boca aparece pela abertura.
+boca aparece pela abertura. As duas fileiras de vértices da costura são soldadas
+(coincidem em repouso), para a boca fechada não mostrar um vão serrilhado.
 
 Não salva nada: roda sobre a cena aberta (uma cópia em memória).
 """
@@ -72,6 +73,7 @@ def open_mouth(objects=("Kumo", "Kumo_Contorno"), *, min_spread=0.35, max_rest_a
         k = sc.x * sc.y
         jw = lambda v: v[dl].get(jg.index, 0.0)
         total = 0
+        cmap = {}  # vértice -> centroides (em repouso) das faces da costura que o usavam
         for _ in range(6):
             bm.faces.ensure_lookup_table()
             bad = []
@@ -82,9 +84,20 @@ def open_mouth(objects=("Kumo", "Kumo_Contorno"), *, min_spread=0.35, max_rest_a
             if not bad:
                 break
             touched = {v.index for f in bad for v in f.verts}
+            for f in bad:
+                c = f.calc_center_median().copy()
+                for v in f.verts:
+                    cmap.setdefault(v.index, []).append(c)
             total += len(bad)
             bmesh.ops.delete(bm, geom=bad, context="FACES_ONLY")
             _snap_lip_vertices(obj, bm, touched)
+        # Solda as duas fileiras da costura: cada vértice vai para a média dos centroides
+        # das faces apagadas que o usavam. Em repouso elas já estavam a milímetros uma da
+        # outra; assim coincidem e a boca fechada não mostra o vão vermelho em zigue-zague.
+        for i, cs in cmap.items():
+            v = bm.verts[i]
+            if v.is_valid:
+                v.co = sum(cs, type(cs[0])((0, 0, 0))) / len(cs)
         bm.to_mesh(obj.data)
         bm.free()
         obj.data.update()

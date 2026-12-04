@@ -15,6 +15,7 @@ import sys
 import bpy
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "..", "blender", "finish"))
 import fix_mouth
 import fix_tongue

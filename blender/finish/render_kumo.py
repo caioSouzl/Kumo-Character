@@ -20,7 +20,17 @@ out = arg("--out", "/tmp/kumo_finish")
 os.makedirs(out, exist_ok=True)
 sc = bpy.context.scene
 
-# texturas com caminho quebrado: procura pelo nome do arquivo
+# texturas com caminho quebrado: primeiro pelo caminho exato dentro do repositório
+# (--repo <raiz do checkout>), porque há várias cópias com o mesmo nome em pastas antigas
+repo = arg("--repo")
+if repo:
+    for im in bpy.data.images:
+        fp = im.filepath
+        if fp and "Kumo-Character/" in fp and not os.path.exists(bpy.path.abspath(fp)):
+            cand = os.path.join(repo, fp.split("Kumo-Character/", 1)[1])
+            if os.path.exists(cand):
+                im.filepath = cand
+                im.reload()
 tex_dir = arg("--textures")
 if tex_dir:
     found = {}

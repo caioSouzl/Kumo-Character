@@ -157,6 +157,9 @@ O que o script faz sozinho num personagem:
   (`shadow_tint` 0.95/0.92/1.0, `shadow_mix` 0.95, `cel` 0.6) e uma luz suave por baixo
   (`--underfill 600`; 0 desliga). Os diagnósticos `--no-shading`, `--no-comp`,
   `--no-outline` e `--hide <objeto>` ajudam a achar a origem de um defeito.
+- **Texturas com caminho quebrado.** O .blend aponta para `/home/user/Kumo-Character/...`.
+  Passe `--repo <raiz do checkout do modelo>` para resolver pelo caminho exato; `--textures`
+  só procura pelo nome e pode pegar uma cópia antiga (olhos e dedos saem errados).
 - **`cel`** (0 a 1): quanto o lado claro mostra a cor da textura em vez da luz
   calculada. 0.3 no Kumo; 0.6 ou mais para um visual mais anime e chapado.
 
