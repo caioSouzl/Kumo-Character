@@ -151,6 +151,12 @@ O que o script faz sozinho num personagem:
 - **Boca colada (`--fix-mouth`).** Na linha do lábio há ~50 faces sem largura que esticam
   de 10 a 23 vezes quando a boca abre e viram uma parede de pele. `fix_mouth.py` apaga
   essa faixa e fixa cada vértice da borda em um lábio. Roda em memória, sem salvar.
+- **Queixo escuro parecendo boca aberta.** O material antigo era chapado (sem sombra); com
+  luz, o queixo olha para baixo e cai na sombra de uma luz que vem de cima, formando uma
+  mancha oliva que lê como abertura. `render_kumo.py` usa sombra fraca por padrão
+  (`shadow_tint` 0.95/0.92/1.0, `shadow_mix` 0.95, `cel` 0.6) e uma luz suave por baixo
+  (`--underfill 600`; 0 desliga). Os diagnósticos `--no-shading`, `--no-comp`,
+  `--no-outline` e `--hide <objeto>` ajudam a achar a origem de um defeito.
 - **`cel`** (0 a 1): quanto o lado claro mostra a cor da textura em vez da luz
   calculada. 0.3 no Kumo; 0.6 ou mais para um visual mais anime e chapado.
 

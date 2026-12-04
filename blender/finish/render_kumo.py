@@ -80,10 +80,17 @@ fb.inputs["Base Color"].default_value = (0.09, 0.07, 0.12, 1); fb.inputs["Roughn
 floor.data.materials.append(fm)
 w = sc.world or bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
 w.node_tree.nodes["Background"].inputs[0].default_value = (0.035, 0.025, 0.06, 1)
-w.node_tree.nodes["Background"].inputs[1].default_value = 1.0
+w.node_tree.nodes["Background"].inputs[1].default_value = float(arg("--ambient", 1.0))
 
 fin.setup_render(sc)
 fin.light_rig(sc, target=tuple(center), size=height / 1.6)
+_fill = float(arg("--underfill", 600))  # luz suave por baixo/frente: o queixo não fica no escuro
+if _fill > 0:
+    _ld = bpy.data.lights.new("IWAAC_Under", "AREA"); _ld.energy = _fill * (height / 1.6) ** 2
+    _ld.color = (0.75, 0.8, 1.0); _ld.size = height
+    _uo = bpy.data.objects.new("IWAAC_Under", _ld); sc.collection.objects.link(_uo)
+    _uo.location = center + Vector((0, -height * 2.2, -height * 0.35))
+    _uo.rotation_euler = (center - _uo.location).to_track_quat("-Z", "Y").to_euler()
 sc.render.resolution_percentage = int(arg("--percent", 50))
 sc.eevee.taa_render_samples = int(arg("--samples", 16))
 sc.render.image_settings.file_format = "PNG"
@@ -97,7 +104,13 @@ if "--anim" not in argv and "--no-before" not in argv:
     still("kumo_antes.png")
 import json
 sc.view_settings.exposure = float(arg("--exposure", 0))
-print("[iwaac]", fin.apply(sc, render=False, shading_kw=json.loads(arg("--shading", "{}"))))
+# Sombra fraca por padrão + luz de preenchimento por baixo (--underfill 600): com o tom do cone
+# (0.36,0.22,0.72) o queixo, que olha para baixo e fica sem luz, vira uma mancha marrom-oliva
+# que parece uma boca aberta.
+SOFT = {"cel": 0.6, "shadow_tint": [0.95, 0.92, 1.0], "shadow_mix": 0.95}
+print("[iwaac]", fin.apply(sc, render=False, shading=("--no-shading" not in argv), comp=("--no-comp" not in argv),
+                                  outlines=("--no-outline" not in argv),
+                                  shading_kw={**SOFT, **json.loads(arg("--shading", "{}"))}))
 if "--anim" in argv:
     sc.render.use_overwrite = False
     sc.render.filepath = os.path.join(out, "frames", "k_")
