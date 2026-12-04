@@ -160,6 +160,12 @@ O que o script faz sozinho num personagem:
 - **Texturas com caminho quebrado.** O .blend aponta para `/home/user/Kumo-Character/...`.
   Passe `--repo <raiz do checkout do modelo>` para resolver pelo caminho exato; `--textures`
   só procura pelo nome e pode pegar uma cópia antiga (olhos e dedos saem errados).
+- **Anel de pele em volta do olho (`KumoOlho_Anel`).** É um objeto à parte, com a cor na
+  emissão (sem luz) e o nome com "olho". Sem tratamento virava uma mancha verde escura e
+  recortada ao redor do olho, bem mais forte que a pele. Agora `emission_to_base` passa a
+  textura para a cor base (recebe a mesma luz e sombra da pele) e a aproxima do verde da pele
+  (`soften` 0.3, `color` 0.12/0.38/0.06; `--ring '{"soften":0.5}'` ajusta). O anel é exceção
+  na lista que protege o olho; íris, globo, aro e pálpebras continuam intactos.
 - **`cel`** (0 a 1): quanto o lado claro mostra a cor da textura em vez da luz
   calculada. 0.3 no Kumo; 0.6 ou mais para um visual mais anime e chapado.
 

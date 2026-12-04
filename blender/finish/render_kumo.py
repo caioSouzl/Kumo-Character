@@ -125,6 +125,7 @@ sc.view_settings.exposure = float(arg("--exposure", 0))
 SOFT = {"cel": 0.6, "shadow_tint": [0.95, 0.92, 1.0], "shadow_mix": 0.95}
 print("[iwaac]", fin.apply(sc, render=False, shading=("--no-shading" not in argv), comp=("--no-comp" not in argv),
                                   outlines=("--no-outline" not in argv),
+                                  ring_kw=json.loads(arg("--ring", "{}")),
                                   shading_kw={**SOFT, **json.loads(arg("--shading", "{}"))}))
 if "--anim" in argv:
     sc.render.use_overwrite = False

@@ -306,7 +306,16 @@ def paint_shading(mat, *, dabs=0.12, shadow_tint=(0.36, 0.22, 0.72), shadow_mix=
     em = nt.nodes.new("ShaderNodeEmission")
     em.location = (x + 1050, y)
     L.new(col, em.inputs["Color"])
-    L.new(em.outputs[0], out.inputs["Surface"])
+    final = em.outputs[0]
+    if bsdf.inputs["Alpha"].is_linked:  # o Emission ignora o alfa: refaz o recorte
+        tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+        am = nt.nodes.new("ShaderNodeMixShader")
+        am.location = (x + 1250, y)
+        L.new(bsdf.inputs["Alpha"].links[0].from_socket, am.inputs["Fac"])
+        L.new(tr.outputs[0], am.inputs[1])
+        L.new(final, am.inputs[2])
+        final = am.outputs[0]
+    L.new(final, out.inputs["Surface"])
     out.location = (x + 1250, y)
     return True
 
@@ -669,7 +678,7 @@ def compositor(scene, *, boil=True, displace_px=3.0, bloom=0.37, kuwahara=4,
 
 
 # Materiais que ficam limpos (olhos precisam de leitura nítida).
-SKIP_MATERIALS = ("olho", "iris", "globo", "aro", "anel", "eye", "pupil", "cornea", "palpebra")
+SKIP_MATERIALS = ("olho", "iris", "globo", "aro", "eye", "pupil", "cornea", "palpebra")
 # Objetos que ficam sem o contorno automático: a casca cresce para fora e, em peças
 # finas escondidas sob a pele (pálpebras, tampas), fura a pele e vira uma faixa preta.
 SKIP_OUTLINE = ("palpebra", "tampa", "olho", "iris", "globo", "aro", "eye")
@@ -735,6 +744,59 @@ def shadowless_outline(mat):
     return True
 
 
+def emission_to_base(mat, soften=0.3, color=(0.12, 0.38, 0.06)):
+    """Peça de pele que guarda a cor na emissão (ex.: o anel em volta do olho).
+
+    Passa a textura para a cor base e zera a emissão, para a peça receber a mesma luz,
+    sombra e pincelada da pele ao redor. Sem isso ela fica sem luz e vira uma mancha
+    escura e recortada em volta do olho.
+    """
+    if not mat or not mat.node_tree:
+        return False
+    nt = mat.node_tree
+    b = next((n for n in nt.nodes if n.type == "BSDF_PRINCIPLED"), None)
+    if b is None:
+        return False
+    e, base = b.inputs["Emission Color"], b.inputs["Base Color"]
+    if not e.is_linked or base.is_linked:
+        return False
+    src = e.links[0].from_socket
+    b.inputs["Emission Strength"].default_value = 0.0
+    if soften <= 0:
+        nt.links.new(src, base)
+        return True
+    # aproxima o verde do anel do verde da pele (só a família verde: o contorno laranja fica)
+    hsv = nt.nodes.new("ShaderNodeSeparateColor")
+    hsv.mode = "HSV"
+    nt.links.new(src, hsv.inputs[0])
+
+    def rng(v, a, b2):
+        m = nt.nodes.new("ShaderNodeMapRange")
+        m.clamp = True
+        m.inputs["From Min"].default_value, m.inputs["From Max"].default_value = a, b2
+        nt.links.new(v, m.inputs["Value"])
+        return m.outputs["Result"]
+
+    def mul(a, c):
+        m = nt.nodes.new("ShaderNodeMath")
+        m.operation = "MULTIPLY"
+        nt.links.new(a, m.inputs[0])
+        if isinstance(c, float):
+            m.inputs[1].default_value = c
+        else:
+            nt.links.new(c, m.inputs[1])
+        return m.outputs[0]
+
+    green = mul(rng(hsv.outputs[0], 0.10, 0.13), rng(hsv.outputs[0], 0.58, 0.52))
+    mix = nt.nodes.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    mix.inputs["B"].default_value = (*color, 1.0)
+    nt.links.new(mul(green, float(soften)), mix.inputs["Factor"])
+    nt.links.new(src, mix.inputs["A"])
+    nt.links.new(mix.outputs["Result"], base)
+    return True
+
+
 def _has_outline(obj):
     if any(k in obj.name.lower() for k in OUTLINE_NAMES):
         return True
@@ -745,7 +807,7 @@ def _has_outline(obj):
 
 
 def apply(scene=None, *, materials=True, shading=True, outlines=True, comp=True,
-          lights=False, render=True, light_flat=True, shading_kw=None,
+          lights=False, render=True, light_flat=True, shading_kw=None, ring_kw=None,
           skip_materials=SKIP_MATERIALS, **comp_kw):
     scene = scene or bpy.context.scene
     if render:
@@ -765,10 +827,13 @@ def apply(scene=None, *, materials=True, shading=True, outlines=True, comp=True,
                 m = slot.material
                 if not m or _is_outline_mat(m):
                     continue
-                if any(k in m.name.lower() for k in skip_materials):
+                is_ring = "anel" in m.name.lower()  # anel de pele em volta do olho: NÃO é olho
+                if not is_ring and any(k in m.name.lower() for k in skip_materials):
                     continue
                 if light_flat:
                     done["flat_lit"] += light_flat_material(m)
+                    if is_ring:
+                        emission_to_base(m, **(ring_kw or {}))
                 done["materials"] += painterly_material(m)
                 if shading:
                     paint_shading(m, **(shading_kw or {}))
