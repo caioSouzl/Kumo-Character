@@ -7,6 +7,7 @@ blender kumo_v8_movimento.blend -b --python render_kumo.py -- \\
 """
 import os, sys, math
 import bpy
+import json
 from mathutils import Vector
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -61,6 +62,11 @@ _faltam = [im.filepath for im in bpy.data.images
            if im.filepath and im.source == "FILE" and not os.path.exists(bpy.path.abspath(im.filepath))]
 if _faltam:  # sem isto o Blender renderiza tudo em rosa e ninguém percebe
     sys.exit("[iwaac] ERRO: texturas ausentes (passe --repo ou --textures): " + ", ".join(_faltam))
+
+if "--gestos" in argv:  # cria as ações de gesto no rig (ver gestos.py)
+    import gestos
+    _a, _b = gestos.build(arm_dir=float(arg("--arm", 1.0)), think=tuple(json.loads(arg("--think", "[-55,-120]"))))
+    print("[iwaac] gestos criados:", _a.name, _b.name)
 
 # ação
 rig = next((o for o in sc.objects if o.type == "ARMATURE"), None)
@@ -145,6 +151,7 @@ if "--chin-lit" in argv:
 
 if "--anim" in argv:
     sc.render.use_overwrite = False
+    sc.frame_step = int(arg("--step", 1))  # 3 = 8 fps a partir de 24 fps
     sc.render.filepath = os.path.join(out, "frames", "k_")
     bpy.ops.render.render(animation=True)
 else:
