@@ -53,5 +53,5 @@ Português do Brasil, frases curtas, direto, um assunto por peça. (confirmar to
 - Fundo chapado (sem degradê), grão leve de impressão. Sem polígonos translúcidos, sem chips.
 - Tipografia: Anybody 850 (título, largo) + Archivo (texto). Palavra de destaque sobre bloco de cor (a cor dos 10%).
 - Faixa de cartela no rodapé: 60% corpo / 30% manchas / 10% olhos do Kumo da família. É a assinatura.
-- Kumo grande, cortado pela borda, lado direito/baixo. Facetas em cores sólidas.
+- Kumo real (renders em `conteudo/templates/kumo/`, recortados): poses 1 a 4 × 4 famílias. Lado direito/baixo, sombra chapada.
 - Template: `conteudo/templates/post-4x5.html` (`#noite`, `#tec`, `#creme`, `#rosa`). Exemplo: `conteudo/templates/exemplo-4-familias.png`.

@@ -19,16 +19,16 @@ h1 span{background:var(--blk);color:var(--blkink);padding:0 .12em;margin:0 -.04e
 .sub{font:500 38px/1.32 Archivo;color:var(--mut);margin-top:34px;max-width:520px}
 .cta{margin-top:auto;font:700 32px Archivo;display:flex;gap:14px;align-items:center}
 .cta:before{content:"";width:46px;height:4px;background:var(--ink)}
-.k{position:absolute;right:-150px;bottom:20px;width:760px;height:760px}
+.k{position:absolute;right:56px;bottom:84px;filter:drop-shadow(0 18px 0 rgba(0,0,0,.14))}
 .strip{position:absolute;left:0;right:0;bottom:0;height:64px;display:flex}
 .strip i{display:block}.strip .a{width:60%;background:var(--body)}.strip .b{width:30%;background:var(--spot)}.strip .c{width:10%;background:var(--eye)}
 .tag{position:absolute;left:72px;bottom:84px;font:700 22px Archivo;letter-spacing:3px;text-transform:uppercase;color:var(--ink);opacity:.0}
 </style></head><body><div id="r"></div><script>
-const K=`<svg class="k" viewBox="0 0 400 400"><polygon points="200,18 372,138 322,380 78,380 28,138" fill="var(--body)"/><polygon points="200,18 372,138 200,210" fill="color-mix(in srgb,var(--body) 80%,#000)"/><polygon points="28,138 200,210 78,380" fill="color-mix(in srgb,var(--body) 88%,#fff)"/><circle cx="262" cy="288" r="34" fill="var(--spot)"/><circle cx="130" cy="300" r="20" fill="var(--spot)"/><circle cx="312" cy="196" r="14" fill="var(--spot)"/><circle cx="200" cy="170" r="30" fill="var(--eye)"/><circle cx="206" cy="170" r="12" fill="#14123a"/></svg>`;
+const P={noite:['pose1_noite',640],tec:['pose2_tecnologia',640],creme:['pose3_creme',560],rosa:['pose4_rosa',700]};
 const S={noite:['01','Como o <span>Kumo</span> foi desenhado','Do rascunho ao personagem em 60 segundos.','Arrasta pro lado'],
 tec:['02','A IA não pensa. Ela <span>prevê</span>.','O que acontece quando você manda uma mensagem.','Segue pra mais'],
 creme:['03','Camaleão muda de cor pra <span>sentir</span>','Não é pra se esconder: é temperatura e emoção.','Salva pra rever'],
 rosa:['04','Eu: só <span>5 minutinhos</span> no app','Três horas depois...','Comenta aí']};
 const t=location.hash.slice(1),s=S[t];
-document.getElementById('r').innerHTML=`<div class="post ${t}"><div class="grain"></div>${K}<div class="w"><div class="top"><div class="mark">kumo</div><div class="num">${s[0]}/04</div></div><h1>${s[1]}</h1><p class="sub">${s[2]}</p><div class="cta">${s[3]}</div></div><div class="strip"><i class="a"></i><i class="b"></i><i class="c"></i></div></div>`;
+document.getElementById('r').innerHTML=`<div class="post ${t}"><div class="grain"></div><img class="k" src="kumo/${P[t][0]}.png" style="height:${P[t][1]}px"><div class="w"><div class="top"><div class="mark">kumo</div><div class="num">${s[0]}/04</div></div><h1>${s[1]}</h1><p class="sub">${s[2]}</p><div class="cta">${s[3]}</div></div><div class="strip"><i class="a"></i><i class="b"></i><i class="c"></i></div></div>`;
 </script></body></html>
