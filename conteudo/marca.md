@@ -1,36 +1,38 @@
 # Kumo: marca (rascunho, confirmar com a arte final)
 
+## Ideia central (decidida)
+O Kumo é feito para mudar de cor. **Cada peça é um "look" do Kumo**, e a paleta do post sai das cores dele.
+
 ## Personagem
-Camaleão 🦎. Olhos âmbar, estilo geométrico e facetado, cabeça com cristas, cauda espiralada.
+Camaleão 🦎. Geométrico e facetado, cabeça com cristas, cauda espiralada, manchas no corpo.
 
-## Três níveis
-- **Fixa (nunca muda):** corpo do Kumo, olhos âmbar, silhueta, logo, tipografia.
-- **Flexível:** fundo, degradê, formas facetadas.
-- **Temática:** destaque de cada campanha ou série.
-
-## Cores fixas
-| Nome | Hex | Uso |
+## Regra 60 / 30 / 10 (as cores do Kumo mandam)
+| Parte do Kumo | Peso | Uso no post |
 |---|---|---|
-| Verde Kumo | `#47b881` | corpo (provisório, confirmar na arte final) |
-| Âmbar | `#f3c74f` | olhos e destaque (um por peça) |
-| Creme | `#fff8ec` | texto claro |
-| Noite | `#2b2140` | texto escuro |
+| **Corpo** | 60% | família de cor dominante: o corpo + o fundo em tom bem escuro (ou bem claro) dessa cor |
+| **Manchas** | 30% | formas de apoio, ícones, detalhes grandes |
+| **Contorno e olhos** | 10% | destaque: barra de marcador nas palavras-chave, etiqueta, detalhe final |
 
-## Fundos (um fundo = um tipo de conteúdo)
-| Fundo | Cores | Quando usar |
-|---|---|---|
-| **Noite** | degradê `#352851 → #2b2140 → #1d1530`, texto creme, destaque âmbar | bastidores, processo, o personagem |
-| **Tecnologia** | degradê `#141c5c → #2547c8 → #1597d6`, texto creme, destaque âmbar | inteligência artificial e tecnologia |
-| **Creme** | degradê `#fff8ec → #ffe9cc`, texto noite, destaque coral `#e0544b` | curiosidades, listas, explicações (conteúdo para salvar) |
-| **Rosa** | degradê `#ff5c8a → #ff8fb1`, texto noite, destaque âmbar | humor, personagem, novidades |
+## Looks (biblioteca inicial)
+| Look | Corpo | Manchas | Contorno + olhos | Fundo (tom escuro) |
+|---|---|---|---|---|
+| Verde (original) | `#47b881` | `#1f7a54` | `#f3c74f` | `#0f2a20` |
+| Magenta | `#ff3d8b` | `#7a1fa2` | `#ffe45c` | `#2a0a1f` |
+| Laranja | `#ff7a1a` | `#ffd23f` | `#1d1530` | `#2b1205` |
+| Azul elétrico | `#2f6bff` | `#22d3ee` | `#fff35c` | `#0b1233` |
+| Roxo | `#8a4dff` | `#ff5fd2` | `#c6ff3d` | `#1a0f3d` |
+| Lima | `#c6ff3d` | `#1b9e4b` | `#ff2e93` | `#101f0a` |
+
+Sugestão de uso (ajustável): IA → Azul elétrico ou Roxo; curiosidade → Laranja ou Verde; humor → Magenta ou Lima; bastidores → Verde.
+O verde original fica na foto de perfil e nos primeiros posts, para o público aprender quem é o Kumo.
 
 ## Regras
-1. O corpo do Kumo é verde por padrão (exceção na regra 6).
-2. Nunca fundo verde (o Kumo some).
-3. Âmbar é a assinatura: um destaque por peça.
-4. Só 4 fundos na rotina; um quinto vira exceção.
-5. Fundo facetado: polígonos translúcidos nos cantos.
-6. Exceção do corpo: o Kumo pode mudar a cor do corpo de vez em quando, como parte da história do post (ex.: camuflagem). Fixos mesmo assim: olhos âmbar, cabeça geométrica, cristas, silhueta, cauda e proporções. Padrão continua verde.
+1. Fundo nunca igual ao corpo: tom bem escuro (ou bem claro) da mesma família. Sem contraste, o Kumo some.
+2. Texto: creme `#fff8ec` em fundo escuro; destaque em barra de marcador na cor dos 10%.
+3. Um look por peça; em carrossel, todos os slides no mesmo look.
+4. Começar com 6 looks. Look novo só com função clara (linha de conteúdo ou humor).
+5. Fixos em todos os looks: silhueta, cabeça geométrica, cristas, cauda, proporções, posição das manchas, logo, tipografia e layout. É isso que mantém o Kumo reconhecível.
+6. Antes de publicar, checar contraste: texto, contorno e olhos contra o fundo.
 
 ## Tipografia (proposta)
 Títulos: Bricolage Grotesque 800. Texto: Inter 500 a 700.
