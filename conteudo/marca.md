@@ -9,25 +9,34 @@ Camaleão 🦎. Geométrico e facetado, cabeça com cristas, cauda espiralada, m
 ## Regra 60 / 30 / 10 (as cores do Kumo mandam)
 | Parte do Kumo | Peso | Uso no post |
 |---|---|---|
-| **Corpo** | 60% | família de cor dominante: o corpo + o fundo em tom bem escuro (ou bem claro) dessa cor |
+| **Corpo** | 60% | a cor dominante do personagem (escolhida para contrastar com o fundo) |
 | **Manchas** | 30% | formas de apoio, ícones, detalhes grandes |
-| **Contorno e olhos** | 10% | destaque: barra de marcador nas palavras-chave, etiqueta, detalhe final |
+| **Contorno e olhos** | 10% | destaque pequeno e nítido |
 
-## As 4 famílias (cada uma é um look do Kumo)
-| Família | Fundo | Corpo 60% | Manchas 30% | Contorno + olhos 10% | Quando usar |
-|---|---|---|---|---|---|
-| **Noite** | escuro `#352851 → #2b2140 → #1d1530` | `#9a6bff` | `#47b881` | `#f3c74f` | bastidores, processo, o personagem |
-| **Tecnologia** | escuro `#141c5c → #0f1747 → #0b1233` | `#2f6bff` | `#22d3ee` | `#f3c74f` | inteligência artificial e tecnologia |
-| **Creme** | claro `#fff8ec → #ffe9cc` | `#ff8a1f` | `#e0544b` | `#2b2140` | curiosidades, listas, explicações (para salvar) |
-| **Rosa** | claro `#ffe3ee → #ffcadf` | `#ff3d8b` | `#7a1fa2` | `#2b2140` | humor, personagem, novidades |
+## As 4 famílias (estilo de referência: fundos em degradê, destaque colorido nas palavras-chave)
+| Família | Fundo | Texto | Destaque (palavras e etiqueta) | Uso |
+|---|---|---|---|---|
+| **Noite** | `#352851 → #2b2140 → #1d1530` | creme `#fff8ec` | âmbar `#f3c74f` (etiqueta verde `#47b881`) | bastidores, processo, o personagem |
+| **Tecnologia** | `#141c5c → #2547c8 → #1597d6` | creme | âmbar `#f3c74f` | inteligência artificial |
+| **Creme** | `#fff8ec → #ffe9cc` | noite `#2b2140` | coral `#e0544b` (etiqueta noite) | curiosidades, listas, explicações |
+| **Rosa** | `#ff5c8a → #ff7aa0 → #ff8fb1` | noite `#2b2140` | âmbar `#f3c74f` (etiqueta noite) | humor, personagem, novidades |
 
-Duas famílias escuras e duas claras: o grid do perfil alterna sem ficar pesado.
-Texto: creme nas escuras, noite `#2b2140` nas claras. Destaque: barra de marcador na cor dos 10%.
-**Look base:** o Kumo verde original (corpo `#47b881`, manchas `#1f7a54`, contorno e olhos `#f3c74f`, fundo `#0f2a20`) fica na foto de perfil e no avatar.
+Layout fixo: logo "kumo" com o ícone facetado no topo à esquerda, etiqueta do tema no topo à direita, título grande, subtítulo, Kumo embaixo à direita, rodapé com @ e CTA. Polígonos translúcidos nos cantos.
+
+## Look do Kumo em cada família (60 / 30 / 10)
+O corpo precisa contrastar com o fundo (de preferência cor complementar).
+| Família | Corpo 60% | Manchas 30% | Contorno + olhos 10% |
+|---|---|---|---|
+| **Noite** | `#9a6bff` | `#47b881` | `#f3c74f` |
+| **Tecnologia** | `#ffc83d` | `#ff7a1a` | `#1d1530` |
+| **Creme** | `#2f6bff` | `#22d3ee` | `#e0544b` |
+| **Rosa** | `#47b881` | `#1f7a54` | `#f3c74f` |
+
+**Look base:** Kumo verde original (corpo `#47b881`, manchas `#1f7a54`, contorno e olhos `#f3c74f`) na foto de perfil e no avatar.
 
 ## Regras
-1. Fundo nunca igual ao corpo: tom bem escuro (ou bem claro) da mesma família. Sem contraste, o Kumo some.
-2. Texto: creme `#fff8ec` em fundo escuro; destaque em barra de marcador na cor dos 10%.
+1. O corpo do Kumo nunca é parecido com o fundo. Sem contraste, o Kumo some.
+2. Texto: creme em fundo escuro, noite em fundo claro; as palavras-chave levam a cor de destaque da família.
 3. Um look por peça; em carrossel, todos os slides no mesmo look.
 4. Só estas 4 famílias na rotina. Família nova só com função clara.
 5. Fixos em todos os looks: silhueta, cabeça geométrica, cristas, cauda, proporções, posição das manchas, logo, tipografia e layout. É isso que mantém o Kumo reconhecível.
