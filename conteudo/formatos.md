@@ -28,7 +28,7 @@ Medidas e limites vêm do conhecimento do assistente até meados de 2026. Plataf
 1. Slide 1: gancho (título grande + Kumo).
 2. Slides do meio: um ponto por slide.
 3. Penúltimo: resumo.
-4. Último: CTA ("Comenta X").
+4. Último: pergunta, "Segue" ou "Salva" (ou nenhum CTA).
 Contador "02 / 08" e "arrasta →" nos slides. Último slide: pergunta ou "Segue / Salva".
 
 ### Imagem única do Instagram
