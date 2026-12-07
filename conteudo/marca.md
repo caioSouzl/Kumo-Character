@@ -13,24 +13,23 @@ Camaleão 🦎. Geométrico e facetado, cabeça com cristas, cauda espiralada, m
 | **Manchas** | 30% | formas de apoio, ícones, detalhes grandes |
 | **Contorno e olhos** | 10% | destaque: barra de marcador nas palavras-chave, etiqueta, detalhe final |
 
-## Looks (biblioteca inicial)
-| Look | Corpo | Manchas | Contorno + olhos | Fundo (tom escuro) |
-|---|---|---|---|---|
-| Verde (original) | `#47b881` | `#1f7a54` | `#f3c74f` | `#0f2a20` |
-| Magenta | `#ff3d8b` | `#7a1fa2` | `#ffe45c` | `#2a0a1f` |
-| Laranja | `#ff7a1a` | `#ffd23f` | `#1d1530` | `#2b1205` |
-| Azul elétrico | `#2f6bff` | `#22d3ee` | `#fff35c` | `#0b1233` |
-| Roxo | `#8a4dff` | `#ff5fd2` | `#c6ff3d` | `#1a0f3d` |
-| Lima | `#c6ff3d` | `#1b9e4b` | `#ff2e93` | `#101f0a` |
+## As 4 famílias (cada uma é um look do Kumo)
+| Família | Fundo | Corpo 60% | Manchas 30% | Contorno + olhos 10% | Quando usar |
+|---|---|---|---|---|---|
+| **Noite** | escuro `#352851 → #2b2140 → #1d1530` | `#9a6bff` | `#47b881` | `#f3c74f` | bastidores, processo, o personagem |
+| **Tecnologia** | escuro `#141c5c → #0f1747 → #0b1233` | `#2f6bff` | `#22d3ee` | `#f3c74f` | inteligência artificial e tecnologia |
+| **Creme** | claro `#fff8ec → #ffe9cc` | `#ff8a1f` | `#e0544b` | `#2b2140` | curiosidades, listas, explicações (para salvar) |
+| **Rosa** | claro `#ffe3ee → #ffcadf` | `#ff3d8b` | `#7a1fa2` | `#2b2140` | humor, personagem, novidades |
 
-Sugestão de uso (ajustável): IA → Azul elétrico ou Roxo; curiosidade → Laranja ou Verde; humor → Magenta ou Lima; bastidores → Verde.
-O verde original fica na foto de perfil e nos primeiros posts, para o público aprender quem é o Kumo.
+Duas famílias escuras e duas claras: o grid do perfil alterna sem ficar pesado.
+Texto: creme nas escuras, noite `#2b2140` nas claras. Destaque: barra de marcador na cor dos 10%.
+**Look base:** o Kumo verde original (corpo `#47b881`, manchas `#1f7a54`, contorno e olhos `#f3c74f`, fundo `#0f2a20`) fica na foto de perfil e no avatar.
 
 ## Regras
 1. Fundo nunca igual ao corpo: tom bem escuro (ou bem claro) da mesma família. Sem contraste, o Kumo some.
 2. Texto: creme `#fff8ec` em fundo escuro; destaque em barra de marcador na cor dos 10%.
 3. Um look por peça; em carrossel, todos os slides no mesmo look.
-4. Começar com 6 looks. Look novo só com função clara (linha de conteúdo ou humor).
+4. Só estas 4 famílias na rotina. Família nova só com função clara.
 5. Fixos em todos os looks: silhueta, cabeça geométrica, cristas, cauda, proporções, posição das manchas, logo, tipografia e layout. É isso que mantém o Kumo reconhecível.
 6. Antes de publicar, checar contraste: texto, contorno e olhos contra o fundo.
 

@@ -64,9 +64,9 @@ Regra: pedir comentário só com uma pergunta clara; salvar só em conteúdo que
 4. 3 a 5 hashtags.
 
 ## Brief de uma linha (o que você me manda)
-`FORMATO · LOOK · TEMA · CTA`
+`FORMATO · FAMÍLIA · TEMA · CTA`
 CTA: seguir, comentar, salvar, compartilhar ou nenhum.
-Exemplo: `Carrossel IG · Laranja · 5 curiosidades sobre camaleões · CTA: salvar`
+Exemplo: `Carrossel IG · Creme · 5 curiosidades sobre camaleões · CTA: salvar`
 
 ## O que o assistente consegue publicar
 - **TikTok (vídeo):** sim, na conta conectada.
