@@ -19,9 +19,9 @@ Camaleão 🦎. Olhos âmbar, estilo geométrico e facetado, cabeça com cristas
 ## Fundos (um fundo = um tipo de conteúdo)
 | Fundo | Cores | Quando usar |
 |---|---|---|
-| **Noite** | degradê `#352851 → #2b2140 → #1d1530`, texto creme, destaque âmbar | bastidores, personagem, processo |
-| **Creme** | degradê `#fff8ec → #ffe9cc`, texto noite, destaque coral `#e0544b` | dicas, listas, ferramentas (conteúdo para salvar) |
-| **Rosa** | degradê `#ff5c8a → #ff8fb1`, texto noite, destaque âmbar | humor, ação, novidades |
+| **Noite** | degradê `#352851 → #2b2140 → #1d1530`, texto creme, destaque âmbar | inteligência artificial, tecnologia, bastidores |
+| **Creme** | degradê `#fff8ec → #ffe9cc`, texto noite, destaque coral `#e0544b` | curiosidades, listas, explicações (conteúdo para salvar) |
+| **Rosa** | degradê `#ff5c8a → #ff8fb1`, texto noite, destaque âmbar | humor, personagem, novidades |
 
 ## Regras
 1. O corpo do Kumo não muda de cor.
