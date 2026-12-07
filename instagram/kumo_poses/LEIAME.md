@@ -12,7 +12,14 @@ Uma base por pose na cor verde original, recolorida para as 4 famílias sem novo
 
 Barriga, branco do olho e pupila ficam como no original.
 
-Poses: 1 parado (feito) · 2 cabeça virada, olhos pra cima · 3 de frente, braços abertos · 4 perfil, cauda enrolada.
+Poses (todas feitas):
+
+| Arquivo | Pose | Ângulo | Ajustes de rig |
+|---|---|---|---|
+| `pose1_*` | parado, 3/4 | `--angle -28` | nenhum |
+| `pose2_*` | cabeça erguida e virada, olhos pra cima | `--angle -28` | `--rigprops '{"cabeca_estavel":0}' --bones '{"controle_olhar":{"loc":[0,0,1.4]},"head":{"rot":[-12,0,15]}}'` |
+| `pose3_*` | de frente, braços abertos | `--angle 0` | `--bones '{"upper_arm.L":{"rot":[0,0,70]},"upper_arm.R":{"rot":[0,0,-70]}}'` |
+| `pose4_*` | perfil, cauda enrolada | `--angle 90` | nenhum |
 
 Refazer:
 

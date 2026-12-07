@@ -79,6 +79,20 @@ if rig and action and action in bpy.data.actions:
         rig.animation_data.action_slot = act.slots[0]
     sc.frame_start, sc.frame_end = int(act.frame_range[0]), int(act.frame_range[1])
 sc.frame_set(int(arg("--frame", sc.frame_start)))
+if arg("--bones"):  # pose estática: {"osso": {"rot": [x,y,z] graus, "loc": [x,y,z]}}
+    from mathutils import Euler
+    if rig and rig.animation_data:
+        rig.animation_data.action = None  # a pose atual fica; a ação não sobrescreve
+    for _k, _v in json.loads(arg("--rigprops", "{}")).items():  # ex.: {"cabeca_estavel": 0}
+        rig[_k] = _v
+    for _bn, _t in json.loads(arg("--bones")).items():
+        _pb = rig.pose.bones[_bn]
+        if "rot" in _t:
+            _pb.rotation_mode = "QUATERNION"
+            _pb.rotation_quaternion = Euler([math.radians(d) for d in _t["rot"]], "XYZ").to_quaternion()
+        if "loc" in _t:
+            _pb.location = _t["loc"]
+    bpy.context.view_layer.update()
 
 # enquadramento pelo tamanho do personagem
 meshes = [o for o in sc.objects if o.type == "MESH" and not o.hide_render]
