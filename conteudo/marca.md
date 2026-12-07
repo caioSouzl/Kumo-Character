@@ -25,7 +25,7 @@ Camaleão 🦎. Olhos âmbar, estilo geométrico e facetado, cabeça com cristas
 | **Rosa** | degradê `#ff5c8a → #ff8fb1`, texto noite, destaque âmbar | humor, personagem, novidades |
 
 ## Regras
-1. O corpo do Kumo não muda de cor.
+1. O corpo do Kumo é verde por padrão (exceção na regra 6).
 2. Nunca fundo verde (o Kumo some).
 3. Âmbar é a assinatura: um destaque por peça.
 4. Só 4 fundos na rotina; um quinto vira exceção.
