@@ -102,6 +102,9 @@ fm = bpy.data.materials.new("chao"); fm.use_nodes = True
 fb = fm.node_tree.nodes["Principled BSDF"]
 fb.inputs["Base Color"].default_value = (0.09, 0.07, 0.12, 1); fb.inputs["Roughness"].default_value = 0.9
 floor.data.materials.append(fm)
+TRANSPARENT = "--transparent" in argv
+if TRANSPARENT:  # fundo transparente: o chão continua iluminando o Kumo, mas não aparece
+    floor.visible_camera = False
 w = sc.world or bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
 w.node_tree.nodes["Background"].inputs[0].default_value = (0.035, 0.025, 0.06, 1)
 w.node_tree.nodes["Background"].inputs[1].default_value = float(arg("--ambient", 0.6 if arg("--look", "atual") == "anterior" else 1.0))
@@ -115,9 +118,16 @@ if _fill > 0:
     _uo = bpy.data.objects.new("IWAAC_Under", _ld); sc.collection.objects.link(_uo)
     _uo.location = center + Vector((0, -height * 2.2, -height * 0.35))
     _uo.rotation_euler = (center - _uo.location).to_track_quat("-Z", "Y").to_euler()
+if arg("--res"):  # ex.: 1080x1350 (post do Instagram)
+    sc.render.resolution_x, sc.render.resolution_y = (int(v) for v in arg("--res").split("x"))
+if TRANSPARENT:
+    sc.render.film_transparent = True
+    sc.render.image_settings.color_mode = "RGBA"
 sc.render.resolution_percentage = int(arg("--percent", 50))
 sc.eevee.taa_render_samples = int(arg("--samples", 16))
 sc.render.image_settings.file_format = "PNG"
+if TRANSPARENT:
+    sc.render.image_settings.color_mode = "RGBA"
 
 def still(name):
     sc.render.filepath = os.path.join(out, name)
@@ -141,6 +151,7 @@ if arg("--look", "atual") == "anterior":
 print("[iwaac]", fin.apply(sc, render=False, shading=("--no-shading" not in argv), comp=("--no-comp" not in argv),
                                   outlines=("--no-outline" not in argv),
                                   ring_kw=json.loads(arg("--ring", "{}")),
+                                  **({"displace_px": 0, "vignette": 0, "chroma": 0} if TRANSPARENT else {}),
                                   shading_kw={**SOFT, **json.loads(arg("--shading", "{}"))}))
 if "--seam-lip" in argv:
     import fix_mouth

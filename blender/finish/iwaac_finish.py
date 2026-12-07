@@ -669,6 +669,11 @@ def compositor(scene, *, boil=True, displace_px=3.0, bloom=0.37, kuwahara=4,
         L.new(inv.outputs[0], mx.inputs["B"])
         img = mx.outputs["Result"]
 
+    if scene.render.film_transparent:  # devolve o recorte (os filtros perdem o alfa)
+        sa = node("CompositorNodeSetAlpha")
+        L.new(img, sa.inputs["Image"])
+        L.new(rl.outputs["Alpha"], sa.inputs["Alpha"])
+        img = sa.outputs["Image"]
     out = node("NodeGroupOutput")
     L.new(img, out.inputs[0])
     return ng
