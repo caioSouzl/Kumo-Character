@@ -61,3 +61,10 @@ Português do Brasil, frases curtas, direto, um assunto por peça. (confirmar to
 - Bloco de grade no topo (2fr 1fr 1fr): célula grande = corpo (60%), células médias = manchas (30%), célula pequena = olho/contorno (10%). Mesma grade em toda a sequência.
 - Título e Kumo não se sobrepõem: título até 580 px, Kumo à direita, 540 px de altura.
 - Template: `conteudo/templates/post-grid-3x3.html`. Exemplo: `conteudo/templates/exemplo-grid-3x3.png`.
+
+## Variação capa de revista (v3, recriada do zero)
+
+- Palavra-chave gigante no topo (Anybody 900, largura 150%, ajustada à largura do post), na cor das manchas ou dos olhos da família.
+- Kumo grande na direita, cabeça sobre a palavra (profundidade), corpo cortado pela borda.
+- Título curto embaixo à esquerda (Anybody 850, 66 px), apoio em Archivo, CTA sublinhado. Sem caixas, sem faixas.
+- Template: `conteudo/templates/post-capa.html`. Exemplo: `conteudo/templates/exemplo-capa.png`.
