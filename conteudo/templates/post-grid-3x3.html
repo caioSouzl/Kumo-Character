@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@100..150,700..900&family=Archivo:wght@500;600;700&display=swap">
+<style>
+:root{--creme:#fff3df}
+*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1350px;overflow:hidden}
+.post{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:Archivo,sans-serif}
+.noite{--bg:#241a38;--ink:var(--creme);--body:#9a6bff;--spot:#3fb97d;--eye:#f3c74f;--mut:#cbbfdc;--blk:#f3c74f;--blkink:#241a38}
+.tec{--bg:#1d3fd0;--ink:var(--creme);--body:#ffc83d;--spot:#ff7a1a;--eye:#14123a;--mut:#c9d4fb;--blk:#ffc83d;--blkink:#14123a}
+.creme{--bg:#f6ead3;--ink:#241a38;--body:#2f6bff;--spot:#19c3d8;--eye:#e0544b;--mut:#5b4f70;--blk:#e0544b;--blkink:#fff3df}
+.rosa{--bg:#ff5c8a;--ink:#241a38;--body:#3fb97d;--spot:#17704c;--eye:#f3c74f;--mut:#4a2a50;--blk:#241a38;--blkink:#f3c74f}
+/* grade 3x3: linha 1 = corpo (60%), linha 2 = manchas (30%), célula de olho (10%) */
+.grid{position:absolute;left:72px;right:72px;top:72px;height:420px;display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
+.grid i{display:block}
+.g1{grid-row:1/3;background:var(--body)}
+.g2{background:var(--spot)}
+.g3{background:var(--blk)}
+.g4{background:var(--eye)}
+.top{position:absolute;left:72px;top:548px;right:72px;display:flex;justify-content:space-between;font:700 28px Archivo}
+.mark{font:850 40px/1 Anybody;font-stretch:125%;letter-spacing:-1px}
+h1{position:absolute;left:72px;top:610px;font:850 92px/.92 Anybody;font-stretch:112%;letter-spacing:-2px;width:580px;text-wrap:balance}
+h1 span{background:var(--blk);color:var(--blkink);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sub{position:absolute;left:72px;top:1000px;font:500 36px/1.32 Archivo;color:var(--mut);max-width:500px}
+.k{position:absolute;right:28px;bottom:36px;height:540px;filter:drop-shadow(0 18px 0 rgba(0,0,0,.14))}
+.cta{position:absolute;left:72px;bottom:72px;font:700 30px Archivo;display:flex;gap:14px;align-items:center}
+.cta:before{content:"";width:46px;height:4px;background:var(--ink)}
+</style></head><body><div id="r"></div><script>
+const P={noite:'pose1_noite',tec:'pose2_tecnologia',creme:'pose3_creme',rosa:'pose4_rosa'};
+const S={noite:['01','Como o <span>Kumo</span> foi desenhado','Do rascunho ao personagem em 60 segundos.','Arrasta pro lado'],
+tec:['02','A IA não pensa. Ela <span>prevê</span>.','O que acontece quando você manda uma mensagem.','Segue pra mais'],
+creme:['03','Camaleão muda de cor pra <span>sentir</span>','Não é pra se esconder: é temperatura e emoção.','Salva pra rever'],
+rosa:['04','Eu: só <span>5 minutinhos</span> no app','Três horas depois...','Comenta aí']};
+const t=location.hash.slice(1),s=S[t];
+document.getElementById('r').innerHTML=`<div class="post ${t}">
+<div class="grid"><i class="g1"></i><i class="g2"></i><i class="g3"></i><i class="g4"></i></div>
+<div class="top"><div class="mark">kumo</div><div>${s[0]}/04</div></div>
+<h1>${s[1]}</h1><p class="sub">${s[2]}</p>
+<img class="k" src="kumo/${P[t]}.png"><div class="cta">${s[3]}</div></div>`;
+</script></body></html>

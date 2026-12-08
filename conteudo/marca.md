@@ -55,3 +55,9 @@ Português do Brasil, frases curtas, direto, um assunto por peça. (confirmar to
 - Faixa de cartela no rodapé: 60% corpo / 30% manchas / 10% olhos do Kumo da família. É a assinatura.
 - Kumo real (renders em `conteudo/templates/kumo/`, recortados): poses 1 a 4 × 4 famílias. Lado direito/baixo, sombra chapada.
 - Template: `conteudo/templates/post-4x5.html` (`#noite`, `#tec`, `#creme`, `#rosa`). Exemplo: `conteudo/templates/exemplo-4-familias.png`.
+
+## Variação grade 3×3 (exemplo)
+
+- Bloco de grade no topo (2fr 1fr 1fr): célula grande = corpo (60%), células médias = manchas (30%), célula pequena = olho/contorno (10%). Mesma grade em toda a sequência.
+- Título e Kumo não se sobrepõem: título até 580 px, Kumo à direita, 540 px de altura.
+- Template: `conteudo/templates/post-grid-3x3.html`. Exemplo: `conteudo/templates/exemplo-grid-3x3.png`.
