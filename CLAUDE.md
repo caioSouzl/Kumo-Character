@@ -9,3 +9,7 @@ Se o brief vier no padrão `FORMATO · FAMÍLIA · TEMA · CTA`, produza direto,
 
 Sem produtos, afiliados ou vendas por enquanto. CTA só de interação (seguir, curtir, comentar, salvar, compartilhar) ou nenhum.
 Linhas de conteúdo: curiosidades, inteligência artificial e outros.
+
+Antes de dizer que algo falhou ou não dá, esgote os outros caminhos (ler a saída inteira, não só o erro; tentar rotas alternativas; ferramentas do repo e de `ferramentas/`). Só reporte falha depois disso, dizendo o que foi tentado.
+
+Links de post do Instagram: use `ferramentas/igslides.sh <url> <pasta>` (baixa todos os slides, imagem ou vídeo, sem login).
