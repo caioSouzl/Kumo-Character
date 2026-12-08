@@ -142,3 +142,21 @@ Fotos e vídeo: `src/fotos_cauda.py`, `src/fotos_tronco.py`, `src/fotos_ik.py`, 
   - o mesmo conserto vale para `Lingua_Lancar` e `Pose_Apresentacao`.
 - **Olhos:** vêm da versão de olho fixo (`../olhos-novos/calota/RELATORIO.md`). Só a íris gira.
 - **Central:** os modos Sólido e Aramado agora também valem para as peças do olho. Antes elas ficavam com a textura, e a pele verde em volta dos olhos aparecia no modo sólido. Era só exibição: não causava os defeitos do olho.
+
+## Correções de 04/12 (boca e língua)
+
+Pedido do Caio: a boca parecia colada e a língua saía como um palito fino. O
+`kumo_v8_movimento.blend` foi atualizado em cima da versão com dedos arredondados e limites
+das juntas. Os arquivos do jogo e da Central **não** foram regerados.
+
+- **Boca colada.** Na linha do lábio havia 53 faces sem largura (área em repouso ~0,00001 m²)
+  cujos vértices dividiam o peso entre `head` e `jaw` (~0,5/0,5). Abrindo a boca elas esticavam de
+  10 a 23 vezes e viravam uma parede de pele ligando os lábios. Foram apagadas e as duas fileiras
+  de vértices da costura foram soldadas em repouso (boca fechada = linha fina, sem vão serrilhado).
+  Nenhuma face da pele estica mais de 1,6x.
+- **Língua.** Os drivers a afinavam até 60% ao esticar (~2,5 m em linha reta). Agora engrossa até 1,5x,
+  a ponta é um bulbo (até 1,9x) e o meio faz um arco leve. Em repouso nada muda.
+- **Scripts:** `src/fix_mouth.py`, `src/fix_tongue.py`, `src/aplicar_correcoes.py`
+  (`blender kumo_v8_movimento.blend -b --python src/aplicar_correcoes.py -- --out novo.blend`).
+- **Ainda não refeitos:** `jogo/kumo_v8_jogo.*` e `central/kumo_central.glb` (gerados por `src/exportar.py`).
+- **Cantos da boca:** a malha ali ainda tem a topologia original; uma retopologia completa seria trabalho de modelagem.
