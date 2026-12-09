@@ -65,10 +65,10 @@ _faltam = [im.filepath for im in bpy.data.images
 if _faltam:  # sem isto o Blender renderiza tudo em rosa e ninguém percebe
     sys.exit("[iwaac] ERRO: texturas ausentes (passe --repo ou --textures): " + ", ".join(_faltam))
 
-if "--gestos" in argv:  # cria as ações de gesto no rig (ver gestos.py)
-    import gestos
-    _a, _b = gestos.build(arm_dir=float(arg("--arm", 1.0)), think=tuple(json.loads(arg("--think", "[-55,-120]"))))
-    print("[iwaac] gestos criados:", _a.name, _b.name)
+if "--gestos" in argv:  # cria Pose_* e Gesto_* no rig, com IK de braço (ver poses.py)
+    import poses
+    print("[iwaac] poses:", json.dumps(poses.build_pose_actions()))
+    print("[iwaac] gestos:", json.dumps(poses.build_gestures()))
 
 # ação
 rig = next((o for o in sc.objects if o.type == "ARMATURE"), None)
