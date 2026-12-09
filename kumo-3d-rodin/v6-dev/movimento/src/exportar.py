@@ -19,7 +19,8 @@ from mathutils.kdtree import KDTree
 args = sys.argv[sys.argv.index('--') + 1:]; OUT, OUTC = args[0], args[1]
 os.makedirs(OUT, exist_ok=True); os.makedirs(OUTC, exist_ok=True)
 img = bpy.data.images.get('kumo_quad_diffuse')
-if img: img.filepath = '/home/user/Kumo-Character/kumo-3d-rodin/textures/kumo_quad_diffuse.png'; img.reload()
+if img:   # a textura mora em kumo-3d-rodin/textures (relativo ao .blend, vale em qualquer cópia do repositório)
+    img.filepath = os.path.normpath(os.path.join(os.path.dirname(bpy.data.filepath), '..', '..', 'textures', 'kumo_quad_diffuse.png')); img.reload()
 rig = bpy.data.objects['Kumo_Rig']; pb = rig.pose.bones
 if rig.animation_data: rig.animation_data.action = None
 for b in pb: b.location = (0, 0, 0); b.rotation_quaternion = (1, 0, 0, 0); b.rotation_euler = (0, 0, 0)

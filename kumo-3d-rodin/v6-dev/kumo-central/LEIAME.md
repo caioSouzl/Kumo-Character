@@ -24,6 +24,7 @@ Navegador automático, em tela de computador e de celular:
 
 ## Problemas conhecidos
 - Com a boca aberta, o contorno marrom aparece esticado em volta da abertura: o contorno do modelo ainda não foi cortado na boca.
+- (09/12) A costura dos lábios agora é o osso `labio_costura`: a página o encolhe a zero com a boca aberta (mesma conta do `.blend`). A língua segue as contas novas (engrossa, bulbo, arco).
 
 ## Fase 2 (feita): componentes e versões
 - **Aba Componentes:** as peças reais do modelo, em 7 grupos.

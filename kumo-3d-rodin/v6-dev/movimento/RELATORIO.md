@@ -160,3 +160,29 @@ das juntas. Os arquivos do jogo e da Central **não** foram regerados.
   (`blender kumo_v8_movimento.blend -b --python src/aplicar_correcoes.py -- --out novo.blend`).
 - **Ainda não refeitos:** `jogo/kumo_v8_jogo.*` e `central/kumo_central.glb` (gerados por `src/exportar.py`).
 - **Cantos da boca:** a malha ali ainda tem a topologia original; uma retopologia completa seria trabalho de modelagem.
+
+## Correções de 09/12 (boca aprovada, jogo e Central refeitos)
+
+Pedido do Caio: no jogo fica a boca que ele aprovou (fechada sem fresta, como o original), com a
+aparência padrão; detalhes pequenos podem sair ou ficar escondidos. O `.blend` foi refeito a partir
+da versão de 648d79d (dedos arredondados, limites das juntas), **sem** o corte de 04/12.
+
+- **Boca (versão aprovada).** A costura dos lábios (51 faces) não é mais apagada: vira uma faixa solta
+  presa a um osso novo, `labio_costura` (filho de `head`). Boca fechada = malha original, sem fresta.
+  Uma restrição Transform encolhe o osso a zero quando a mandíbula abre mais de 1,5°, e a faixa some
+  dentro da boca. Não usa driver nem transparência, então vale no glTF e no FBX: o exportador grava a
+  escala em cada quadro (`Boca_Abrir` e `Lingua_Lancar`: 1 no quadro 1, 0 com a boca aberta).
+  Fora das animações a Central faz a mesma conta (`aplicaLingua`); um motor de jogo que gire a
+  mandíbula por código deve fazer o mesmo: escala do osso = 1 com a mandíbula fechada, 0 aberta.
+- **Bordas dos lábios.** 4 vértices com peso dividido esticavam uma face do lábio de baixo até o de
+  cima (triângulo verde na boca aberta). Agora seguem o lábio dos vizinhos.
+- **Pálpebras vistas pela boca.** Com a boca aberta via-se o verso das pálpebras (mancha verde) pelo
+  oco da cabeça. As faces que só aparecem assim, enterradas com a boca fechada em todas as piscadas
+  (testado com 400 direções), passaram ao material `Kumo_Boca_Interior_Oculto` (cópia do interior da
+  boca): 1.525 faces nas pálpebras de baixo e 6 nas de cima. Boca fechada: imagem idêntica.
+- **Língua:** igual a 04/12 (mais grossa, bulbo, arco). A Central agora faz as mesmas contas.
+- **Jogo e Central refeitos** com `src/exportar.py` (que agora acha a textura relativa ao `.blend`).
+  Reimportação: 0 mm de diferença no GLB, no FBX e no GLB da Central.
+- **Scripts:** `src/fix_mouth.py` (`seal_seam`), `src/hide_inner.py`, `src/aplicar_correcoes.py`.
+- **Pendente pequeno:** o anel e o aro dos olhos ainda aparecem um pouco pela boca muito aberta
+  vista de frente; ficam colados à pele e o teste automático não consegue separá-los com segurança.

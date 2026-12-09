@@ -620,17 +620,25 @@ button:disabled { opacity: 0.45; cursor: default; }
     if (ctrlVal[n]) { ctrlVal[n] = [v ? v[0] : 0, v ? v[1] : 0]; bones[n].position.copy(restPos[n]).add(eixoY(n, ctrlVal[n][1])); return; }
     bones[n].position.set(restPos[n].x + (v ? v[0] : 0), restPos[n].y + (v ? v[1] : 0), restPos[n].z);
   };
-  // língua: os mesmos drivers do .blend. Cada segmento desliza alcance·i/10, a ponta desliza o alcance todo, o meio afina,
-  // e a mira desfaz metade do giro da mandíbula (a língua sai pelo meio da abertura)
+  // língua: os mesmos drivers do .blend (movimento/src/fix_tongue.py). Cada segmento desliza alcance·i/10,
+  // a ponta desliza o alcance todo; ao esticar, o meio ENGROSSA (até 1,5x), a ponta vira bulbo (até 1,9x)
+  // e os segmentos sobem um arco leve (0,08·sen(π·i/10)·alcance no eixo Z do osso).
+  // A mira desfaz metade do giro da mandíbula (a língua sai pelo meio da abertura).
+  // Costura dos lábios (osso labio_costura, fix_mouth.seal_seam): escala 1 com a boca fechada e 0 quando a
+  // mandíbula abre mais de 1,5°, como a restrição Transform do .blend (nas animações já vem gravado).
   function aplicaLingua() {
+    if (bones.labio_costura && bones.jaw) {
+      const s = Math.min(1, Math.max(0, 1 + eulerOf('jaw').x / (1.5 * Math.PI / 180)));
+      bones.labio_costura.scale.setScalar(Math.max(s, 1e-4));
+    }
     if (!bones.lingua_controle) return;
-    const E = ctrlVal.lingua_controle[1], fino = Math.max(0.6, 1 / (1 + 0.3 * Math.max(E, 0)));
+    const E = ctrlVal.lingua_controle[1], t = Math.min(Math.max(E, 0), 1), grosso = 1 + 0.5 * t, bulbo = 1 + 0.9 * t;
     for (let i = 0; i <= 10; i++) {
       const n = 'lingua_' + String(i).padStart(2, '0'), b = bones[n]; if (!b) continue;
       b.position.copy(restPos[n]).add(eixoY(n, E * i / 10));
-      if (i > 0 && i < 10) b.scale.set(fino, 1, fino);
+      if (i > 0) { b.position.add(new THREE.Vector3(0, 0, E * 0.08 * Math.sin(Math.PI * i / 10)).applyQuaternion(rest[n])); b.scale.set(grosso, 1, grosso); }
     }
-    if (bones.lingua_ponta) bones.lingua_ponta.position.copy(restPos.lingua_ponta).add(eixoY('lingua_ponta', E));
+    if (bones.lingua_ponta) { bones.lingua_ponta.position.copy(restPos.lingua_ponta).add(eixoY('lingua_ponta', E)); bones.lingua_ponta.scale.set(bulbo, 1, bulbo); }
     if (bones.lingua_mira && bones.jaw) setDelta('lingua_mira', new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), -0.5 * eulerOf('jaw').x));
   }
   const pose = () => { const p = {}; for (const n of order) { const q = delta(n); p[n] = [q.w, q.x, q.y, q.z]; } p.__pos = {}; for (const n of CTRL) p.__pos[n] = ctrlGet(n); return p; };
@@ -1243,7 +1251,7 @@ ${fila}`;
   const dotGeo = new THREE.SphereGeometry(1, 16, 12);
   function buildDots() {
     for (const n of order) {
-      if (n === 'root' || /^(controle_|lingua_|MCH_|olho\.|corr_|pe_ik\.|joelho\.)/.test(n)) continue;   // ossos mecânicos e do olhar não têm ponto (os losangos do olhar cuidam dos olhos)
+      if (n === 'root' || /^(controle_|lingua_|labio_|MCH_|olho\.|corr_|pe_ik\.|joelho\.)/.test(n)) continue;   // ossos mecânicos e do olhar não têm ponto (os losangos do olhar cuidam dos olhos)
       const mat = new THREE.MeshBasicMaterial({ color: 0xf4b642, depthTest: false, transparent: true, opacity: 0.95 });
       const d = new THREE.Mesh(dotGeo, mat); d.renderOrder = 10; d.userData.bone = n;
       d.scale.setScalar(isFinger(n) ? 0.010 : /^tail_/.test(n) ? 0.014 : 0.020); scene.add(d); dots.push(d);
