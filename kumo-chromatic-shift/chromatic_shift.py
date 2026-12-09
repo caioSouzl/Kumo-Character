@@ -530,7 +530,7 @@ def install(obj, *, skin_material="Kumo_Quad_Toon", followers=(), palette="ciber
     mats = [bpy.data.materials[skin_material]]
     for ob in followers:
         mats += [sl.material for sl in ob.material_slots if sl.material and sl.material not in mats
-                 and not any(k in sl.material.name.lower() for k in ("outline", "contorno"))]
+                 and not any(k in sl.material.name.lower() for k in ("outline", "contorno", "boca"))]  # boca: faces escondidas (hide_inner)
     mats = [m for m in mats if attach(m, obj, palette) is not None]
 
     # olhos: a força da emissão sobe com a ativação

@@ -4,6 +4,8 @@ blender kumo_v8_movimento.blend -b --python render_kumo.py -- \\
     --out <pasta> [--textures <pasta com os png>] [--action Caminhar] [--frame 6]
     [--anim]   (renderiza a ação inteira em vez de um quadro)
     [--fix-mouth]  apaga a costura dos lábios (boca colada), ver fix_mouth.py
+    [--cs cibernetico] Chromatic Shift no corpo; --cs-at 0.5,0,0 (parado) ou --cs-anim 10,40 (onda)
+    [--save cena.blend] [--no-render]  guarda a cena montada (arquivo de vídeo)
 """
 import os, sys, math
 import bpy
@@ -168,11 +170,49 @@ SOFT = {"cel": 0.6, "shadow_tint": [0.95, 0.92, 1.0], "shadow_mix": 0.95}
 LOOK_ANTERIOR = {"cel": 0.3, "shadow_tint": [0.36, 0.22, 0.72], "shadow_mix": 0.85, "steps": [0.22, 0.55]}
 if arg("--look", "atual") == "anterior":
     SOFT = LOOK_ANTERIOR
+CS_MATS = []
+if arg("--cs"):  # Chromatic Shift (kumo-chromatic-shift/): --cs <paleta> [--cs-region body|head]
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "kumo-chromatic-shift"))
+    import chromatic_shift as cs
+    _k = bpy.data.objects["Kumo"]
+    _fr = sc.frame_current
+    if rig:  # mede em repouso (a distância pela pele e a testa não podem depender da pose)
+        rig.data.pose_position = "REST"; bpy.context.view_layer.update()
+    _info = cs.bake_attributes(_k, region=arg("--cs-region", "body"))
+    _fol = sorted([o for o in sc.objects if o.type == "MESH" and o.name.startswith(
+        ("KumoJogo_Palpebra", "KumoOlho_Anel", "KumoOlho_Aro", "KumoOlho_Iris"))],
+        key=lambda o: 0 if o.name.startswith("KumoOlho_Anel") else 1)
+    _info["followers"] = cs.bake_followers(_k, _fol)
+    CS_MATS = cs.install(_k, followers=_fol, palette=arg("--cs"))
+    for _o in _fol:  # íris e aro também mudam (decisão do Caio)
+        if _o.name.startswith("KumoOlho_"):
+            for _sl in _o.material_slots:
+                if _sl.material and _sl.material.node_tree.nodes.get("CS"):
+                    _sl.material.node_tree.nodes["CS"].inputs["Eye Mode"].default_value = 1.0
+    if rig:
+        rig.data.pose_position = "POSE"
+    sc.frame_set(_fr)
+    print("[cs]", json.dumps(_info))
 print("[iwaac]", fin.apply(sc, render=False, shading=("--no-shading" not in argv), comp=("--no-comp" not in argv),
                                   outlines=("--no-outline" not in argv),
                                   ring_kw=json.loads(arg("--ring", "{}")),
                                   **({"displace_px": 0, "vignette": 0, "chroma": 0} if TRANSPARENT else {}),
                                   shading_kw={**SOFT, **json.loads(arg("--shading", "{}"))}))
+for _m in CS_MATS:
+    cs.add_glow_output(_m, strength=4.0)
+if CS_MATS and arg("--cs-at"):  # onda parada: "progresso,ativação,faíscas"
+    _k = bpy.data.objects["Kumo"]
+    _k["cs_progress"], _k["cs_activation"], _k["cs_afterglow"] = (float(v) for v in arg("--cs-at").split(","))
+if CS_MATS and arg("--cs-anim"):  # "início,duração" em quadros: ativação, onda e faíscas
+    _k = bpy.data.objects["Kumo"]
+    _a, _d = (int(v) for v in arg("--cs-anim").split(","))
+    _keys = {_a: (0, 0, 0), _a + 9: (0, 1, 0), _a + 12: (0.0, 1, 0), _a + 20: (None, 0.3, None),
+             _a + 28: (None, 0, None), _a + 12 + _d: (1.0, None, 0), _a + 16 + _d: (None, None, 1),
+             _a + 28 + _d: (None, None, 0)}
+    for _f, _vals in _keys.items():
+        for _pr, _v in zip(("cs_progress", "cs_activation", "cs_afterglow"), _vals):
+            if _v is not None:
+                _k[_pr] = _v; _k.keyframe_insert(f'["{_pr}"]', frame=_f)
 if "--seam-lip" in argv:
     import fix_mouth
     print("[iwaac] costura some ao abrir:", fix_mouth.fade_seam())
@@ -212,6 +252,11 @@ if "--faceid" in argv:  # diagnóstico: cada face do Kumo com uma cor única (r 
     sc.view_settings.view_transform = "Raw"; sc.view_settings.exposure = 0
     sc.render.filter_size = 0; sc.eevee.taa_render_samples = 1; sc.compositing_node_group = None
     sc.render.image_settings.color_depth = "16" if sc.render.image_settings.file_format == "PNG" else sc.render.image_settings.color_depth
+if arg("--save"):  # guarda a cena pronta (arquivo de vídeo): finalização, câmera, luzes e efeito
+    bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(arg("--save")), copy=True, compress=True)
+    print("[iwaac] cena salva em", arg("--save"))
+if "--no-render" in argv:
+    sys.exit(0)
 if "--anim" in argv:
     sc.render.use_overwrite = False
     sc.frame_step = int(arg("--step", 1))  # 3 = 8 fps a partir de 24 fps
