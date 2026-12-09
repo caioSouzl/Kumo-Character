@@ -158,51 +158,60 @@ def pose_pensando(rig):
     return err
 
 
-def pose_oi(rig, wave=0.0):
-    set_euler(rig, "head", (0, 0, -5))
-    set_euler(rig, "upper_arm.L", (25, 0, 115))
-    set_euler(rig, "forearm.L", (40, 0, 0))
-    set_euler(rig, "hand.L", (0, 0, 30 * wave))
-    set_euler(rig, "forearm.L", (40, 0, 20 * wave))
+def _seed(rig, side, bend=35):
+    # dobra inicial do cotovelo para a frente: o IK parte dela e não inverte o braço
+    set_euler(rig, f"forearm.{side}", (bend, 0, 0))
     _upd()
-    return 0.0
+
+
+def _alvo(x, y, z):
+    """Alvo em coordenadas do Kumo em repouso (frente = -Y, esquerda do Kumo = +X)."""
+    return Vector((x, y, z))
+
+
+def pose_oi(rig, wave=0.0):
+    set_euler(rig, "head", (0, 0, -6))
+    set_euler(rig, "chest", (0, 0, -4))
+    _seed(rig, "L", 60)
+    err = reach(rig, "L", _alvo(0.44 + 0.05 * wave, -0.24, 1.04))
+    set_euler(rig, "hand.L", (0, 0, 25 * wave))
+    _upd()
+    return err
 
 
 def pose_apontar(rig):
     set_euler(rig, "chest", (0, 0, 8))
-    set_euler(rig, "upper_arm.R", (85, 0, 10))
-    set_euler(rig, "forearm.R", (5, 0, 0))
-    _fingers(rig, "R", 75, keep=("dedo1",))
     set_euler(rig, "head", (0, 0, 8))
+    _seed(rig, "R", 10)
+    err = reach(rig, "R", _alvo(-0.56, -0.34, 0.92))  # para o lado da câmera: de frente o braço some em escorço
+    _fingers(rig, "R", 75, keep=("dedo1",))
     _upd()
-    return 0.0
+    return err
 
 
 def pose_comemorar(rig):
-    set_euler(rig, "upper_arm.L", (15, 0, 140))
-    set_euler(rig, "upper_arm.R", (15, 0, -140))
-    set_euler(rig, "forearm.L", (25, 0, 0))
-    set_euler(rig, "forearm.R", (25, 0, 0))
     set_euler(rig, "head", (10, 0, 0))
     set_euler(rig, "jaw", (8, 0, 0))
-    _fingers(rig, "L", 70)
-    _fingers(rig, "R", 70)
+    e = 0.0
+    for s, sx in (("L", 1), ("R", -1)):
+        _seed(rig, s, 30)
+        e = max(e, reach(rig, s, _alvo(0.46 * sx, -0.22, 1.08)))
+        _fingers(rig, s, 70)
     _upd()
-    return 0.0
+    return e
 
 
 def pose_ombros(rig):
     set_euler(rig, "shoulder.L", (0, 0, 12))
     set_euler(rig, "shoulder.R", (0, 0, -12))
-    set_euler(rig, "upper_arm.L", (20, 0, -10))
-    set_euler(rig, "upper_arm.R", (20, 0, 10))
-    set_euler(rig, "forearm.L", (80, -40, 0))
-    set_euler(rig, "forearm.R", (80, 40, 0))
-    set_euler(rig, "hand.L", (0, -50, 0))
-    set_euler(rig, "hand.R", (0, 50, 0))
     set_euler(rig, "head", (0, 12, 0))
     _upd()
-    return 0.0
+    e = 0.0
+    for s, sx in (("L", 1), ("R", -1)):
+        _seed(rig, s, 60)
+        e = max(e, reach(rig, s, _alvo(0.52 * sx, -0.26, 0.64)))
+    _upd()
+    return e
 
 
 def pose_maos_na_boca(rig):
@@ -245,7 +254,7 @@ def build_pose_actions(rig=None):
         act = new_action(rig, f"Pose_{name}")
         err = fn(rig)
         _keys(rig, act, 1)
-        out[act.name] = round(err, 4)
+        out[act.name] = round(err, 3)
     reset(rig)
     return out
 
