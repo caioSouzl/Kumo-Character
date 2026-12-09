@@ -1,23 +1,26 @@
-# Correções de boca e língua do Kumo (04/12)
+# Correções de boca e língua do Kumo (09/12, versão aprovada)
 
-O modelo corrigido **já está na branch do modelo** (`ccr-effd73df-g3h6ol`):
-`kumo-3d-rodin/v6-dev/movimento/kumo_v8_movimento.blend` (commit `af044a6`), em cima da
-versão com dedos arredondados e limites das juntas. Esta pasta só guarda o script que
-aplica as correções; os módulos ficam em `blender/finish/`.
+O modelo corrigido **já está na branch do modelo** (`ccr-effd73df-g3h6ol`, commit `e597f0d`):
+`kumo-3d-rodin/v6-dev/movimento/kumo_v8_movimento.blend`, refeito a partir da versão com
+dedos arredondados e limites das juntas (648d79d). Os arquivos do jogo (`jogo/`) e da
+Central (`central/kumo_central.glb`) foram regerados com ele. Esta pasta guarda só o script
+que aplica as correções; os módulos ficam em `blender/finish/`.
 
-1. **Boca colada.** Na linha do lábio havia 53 faces sem largura que esticavam de 10 a 23
-   vezes quando a boca abria e viravam uma parede de pele na frente do focinho. Foram
-   apagadas e as duas fileiras de vértices da costura foram soldadas em repouso.
-2. **Língua.** Antes os drivers a afinavam até 60% ao esticar (~2,5 m em linha reta).
-   Agora ela engrossa até 1,5x, a ponta vira um bulbo (até 1,9x) e o meio faz um arco leve.
-   Em repouso nada muda.
+1. **Boca (a que o Caio aprovou).** A costura dos lábios fica: fechada, a boca é a do modelo
+   original, sem fresta escura. Ela está presa ao osso `labio_costura`, que encolhe a zero
+   quando a mandíbula abre mais de 1,5°, então aberta não vira parede de pele. Funciona no
+   glTF/FBX (gravado nas animações) e na Central (mesma conta no código).
+2. **Língua.** Engrossa até 1,5x ao esticar, a ponta vira um bulbo (até 1,9x) e o meio faz
+   um arco leve. Em repouso nada muda.
+3. **Boca aberta sem pedaços verdes.** O verso das pálpebras, visto pelo oco da cabeça,
+   passa a usar a cor do interior da boca. Só as faces que nunca aparecem com a boca fechada
+   (em qualquer piscada) mudam: a boca fechada fica idêntica.
 
-Refazer a partir de qualquer versão do modelo (use um `--out` diferente do arquivo de entrada):
+Refazer a partir do modelo original (use um `--out` diferente do arquivo de entrada):
 
 ```bash
 blender kumo_v8_movimento.blend -b --python kumo-modelo-corrigido/aplicar_correcoes.py -- \
     --out novo.blend
 ```
 
-Falta: os arquivos do jogo (`jogo/kumo_v8_jogo.*` e `central/kumo_central.glb`) são gerados
-pelo `src/exportar.py` da branch do modelo e ainda não foram refeitos.
+Depois, para gerar o jogo e a Central, rode o `src/exportar.py` da branch do modelo.

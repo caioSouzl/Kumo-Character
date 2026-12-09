@@ -108,6 +108,12 @@ dist = height * 2.6
 ang = math.radians(float(arg("--angle", -28)))   # 3/4 de frente (-Y é a frente)
 cam.location = center + Vector((math.sin(-ang) * dist * -1, -math.cos(ang) * dist, height * 0.12))
 cam.rotation_euler = (center + Vector((0, 0, -height * 0.04)) - cam.location).to_track_quat("-Z", "Y").to_euler()
+if arg("--closeup"):  # close no rosto: fator de distância (0.5 = bem perto), mira na mandíbula
+    _rig = next(o for o in sc.objects if o.type == "ARMATURE")
+    _c = _rig.matrix_world @ _rig.pose.bones["jaw"].head
+    _d = height * float(arg("--closeup"))
+    cam.location = _c + Vector((math.sin(-ang) * _d * -1, -math.cos(ang) * _d, _d * 0.15))
+    cam.rotation_euler = (_c - cam.location).to_track_quat("-Z", "Y").to_euler()
 
 # chão e fundo
 bpy.ops.mesh.primitive_plane_add(size=height * 20, location=(center.x, center.y, lo.z))
@@ -174,6 +180,38 @@ if "--chin-lit" in argv:
     import fix_mouth
     print("[iwaac] queixo sem sombra:", fix_mouth.chin_lit())
 
+if arg("--probe"):  # diagnóstico: "x,y;x,y" em pixels da imagem final -> objeto, face e se é o verso
+    _dg = bpy.context.evaluated_depsgraph_get()
+    _W = sc.render.resolution_x * sc.render.resolution_percentage / 100
+    _H = sc.render.resolution_y * sc.render.resolution_percentage / 100
+    _fr = [cam.matrix_world @ v for v in cam.data.view_frame(scene=sc)]  # tr, br, bl, tl
+    for _pt in arg("--probe").split(";"):
+        _x, _y = (float(t) for t in _pt.split(","))
+        _u, _v = _x / _W, _y / _H
+        _top = _fr[3].lerp(_fr[0], _u); _bot = _fr[2].lerp(_fr[1], _u)
+        _p = _top.lerp(_bot, _v); _o = cam.matrix_world.translation; _d = (_p - _o).normalized()
+        _hits = []
+        for _k in range(4):
+            _ok, _loc, _nor, _idx, _ob, _mx = sc.ray_cast(_dg, _o, _d)
+            if not _ok: break
+            _hits.append((_ob.name, _idx, "VERSO" if _nor.dot(_d) > 0 else "frente"))
+            _o = _loc + _d * 1e-4
+        print("[probe]", _pt, _hits)
+if "--faceid" in argv:  # diagnóstico: cada face do Kumo com uma cor única (r = i % 256, g = i // 256)
+    _o = bpy.data.objects["Kumo"]; _me = _o.data
+    if "fid" in _me.attributes: _me.attributes.remove(_me.attributes["fid"])
+    _at = _me.attributes.new("fid", "FLOAT_COLOR", "FACE")
+    for _p in _me.polygons: _at.data[_p.index].color = ((_p.index % 256) / 255, (_p.index // 256) / 255, 0.5, 1)
+    _m = bpy.data.materials.new("faceid"); _m.use_nodes = True; _nt = _m.node_tree; _nt.nodes.clear()
+    _a = _nt.nodes.new("ShaderNodeAttribute"); _a.attribute_name = "fid"
+    _e = _nt.nodes.new("ShaderNodeEmission"); _out = _nt.nodes.new("ShaderNodeOutputMaterial")
+    _nt.links.new(_a.outputs["Color"], _e.inputs["Color"]); _nt.links.new(_e.outputs[0], _out.inputs["Surface"])
+    for _s in _o.material_slots: _s.material = _m
+    for _md in _o.modifiers:
+        if _md.type != "ARMATURE": _md.show_render = False
+    sc.view_settings.view_transform = "Raw"; sc.view_settings.exposure = 0
+    sc.render.filter_size = 0; sc.eevee.taa_render_samples = 1; sc.compositing_node_group = None
+    sc.render.image_settings.color_depth = "16" if sc.render.image_settings.file_format == "PNG" else sc.render.image_settings.color_depth
 if "--anim" in argv:
     sc.render.use_overwrite = False
     sc.frame_step = int(arg("--step", 1))  # 3 = 8 fps a partir de 24 fps

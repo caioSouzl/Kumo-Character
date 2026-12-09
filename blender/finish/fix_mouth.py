@@ -203,3 +203,86 @@ def chin_lit(obj_name="Kumo", skin_materials=("Kumo_Quad_Toon", "Kumo_Labio"), g
         nt.links.new(mx.outputs["Result"], em.inputs["Color"])
         done += 1
     return done
+
+
+def seal_seam(obj_name="Kumo", rig=None, *, bone="labio_costura", min_spread=0.35, max_rest_area=0.001,
+              open_deg=1.5, lip_reach=0.02):
+    """Versão da costura para o jogo e a Central (a boca aprovada, sem driver de material).
+
+    A costura dos lábios vira uma faixa solta presa a um osso próprio, `labio_costura`
+    (filho de `head`, no meio da boca). Com a mandíbula fechada o osso fica em escala 1 e
+    a faixa é exatamente a do modelo original: pele, sem fresta escura. Uma restrição
+    Transform encolhe o osso a zero quando a mandíbula abre mais que `open_deg` graus,
+    e a faixa some dentro da boca (não vira parede de pele).
+
+    No glTF/FBX a restrição sai gravada em cada quadro das animações (o exportador as
+    amostra). Fora delas, o motor faz o mesmo: escala do osso = 1 se a mandíbula está
+    fechada (giro X entre -open_deg e 0), senão 0.
+    """
+    import math
+    from mathutils import Vector
+    obj = bpy.data.objects[obj_name]
+    rig = rig or next(o for o in bpy.data.objects if o.type == "ARMATURE")
+    jg = obj.vertex_groups["jaw"].index
+    bm = bmesh.new()
+    bm.from_mesh(obj.data)
+    dl = bm.verts.layers.deform.active
+    sc = obj.matrix_world.to_scale()
+    k = sc.x * sc.y
+    jw = lambda v: v[dl].get(jg, 0.0)
+    bad = [f for f in bm.faces
+           if max(jw(v) for v in f.verts) - min(jw(v) for v in f.verts) >= min_spread
+           and f.calc_area() * k < max_rest_area]
+    if not bad:
+        bm.free()
+        return 0
+    out = bmesh.ops.split(bm, geom=bad, use_only_faces=False)
+    strip = {v for g in out["geom"] if isinstance(g, bmesh.types.BMFace) for v in g.verts}
+    centro = obj.matrix_world @ (sum((v.co for v in strip), Vector()) / len(strip))
+    # bordas dos lábios: vértices com peso dividido (~0,5) esticavam faces de um lábio até o
+    # outro (triângulo verde na boca aberta). Cada um passa a seguir o lábio dos vizinhos.
+    perto = lambda v: min((u.co - v.co).length for u in strip) < lip_reach
+    borda = [v for v in bm.verts if v not in strip and 0.25 < jw(v) < 0.75 and perto(v)]
+    bm.verts.index_update()
+    _snap_lip_vertices(obj, bm, {v.index for v in borda})
+    print("[seal_seam] bordas dos lábios ajustadas:", len(borda))
+    vg = obj.vertex_groups.get(bone) or obj.vertex_groups.new(name=bone)
+    for v in strip:
+        v[dl].clear()
+        v[dl][vg.index] = 1.0
+    bm.to_mesh(obj.data)
+    bm.free()
+    obj.data.update()
+
+    # osso: filho da cabeça, no centro da faixa, apontando para trás (para dentro da boca)
+    prev = bpy.context.view_layer.objects.active
+    mode = rig.mode
+    bpy.context.view_layer.objects.active = rig
+    bpy.ops.object.mode_set(mode="EDIT")
+    eb = rig.data.edit_bones
+    b = eb.get(bone) or eb.new(bone)
+    loc = rig.matrix_world.inverted() @ centro
+    b.head = loc
+    b.tail = loc + Vector((0, 0.01, 0))
+    b.roll = 0
+    b.parent = eb["head"]
+    b.use_deform = True
+    bpy.ops.object.mode_set(mode="POSE")
+    pb = rig.pose.bones[bone]
+    for c in list(pb.constraints):
+        pb.constraints.remove(c)
+    c = pb.constraints.new("TRANSFORM")
+    c.name = "Some_ao_abrir"
+    c.target, c.subtarget = rig, "jaw"
+    c.owner_space = c.target_space = "LOCAL"
+    c.map_from, c.map_to = "ROTATION", "SCALE"
+    c.from_rotation_mode = "XYZ"
+    c.from_min_x_rot, c.from_max_x_rot = -math.radians(open_deg), 0.0
+    for ax in "xyz":
+        setattr(c, f"to_min_{ax}_scale", 0.0)
+        setattr(c, f"to_max_{ax}_scale", 1.0)
+    c.map_to_x_from = c.map_to_y_from = c.map_to_z_from = "X"
+    c.use_motion_extrapolate = False
+    bpy.ops.object.mode_set(mode=mode if mode != "EDIT" else "OBJECT")
+    bpy.context.view_layer.objects.active = prev
+    return len(bad)
