@@ -129,10 +129,61 @@ Instalar no arquivo de produção continua dependendo da sua aprovação.
 - Faíscas residuais: as facetas que piscam bastam ou você quer partículas de verdade
   saindo do corpo?
 
+## 8. Modelo corrigido, arquivo de vídeo e Godot (09/12)
+
+**Testado com a aparência nova** (boca aprovada, pálpebras escondidas por dentro):
+correndo, pulando, com a língua lançada e com a boca aberta. A língua e o interior
+da boca não mudam de cor (materiais com "boca" ficam fora). A costura do lábio
+(peça solta desde o `seal_seam`) não era alcançada pela onda e ficava verde: agora
+peças soltas herdam a onda do vértice alcançado mais perto.
+
+**Arquivo de vídeo (recomendação).** Não instalar no arquivo de produção. Montar a
+cena de vídeo a partir do .blend do modelo com o `render_kumo.py`:
+
+```bash
+blender -b kumo_v8_movimento.blend --python blender/finish/render_kumo.py -- \
+    --out <pasta> --repo <clone do modelo> --cs cibernetico \
+    --save kumo_video_cs.blend --no-render              # só monta e salva
+# renderizar direto: --action Pular --cs-anim 0,18 --anim   (início, duração da onda em quadros)
+#                    --cs-at 0.5,0,0                         (onda parada no meio, para stills)
+```
+
+Pronto para usar: **`video/kumo_video_cs.blend`** (10 MB, texturas embutidas). Anime as
+propriedades `cs_progress`, `cs_activation` e `cs_afterglow` do objeto `Kumo`; a paleta
+fica nas cores do grupo `CS` de cada material. Teste: `renders/pulo_cibernetico.mp4`.
+
+Por link não funciona bem: os atributos da onda moram na malha, e a malha linkada
+não aceita dados novos. Por isso o arquivo de vídeo é uma cópia montada por script:
+quando o modelo muda, roda o comando de novo.
+
+**Godot (`godot/`).** O efeito agora roda no jogo:
+
+| Arquivo | O que é |
+|---|---|
+| `exportar_godot.py` | Abre `kumo_v8_jogo.blend`, grava a onda e exporta `godot/kumo_v8_jogo_cs.glb` (o glb padrão do jogo continua igual) |
+| `godot/kumo_chromatic_shift.gdshader` | O node group refeito em shader (unshaded, como os materiais de emissão do jogo) |
+| `godot/kumo_chromatic_shift.gd` | Nó `KumoChromaticShift`: troca os materiais, `play()`, `reset()`, `palette` |
+| `godot/cs_demo.tscn` | Cena de teste: Kumo pulando; espaço troca a cor, 1-4 paleta, R volta ao verde |
+
+Os dados vão no glb como UV2 = (distância, chegada da faceta) e COLOR = (ruído,
+sorteio da faceta). Pálpebras e olhos usam um valor por vértice (sem isso a pálpebra
+passava de 10 mil para 37 mil vértices); o glb fica com 17 MB contra 15 MB do padrão.
+
+```gdscript
+var cs := KumoChromaticShift.new()
+kumo_instancia.add_child(cs)
+cs.palette = "vulcanico"
+cs.play()          # ~1,9 s: olhos acendem, onda de 0,75 s, faíscas
+```
+
+Pendente: rodar no Godot. Não há Godot neste ambiente, então shader e script foram
+conferidos linha a linha contra o node group, mas não executados.
+
 ## Arquivos
 
 - `chromatic_shift.py`: o sistema (atributos, node group, instalação, paletas)
 - `prototipo.py`: abre o Kumo, aplica efeito + finalização, renderiza
+- `exportar_godot.py`, `godot/`: versão do jogo (seção 8)
 - `renders/`: sequência, paletas e animação do protótipo
 
 ```bash

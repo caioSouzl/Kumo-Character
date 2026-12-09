@@ -187,6 +187,18 @@ def bake_attributes(obj, *, region="head", facet_angle=22.0, seed=7, origin=None
     # pontes só dentro da cabeça/mandíbula (a boca); a cabeça encosta no peito
     hj = [a + b for a, b in zip(_group_weights(obj, "head"), _group_weights(obj, "jaw"))]
     dist = _geodesic(bm, src, bridge=bridge, allow=[w > 0.5 for w in hj])
+    # peças soltas da malha (a costura do lábio, separada pelo seal_seam) não
+    # recebem a onda pela superfície: herdam a do vértice alcançado mais perto
+    lost = [i for i, d in enumerate(dist) if d == math.inf]
+    if lost and len(lost) < len(dist):
+        from mathutils.kdtree import KDTree
+        kd = KDTree(len(dist) - len(lost))
+        for v in me.vertices:
+            if dist[v.index] < math.inf:
+                kd.insert(v.co, v.index)
+        kd.balance()
+        for i in lost:
+            dist[i] = dist[kd.find(me.vertices[i].co)[1]]
     finite = [d for d in dist if d < math.inf]
     if region == "head":
         hw = _group_weights(obj, "head")
