@@ -55,6 +55,8 @@ Três regras de lá que valem sempre:
 
 Para o **básico do Blender** (modelagem, modificadores, materiais por nós, pintura de textura, Geometry Nodes, Graph Editor, compositor e render), leia `referencias/curso-basico.md`. Fonte: a playlist do Caio, estudada em 26/11.
 
+Para a **boca** (expressões e fala por shape keys, mouth zip, boca 2D por shader ou Grease Pencil), leia `referencias/boca.md`.
+
 Para **arte final e posts animados** (do desenho 2D à splash art em loop, com elementos 2D e fundo desenhado), leia `referencias/arte-final-posts.md`.
 
 Para **linhas desenhadas na textura sem serrilhado** (UVs quadradas, técnica do Guilty Gear), leia `referencias/uv-quadradas.md`.
