@@ -83,7 +83,7 @@ def front_hit(x, z):
     return h[0] if h else None
 
 # ---------- apagar costura e faixa em volta da fenda (formato de lente: some nos cantos)
-HU, HL = 0.028, 0.040
+HU, HL = 0.016, 0.040   # em cima a faixa para antes das narinas
 def kx(x):
     t = min(1.0, max(0.0, (x - X0) / (X1 - X0)))
     return math.sin(math.pi * t) ** 0.5
@@ -110,11 +110,46 @@ for v in borda_buraco:
     up = jw(v) < 0.5
     z = zL(x) + (HU if up else -HL) * kx(x)
     h = front_hit(x, z)
-    if h is None or (h - v.co).length > 0.09: continue
+    if h is None or (h - v.co).length > (0.09 if not up else 0.03): continue   # em cima, perto do nariz, mexe pouco
     v.co = h
     for sl in shp: v[sl] = h.copy()
     movidos += 1
 print('borda alisada', movidos)
+
+# ---------- bordas laterais da mandíbula (a boca do Kumo abre até a dobradiça, por baixo dos anéis dos olhos)
+CENTRO = Vector((0.08, -0.38, 0))
+def jaw_side_chain(sign):
+    xc = X0 if sign < 0 else X1
+    corner = Vector((xc, 0, zL(xc))); corner.y = surf_y = (front_hit(xc, zL(xc)) or Vector((xc, -0.68, 0))).y
+    cand = [v for v in bm.verts if v.is_boundary and jw(v) >= 0.5 and v.co.y < -0.1 and (v.co.x - xc) * sign >= -0.01]
+    start = min(cand, key=lambda v: (v.co - corner).length)
+    path = [start]; seen = {start}; L = 0.0
+    while L < 0.6:
+        a = path[-1]
+        nxt = [e.other_vert(a) for e in a.link_edges if e.is_boundary and e.other_vert(a) not in seen and jw(e.other_vert(a)) >= 0.4]
+        nxt = [q for q in nxt if q.co.y >= a.co.y - 0.012 and (q.co.x - xc) * sign >= -0.02]   # só para trás e para fora
+        if not nxt: break
+        b = max(nxt, key=lambda q: q.co.y)
+        L += (b.co - a.co).length; path.append(b); seen.add(b)
+    return path
+chain_L, chain_R = jaw_side_chain(-1), jaw_side_chain(1)
+print('borda lateral da mandíbula: esq', len(chain_L), 'dir', len(chain_R),
+      tuple(round(c, 3) for c in chain_L[-1].co), tuple(round(c, 3) for c in chain_R[-1].co))
+
+def resample(path, step):
+    pts = [v.co.copy() for v in path]; out = []; acc = step * 0.8
+    for a, b in zip(pts, pts[1:]):
+        seg = (b - a).length
+        while acc <= seg:
+            out.append(a.lerp(b, acc / seg)); acc += step
+        acc -= seg
+    return out
+
+def inward(prev, nxt):
+    t = (nxt - prev); t.z = 0; t.normalize()
+    n = Vector((-t.y, t.x, 0))
+    c = (prev + nxt) / 2; to_c = CENTRO - Vector((c.x, c.y, 0))
+    return n if n.dot(to_c) > 0 else -n
 bvh_skin = BVHTree.FromBMesh(bm)   # pele que sobrou: limite para céu e chão da cavidade
 
 # ---------- grade dos lábios
@@ -184,34 +219,71 @@ def catmull(pts, n):
 NP = 18
 import os as _os
 ROLO = int(_os.environ.get('BOCA_ROLO', '0'))   # 0 = cavidade fechada própria
+def depth_dir(E, n, cap=0.20):
+    best = cap
+    for dz in (-0.03, 0.0, 0.03):
+        for b in eye_bvh:
+            h = b.ray_cast(E + Vector((0, 0, dz)), n, 0.4)
+            if h[0] is not None: best = min(best, h[3])
+    return best
+
+UPZ = Vector((0, 0, 1))
+def grid_bvh(rows):
+    V = [p for r in rows for p in r]; W = len(rows[0]); P = []
+    for r in range(len(rows) - 1):
+        for c in range(W - 1):
+            P.append((r * W + c, r * W + c + 1, (r + 1) * W + c + 1, (r + 1) * W + c))
+    return BVHTree.FromPolygons(V, P)
+lip_bvh = [grid_bvh(up_rows), grid_bvh(lo_rows)]
+def profile(A, B, n, k, D, hr, hf):
+    """Perfil da bolsa: de A (lábio de cima ou borda do céu) até B (lábio de baixo ou borda da mandíbula)."""
+    E = (A + B) / 2; Z = E.z
+    ctrl = [A + n * (0.010 * k + 0.002), E + n * (0.025 * k) + UPZ * (A.z - Z + hr * 0.8),
+            E + n * (0.55 * D) + UPZ * hr, E + n * (0.92 * D) + UPZ * (hr * 0.6),
+            E + n * D - UPZ * (hf * 0.3), E + n * (0.85 * D) - UPZ * (hf * 0.85),
+            E + n * (0.45 * D) - UPZ * (hf * 0.8), E + n * (0.035 * k) - UPZ * (Z - B.z + hf * 0.2),
+            B + n * (0.010 * k + 0.002)]
+    pts = catmull(ctrl, NP)
+    for p in pts:   # céu abaixo da pele e dos olhos, chão acima da mandíbula
+        if p.z > Z:
+            lim = []
+            h = ray((p.x, p.y, Z), (0, 0, 1), bvh_skin)
+            if h: lim.append(h[0].z - 0.012)
+            for b in eye_bvh + lip_bvh[:1]:
+                h = b.ray_cast(Vector((p.x, p.y, Z)), UPZ, 0.3)
+                if h[0] is not None: lim.append(h[0].z - 0.010)
+            if lim and p.z > min(lim): p.z = max(Z + 0.002, min(lim))
+        else:
+            lim = []
+            h = ray((p.x, p.y, Z), (0, 0, -1), bvh_skin)
+            if h: lim.append(h[0].z + 0.012)
+            h = lip_bvh[1].ray_cast(Vector((p.x, p.y, Z)), -UPZ, 0.3)
+            if h[0] is not None: lim.append(h[0].z + 0.010)
+            if lim and p.z < max(lim): p.z = min(Z - 0.002, max(lim))
+    return pts
+
+# direção de profundidade nos cantos = a mesma do primeiro trecho lateral
+SL = resample(chain_L, 0.025); SR = resample(chain_R, 0.025)
+nL = inward(SL[0], SL[1]) if len(SL) > 1 else Vector((0, 1, 0))
+nR = inward(SR[0], SR[1]) if len(SR) > 1 else Vector((0, 1, 0))
 cav = []      # por coluna: lista de pontos (Vector) do perfil, cima -> baixo
 cav_jaw = []  # peso de mandíbula por ponto
 for c, x in enumerate(xs):
-    E = edge[c]; k = k_open[c]
-    D = max(0.05, depth_free(x, E.y, E.z) - 0.03) * (0.25 + 0.75 * k)
-    hr, hf = 0.028 * k, 0.085 * k
-    Y, Z = E.y, E.z
-    ctrl = [Vector((x, Y + 0.010 * k + 0.002, Z + 0.002)), Vector((x, Y + 0.025 * k, Z + hr * 0.8)),
-            Vector((x, Y + 0.55 * D, Z + hr)), Vector((x, Y + 0.92 * D, Z + hr * 0.6)),
-            Vector((x, Y + D, Z - hf * 0.3)), Vector((x, Y + 0.85 * D, Z - hf * 0.85)),
-            Vector((x, Y + 0.45 * D, Z - hf)), Vector((x, Y + 0.03 * k, Z - hf * 0.45)),
-            Vector((x, Y + 0.010 * k + 0.002, Z - 0.003))]
-    pts = catmull(ctrl, NP)
-    # não atravessar a pele: céu abaixo do focinho, chão acima da mandíbula
-    for p in pts:
-        if p.z > Z:
-            h = ray((x, p.y, Z), (0, 0, 1), bvh_skin)
-            if h and p.z > h[0].z - 0.012: p.z = max(Z + 0.002, h[0].z - 0.012)
-        else:
-            h = ray((x, p.y, Z), (0, 0, -1), bvh_skin)
-            if h and p.z < h[0].z + 0.012: p.z = min(Z - 0.002, h[0].z + 0.012)
-    cav.append(pts)
-    # peso pela posição no perfil: céu na cabeça, chão na mandíbula, fundo em transição
-    cav_jaw.append([min(1.0, max(0.0, (i / (NP - 1) - 0.42) / 0.2)) for i in range(NP)])
+    E = edge[c]; k = max(k_open[c], 0.5); t = ts[c]
+    w = max(0.0, 1 - min(t, 1 - t) / 0.18)
+    n = Vector((0, 1, 0)).lerp(nL if t < 0.5 else nR, w).normalized()
+    D = max(0.05, depth_dir(E, n) - 0.03) * (0.25 + 0.75 * k)
+    cav.append(profile(E + Vector((0, 0, 0.002)), E - Vector((0, 0, 0.003)), n, k, D, 0.028 * k, 0.085 * k))
+# alisar entre colunas: os limites (pele, olhos) deixavam o céu em degraus
+for _ in range(3):
+    novo = [[p.copy() for p in col] for col in cav]
+    for c in range(1, C):
+        for i in range(1, NP - 1):
+            novo[c][i] = (cav[c - 1][i] + cav[c][i] * 2 + cav[c + 1][i]) / 4
+    cav = novo
+# peso pela posição no perfil: céu na cabeça, chão na mandíbula, fundo em transição
+cav_jaw = [[min(1.0, max(0.0, (i / (NP - 1) - 0.42) / 0.2)) for i in range(NP)] for _ in cav]
 
-import json, os  # DEBUG_CAV
-if os.environ.get('DEBUG_CAV'):
-    json.dump({'cav':[[list(p) for p in col] for col in cav],'edge':[list(e) for e in edge],'up':[[list(p) for p in r] for r in up_rows],'lo':[[list(p) for p in r] for r in lo_rows]},open(os.environ['DEBUG_CAV'],'w'))
 # ---------- criar vértices
 V_up = [[nv(p, 'up', 'pele') for p in row] for row in up_rows]
 V_lo = [[nv(p, 'lo', 'pele') for p in row] for row in lo_rows]
@@ -248,13 +320,13 @@ for c in range(C):
     quad(V_cav[c][0], V_cav[c + 1][0], V_up[0][c + 1], V_up[0][c], MI_BOCA)
     for i in range(NP - 1):
         if ROLO and ROLO <= i < NP - 1 - ROLO: continue   # só o rolo do lábio; o fundo fica com a bolsa larga
-        quad(V_cav[c][i + 1], V_cav[c + 1][i + 1], V_cav[c + 1][i], V_cav[c][i], MI_FUNDO if 4 <= i <= NP - 6 else MI_BOCA)
+        quad(V_cav[c][i + 1], V_cav[c + 1][i + 1], V_cav[c + 1][i], V_cav[c][i], MI_BOCA)
     quad(V_lo[0][c], V_lo[0][c + 1], V_cav[c + 1][NP - 1], V_cav[c][NP - 1], MI_BOCA)
 
 # cantos: fundir a coluna da cavidade e as bordas dos lábios num ponto só
 for c in (0, C):
     corner = (V_up[0][c].co + V_lo[0][c].co) / 2
-    grp = [V_up[r][c] for r in range(len(F))] + [V_lo[r][c] for r in range(len(F))] + V_cav[c]
+    grp = [V_up[r][c] for r in range(len(F))] + [V_lo[r][c] for r in range(len(F))]
     for v in grp: v.co = corner.copy()
     bmesh.ops.pointmerge(bm, verts=grp, merge_co=corner)
 bm.verts.ensure_lookup_table()
@@ -286,7 +358,6 @@ def hole_chain(side):
             for b in adj[a]:
                 if b not in seen: seen.add(b); st.append(b)
         if len(comp_) > len(best): best = comp_
-        print('  componente', side, len(comp_), [tuple(round(c, 3) for c in q.co) for q in sorted(comp_, key=lambda q: q.co.x)[::max(1, len(comp_) // 4)]])
     ends = [v for v in best if len(adj[v]) <= 1] or [min(best, key=lambda q: q.co.x)]
     start = min(ends, key=lambda q: q.co.x)
     path = [start]; prev = None
@@ -321,14 +392,50 @@ lo_out = [V_lo[0][0]] + V_lo[-1][1:C] + [V_lo[0][C]]
 up_out = [v for v in up_out if v.is_valid]; lo_out = [v for v in lo_out if v.is_valid]
 hu, hl = hole_chain('up'), hole_chain('lo')
 print('bordas do buraco: cima', len(hu), 'baixo', len(hl))
-if os.environ.get('DEBUG_CAV'):
+if _os.environ.get('DEBUG_CAV'):
+    import json
     json.dump({'up_out':[list(v.co) for v in up_out],'lo_out':[list(v.co) for v in lo_out],'hu':[list(v.co) for v in hu],'hl':[list(v.co) for v in hl],
-               'bnd':[[list(e.verts[0].co),list(e.verts[1].co)] for e in bm.edges if e.is_boundary and e.verts[0].co.y<-0.45 and 1.0<e.verts[0].co.z<1.4]},open(os.environ['DEBUG_CAV']+'.z.json','w'))
+               'bnd':[[list(e.verts[0].co),list(e.verts[1].co)] for e in bm.edges if e.is_boundary and e.verts[0].co.y<-0.45 and 1.0<e.verts[0].co.z<1.4]},open(_os.environ['DEBUG_CAV']+'.z.json','w'))
 def aparar(A, B):
     # a grade só costura onde há pele do lado de fora; além disso a borda dá para o buraco do olho
     lo_x, hi_x = B[0].co.x - 0.012, B[-1].co.x + 0.012
     return [v for v in A if lo_x <= v.co.x <= hi_x]
-zipper(aparar(up_out, hu), hu); zipper(aparar(lo_out, hl), hl)
+APARAR = _os.environ.get('BOCA_APARAR', '1') == '1'
+zipper(aparar(up_out, hu) if APARAR else up_out, hu); zipper(aparar(lo_out, hl) if APARAR else lo_out, hl)
+
+# ---------- bolsas laterais: continuam a cavidade da frente até a dobradiça
+side_new = []
+def side_pocket(col0, chain, S):
+    cols = [col0]; n_st = len(S); Bs = []
+    for i, J in enumerate(S):
+        prev = S[max(0, i - 1)]; nxt = S[min(n_st - 1, i + 1)]
+        n = inward(prev, nxt) if (nxt - prev).length > 1e-6 else Vector((0, 1, 0))
+        f = 1 - i / max(1, n_st - 1)
+        k = 0.18 + 0.32 * f ** 0.7
+        A = J + UPZ * 0.014 + n * 0.004; B = J + n * 0.003
+        D = max(0.04, depth_dir((A + B) / 2, n, 0.14) - 0.025) * (0.3 + 0.7 * k / 0.5)
+        pts = profile(A, B, n, k, D, 0.028 * k / 0.5 * 0.7, 0.06 * k / 0.5)
+        col = [nv(p, 'cav', min(1.0, max(0.0, (j / (NP - 1) - 0.42) / 0.2))) for j, p in enumerate(pts)]
+        cols.append(col); Bs.append(col[-1])
+    for a, b in zip(cols, cols[1:]):
+        for j in range(NP - 1):
+            f = quad(a[j], b[j], b[j + 1], a[j + 1], MI_BOCA)
+            if f: side_new.append(f)
+    # tampa no fim (dobradiça)
+    last = cols[-1]; cen = sum((v.co for v in last), Vector()) / len(last)
+    cv = nv(cen, 'cav', 0.5)
+    for j in range(NP - 1):
+        try:
+            f = bm.faces.new((last[j], last[j + 1], cv)); f.material_index = MI_BOCA; f.smooth = True; new_faces.append(f)
+        except ValueError: pass
+    # chão preso na borda da mandíbula
+    zipper(Bs, [v for v in chain if v.is_valid], MI_BOCA)
+LADOS = _os.environ.get('BOCA_LADOS', 'folha')   # 'bolsa' = bolsas novas; 'folha' = folha antiga aparada
+if LADOS == 'bolsa':
+    if len(SL) > 1: side_pocket(V_cav[0], chain_L, SL)
+    if len(SR) > 1: side_pocket(V_cav[C], chain_R, SR)
+alive = [(v, sd, r) for v, sd, r in new_verts if v.is_valid]
+print('bolsas laterais: faces', len(side_new))
 
 # ---------- orientação: herdar o sentido da pele vizinha (busca em largura)
 newf = set(new_faces)
@@ -386,18 +493,40 @@ lado = {v: sd for v, sd, _ in alive}
 def uv_pt(v):
     p = v.co; sd = lado.get(v)
     if sd not in ('up', 'lo'): return p
-    d = p.z - zL(p.x)
-    z = zL(p.x) + (0.030 + 0.4 * max(d, 0)) if sd == 'up' else zL(p.x) - (0.045 + 0.4 * max(-d, 0))
+    d = p.z - zL(p.x)   # cor de pele limpa, longe da linha pintada antiga (e abaixo das narinas)
+    z = zL(p.x) + 0.012 + 0.3 * max(d, 0) if sd == 'up' else zL(p.x) - (0.045 + 0.4 * max(-d, 0))
     return surf(p.x, z)
+def uv_face(f):
+    # todos os cantos da face pelo mesmo triângulo original: não atravessa costura de UV (risca no meio do lábio)
+    P = [uv_pt(l.vert) for l in f.loops]
+    cen = sum(P, Vector()) / len(P)
+    _, _, fi, _ = bvh0.find_nearest(cen)
+    cos, uvs = face_uv[fi]
+    no = (cos[1] - cos[0]).cross(cos[2] - cos[0]).normalized()
+    for l, p in zip(f.loops, P):
+        q = p - no * no.dot(p - cos[0])          # projeta no plano da face original
+        w = poly_3d_calc(cos, q)
+        l[uvl].uv = sum((uv * wi for uv, wi in zip(uvs, w)), Vector((0, 0)))
 for f in new_faces:
     if not f.is_valid: continue
-    for l in f.loops: l[uvl].uv = uv_at(uv_pt(l.vert))
+    uv_face(f)
 
 bm.to_mesh(me); bm.free(); me.update()
 
-# ---------- interior antigo e costura saem de cena
-for n in ('Kumo_Boca',):
-    o = bpy.data.objects.get(n)
-    if o: o.hide_render = True; o.hide_viewport = True
+# ---------- interior antigo: sai inteiro, ou fica só nos lados (a frente é a cavidade nova)
+o = bpy.data.objects.get('Kumo_Boca')
+if o and LADOS == 'folha':
+    b2 = bmesh.new(); b2.from_mesh(o.data); Mw = o.matrix_world
+    tira = []
+    for f in b2.faces:
+        c = Mw @ f.calc_center_median()
+        if X0 - 0.03 <= c.x <= X1 + 0.03:
+            t = min(1.0, max(0.0, (c.x - X0) / (X1 - X0)))
+            ey = edge[min(C, round(t * C))].y
+            if c.y < ey + 0.10: tira.append(f)
+    bmesh.ops.delete(b2, geom=tira, context='FACES')
+    b2.to_mesh(o.data); b2.free(); print('folha antiga: faces tiradas da frente', len(tira))
+elif o:
+    o.hide_render = True; o.hide_viewport = True
 bpy.ops.wm.save_as_mainfile(filepath=OUT, copy=False)
 print('SALVO', OUT, 'verts', len(me.vertices), 'faces', len(me.polygons))
