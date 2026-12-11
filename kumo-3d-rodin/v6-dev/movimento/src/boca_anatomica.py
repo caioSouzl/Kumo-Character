@@ -13,7 +13,7 @@ O que este script faz:
   1. apaga a costura solta da fenda e uma faixa em lente em volta dela, na frente;
   2. refaz os lábios como grades densas; a última fileira de cada grade vai até a borda real
      que sobrou (sem triângulos compridos nem frestas);
-  3. alisa a borda serrilhada da mandíbula nos lados;
+  3. deixa a borda da mandíbula nos lados como está (encaixa nas peças dos olhos);
   4. faz UMA bolsa fechada de dobradiça a dobradiça: presa nos lábios na frente e na borda da
      mandíbula nos lados; ela começa fina e vai "inflando" até encostar (com folga) na pele,
      nos olhos e na mandíbula; céu preso à cabeça, chão preso à mandíbula;
@@ -185,14 +185,8 @@ for v in hu:
     h = front_hit(x, zL(x) + HU * kx(x))
     if h is not None and (h - v.co).length < 0.06: mover(v, h)
 
-# alisar a borda serrilhada da mandíbula nos lados (o canto e a dobradiça ficam)
-for side in (side_L, side_R):
-    if len(side) < 3: continue
-    chain = [hl[0] if side is side_L else hl[-1]] + side
-    P = [v.co.copy() for v in chain]
-    for _ in range(4):
-        P = [P[0]] + [(P[i - 1] + P[i] * 2 + P[i + 1]) / 4 for i in range(1, len(P) - 1)] + [P[-1]]
-    for v, p in zip(chain[1:-1], P[1:-1]): mover(v, p)
+# a borda da mandíbula nos lados NÃO é alisada: o serrilhado dela se encaixa no das peças
+# dos olhos; alisar abria frestas e mostrava a tampa interna do olho (triângulos vermelhos)
 
 def z_of(chain, x):
     """z da borda na posição x (interpolado ao longo da cadeia, ordenada por x)."""
@@ -273,21 +267,27 @@ def zipper(A, B, mat=0):
             tri = (A[i], B[j + 1], B[j]); j += 1
         face(tri, mat, 3)
 
-# cantos: as colunas 0 e C dos dois lábios viram um ponto só, no canto da borda da mandíbula
-corner = {}
+# cantos: o lábio de baixo termina no canto da borda da mandíbula (vai com a mandíbula);
+# o de cima termina num vértice próprio no mesmo lugar (fica com a cabeça). Ao abrir,
+# os dois se separam e a bolsa preenche o meio, como na dobra da boca de um sapo.
+corner, corner_up = {}, {}
 for c, jv in ((0, hl[0]), (C, hl[-1])):
-    grp = [V_up[r][c] for r in range(len(F))] + [V_lo[r][c] for r in range(len(F))]
     co = jv.co.copy()
-    bmesh.ops.pointmerge(bm, verts=grp + [jv], merge_co=co)
-    corner[c] = [v for v in grp + [jv] if v.is_valid][0]
+    lo = [V_lo[r][c] for r in range(len(F))]
+    bmesh.ops.pointmerge(bm, verts=lo + [jv], merge_co=co)
+    corner[c] = [v for v in lo + [jv] if v.is_valid][0]
+    up = [V_up[r][c] for r in range(len(F))]
+    bmesh.ops.pointmerge(bm, verts=up, merge_co=co + Vector((0, 0, 0.0015)))
+    corner_up[c] = [v for v in up if v.is_valid][0]
 for r in range(len(F)):
-    V_up[r][0] = V_lo[r][0] = corner[0]; V_up[r][C] = V_lo[r][C] = corner[C]
+    V_lo[r][0] = corner[0]; V_lo[r][C] = corner[C]
+    V_up[r][0] = corner_up[0]; V_up[r][C] = corner_up[C]
 hl[0], hl[-1] = corner[0], corner[C]
 side_L = [v for v in side_L if v.is_valid]; side_R = [v for v in side_R if v.is_valid]
 
 up_out = [V_up[-1][c] for c in range(C + 1)]
 lo_out = [V_lo[-1][c] for c in range(C + 1)]
-zipper(up_out, [corner[0]] + [v for v in hu if v.is_valid] + [corner[C]])
+zipper(up_out, [corner_up[0]] + [v for v in hu if v.is_valid] + [corner_up[C]])
 zipper(lo_out, [v for v in hl if v.is_valid])
 
 # ---------- 6. bolsa da boca, de dobradiça a dobradiça
@@ -340,6 +340,15 @@ def dentro(p):
     hit, nrm, _, _ = bvh0.find_nearest(p)
     return hit is None or (p - hit).dot(nrm) < -0.002
 
+VISTAS = [Vector(d).normalized() for d in ((0, -1, 0.05), (0.75, -0.65, 0.1), (-0.75, -0.65, 0.1),
+                                          (0.15, -0.75, -0.55), (0, -0.7, 0.7))]
+def oculto(p):
+    # com a boca fechada, nenhuma vista de fora pode enxergar a bolsa (frestas entre a pele e os olhos)
+    for d in VISTAS:
+        o = p + d * 0.002
+        if all(b.ray_cast(o, d, 2.0)[0] is None for b in OBST): return False
+    return True
+
 def ok(p, s, i):
     d = (p - M[s]).dot(N[s])
     if d < 0.003 or d > DMAX[s] + 1e-6: return False
@@ -347,6 +356,7 @@ def ok(p, s, i):
     if h > 0.07 or h < -0.10: return False
     if 2 <= i <= NP - 3 and not livre(p): return False
     if 1 <= i <= NP - 2 and not dentro(p): return False
+    if 2 <= i <= NP - 3 and not oculto(p): return False
     return True
 
 collapsed = [s for s in (0, S - 1) if st_kind[s] != 'F']
@@ -382,7 +392,18 @@ for it in range(90):
             avg = sum(nb, Vector()) / len(nb)
             c = P[s][i] + (avg - P[s][i]) * 0.5
             if ok(c, s, i): P[s][i] = c
-print('bolsa: estações', S, 'perfil', NP)
+# o que ainda aparece por fora é puxado para dentro, rumo ao fundo da estação
+puxados = 0
+for s in range(S):
+    if s in collapsed: continue
+    fundo = M[s] + N[s] * max(0.01, DMAX[s] * 0.6)
+    for i in range(1, NP - 1):
+        if i == 1 and st_kind[s] == 'F': continue
+        k = 0
+        while k < 40 and not oculto(P[s][i]):
+            P[s][i] = P[s][i].lerp(fundo, 0.08); k += 1
+        puxados += k > 0
+print('bolsa: estações', S, 'perfil', NP, 'puxados para dentro', puxados)
 
 # vértices e faces da bolsa
 PV = []
@@ -453,7 +474,7 @@ for v, side, role in alive:
         dv[cut] = 1.0
     for s_ in shp: v[s_] = v.co.copy()
 for v in corner.values():
-    v[dl][head] = 0.5; v[dl][jaw] = 0.5; v[dl][cut] = 1.0
+    v[dl][cut] = 1.0
 
 lado = {v: sd for v, sd, _ in alive}
 def uv_pt(v):
@@ -475,6 +496,7 @@ def uv_face(f):
         l[uvl].uv = sum((uv * wi for uv, wi in zip(uvs, w)), Vector((0, 0)))
 for f in new_faces:
     if f.is_valid: uv_face(f)
+
 
 if DEBUG:
     import json
