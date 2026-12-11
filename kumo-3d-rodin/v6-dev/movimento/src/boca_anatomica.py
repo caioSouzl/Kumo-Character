@@ -430,10 +430,19 @@ def side_pocket(col0, chain, S):
         except ValueError: pass
     # chão preso na borda da mandíbula
     zipper(Bs, [v for v in chain if v.is_valid], MI_BOCA)
-LADOS = _os.environ.get('BOCA_LADOS', 'folha')   # 'bolsa' = bolsas novas; 'folha' = folha antiga aparada
+LADOS = _os.environ.get('BOCA_LADOS', 'tampa')   # 'bolsa' = bolsas novas; 'folha' = folha antiga aparada
 if LADOS == 'bolsa':
     if len(SL) > 1: side_pocket(V_cav[0], chain_L, SL)
     if len(SR) > 1: side_pocket(V_cav[C], chain_R, SR)
+if LADOS == 'tampa':
+    # fecha as duas pontas da cavidade com um leque preso ao canto da boca (sem interior antigo)
+    for c in (0, C):
+        ap = V_up[0][c] if V_up[0][c].is_valid else V_lo[0][c]
+        col = [v for v in V_cav[c] if v.is_valid]
+        for a, b in zip(col, col[1:]):
+            try:
+                f = bm.faces.new((ap, a, b)); f.material_index = MI_BOCA; f.smooth = True; new_faces.append(f)
+            except ValueError: pass
 alive = [(v, sd, r) for v, sd, r in new_verts if v.is_valid]
 print('bolsas laterais: faces', len(side_new))
 
