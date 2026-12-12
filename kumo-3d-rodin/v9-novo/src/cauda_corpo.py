@@ -38,6 +38,9 @@ def afinar(R_):   # raio medido na peça enrolada tem ondas (voltas encostadas):
     lis = np.convolve(np.pad(out, 8, mode='edge'), k_, mode='valid'); fim = s > TOT - 0.1
     lis[fim] = np.minimum(lis[fim], R_[fim]); return lis
 RL = afinar(R)
+_c = TOT * CORTE_FRAC; _r0 = float(np.interp(_c, s, RL)); _u = np.clip((s - _c) / (TOT - _c), 0, 1)
+RL = np.where(s > _c, _r0 * (1 - 0.5 * (3 * _u ** 2 - 2 * _u ** 3) - 0.0 * _u), RL)   # depois do corte: afina sem parar até 50% na ponta
+_p = TOT - 0.07; _f = np.clip((s - _p) / 0.07, 0, 1); RL = RL * np.sqrt(np.clip(1 - _f ** 2, 0.04, 1))   # ponta arredondada
 def tang(x):
     v_ = em(min(x + 0.01, TOT)) - em(max(x - 0.01, 0)); return v_ / np.linalg.norm(v_)
 
@@ -124,7 +127,7 @@ sb = set(borda); perto = [v for v in bm.verts if v[lc] and CORTE - ZONA < v[lsv]
 for v in perto:   # aproxima do tubo perto do corte: tira as dobras que viram vinco escuro na pose reta
     x = v[lsv]; k = 1 - (CORTE - x) / ZONA; k = k * k * (3 - 2 * k); c_ = em(x); T_ = tang(x); w_ = np.array(v.co) - c_; w_ -= T_ * (w_ @ T_)
     alvo = c_ + w_ / max(np.linalg.norm(w_), 1e-6) * float(np.interp(x, s, RL)); v.co = (np.array(v.co) * (1 - k) + alvo * k).tolist()
-for _ in range(10):
+for _ in range(30):
     nc = {v: sum((e.other_vert(v).co for e in v.link_edges), v.co * 0) / len(v.link_edges) for v in perto}
     for v, c in nc.items(): v.co = v.co * 0.5 + c * 0.5
 ref = np.array(borda[0].co) - c0; ref -= T0 * (ref @ T0); ref /= np.linalg.norm(ref)
@@ -142,6 +145,10 @@ for x in xs:
         vn = bm.verts.new((c_ + rr * (math.cos(a_) * refk + math.sin(a_) * bn)).tolist()); vn[lc] = 1; vn[lsv] = x; PAR[vn] = (x, a_); anel.append(vn)
     for j in range(len(anel)): bm.faces.new((ant[j], ant[(j + 1) % len(anel)], anel[(j + 1) % len(anel)], anel[j]))
     ant = anel; novos += anel
+emenda = [v for v in bm.verts if v[lc] and CORTE - 0.15 < v[lsv] < CORTE + 0.08]   # alisa a emenda cauda velha / anéis (sem degrau)
+for _ in range(15):
+    nc = {v: sum((e.other_vert(v).co for e in v.link_edges), v.co * 0) / len(v.link_edges) for v in emenda if v.link_edges}
+    for v, c in nc.items(): v.co = v.co * 0.5 + c * 0.5
 bico = bm.verts.new((em(TOT) + tang(TOT) * 0.006).tolist()); bico[lc] = 1; bico[lsv] = TOT; PAR[bico] = (TOT, 0.0); novos.append(bico)
 for j in range(len(ant)): bm.faces.new((ant[j], ant[(j + 1) % len(ant)], bico))
 bmesh.ops.delete(bm, geom=[e for e in bm.edges if not e.link_faces], context='EDGES')   # arestas soltas
@@ -160,7 +167,7 @@ for f in bm.faces:
         _, _, i_, _ = arv.find_nearest(l.vert.co); uvs.append(uv_em(l.vert.co, i_))
     if max((p_ - q_).length for p_ in uvs for q_ in uvs) > 0.08:   # cantos em ilhas diferentes (costura): usa um triângulo só, por extrapolação
         cen_ = sum((v.co for v in f.verts), Vector()) / len(f.verts); _, _, i_, _ = arv.find_nearest(cen_); P3, U3 = OLDT[i_]
-        uvs = [barycentric_transform(l.vert.co, P3[0], P3[1], P3[2], U3[0], U3[1], U3[2]) for l in f.loops]
+        uvs = [barycentric_transform(closest_point_on_tri(l.vert.co, P3[0], P3[1], P3[2]), P3[0], P3[1], P3[2], U3[0], U3[1], U3[2]) for l in f.loops]
     for l, u3 in zip(f.loops, uvs): l[uvl].uv = (u3.x, u3.y)
     f.smooth = True
 print('PONTA_EM_ANEIS', len(xs), 'aneis de', len(AN))
