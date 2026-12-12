@@ -29,3 +29,9 @@ Ordem: base → rig → pesos → cauda do próprio corpo (`src/cauda_corpo.py`)
 ## Dream-loop da cauda
 `src/dl_render.py` renderiza só a cauda (alvo: a peça esticada real do Rodin; produto: a cauda do corpo). Um juiz independente dá nota de 0 a 10. Fotos em `.dream-loop/`. Rodada 1: 2,8. Rodada 2: 4,2. Depois: pintura passada por projeção na cauda original (sem blocos nem emenda), pesos suaves em 3-4 ossos.
 Cauda reta (quadro 36): raio da peça medido tinha ondas e crescia para a ponta; agora o afinamento só diminui (`afinar`). Anéis a partir de 40%, mais juntos só na espiral da ponta. A cauda velha entre a raiz e o corte vira tubo liso aos poucos. Fotos em `.dream-loop/reta/`.
+
+## Controles da cauda (12/12)
+- `Cauda_Onda` (48 quadros, em loop): a cauda reta balança de lado com uma onda que corre da raiz para a ponta. Foi feita com um osso `CTRL_cauda` e drivers (`sin(fase*3 - k*atraso)*amp`) e depois assada em chaves.
+- `Cauda_Curva` (64 quadros): sequência enrolada → esticada → reta → gancho → esticada → enrolada, guiada por uma curva com Spline IK e depois assada em chaves. A espiral fica até 4,5 cm mais solta que a original.
+- No `kumo_v9.blend` ficam só ossos e chaves (pronto para o jogo). A curva, a restrição e o osso de controle ficam em `estudo/cauda/controles_cauda.blend`.
+- Script: `src/cauda_controles.py`. Estudo dos vídeos: `.claude/skills/animacao-blender/referencias/cauda.md`.

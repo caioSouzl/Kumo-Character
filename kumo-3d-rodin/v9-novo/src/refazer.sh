@@ -7,3 +7,5 @@ blender -b $T/v9_base.blend --python src/rig.py -- $V8 juntas.json $T/v9_rig.ble
 blender -b $T/v9_rig.blend --python src/cauda_pesos.py -- $T/v9_pesos.blend $T/rel_pesos.json
 blender -b $T/v9_pesos.blend --python src/cauda_corpo.py -- perfil_cauda_enrolada.json perfil_cauda_esticada.json cauda_antiga_vertices.npy encaixe_cauda.json $T/v9_cc.blend medicoes_cauda_corpo.json
 cp $T/v9_cc.blend kumo_v9.blend
+# controles da cauda (onda por driver + curva Spline IK), assados em chaves
+blender -b kumo_v9.blend --python src/cauda_controles.py -- $T/v9_ctrl.blend estudo/cauda/controles_cauda.blend && cp $T/v9_ctrl.blend kumo_v9.blend
