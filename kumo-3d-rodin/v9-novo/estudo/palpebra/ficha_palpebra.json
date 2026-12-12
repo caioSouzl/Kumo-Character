@@ -17,6 +17,7 @@
   0.2,
   0.29
  ],
+ "regra": "pele real do olho, dobrada em cima quando aberta",
  "olhos": {
   "L": {
    "centro": [
@@ -25,21 +26,15 @@
     1.4546
    ],
    "raio": 0.2714,
-   "frente": [
-    0.76,
-    -0.602,
-    0.245
+   "folga_m": 0.01,
+   "abrir_graus": [
+    72.0,
+    68.0,
+    43.7,
+    21.3
    ],
-   "eixo": [
-    0.621,
-    0.784,
-    -0.0
-   ],
-   "abrir_sup_graus": 80.2,
-   "abrir_inf_graus": 28.4,
-   "sinal_fechar_sup": 1,
-   "canto_de_dentro": "min",
-   "fechado_theta_min": -38.6
+   "abrir_baixo_graus": 16.3,
+   "canto_de_dentro": "min"
   },
   "R": {
    "centro": [
@@ -48,22 +43,19 @@
     1.4519
    ],
    "raio": 0.2598,
-   "frente": [
-    -0.746,
-    -0.662,
-    0.078
+   "folga_m": 0.009,
+   "abrir_graus": [
+    79.1,
+    75.1,
+    48.1,
+    23.0
    ],
-   "eixo": [
-    0.664,
-    -0.748,
-    0.0
-   ],
-   "abrir_sup_graus": 87.2,
-   "abrir_inf_graus": 30.5,
-   "sinal_fechar_sup": 1,
-   "canto_de_dentro": "max",
-   "fechado_theta_min": -36.5
+   "abrir_baixo_graus": 17.6,
+   "canto_de_dentro": "max"
   }
  },
- "triangulos": 10740
+ "fora_da_pele_q1": 1,
+ "fora_da_pele_q2": 57,
+ "fora_da_pele_q3": 67,
+ "triangulos": 10716
 }
