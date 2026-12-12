@@ -1,7 +1,8 @@
 """Medidas da cauda para o contrato de revisão (método THE LOOP do watch-skill: critérios fixos, checagem determinística).
   blender -b x.blend --python src/medir_cauda.py -- <saida.json>
 Mede no repouso (enrolada, quadro 1) e na pose reta (quadro 36 de Cauda_Esticar):
-  - afundado: menor razão raio do vértice / mediana do anel, na base (sv < 0.45 m);
+  - afundado: menor razão raio do vértice / mediana do anel, na base do TUBO da cauda (do primeiro anel, propriedade
+    'cauda_tubo_ini' do objeto, até 0,45 m); a pele do quadril antes do tubo não entra (aprovado pelo Caio em 12/12);
   - dobras: pares de faces vizinhas da cauda com normais opostas (dot < -0.3), na pose reta;
   - reta: desvio máximo do eixo (cabeças dos ossos tail_05..26) em relação à reta que melhor os ajusta;
   - direção: ângulo da corda tail_05 -> ponta em relação a +Y (vista de cima) e inclinação vertical;
@@ -48,10 +49,13 @@ def dist_eixo(p, H):
     return best
 
 
+TUBO0 = float(o.get('cauda_tubo_ini', 0.0))
+
+
 def afundado(co, H):
-    m = CAUDA & (SV < 0.45)
+    m = CAUDA & (SV >= TUBO0 - 1e-6) & (SV < TUBO0 + 0.45)
     R = np.array([dist_eixo(p, H) for p in co[m]]); s_ = SV[m]; piores = []
-    for a in np.arange(0, 0.45, 0.03):
+    for a in np.arange(TUBO0, TUBO0 + 0.45, 0.03):
         k = (s_ >= a) & (s_ < a + 0.03)
         if k.sum() < 12: continue
         med = np.median(R[k]); piores.append(float(R[k].min() / med))
@@ -60,9 +64,10 @@ def afundado(co, H):
 
 ac = bpy.data.actions['Cauda_Esticar']
 co1, N1, H1 = avaliar(ac, 1)
-r['afundado_base_repouso'] = afundado(co1, H1)
+r['tubo_ini_m'] = round(TUBO0, 3)
+r['afundado_tubo_repouso'] = afundado(co1, H1)
 co, N, H = avaliar(ac, 36)
-r['afundado_base_reta'] = afundado(co, H)
+r['afundado_tubo_reta'] = afundado(co, H)
 r['dobras_reta'] = sum(1 for a_, b_ in VIZ if N[a_] @ N[b_] < -0.3)
 r['dobras_repouso'] = sum(1 for a_, b_ in VIZ if N1[a_] @ N1[b_] < -0.3)
 P = H[4:]; c = P.mean(0); u, s, vt = np.linalg.svd(P - c); d = vt[0]

@@ -307,6 +307,7 @@ for vi in sel:
         if Wr[vi][k] > 0.01: corpo.vertex_groups[n].add([int(vi)], float(Wr[vi][k]), 'REPLACE')
         else: corpo.vertex_groups[n].remove([int(vi)])
 print('ALISA_RAIZ', len(sel), nomes)
+corpo['cauda_tubo_ini'] = float(xs[0])   # onde começa o tubo da cauda (primeiro anel novo); a revisão mede o afundado só daqui para a ponta
 bpy.ops.object.select_all(action='DESELECT'); corpo.select_set(True); bpy.context.view_layer.objects.active = corpo
 bpy.ops.object.vertex_group_limit_total(group_select_mode='ALL', limit=4)
 bpy.ops.object.vertex_group_normalize_all(group_select_mode='ALL', lock_active=False)

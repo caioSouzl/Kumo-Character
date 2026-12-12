@@ -51,3 +51,7 @@ Contrato congelado em `revisao/contrato_cauda.json`, medido por `src/medir_cauda
 - Resultado: 10.664 triângulos, 0 dobras nas duas poses, cauda reta com 0,25 cm de desvio, 0,2° de direção para trás e −5° de inclinação. O crítico independente deu 7/10 para a junção, sem defeito grande.
 - **Pendente:** a medida "afundado" (≥ 0,80) ainda reprova, com 0,52. A faixa que reprova é a dos 3 primeiros cm, que só tem pontos da pele do quadril (até 50 cm de altura), não do tubo da cauda. A partir dela, os anéis ficam entre 0,88 e 1,0. O contrato não foi mudado; mudar essa medida depende da aprovação do Caio.
 - Fotos: `fotos/cauda_base_enrolada.png`, `fotos/cauda_base_reta.png`, `fotos/cauda_corpo_poses.png`.
+
+### Contrato v2 (aprovado pelo Caio em 12/12)
+`revisao/contrato_cauda_v2.json` mede o afundado só no tubo da cauda, do primeiro anel (`cauda_tubo_ini`, 16 cm) em diante; a v1 ficou guardada. Medidas: `revisao/medidas_2.json`. Veredito: **FALHOU** em um item, `afundado_tubo_reta` = 0,67 (mínimo 0,80). Os outros 11 passam.
+- Causa: na pose reta, o centro dos primeiros anéis fica 2 cm fora da linha dos ossos, porque a pele da raiz também segue o quadril (é isso que tira a quina). O formato do próprio anel está bom (0,80 a 0,96 medido no centro do anel, igual ao repouso).
