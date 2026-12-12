@@ -55,3 +55,9 @@ Contrato congelado em `revisao/contrato_cauda.json`, medido por `src/medir_cauda
 ### Contrato v2 (aprovado pelo Caio em 12/12)
 `revisao/contrato_cauda_v2.json` mede o afundado só no tubo da cauda, do primeiro anel (`cauda_tubo_ini`, 16 cm) em diante; a v1 ficou guardada. Medidas: `revisao/medidas_2.json`. Veredito: **FALHOU** em um item, `afundado_tubo_reta` = 0,67 (mínimo 0,80). Os outros 11 passam.
 - Causa: na pose reta, o centro dos primeiros anéis fica 2 cm fora da linha dos ossos, porque a pele da raiz também segue o quadril (é isso que tira a quina). O formato do próprio anel está bom (0,80 a 0,96 medido no centro do anel, igual ao repouso).
+
+### Teste das duas saídas (12/12)
+- **A:** a raiz também segue o quadril (versão anterior). Linha dos ossos: 0,67; centro do anel: 0,75 (enrolada) e 0,78 (reta).
+- **B:** o tubo preso nos ossos da cauda; o alisamento dos pesos fica só antes do primeiro anel. Linha dos ossos: 0,75; centro do anel: 0,75 e 0,75.
+- Comparação cega do crítico: **B 7,5 × A 6,5** (junção mais suave na cauda reta; enrolada igual). **B foi aplicada** em `kumo_v9.blend`.
+- Contrato v2 (linha dos ossos, mínimo 0,80): as duas reprovam. Proposta v3 (`revisao/contrato_cauda_v3_proposta.json`, não congelada): centro do anel, mínimo 0,70. B passa nos 12 itens. Falta a aprovação do Caio para congelar a v3.

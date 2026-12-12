@@ -62,12 +62,24 @@ def afundado(co, H):
     return round(min(piores), 3) if piores else None
 
 
+def afundado_anel(co):   # mesmo critério, mas cada anel medido em volta do próprio centro (não da linha dos ossos)
+    piores = []
+    for x in sorted(set(np.round(SV[CAUDA & (SV >= TUBO0 - 1e-6) & (SV < TUBO0 + 0.45)], 4))):
+        k = np.where(CAUDA & (np.abs(SV - x) < 1e-4))[0]
+        if len(k) < 12: continue
+        P = co[k]; c = P.mean(0); n = np.linalg.svd(P - c)[2][2]; Q = (P - c) - np.outer((P - c) @ n, n)
+        r_ = np.linalg.norm(Q, axis=1); piores.append(float(r_.min() / np.median(r_)))
+    return round(min(piores), 3) if piores else None
+
+
 ac = bpy.data.actions['Cauda_Esticar']
 co1, N1, H1 = avaliar(ac, 1)
+r['afundado_anel_repouso'] = afundado_anel(co1)
 r['tubo_ini_m'] = round(TUBO0, 3)
 r['afundado_tubo_repouso'] = afundado(co1, H1)
 co, N, H = avaliar(ac, 36)
 r['afundado_tubo_reta'] = afundado(co, H)
+r['afundado_anel_reta'] = afundado_anel(co)
 r['dobras_reta'] = sum(1 for a_, b_ in VIZ if N[a_] @ N[b_] < -0.3)
 r['dobras_repouso'] = sum(1 for a_, b_ in VIZ if N1[a_] @ N1[b_] < -0.3)
 P = H[4:]; c = P.mean(0); u, s, vt = np.linalg.svd(P - c); d = vt[0]

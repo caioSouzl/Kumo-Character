@@ -258,7 +258,7 @@ for vi in np.where(EC)[0]:
     for g in list(v.groups):
         nm = gidx.get(g.group, '')
         if nm and not nm.startswith('tail_'): corpo.vertex_groups[nm].remove([int(vi)])
-    f = min(1.0, max(0.0, (SV[vi] - (CORTE - 0.04)) / RAIZ)); f = f * f * (3 - 2 * f); w_ = Wt[vi] / max(Wt[vi].sum(), 1e-9)   # o peso da cauda começa na borda (não antes dela): sem quina de tubo rígido na emenda
+    f = min(1.0, max(0.0, (SV[vi] - (CORTE - 0.04)) / 0.07)); f = f * f * (3 - 2 * f); w_ = Wt[vi] / max(Wt[vi].sum(), 1e-9)   # o peso da cauda começa na borda (não antes dela): sem quina de tubo rígido na emenda
     for k in np.nonzero(w_ > 0.01)[0]: TG[k].add([int(vi)], float(w_[k] * f), 'REPLACE')
     if f < 1:
         for nm, ww in pesos_corpo(v.co).items():
@@ -277,7 +277,7 @@ for vi in nc_idx:
 # não girar como tubo rígido encaixado (quina, lábio e calombo na emenda). Os vértices na borda da bola ficam fixos.
 RAIO_ALISA = 0.24
 gidx = {g.index: g.name for g in corpo.vertex_groups}   # inclui os tail_XX criados depois
-sel = [vi for vi in range(NV) if (me.vertices[vi].co - raiz_c).length < RAIO_ALISA and (not EC[vi] or SV[vi] < 0.30)]
+sel = [vi for vi in range(NV) if (me.vertices[vi].co - raiz_c).length < RAIO_ALISA and (not EC[vi] or SV[vi] < float(xs[0]) - 1e-6)]
 ssel = set(sel); nomes = sorted({gidx[g.group] for vi in sel for g in me.vertices[vi].groups if gidx.get(g.group)})
 gi_ = {n: k for k, n in enumerate(nomes)}
 viz2 = {vi: [] for vi in sel}
