@@ -12,3 +12,8 @@ Entradas recortadas da cartilha do Caio (`entrada.png` em cada pasta). Gen-2.5-M
 - `folha.png`: entrada x render (frente, 3/4, lado).
 - `clay_cabecas.png`: sem textura. Boca aberta tem cavidade real (rasa); olho fechado tem pálpebra esculpida.
 - Uso: mãos podem ser encaixadas no Kumo a7ccd1c3 (reduzidas). Cabeças são moldes para shape keys de boca e pálpebra, não peças coladas.
+
+## mao_aberta_4dedos
+- ID 1918de2e-e190-4839-a29a-9e8cadd3b85d, 0,5 crédito (20,5 → 20). 5318 vértices, 9468 triângulos, 1146 não-manifold.
+- Entrada: mão aberta da cartilha sem o dedinho, palma refeita em curva.
+- Polegar + 3 dedos, igual à mão fechada. Defeitos: farpa fina na lateral (vem da linha da entrada) e leve volume onde era o dedinho; limpar no Blender.

@@ -1,0 +1,26 @@
+{
+ "model": "referencia de modelo/externas/rodin-pecas/mao_aberta_4dedos/base_basic_pbr.glb",
+ "meshes": [
+  {
+   "name": "model",
+   "vertices": 5318,
+   "faces": 9468,
+   "face_sides": {
+    "3": 9468
+   },
+   "non_manifold_edges": 1146
+  }
+ ],
+ "bbox": [
+  [
+   -0.8622909784317017,
+   -0.3180190622806549,
+   -0.9515960216522217
+  ],
+  [
+   0.8618620038032532,
+   0.31739094853401184,
+   0.9448090195655823
+  ]
+ ]
+}
