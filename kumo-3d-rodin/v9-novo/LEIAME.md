@@ -3,7 +3,7 @@
 Cópia experimental. Os arquivos oficiais do v8 não foram alterados.
 
 Para refazer tudo do zero: `sh src/refazer.sh <pasta_tmp>`, rodado de dentro desta pasta.
-Ordem: base → rig → pesos → cauda nova.
+Ordem: base → rig → pesos → cauda nova → pintura da cauda.
 
 ## Feito
 - Malha fechada (sem buracos), com 1,96 m de altura.
@@ -13,6 +13,7 @@ Ordem: base → rig → pesos → cauda nova.
 - A cauda fica na mesma posição do modelo de corpo inteiro: `src/encaixe_cauda.py` encaixa o tubo na cauda original, com 2,3 cm de distância média (`encaixe_cauda.json`).
 - A raiz da cauda e a pele das costas em volta seguem o quadril, sem abrir aba nas poses. A área tampada agora é alisada de verdade.
 - No máximo 4 ossos por vértice.
+- A cauda nova usa a pintura da cauda original (`src/cauda_textura.py`): cor, brilho e relevo gravados da cauda do corpo inteiro, com o mesmo material do corpo. A área tampada nas costas usa a pintura da pele vizinha.
 - Total: 10.154 triângulos, abaixo do limite de 10.742 do Roblox.
 
 ## Falta
@@ -20,5 +21,4 @@ Ordem: base → rig → pesos → cauda nova.
 - Pesos dos ossos corretivos.
 - Ossos do rosto, boca e pálpebras a partir dos moldes.
 - Conferir IK e limites.
-- Textura da cauda assada.
 - Mãos (ver PENDENTES.md).

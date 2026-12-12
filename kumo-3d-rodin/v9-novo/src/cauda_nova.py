@@ -104,10 +104,19 @@ for _ in range(60):   # alisa só o miolo da tampa (borda fixa)
     novo = {v: sum((e.other_vert(v).co for e in v.link_edges), Vector()) / len(v.link_edges) for v in dentro}
     for v, c in novo.items(): v.co = c
 uvl = bm.loops.layers.uv.active
-cen = sum((v.co for v in vb), Vector()) / len(vb); ref = min(vb, key=lambda v: (v.co - cen).length)
-uv_ref = ref.link_loops[0][uvl].uv.copy()
+# UV da tampa: cada face copia a UV da face de pele mais próxima (projetada no plano dela), sem cruzar costura
+from mathutils.bvhtree import BVHTree
+from mathutils.geometry import barycentric_transform
+pele = [f for f in bm.faces if f not in tampa]
+bvh = BVHTree.FromPolygons([v.co.copy() for v in bm.verts], [[v.index for v in f.verts] for f in pele]) if bm.verts.index_update() is None else None
 for f in tampa:
-    for l in f.loops: l[uvl].uv = uv_ref
+    _, _, k, _ = bvh.find_nearest(f.calc_center_median())
+    g = pele[k]; gl = list(g.loops)[:3]
+    a_, b_, c_ = (l.vert.co for l in gl); ua, ub, uc = (l[uvl].uv.to_3d() for l in gl)
+    nrm = g.normal
+    for l in f.loops:
+        q = l.vert.co - nrm * (l.vert.co - a_).dot(nrm)
+        l[uvl].uv = barycentric_transform(q, a_, b_, c_, ua, ub, uc).to_2d()
 NTAMPA = len(tampa)
 bm.verts.index_update(); miolo = [v.index for v in dentro if v.is_valid]; print("MIOLO", len(miolo), len(dentro))
 bm.to_mesh(corpo.data); bm.free()
