@@ -14,6 +14,7 @@ O que se aprendeu:
 5. **Pesos:** cada vértice vai para o ponto mais próximo da linha central e fica entre 2 ossos vizinhos. O peso é alisado só entre vértices da mesma volta, para nunca misturar uma volta com outra. A perda de grossura ao esticar fica abaixo de 5%.
 
 6. **Toda reta:** o ângulo de cada osso tem que vir da direção real entre um osso e o próximo, não da curva suavizada. Para ficar reta de verdade, cada osso se alinha com o anterior também fora do plano. Com isso, todos os ângulos ficam em 0°.
-7. **A ponta é o limite da malha do Rodin:** no miolo da espiral a malha é amassada (a ponta enrola mais apertado que a linha central). Reta, a ponta fica ondulada e lascada, mesmo refazendo os últimos pontos como cone. Para ficar lisa reta, a ponta precisa de malha nova em anéis em volta da linha central.
+7. **Ponta em anéis (só a ponta):** no miolo da espiral a malha do Rodin é amassada, e reta ela ficava ondulada e lascada. Os últimos 24% (a partir de 76% do comprimento) foram refeitos em anéis em volta da linha central, com a grossura medida. O primeiro anel é a própria borda do corte, arredondada. A emenda é alisada, e a pintura vem dos pontos antigos mais próximos. O resto da malha fica como veio. Reta, a ponta fica lisa.
+   - Os pontos novos já nascem sabendo onde estão na linha. Recalcular essa posição liga pontos à volta errada.
 
-**Aplicação no corpo:** a cauda do corpo inteiro tem as voltas grudadas. O caminho da espiral desta peça (já encaixado na cauda do corpo, com 2,3 cm de diferença média) indica onde separar as voltas. Depois disso entram os mesmos ossos, pesos e movimento.
+**Aplicação no corpo:** a cauda do corpo inteiro tem as voltas grudadas. O caminho da espiral desta peça (já encaixado na cauda do corpo, com 2,3 cm de diferença média) indica onde separar as voltas. Depois disso a ponta é refeita em anéis do mesmo jeito, e entram os mesmos ossos, pesos e movimento.

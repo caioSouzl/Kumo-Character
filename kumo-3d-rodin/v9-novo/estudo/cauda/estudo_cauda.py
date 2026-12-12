@@ -63,32 +63,91 @@ for it in range(30):
     sv = novo
     if not trocou: break
 print('VOLTA_ERRADA_CORRIGIDOS', it)
-# pontinha: o miolo da espiral é um nó grudado; refaz os últimos PONTA unid como cone liso (raio medido)
-PONTA_INI, PONTA_FIM = TOT - 0.40, TOT - 0.20
+# PONTA EM ANÉIS: só a ponta (sv > CORTE) é refeita; o resto da malha fica como veio do Rodin.
+CORTE = TOT - 0.70; PASSO = 0.025
 def em_np(x): return np.array([np.interp(x, s, L[:, k]) for k in range(3)])
-mexidos = 0
-for vi in np.where(sv > PONTA_INI)[0]:
-    x = min(sv[vi], TOT - 1e-4); c_ = em_np(x); tg = em_np(min(x + 0.01, TOT)) - em_np(max(x - 0.01, 0)); tg /= np.linalg.norm(tg)
-    rad = P[vi] - c_; rad -= tg * (rad @ tg); n_ = np.linalg.norm(rad)
-    if n_ < 1e-6: continue
-    f = min(1.0, (sv[vi] - PONTA_INI) / (PONTA_FIM - PONTA_INI)); f = f * f * (3 - 2 * f)
-    r_alvo = np.interp(x, s, R) * (1 - max(0, sv[vi] - (TOT - 0.03)) / 0.03 * 0.7)
-    alvo_p = c_ + rad / n_ * r_alvo + tg * max(0, sv[vi] - x)
-    P[vi] = P[vi] * (1 - f) + alvo_p * f; mexidos += 1
-# fora da ponta: ponto longe demais da linha (mais de 1,5 raio) volta para perto da superfície
-puxados = 0
-for vi in np.where(sv <= PONTA_INI)[0]:
-    x = sv[vi]; c_ = em_np(x); rr = np.interp(x, s, R); v_ = P[vi] - c_; n_ = np.linalg.norm(v_)
-    if n_ > 1.5 * rr: P[vi] = c_ + v_ / n_ * 1.15 * rr; puxados += 1
-print('PUXADOS', puxados)
-liso = np.where(sv > TOT - 0.25)[0]   # desdobra as faces da pontinha: alisa só ela (o resto fica fixo)
-for _ in range(25):
-    Pn = P.copy()
-    for vi in liso:
-        if viz0[vi]: Pn[vi] = P[viz0[vi]].mean(0)
-    P = Pn
-for vi, co in enumerate(P): peca.data.vertices[vi].co = co.tolist()
-print('PONTA_REFEITA', mexidos, 'vertices')
+def tang(x):
+    t_ = em_np(min(x + 0.01, TOT)) - em_np(max(x - 0.01, 0)); return t_ / np.linalg.norm(t_)
+bm = bmesh.new(); bm.from_mesh(peca.data); bm.verts.ensure_lookup_table(); bm.faces.ensure_lookup_table()
+uvl = bm.loops.layers.uv.active; lsv = bm.verts.layers.float.new('sv_novo')
+# UVs da ponta velha (para a pintura continuar igual)
+uv_velho = {}
+for f in bm.faces:
+    for l in f.loops: uv_velho.setdefault(l.vert.index, l[uvl].uv.copy())
+velhos = [(P[v.index].copy(), uv_velho.get(v.index)) for v in bm.verts if sv[v.index] > CORTE - 0.03]
+bmesh.ops.delete(bm, geom=[f for f in bm.faces if max(sv[v.index] for v in f.verts) > CORTE], context='FACES_ONLY')
+bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context='VERTS')
+# fica a ilha principal; borda = maior laço aberto
+bm.verts.ensure_lookup_table()
+ilha = set(); pilha = [max(bm.verts, key=lambda v: len(v.link_faces))]
+while pilha:
+    x = pilha.pop()
+    if x in ilha: continue
+    ilha.add(x); pilha += [e.other_vert(x) for e in x.link_edges]
+bmesh.ops.delete(bm, geom=[v for v in bm.verts if v not in ilha], context='VERTS')
+bedges = [e for e in bm.edges if e.is_boundary]; laços = []; usados = set()
+for e0 in bedges:
+    if e0 in usados: continue
+    laço = [e0.verts[0]]; e = e0; v = e0.verts[1]; usados.add(e0)
+    while v != laço[0]:
+        laço.append(v); prox = [x for x in v.link_edges if x.is_boundary and x not in usados]
+        if not prox: break
+        e = prox[0]; usados.add(e); v = e.other_vert(v)
+    laços.append(laço)
+laços.sort(key=len); borda = laços[-1]
+for pequeno in laços[:-1]: bmesh.ops.holes_fill(bm, edges=[e for e in bm.edges if e.is_boundary and set(e.verts) <= set(pequeno)], sides=0)
+# emenda: a borda vira um anel redondo em volta da linha e os 2 anéis velhos antes dela são alisados
+c0p = em_np(CORTE); T0 = tang(CORTE); R0c = np.interp(CORTE, s, R)
+for v in borda:
+    v_ = np.array(v.co) - c0p; v_ -= T0 * (v_ @ T0); v.co = (c0p + v_ / np.linalg.norm(v_) * R0c).tolist()
+perto = [v for v in bm.verts if CORTE - 0.12 < sv[v.index] <= CORTE and v not in set(borda)]
+for _ in range(10):
+    novo_co = {v: sum((e.other_vert(v).co for e in v.link_edges), v.co * 0) / len(v.link_edges) for v in perto}
+    for v, c in novo_co.items(): v.co = v.co * 0.5 + c * 0.5
+# referencial no corte; a borda vira o 1º anel (ângulo e raio de cada ponto guardados)
+c0p = em_np(CORTE); T0 = tang(CORTE); ref = np.array(borda[0].co) - c0p; ref -= T0 * (ref @ T0); ref /= np.linalg.norm(ref)
+def ang_raio(pnt, c_, T_, ref_):
+    v_ = pnt - c_; v_ -= T_ * (v_ @ T_); b_ = np.cross(T_, ref_); return math.atan2(v_ @ b_, v_ @ ref_), np.linalg.norm(v_)
+AR = [ang_raio(np.array(v.co), c0p, T0, ref) for v in borda]
+if np.mean(np.diff(np.unwrap([a_ for a_, _ in AR]))) < 0: borda.reverse(); AR = AR[::-1]
+R0 = np.interp(CORTE, s, R)
+xs = np.arange(CORTE + PASSO, TOT - 0.012, PASSO); anel_ant = borda; refk, Tk = ref, T0; novos = []
+for k, x in enumerate(xs):
+    Tn = tang(x); refk = refk - Tn * (refk @ Tn); refk /= np.linalg.norm(refk)   # transporte paralelo
+    c_ = em_np(x); bn = np.cross(Tn, refk); f = (x - CORTE) / (TOT - CORTE)
+    anel = []
+    for (a_, r_) in AR:
+        rr = np.interp(x, s, R) * ((r_ / R0) * (1 - f) + 1.0 * f)   # forma do corte vira círculo até a ponta
+        vn = bm.verts.new((c_ + rr * (math.cos(a_) * refk + math.sin(a_) * bn)).tolist()); vn[lsv] = x; anel.append(vn)
+    n_ = len(anel)
+    for j_ in range(n_):
+        bm.faces.new((anel_ant[j_], anel_ant[(j_ + 1) % n_], anel[(j_ + 1) % n_], anel[j_]))
+    anel_ant = anel; novos += anel
+bico = bm.verts.new((em_np(TOT) + tang(TOT) * 0.01).tolist()); bico[lsv] = TOT; novos.append(bico)
+for v in borda: v[lsv] = CORTE
+for j_ in range(len(anel_ant)): bm.faces.new((anel_ant[j_], anel_ant[(j_ + 1) % len(anel_ant)], bico))
+bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+# UV dos pontos novos = UV do ponto velho mais próximo; face que cruza costura usa uma UV só
+from mathutils import kdtree
+kd = kdtree.KDTree(len(velhos))
+for i_, (pp, _) in enumerate(velhos): kd.insert(pp.tolist(), i_)
+kd.balance(); novos_set = set(novos)
+for f in bm.faces:
+    if not any(v in novos_set for v in f.verts): continue
+    uvs = []
+    for l in f.loops:
+        if l.vert in novos_set or not uv_velho: uvs.append(velhos[kd.find(l.vert.co)[1]][1] or l[uvl].uv.copy())
+        else: uvs.append(l[uvl].uv.copy())
+    if max((a_ - b_).length for a_ in uvs for b_ in uvs) > 0.05: uvs = [uvs[0]] * len(uvs)
+    for l, u_ in zip(f.loops, uvs): l[uvl].uv = u_
+for f in bm.faces: f.smooth = True
+bm.to_mesh(peca.data); bm.free(); peca.data.update()
+P = np.array([v.co[:] for v in peca.data.vertices]); pr_ = np.array([proj(p) for p in P]); dist, sv = pr_[:, 0], pr_[:, 1]
+svn = np.array([a_.value for a_ in peca.data.attributes['sv_novo'].data]); sv = np.where(svn > 0, svn, np.minimum(sv, CORTE))
+dist = np.where(svn > 0, np.interp(sv, s, R), dist)
+viz0 = [[] for _ in P]
+for e in peca.data.edges: i_, j_ = e.vertices; viz0[i_].append(j_); viz0[j_].append(i_)
+print('PONTA_EM_ANEIS', len(xs), 'aneis de', len(AR), 'pontos; corte em', round(float(CORTE / TOT), 2), 'do comprimento')
 Rv = np.interp(sv, s, R); erro = np.median(np.abs(dist - Rv))
 print('CONFERE_PERFIL erro_mediano', round(float(erro), 4), 'raio_medio', round(float(R.mean()), 3))
 # plano da espiral
