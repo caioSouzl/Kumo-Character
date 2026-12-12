@@ -16,7 +16,7 @@ from mathutils import Vector, Quaternion, kdtree
 a = sys.argv[sys.argv.index('--') + 1:]
 PE, PS, TAILV, ENCJ, SAIDA, REL = a
 sys.path.insert(0, __file__.rsplit('/', 1)[0]); import perfil_cauda as pc
-N = 26; ZONA = 0.3; CORTE_FRAC = 0.40; PASSO = 0.016; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
+N = 26; ZONA = 0.3; CORTE_FRAC = 0.15; PASSO = 0.018; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
 rig = bpy.data.objects['Kumo_Rig']; corpo = bpy.data.objects['Kumo']
 enc = json.load(open(ENCJ))
 t_, p2, A_, RR, _ = pc.linha2d(PE, enc['reto'], 0.02)
@@ -136,7 +136,7 @@ def ang(pnt, c_, T_, r_):
 AN = [ang(np.array(v.co), c0, T0, ref) for v in borda]
 if np.mean(np.diff(np.unwrap(AN))) < 0: borda.reverse(); AN = AN[::-1]
 AN = [AN[0] + 2 * math.pi * j / len(AN) for j in range(len(AN))]   # ângulos iguais: a ordem da borda volta para trás em alguns pontos e dobrava os anéis
-PAR = {}; xs = np.concatenate([np.arange(CORTE + 0.026, 0.75 * TOT, 0.026), np.arange(0.75 * TOT, TOT - 0.008, PASSO)]); ant = borda;   # anéis mais juntos só na espiral da ponta
+PAR = {}; xs = np.concatenate([np.arange(CORTE + 0.03, 0.75 * TOT, 0.03), np.arange(0.75 * TOT, TOT - 0.008, PASSO)]); ant = borda;   # anéis mais juntos só na espiral da ponta
 refk = ref; novos = []
 for x in xs:
     Tn = tang(x); refk = refk - Tn * (refk @ Tn); refk /= np.linalg.norm(refk); c_ = em(x); bn = np.cross(Tn, refk); rr = float(np.interp(x, s, RL))
@@ -260,6 +260,21 @@ def pose(fator, reta, sinal):
         q = Quaternion((1, 0, 0), (cs[i] - ce[i]) * fator * sinal); pb.rotation_quaternion = q.slerp(RETA[i], reta) if reta else q
     bpy.context.view_layer.update()
     if fator > 0: ergue()
+    if reta: para_tras(reta)
+def para_tras(peso, i0=1, k=8):
+    """Pose reta: gira os k primeiros ossos em torno do eixo vertical (dividido entre eles, sem quina na raiz)
+    até a corda raiz-ponta apontar para trás do Kumo (+Y). peso = quanto da pose reta (0..1)."""
+    for _ in range(3):
+        h = rig.matrix_world @ rig.pose.bones['tail_01'].head; t_ = rig.matrix_world @ rig.pose.bones['tail_26'].tail
+        d_ = t_ - h; ang = math.atan2(-d_.x, d_.y) * peso   # quanto falta para ficar em +Y (vista de cima)
+        if abs(ang) < 1e-4: break
+        for i in range(i0, i0 + k):   # a raiz (tail_01) fica parada: girar ali estica a pele do quadril
+            pb = rig.pose.bones[f'tail_{i + 1:02d}']
+            W = (rig.matrix_world @ pb.matrix).to_3x3().normalized()
+            eixo = (W.inverted() @ Vector((0, 0, 1))).normalized()
+            pb.rotation_quaternion = pb.rotation_quaternion @ Quaternion(eixo, -ang / k)
+            bpy.context.view_layer.update()
+        if peso < 1: break
 def menor_z():   # ponto mais baixo da superfície (cadeia de ossos menos o raio)
     zs = []
     for i in range(N):

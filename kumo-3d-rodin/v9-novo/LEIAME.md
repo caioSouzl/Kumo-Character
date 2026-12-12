@@ -11,12 +11,12 @@ Ordem: base → rig → pesos → cauda do próprio corpo (`src/cauda_corpo.py`)
 - Cauda: é a cauda do próprio modelo de corpo inteiro, com a pintura original. Nada da peça separada foi colado; só o que se aprendeu no estudo (`estudo/LEIAME.md`):
   - 26 ossos ao longo da cauda, com tamanhos que diminuem até a ponta;
   - cada vértice preso ao trecho certo da espiral, com no máximo 2 ossos vizinhos;
-  - os últimos 60% refeitos em anéis, para dobrar sem amassar;
+  - os últimos 85% refeitos em anéis, para dobrar sem amassar;
   - ação `Cauda_Esticar`: quadro 1 enrolada, 24 esticada, 36 reta;
   - ao esticar, a raiz sobe 14° para a cauda não passar do chão.
 - A raiz da cauda e a pele das costas em volta seguem o quadril.
 - No máximo 4 ossos por vértice.
-- Total: 10.414 triângulos, abaixo do limite de 10.742 do Roblox.
+- Total: 10.564 triângulos, abaixo do limite de 10.742 do Roblox.
 - Fotos das três poses: `fotos/cauda_corpo_poses.png`.
 
 ## Falta
@@ -35,3 +35,7 @@ Cauda reta (quadro 36): raio da peça medido tinha ondas e crescia para a ponta;
 - `Cauda_Curva` (64 quadros): sequência enrolada → esticada → reta → gancho → esticada → enrolada, guiada por uma curva com Spline IK e depois assada em chaves. A espiral fica até 4,5 cm mais solta que a original.
 - No `kumo_v9.blend` ficam só ossos e chaves (pronto para o jogo). A curva, a restrição e o osso de controle ficam em `estudo/cauda/controles_cauda.blend`.
 - Script: `src/cauda_controles.py`. Estudo dos vídeos: `.claude/skills/animacao-blender/referencias/cauda.md`.
+
+## Base da cauda e cauda reta para trás (12/12)
+- A malha antiga do Rodin entre 15% e 40% da cauda tinha poucos pontos e ficava fora do centro dos ossos, o que fazia o afundado perto da base. Agora a cauda é refeita em anéis a partir de 15% (`CORTE_FRAC = 0.15`), com 10.564 triângulos (limite do Roblox: 10.742).
+- Na pose reta (quadro 36), os ossos `tail_02` a `tail_09` giram em torno do eixo vertical até a cauda apontar direto para trás. A raiz `tail_01` fica parada para não esticar a pele do quadril. A onda e a curva foram refeitas por cima disso.
