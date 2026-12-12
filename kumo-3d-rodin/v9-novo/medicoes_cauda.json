@@ -1,16 +1,16 @@
 {
- "comprimento_m": 1.421,
- "inclinacao_graus": -34.0,
- "aneis": 49,
- "tubo_triangulos": 1176,
+ "comprimento_m": 1.325,
+ "inclinacao_graus": 0.0,
+ "aneis": 51,
+ "tubo_triangulos": 1224,
  "corpo_triangulos": 8930,
  "raio_base_ponta": [
-  0.113,
-  0.021
+  0.101,
+  0.019
  ],
- "escala": 0.74,
+ "escala": 0.66,
  "faces_tampa": 512,
- "menor_z": 0.171,
- "maior_y": 0.654,
- "total_triangulos": 10106
+ "menor_z": 0.225,
+ "maior_y": 0.487,
+ "total_triangulos": 10154
 }

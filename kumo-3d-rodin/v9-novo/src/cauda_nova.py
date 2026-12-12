@@ -17,7 +17,8 @@ import numpy as np
 from mathutils import Vector, Matrix
 
 a = sys.argv[sys.argv.index('--') + 1:]
-PE, PS, TAILV, SAIDA, REL = a
+PE, PS, TAILV, SAIDA, REL = a[:5]
+ENC = json.load(open(a[5])) if len(a) > 5 else None   # encaixe na cauda original (encaixe_cauda.py)
 RETO, LADOS, N = 0.35, 12, 26
 # Mesma colocação da cauda gerada (cartilha): nasce nas costas, desce pela esquerda-atrás e a espiral fica
 # ao lado da perna esquerda. Plano da espiral: vertical, girado PHI graus do eixo Y para a esquerda.
@@ -62,6 +63,11 @@ for esc in np.arange(0.35, 0.75, 0.01):
         if melhor is None or custo < melhor[0]: melhor = (custo, esc, incg)
 _, ESC, incg = melhor; inc = math.radians(incg)
 LIN = coloca(ESC, inc); RR = RR * ESC * AFINA; t = t * ESC
+if ENC:   # mesma posição da cauda do corpo inteiro
+    sys.path.insert(0, __file__.rsplit('/', 1)[0]); import perfil_cauda as pc
+    t, p2, A, RR, _ = pc.linha2d(PE, ENC['reto'], 0.04)
+    LIN, M = pc.coloca(p2, ENC); ESC = ENC['esc']; RR = RR * ESC * ENC['afina']; t = t * ESC; inc = 0.0
+    NP = Vector((-M[:, 1]).tolist()) * (-1 if ENC.get('espelho') else 1)   # normal = u x v, como antes
 TOT = float(t[-1])
 
 # ---------------- 1. tira a cauda antiga e fecha o buraco
@@ -82,6 +88,7 @@ for v in bm.verts:
 if soltos: bmesh.ops.delete(bm, geom=soltos, context='VERTS')
 print('SOLTOS_APAGADOS', len(soltos))
 borda = [e for e in bm.edges if e.is_boundary]
+vb0 = set(tuple(round(c, 6) for c in v.co) for e in borda for v in e.verts)   # borda por posição (a camada int é copiada nos pontos novos)
 for e in borda:
     for v in e.verts: v[lb] = 1
 r = bmesh.ops.holes_fill(bm, edges=borda, sides=0); tampa = set(r['faces'])
@@ -91,7 +98,7 @@ for f in tampa:
 for _ in range(2):   # pontos novos dentro da tampa, para ela poder ficar curva
     ed = list(set(e for f in bm.faces if f[lt] for e in f.edges))
     bmesh.ops.subdivide_edges(bm, edges=ed, cuts=1, use_grid_fill=True)
-tampa = set(f for f in bm.faces if f[lt]); vb = set(v for v in bm.verts if v[lb])
+tampa = set(f for f in bm.faces if f[lt]); vb = set(v for v in bm.verts if tuple(round(c, 6) for c in v.co) in vb0)
 dentro = set(v for f in tampa for v in f.verts) - vb
 for _ in range(60):   # alisa só o miolo da tampa (borda fixa)
     novo = {v: sum((e.other_vert(v).co for e in v.link_edges), Vector()) / len(v.link_edges) for v in dentro}
@@ -102,7 +109,42 @@ uv_ref = ref.link_loops[0][uvl].uv.copy()
 for f in tampa:
     for l in f.loops: l[uvl].uv = uv_ref
 NTAMPA = len(tampa)
+bm.verts.index_update(); miolo = [v.index for v in dentro if v.is_valid]; print("MIOLO", len(miolo), len(dentro))
 bm.to_mesh(corpo.data); bm.free()
+# a tampa e a pele em volta seguem o quadril, não a coxa (senão vira uma aba no pulo)
+from mathutils import kdtree
+RT = 0.07; kdm = kdtree.KDTree(len(miolo))
+for i in miolo: kdm.insert(corpo.data.vertices[i].co, i)
+kdm.balance(); gid = {g.name: g.index for g in corpo.vertex_groups}; ghip = gid['hips']
+fat = {}
+for v in corpo.data.vertices:
+    co, j, d = kdm.find(v.co)
+    if d < RT: fat[v.index] = 1.0 if v.index in set(miolo) else 1 - d / RT
+def pesos(v): return {g.group: g.weight for g in v.groups}
+W = {}
+for i, f in fat.items():
+    w = pesos(corpo.data.vertices[i]); tot = sum(w.values()) or 1
+    w = {k: x / tot * (1 - f) for k, x in w.items()}; w[ghip] = w.get(ghip, 0) + f; W[i] = w
+viz = {i: [] for i in W}
+for e in corpo.data.edges:
+    a_, b_ = e.vertices
+    if a_ in viz and b_ in viz: viz[a_].append(b_); viz[b_].append(a_)
+for _ in range(6):   # alisa os pesos na região
+    N2 = {}
+    for i, w in W.items():
+        acc = dict(w); n = 1
+        for j in viz[i]:
+            for k, x in W[j].items(): acc[k] = acc.get(k, 0) + x
+            n += 1
+        N2[i] = {k: x / n for k, x in acc.items()}
+    W = N2
+ivg = {g.index: g for g in corpo.vertex_groups}
+for i, w in W.items():
+    for g in list(corpo.data.vertices[i].groups): ivg[g.group].remove([i])
+    tot = sum(w.values()) or 1
+    for k, x in w.items():
+        if x / tot > 0.01: ivg[k].add([i], x / tot, 'REPLACE')
+print('PESOS_TAMPA', len(miolo), len(W))
 
 # ---------------- 2/3. tubo
 bm = bmesh.new(); uv = bm.loops.layers.uv.new('UVMap')
@@ -152,6 +194,27 @@ cauda.parent = rig
 mod = cauda.modifiers.new('Armature', 'ARMATURE'); mod.object = rig
 for i in range(N): cauda.vertex_groups.new(name=f'tail_{i + 1:02d}')
 gh = cauda.vertex_groups.new(name='hips')
+# a raiz da cauda copia os pesos do corpo vizinho (assim não descola do quadril/coxa nas poses)
+RAIZ = 0.14
+from mathutils import kdtree
+kd = kdtree.KDTree(len(corpo.data.vertices))
+for v in corpo.data.vertices: kd.insert(v.co, v.index)
+kd.balance(); gnome = {g.index: g.name for g in corpo.vertex_groups}
+def copia_corpo(vi, fator):
+    co = cauda.data.vertices[vi].co
+    soma = {}
+    for c, j, d in kd.find_n(co, 6):
+        pw = 1.0 / (d + 1e-3)
+        for g in corpo.data.vertices[j].groups:
+            nm = gnome[g.group]
+            if nm.startswith('tail_'): continue
+            soma[nm] = soma.get(nm, 0) + g.weight * pw
+    tot = sum(soma.values()) or 1
+    if not soma: soma = {'hips': 1.0}; tot = 1
+    for nm, ww in soma.items():
+        if ww / tot < 0.02: continue
+        vg = cauda.vertex_groups.get(nm) or cauda.vertex_groups.new(name=nm)
+        vg.add([vi], ww / tot * fator, 'REPLACE')
 anel_s = list(t)
 NA = len(aneis); idx_aneis = [[k * LADOS + j for j in range(LADOS)] for k in range(NA)] + [[NA * LADOS]]
 for k, anel in enumerate(idx_aneis):
@@ -160,11 +223,11 @@ for k, anel in enumerate(idx_aneis):
     w = {kk: 1.0}
     if sv > centro and kk + 1 < N: u = (sv - centro) / comp[kk]; w = {kk: 1 - u * .5, kk + 1: u * .5}
     elif sv < centro and kk > 0: u = (centro - sv) / comp[kk]; w = {kk: 1 - u * .5, kk - 1: u * .5}
-    f = min(1.0, sv / 0.06)
+    f = min(1.0, sv / RAIZ); f = f * f * (3 - 2 * f)
     for vi in anel:
         for kk2, ww in w.items(): cauda.vertex_groups[f'tail_{kk2 + 1:02d}'].add([vi], ww * f, 'REPLACE')
-        if f < 1: gh.add([vi], 1 - f, 'REPLACE')
-gh.add([NA * LADOS + 1], 1.0, 'REPLACE')   # centro da tampa da base
+        if f < 1: copia_corpo(vi, 1 - f)
+copia_corpo(NA * LADOS + 1, 1.0)   # centro da tampa da base
 # o corpo perde os grupos tail_* (não há mais cauda nele)
 for vg in list(corpo.vertex_groups):
     if vg.name.startswith('tail_'): corpo.vertex_groups.remove(vg)
@@ -179,6 +242,11 @@ cr_ = [float(np.interp(cort[i + 1], t, A) - np.interp(cort[i], t, A)) for i in r
 for i in range(N):
     pb = rig.pose.bones[f'tail_{i + 1:02d}']
     pb['curva_enrolada'] = cr_[i]; pb['curva_esticada'] = ce[i]
+# no máximo 4 ossos por vértice (Godot/Roblox), pesos somando 1
+for ob in (corpo, cauda):
+    bpy.ops.object.select_all(action='DESELECT'); ob.select_set(True); bpy.context.view_layer.objects.active = ob
+    bpy.ops.object.vertex_group_limit_total(group_select_mode='ALL', limit=4)
+    bpy.ops.object.vertex_group_normalize_all(group_select_mode='ALL', lock_active=False)
 rep = {'comprimento_m': round(TOT, 3), 'inclinacao_graus': round(math.degrees(inc), 1), 'aneis': len(aneis),
        'tubo_triangulos': sum(len(p.vertices) - 2 for p in me.polygons),
        'corpo_triangulos': sum(len(p.vertices) - 2 for p in corpo.data.polygons),
