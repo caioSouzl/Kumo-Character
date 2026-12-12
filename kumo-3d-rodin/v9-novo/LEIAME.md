@@ -105,3 +105,8 @@ Como foi aplicado no v9 (`src/palpebras.py`, refeito no mesmo dia pela regra do 
   - `fotos/palpebras_fechada.png`;
   - `fotos/palpebras_fechada_lado.png`;
   - cortes do estudo em `fotos/palpebras_estudo_cortes.png`.
+- **Pálpebra lisa (pedido do Caio):** cor verde lisa e sombreamento suave, sem triângulos a mais.
+  - A malha tem normais personalizadas, então as normais da pálpebra são calculadas na forma fechada. Elas são guardadas no repouso já giradas pelo osso de cada linha, como o jogo faz no skinning.
+  - Conferido: fechada, a normal suave fica a 8° da face na mediana e a no máximo 20° (`estudo/palpebra/ferramentas/conferir_normais.py`).
+  - A frente das faces também é decidida na forma fechada.
+  - O Blender recalcula normais personalizadas na malha deformada, então o render direto mostra manchas que não existem no jogo. As fotos usam `previa_jogo.py`, que assa o quadro com as normais do jogo.

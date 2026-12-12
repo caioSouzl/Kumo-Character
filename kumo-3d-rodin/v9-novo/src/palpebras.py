@@ -89,16 +89,22 @@ def theta_linha(e, fi):
 
 
 UV_LISO = {}
+_nimg = [n.image for n in o.material_slots[0].material.node_tree.nodes if n.type == 'TEX_IMAGE' and n.image and n.image.colorspace_settings.name == 'Non-Color' and any(l.to_node.type == 'NORMAL_MAP' for l in n.outputs[0].links)]
+NRM = np.array(_nimg[0].pixels[:]).reshape(_nimg[0].size[1], _nimg[0].size[0], 4) if _nimg else None
+print('MAPA_NORMAL', bool(_nimg))
 
 
 def uv_liso(alvo, viz=6):
     # pele mais próxima cujo entorno na textura é verde e uniforme
     melhor = None
-    for _, k, d in kd.find_n(Vector(alvo), 40):
+    for _, k, d in kd.find_n(Vector(alvo), 120):
         u, v = uv_v[pele[k]]; x = int(u % 1 * W); y = int(v % 1 * H)
         bloco = px[max(0, y - viz):y + viz + 1, max(0, x - viz):x + viz + 1, :3]
         if bloco.size == 0: continue
         vd = (bloco[..., 1] - bloco[..., 0] > 0.06).mean(); sd = float(bloco.std(axis=(0, 1)).mean())
+        if NRM is not None:   # o relevo ali também tem que ser liso (normal quase reta e uniforme)
+            bn = NRM[max(0, y - viz):y + viz + 1, max(0, x - viz):x + viz + 1, :3]
+            sd += 4 * float(bn.std(axis=(0, 1)).mean()) + 2 * float(np.abs(bn.mean(axis=(0, 1)) - [0.5, 0.5, 1.0])[:2].sum())
         if vd > 0.98 and (melhor is None or sd < melhor[0]): melhor = (sd, (u, v))
     if melhor is None: _, k, _ = kd.find(Vector(alvo)); return uv_v[pele[k]]
     return melhor[1]
@@ -149,6 +155,8 @@ ficha = {'perfil_t': PERFIL_T, 'perfil_h': PERFIL_H, 'regra': 'pele real do olho
 cabeca = o.vertex_groups['head'].index
 bm = bmesh.new(); bm.from_mesh(me); uvb = bm.loops.layers.uv.active; dl = bm.verts.layers.deform.verify()
 ossos = {}
+ROT, PFECH = [], []
+FECH_DE = {}
 for lado, e in olhos.items():
     c = e['c']; Q = P[e['idx']]; fiv, tev = angulos(e, Q); rv = np.linalg.norm(Q - c, axis=1)
     marg = math.radians(8); fis = np.linspace(e['fmin'] - marg, e['fmax'] + marg, NC + 1)
@@ -249,22 +257,27 @@ for lado, e in olhos.items():
         g = cabeca if osso == 'head' else grupos[osso]
         for p in pts:
             v = bm.verts.new(mw_inv @ (Vector(c) + M @ Vector(p - c))); v[dl][g] = 1.0; vs.append(v)
+            ROT.append(M.copy()); PFECH.append(Vector(p)); FECH_DE[v] = Vector(p)   # giro de abrir e posição fechada, na ordem de criação
         return vs
 
-    def faixa(A, B, uvv):
+    def faixa(A, B, uvv, k=0):
+        # UV num quadradinho minúsculo em volta do ponto: a cor fica a mesma, mas as tangentes existem
+        # (com todos os cantos no mesmo ponto o mapa de normais fica sem direção e mancha a pálpebra lisa)
+        du = 0.0002 / max(len(A) - 1, 1)
         for j in range(len(A) - 1):
             f_ = bm.faces.new((A[j], A[j + 1], B[j + 1], B[j]))
-            for l in f_.loops: l[uvb].uv = uvv
-            cen = sum(((o.matrix_world @ v.co) for v in f_.verts), Vector()) / 4
-            f_.normal_update()
-            if (o.matrix_world.to_3x3() @ f_.normal).dot(cen - Vector(c)) < 0: f_.normal_flip()
+            for l, (a_, b_) in zip(f_.loops, ((j, k), (j + 1, k), (j + 1, k + 1), (j, k + 1))):
+                l[uvb].uv = (uvv[0] + a_ * du, uvv[1] + b_ * 0.00005)
+            # o lado de fora é decidido na forma FECHADA (aberta, as linhas estão dobradas e a face pode virar)
+            q = [FECH_DE[v] for v in f_.verts]; cen = sum(q, Vector()) / 4
+            if (q[2] - q[0]).cross(q[3] - q[1]).dot(cen - Vector(c)) < 0: f_.normal_flip()
 
     gs, gi = f'palpebra_sup.{lado}', f'palpebra_inf.{lado}'
     UV_LISO[gs] = uv_liso(L[len(th_sup) - 1][NC // 2]); UV_LISO[gi] = uv_liso(L[-2][NC_INF // 2])
     nomes = [f'palpebra_sup_{k}.{lado}' for k in range(moveis)]
     rows = [linha_vs(L[k], angs[k], nomes[k], None) for k in range(moveis)] + [linha_vs(L[moveis], 0, 'head', None)]
     faixa(rows[0], rows[1], UV_PRETO)
-    for k in range(1, moveis): faixa(rows[k], rows[k + 1], UV_LISO[gs])
+    for k in range(1, moveis): faixa(rows[k], rows[k + 1], UV_LISO[gs], k)
     rb = linha_vs(L[-2], 0, 'head', None); rt = linha_vs(L[-1], -a_inf, gi, None)
     faixa(rb, rt, UV_LISO[gi])
     ossos[lado] = [(n_, sinal * a) for n_, a in zip(nomes, angs)] + [(gi, -sinal * a_inf)]
@@ -274,6 +287,28 @@ for lado, e in olhos.items():
     e['L'] = L
 
 bm.to_mesh(me); bm.free(); me.update()
+# pálpebra lisa (sombreamento suave, sem triângulos a mais), pedido do Caio
+for p in me.polygons:
+    if all(v >= NV for v in p.vertices): p.use_smooth = True
+me.update()
+# a malha tem normais personalizadas (do Rodin): as faces novas precisam das suas, lisas
+# (média das normais das faces da pálpebra em cada vértice); as do corpo ficam como estavam
+cn = [Vector(n.vector) for n in me.corner_normals]
+# normais calculadas na forma FECHADA (aberta, as linhas estão dobradas) e giradas de volta para o repouso:
+# o osso gira a normal junto com o vértice, então fechada ela fica a normal lisa da pálpebra
+acc = {}
+for p in me.polygons:
+    if all(v >= NV for v in p.vertices):
+        q = [PFECH[v - NV] for v in p.vertices]
+        n = (q[2] - q[0]).cross(q[3] - q[1]) if len(q) == 4 else (q[1] - q[0]).cross(q[2] - q[0])
+        if n.dot(sum(q, Vector()) / len(q) - Vector(olhos['L' if (sum(q, Vector()) / len(q) - Vector(olhos['L']['c'])).length < (sum(q, Vector()) / len(q) - Vector(olhos['R']['c'])).length else 'R']['c'])) < 0: n = -n
+        for v in p.vertices: acc[v] = acc.get(v, Vector()) + n
+mw3i = o.matrix_world.to_3x3().inverted()
+for p in me.polygons:
+    if all(v >= NV for v in p.vertices):
+        for li in p.loop_indices:
+            vi = me.loops[li].vertex_index; cn[li] = (mw3i @ (ROT[vi - NV] @ acc[vi].normalized())).normalized()
+me.normals_split_custom_set(cn); me.update()
 
 # ---- ossos (um por linha da pálpebra), base no centro do olho, eixo h
 bpy.context.view_layer.objects.active = rig; bpy.ops.object.mode_set(mode='EDIT')
