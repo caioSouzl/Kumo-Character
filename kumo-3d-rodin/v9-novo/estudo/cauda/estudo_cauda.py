@@ -34,9 +34,61 @@ seg = np.linalg.norm(L[1:] - L[:-1], axis=1); s = np.concatenate([[0], np.cumsum
 def proj(p):
     best = (1e9, 0.0)
     a_ = L[:-1]; b_ = L[1:]; ab = b_ - a_; t = np.clip(((p - a_) * ab).sum(1) / (ab * ab).sum(1), 0, 1)
-    q = a_ + ab * t[:, None]; dd = np.linalg.norm(q - p, axis=1); k = int(np.argmin(dd))
+    q = a_ + ab * t[:, None]; dd = np.linalg.norm(q - p, axis=1)
+    rr = np.interp(s[:-1] + t * seg, s, R); k = int(np.argmin(np.abs(dd - rr) + 0.3 * np.maximum(0, dd - rr * 1.6)))
     return dd[k], s[k] + t[k] * seg[k]
 pr = np.array([proj(p) for p in P]); dist, sv = pr[:, 0], pr[:, 1]
+# PONTES: faces que ligam duas voltas diferentes (voltas grudadas). Corta e fecha cada lado.
+def cortar_pontes(limite=0.10):
+    global P, sv, dist
+    bm = bmesh.new(); bm.from_mesh(peca.data); bm.faces.ensure_lookup_table()
+    pontes = [f for f in bm.faces if (lambda xs: max(xs) - min(xs))([sv[v.index] for v in f.verts]) > limite]
+    bmesh.ops.delete(bm, geom=pontes, context='FACES_ONLY')
+    soltos = [v for v in bm.verts if not v.link_faces]; bmesh.ops.delete(bm, geom=soltos, context='VERTS')
+    borda = [e for e in bm.edges if e.is_boundary]
+    r = bmesh.ops.holes_fill(bm, edges=borda, sides=0)
+    bmesh.ops.triangulate(bm, faces=r['faces'])
+    bm.to_mesh(peca.data); bm.free(); peca.data.update()
+    P = np.array([v.co[:] for v in peca.data.vertices]); pr_ = np.array([proj(p) for p in P]); dist, sv = pr_[:, 0], pr_[:, 1]
+    return len(pontes)
+# conserta pontos ligados à volta errada: a posição na linha tem que ser contínua pela malha
+viz0 = [[] for _ in P]
+for e in peca.data.edges: i_, j_ = e.vertices; viz0[i_].append(j_); viz0[j_].append(i_)
+for it in range(30):
+    trocou = 0; novo = sv.copy()
+    for vi in range(len(P)):
+        if not viz0[vi]: continue
+        m_ = np.median(sv[viz0[vi]])
+        if abs(sv[vi] - m_) > 0.06: novo[vi] = m_; trocou += 1
+    sv = novo
+    if not trocou: break
+print('VOLTA_ERRADA_CORRIGIDOS', it)
+# pontinha: o miolo da espiral é um nó grudado; refaz os últimos PONTA unid como cone liso (raio medido)
+PONTA_INI, PONTA_FIM = TOT - 0.40, TOT - 0.20
+def em_np(x): return np.array([np.interp(x, s, L[:, k]) for k in range(3)])
+mexidos = 0
+for vi in np.where(sv > PONTA_INI)[0]:
+    x = min(sv[vi], TOT - 1e-4); c_ = em_np(x); tg = em_np(min(x + 0.01, TOT)) - em_np(max(x - 0.01, 0)); tg /= np.linalg.norm(tg)
+    rad = P[vi] - c_; rad -= tg * (rad @ tg); n_ = np.linalg.norm(rad)
+    if n_ < 1e-6: continue
+    f = min(1.0, (sv[vi] - PONTA_INI) / (PONTA_FIM - PONTA_INI)); f = f * f * (3 - 2 * f)
+    r_alvo = np.interp(x, s, R) * (1 - max(0, sv[vi] - (TOT - 0.03)) / 0.03 * 0.7)
+    alvo_p = c_ + rad / n_ * r_alvo + tg * max(0, sv[vi] - x)
+    P[vi] = P[vi] * (1 - f) + alvo_p * f; mexidos += 1
+# fora da ponta: ponto longe demais da linha (mais de 1,5 raio) volta para perto da superfície
+puxados = 0
+for vi in np.where(sv <= PONTA_INI)[0]:
+    x = sv[vi]; c_ = em_np(x); rr = np.interp(x, s, R); v_ = P[vi] - c_; n_ = np.linalg.norm(v_)
+    if n_ > 1.5 * rr: P[vi] = c_ + v_ / n_ * 1.15 * rr; puxados += 1
+print('PUXADOS', puxados)
+liso = np.where(sv > TOT - 0.25)[0]   # desdobra as faces da pontinha: alisa só ela (o resto fica fixo)
+for _ in range(25):
+    Pn = P.copy()
+    for vi in liso:
+        if viz0[vi]: Pn[vi] = P[viz0[vi]].mean(0)
+    P = Pn
+for vi, co in enumerate(P): peca.data.vertices[vi].co = co.tolist()
+print('PONTA_REFEITA', mexidos, 'vertices')
 Rv = np.interp(sv, s, R); erro = np.median(np.abs(dist - Rv))
 print('CONFERE_PERFIL erro_mediano', round(float(erro), 4), 'raio_medio', round(float(R.mean()), 3))
 # plano da espiral
@@ -68,7 +120,7 @@ for gi, g in enumerate(gs):
 viz = [[] for _ in P]
 for e in peca.data.edges:
     i_, j_ = e.vertices
-    if abs(sv[i_] - sv[j_]) < 0.15: viz[i_].append(j_); viz[j_].append(i_)
+    if abs(sv[i_] - sv[j_]) < 0.05: viz[i_].append(j_); viz[j_].append(i_)
 for _ in range(8):
     Wn = Wm.copy()
     for vi in range(len(P)):
@@ -85,27 +137,44 @@ def angulos(Lx):
     p2 = np.stack([(Lx - c0) @ np.array(u), (Lx - c0) @ np.array(v)], 1)
     sg = np.linalg.norm(p2[1:] - p2[:-1], axis=1); ss = np.concatenate([[0], np.cumsum(sg)])
     an = np.unwrap(np.arctan2(p2[1:, 1] - p2[:-1, 1], p2[1:, 0] - p2[:-1, 0])); return ss, an
-ss, an = angulos(L); sm = (ss[1:] + ss[:-1]) / 2
-ce_ = [float(np.interp(cort[i + 1], sm, an) - np.interp(cort[i], sm, an)) for i in range(N)]
-de = json.load(open(PS)); Ls = np.array(de['L']); ss2, an2 = angulos(Ls); sm2 = (ss2[1:] + ss2[:-1]) / 2 + (TOT - ss2[-1])   # alinhada pela ponta: a espiral da ponta é a mesma nas duas peças
-cs_ = [float(np.interp(cort[i + 1], sm2, an2) - np.interp(cort[i], sm2, an2)) for i in range(N)]
+def cordas(pts):   # ângulo assinado entre a corda de cada osso e a do anterior, no plano da espiral
+    u = np.array(vt[0]); v = np.array(vt[1]); d_ = pts[1:] - pts[:-1]; an = np.unwrap(np.arctan2(d_ @ v, d_ @ u))
+    return [0.0] + [float(an[i] - an[i - 1]) for i in range(1, N)]
+pts_e = np.array([np.interp(cort, s, L[:, k]) for k in range(3)]).T; ce_ = cordas(pts_e)
+de = json.load(open(PS)); Ls = np.array(de['L'])
+# esticada: mesma corda por osso, medida na peça esticada alinhada pela ponta (no plano dela)
+c2 = Ls.mean(0); _, _, w2 = np.linalg.svd(Ls - c2); sl = np.concatenate([[0], np.cumsum(np.linalg.norm(Ls[1:] - Ls[:-1], axis=1))])
+pos = np.clip(cort - (TOT - sl[-1]), 0, sl[-1]); q2 = np.array([np.interp(pos, sl, Ls[:, k]) for k in range(3)]).T
+d2 = q2[1:] - q2[:-1]; a2 = np.unwrap(np.arctan2(d2 @ w2[1], d2 @ w2[0]))
+cs_ = [0.0] + [float(a2[i] - a2[i - 1]) if pos[i] > 0 else 0.0 for i in range(1, N)]
+if np.sign(sum(cs_[-6:])) != np.sign(sum(ce_[-6:])): cs_ = [-x for x in cs_]   # mesmo sentido de enrolar da enrolada
+RETA = []
+for i in range(N):
+    b = rig.data.bones[f'tail_{i + 1:02d}']
+    if b.parent is None: RETA.append(Quaternion()); continue
+    rel = b.parent.matrix_local.inverted() @ b.matrix_local          # osso no espaço do pai
+    y_pai = (rel.inverted().to_3x3() @ Vector((0, 1, 0))).normalized() # direção do pai vista pelo osso
+    RETA.append(Vector((0, 1, 0)).rotation_difference(y_pai))
 # o sentido da rotação: o que afasta a ponta da base
-def ponta(fator, sinal):
+def ponta(fator, sinal, reta=0.0):
+    """fator 0 = enrolada, 1 = esticada (como a peça); reta 1 = toda reta (curva zero em todos os ossos)."""
     for i in range(N):
         pb = rig.pose.bones[f'tail_{i + 1:02d}']; pb.rotation_mode = 'QUATERNION'
-        pb.rotation_quaternion = Quaternion((1, 0, 0), (cs_[i] - ce_[i]) * fator * sinal)
+        q_cur = Quaternion((1, 0, 0), (cs_[i] - ce_[i]) * fator * sinal)
+        q_reta = RETA[i]   # alinha o osso com o pai em 3D (zera também a curva fora do plano)
+        pb.rotation_quaternion = q_cur.slerp(q_reta, reta) if reta else q_cur
     bpy.context.view_layer.update(); return (rig.matrix_world @ rig.pose.bones['tail_26'].tail - rig.matrix_world @ rig.pose.bones['tail_01'].head).length
 SINAL = max((1, -1), key=lambda sg: ponta(1, sg))
 print('SINAL', SINAL, 'ponta_enrolada', round(ponta(0, 1), 3), 'ponta_esticada', round(ponta(1, SINAL), 3))
 # ação
 ac = bpy.data.actions.new('Cauda_Esticar'); rig.animation_data_create(); rig.animation_data.action = ac
-for fr, f in ((1, 0.0), (12, 0.5), (24, 1.0)):
-    ponta(f, SINAL)
+for fr, f, rt in ((1, 0.0, 0.0), (12, 0.5, 0.0), (24, 1.0, 0.0), (36, 1.0, 1.0)):
+    ponta(f, SINAL, rt)
     for i in range(N): rig.pose.bones[f'tail_{i + 1:02d}'].keyframe_insert('rotation_quaternion', frame=fr)
 # medidas da malha deformada: raio em volta da linha em cada quadro (perda de volume nas dobras)
 med = {}
 dg = bpy.context.evaluated_depsgraph_get()
-for fr in (1, 12, 24):
+for fr in (1, 12, 24, 36):
     bpy.context.scene.frame_set(fr); dg.update()
     me = peca.evaluated_get(dg).to_mesh(); Pd = np.array([v.co[:] for v in me.vertices])
     cent = np.array([(rig.matrix_world @ rig.pose.bones[f'tail_{i + 1:02d}'].head)[:] for i in range(N)] + [(rig.matrix_world @ rig.pose.bones['tail_26'].tail)[:]])
@@ -116,8 +185,9 @@ for fr in (1, 12, 24):
         a_, b_ = cent[i], cent[i + 1]; ab = b_ - a_; t = np.clip(((Pd[msk] - a_) @ ab) / (ab @ ab), 0, 1)
         raios.append(float(np.median(np.linalg.norm(Pd[msk] - (a_ + ab * t[:, None]), axis=1))))
     med[fr] = raios; peca.evaluated_get(dg).to_mesh_clear()
-r0 = np.array([x or 0 for x in med[1]]); r1 = np.array([x or 0 for x in med[24]])
+r0 = np.array([x or 0 for x in med[1]]); r1 = np.array([x or 0 for x in med[24]]); r2 = np.array([x or 0 for x in med[36]])
 perda = [round(float(1 - b / a), 3) if a > 0 else None for a, b in zip(r0, r1)]
+perda_reta = [round(float(1 - b / a), 3) if a > 0 else None for a, b in zip(r0, r2)]
 # comparação com a peça esticada real: alinha base e direção, mede a diferença da forma
 def cadeia():
     bpy.context.view_layer.update()
@@ -144,9 +214,12 @@ ficha = {
  'voltas_enrolada': round(float(sum(ce_) / (2 * math.pi)), 2), 'voltas_esticada': round(float(sum(cs_) / (2 * math.pi)), 2),
  'sinal_esticar_em_X': SINAL,
  'perda_de_raio_ao_esticar_por_osso': perda,
+ 'perda_de_raio_toda_reta_por_osso': perda_reta,
+ 'comprimento_reta_unid': round(float(TOT), 3),
  'distancia_base_ponta_unid': {'enrolada': round(ponta(0, 1), 3), 'esticada': round(ponta(1, SINAL), 3)},
 }
 json.dump(ficha, open(f'{OUT}/ficha_cauda.json', 'w'), indent=1); print('FICHA', json.dumps({k: ficha[k] for k in ('voltas_enrolada', 'voltas_esticada', 'raio_ponta_sobre_base', 'distancia_base_ponta_unid')}))
+print('PERDA_RETA', perda_reta)
 print('PERDA_MAX', max(x for x in perda if x is not None), 'osso', int(np.nanargmax([x if x is not None else -1 for x in perda])) + 1)
 # fotos: câmera olhando o plano da espiral; peça esticada real ao lado
 sc = bpy.context.scene; sc.render.engine = 'CYCLES'; sc.cycles.samples = 16; sc.cycles.device = 'CPU'
@@ -154,10 +227,10 @@ sc.render.resolution_x = 500; sc.render.resolution_y = 500
 w = bpy.data.worlds.new('W'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs['Color'].default_value = (0.9, 0.9, 0.9, 1)
 Ls_ = bpy.data.objects.new('l', bpy.data.lights.new('l', 'SUN')); Ls_.data.energy = 3; Ls_.rotation_euler = (0.7, 0, 0.5); sc.collection.objects.link(Ls_)
 cam = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); sc.collection.objects.link(cam); sc.camera = cam
-cam.data.type = 'ORTHO'; cam.data.ortho_scale = 2.6
-cam.location = Vector(c0.tolist()) + NP * 6; cam.rotation_euler = (-NP).to_track_quat('-Z', 'Y').to_euler()
+cam.data.type = 'ORTHO'; cam.data.ortho_scale = 3.4
+cam.location = Vector(c0.tolist()) + Vector((0.45, 0, 0)) + NP * 6; cam.rotation_euler = (-NP).to_track_quat('-Z', 'Y').to_euler()
 alvo.hide_render = True; fotos = []
-for fr in (1, 12, 24):
+for fr in (1, 12, 24, 36):
     sc.frame_set(fr); sc.render.filepath = f'{OUT}/cauda_q{fr:02d}.png'; bpy.ops.render.render(write_still=True); fotos.append(sc.render.filepath)
 peca.hide_render = True; alvo.hide_render = False
 sc.render.filepath = f'{OUT}/cauda_peca_esticada_real.png'; bpy.ops.render.render(write_still=True); fotos.append(sc.render.filepath)
