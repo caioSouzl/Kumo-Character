@@ -21,6 +21,12 @@ if modo == 'body':
     for m in mats: alvo.materials.append(m)
     obj = bpy.data.objects.new('alvo', alvo); sc.collection.objects.link(obj); obj.matrix_world = xf
     raiz_sv = True
+elif modo == 'piece36':   # peça do estudo na pose toda reta (quadro 36 da ação do estudo)
+    rig = bpy.data.objects['Estudo_Cauda']; rig.animation_data.action = bpy.data.actions['Cauda_Esticar']; sc.frame_set(36)
+    src = bpy.data.objects['Peca_Enrolada']; dg = bpy.context.evaluated_depsgraph_get()
+    me = bpy.data.meshes.new_from_object(src.evaluated_get(dg), preserve_all_data_layers=True, depsgraph=dg)
+    obj = bpy.data.objects.new('alvo', me); sc.collection.objects.link(obj); obj.matrix_world = src.matrix_world.copy(); raiz_sv = False
+    src.hide_render = True; src.hide_viewport = True
 else:
     obj = bpy.data.objects['Peca_Esticada']; mats = None; raiz_sv = False
 for o in list(bpy.data.objects):
@@ -38,7 +44,7 @@ else:
 r = ax if raiz_neg else -ax        # direção raiz→ponta
 tt = (P - c) @ r
 ponta = P[tt > np.percentile(tt, 80)].mean(0) - c; u = ponta - r * (ponta @ r)
-if np.linalg.norm(u) < 1e-6: u = Vt[1]
+if np.linalg.norm(u) < 0.02 * (hi - lo): u = np.array([0, 0, 1.0]) - r * r[2]
 u /= np.linalg.norm(u); z = np.cross(r, u)
 Q = np.stack([(P - c) @ r, (P - c) @ u], 1); mn, mx = Q.min(0), Q.max(0); cen = (mn + mx) / 2; ext = max(mx - mn) * 1.12
 cam = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); sc.collection.objects.link(cam); sc.camera = cam

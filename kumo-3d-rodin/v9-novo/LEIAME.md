@@ -11,12 +11,12 @@ Ordem: base → rig → pesos → cauda do próprio corpo (`src/cauda_corpo.py`)
 - Cauda: é a cauda do próprio modelo de corpo inteiro, com a pintura original. Nada da peça separada foi colado; só o que se aprendeu no estudo (`estudo/LEIAME.md`):
   - 26 ossos ao longo da cauda, com tamanhos que diminuem até a ponta;
   - cada vértice preso ao trecho certo da espiral, com no máximo 2 ossos vizinhos;
-  - a parte de trás (últimos 45%) refeita em anéis, para dobrar sem amassar;
+  - os últimos 60% refeitos em anéis, para dobrar sem amassar;
   - ação `Cauda_Esticar`: quadro 1 enrolada, 24 esticada, 36 reta;
   - ao esticar, a raiz sobe 14° para a cauda não passar do chão.
 - A raiz da cauda e a pele das costas em volta seguem o quadril.
 - No máximo 4 ossos por vértice.
-- Total: 10.404 triângulos, abaixo do limite de 10.742 do Roblox.
+- Total: 10.414 triângulos, abaixo do limite de 10.742 do Roblox.
 - Fotos das três poses: `fotos/cauda_corpo_poses.png`.
 
 ## Falta
@@ -28,3 +28,4 @@ Ordem: base → rig → pesos → cauda do próprio corpo (`src/cauda_corpo.py`)
 
 ## Dream-loop da cauda
 `src/dl_render.py` renderiza só a cauda (alvo: a peça esticada real do Rodin; produto: a cauda do corpo). Um juiz independente dá nota de 0 a 10. Fotos em `.dream-loop/`. Rodada 1: 2,8. Rodada 2: 4,2. Depois: pintura passada por projeção na cauda original (sem blocos nem emenda), pesos suaves em 3-4 ossos.
+Cauda reta (quadro 36): raio da peça medido tinha ondas e crescia para a ponta; agora o afinamento só diminui (`afinar`). Anéis a partir de 40%, mais juntos só na espiral da ponta. A cauda velha entre a raiz e o corte vira tubo liso aos poucos. Fotos em `.dream-loop/reta/`.

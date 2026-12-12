@@ -16,7 +16,7 @@ from mathutils import Vector, Quaternion, kdtree
 a = sys.argv[sys.argv.index('--') + 1:]
 PE, PS, TAILV, ENCJ, SAIDA, REL = a
 sys.path.insert(0, __file__.rsplit('/', 1)[0]); import perfil_cauda as pc
-N = 26; ZONA = 0.3; CORTE_FRAC = 0.55; PASSO = 0.016; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
+N = 26; ZONA = 0.3; CORTE_FRAC = 0.40; PASSO = 0.016; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
 rig = bpy.data.objects['Kumo_Rig']; corpo = bpy.data.objects['Kumo']
 enc = json.load(open(ENCJ))
 t_, p2, A_, RR, _ = pc.linha2d(PE, enc['reto'], 0.02)
@@ -28,6 +28,16 @@ def proj(p):
     rr = np.interp(s[:-1] + tt * seg, s, R); k = int(np.argmin(np.abs(dd - rr) + 0.3 * np.maximum(0, dd - rr * 1.6)))
     return float(dd[k]), float(s[k] + tt[k] * seg[k])
 def em(x): return np.array([np.interp(x, s, L[:, k]) for k in range(3)])
+def afinar(R_):   # raio medido na peça enrolada tem ondas (voltas encostadas): fica só o afinamento, sempre diminuindo
+    y = list(R_); blocos = [[y[0], 1]]
+    for v_ in y[1:]:
+        blocos.append([v_, 1])
+        while len(blocos) > 1 and blocos[-2][0] < blocos[-1][0]:
+            a_, b_ = blocos.pop(); c_, d_ = blocos.pop(); blocos.append([(a_ * b_ + c_ * d_) / (b_ + d_), b_ + d_])
+    out = np.concatenate([[m] * n for m, n in blocos]); k_ = np.exp(-0.5 * (np.arange(-8, 9) * (s[1] - s[0]) / 0.06) ** 2); k_ /= k_.sum()
+    lis = np.convolve(np.pad(out, 8, mode='edge'), k_, mode='valid'); fim = s > TOT - 0.1
+    lis[fim] = np.minimum(lis[fim], R_[fim]); return lis
+RL = afinar(R)
 def tang(x):
     v_ = em(min(x + 0.01, TOT)) - em(max(x - 0.01, 0)); return v_ / np.linalg.norm(v_)
 
@@ -106,13 +116,14 @@ for lp in lacos[:-1]:
     r = bmesh.ops.holes_fill(bm, edges=[e for e in bm.edges if e.is_boundary and e.verts[0] in set(lp) and e.verts[1] in set(lp)], sides=0)
     bmesh.ops.triangulate(bm, faces=r['faces'])
 print('LACOS', [len(lp) for lp in lacos], 'borda_ponta', len(borda), 'sv_medio', round(float(np.mean([v[lsv] for v in borda]) / TOT), 2))
-c0 = em(CORTE); T0 = tang(CORTE); R0 = float(np.interp(CORTE, s, R))
+c0 = em(CORTE); T0 = tang(CORTE); R0 = float(np.interp(CORTE, s, RL))
 for v in borda:
     w_ = np.array(v.co) - c0; w_ -= T0 * (w_ @ T0); v.co = (c0 + w_ / np.linalg.norm(w_) * R0).tolist(); v[lsv] = CORTE
+ZONA = CORTE - 0.12   # da raiz (que segue o corpo) até o corte, a cauda velha vai virando tubo liso
 sb = set(borda); perto = [v for v in bm.verts if v[lc] and CORTE - ZONA < v[lsv] < CORTE and v not in sb]
 for v in perto:   # aproxima do tubo perto do corte: tira as dobras que viram vinco escuro na pose reta
-    x = v[lsv]; k = 1 - (CORTE - x) / ZONA; c_ = em(x); T_ = tang(x); w_ = np.array(v.co) - c_; w_ -= T_ * (w_ @ T_)
-    alvo = c_ + w_ / max(np.linalg.norm(w_), 1e-6) * float(np.interp(x, s, R)); v.co = (np.array(v.co) * (1 - k) + alvo * k).tolist()
+    x = v[lsv]; k = 1 - (CORTE - x) / ZONA; k = k * k * (3 - 2 * k); c_ = em(x); T_ = tang(x); w_ = np.array(v.co) - c_; w_ -= T_ * (w_ @ T_)
+    alvo = c_ + w_ / max(np.linalg.norm(w_), 1e-6) * float(np.interp(x, s, RL)); v.co = (np.array(v.co) * (1 - k) + alvo * k).tolist()
 for _ in range(10):
     nc = {v: sum((e.other_vert(v).co for e in v.link_edges), v.co * 0) / len(v.link_edges) for v in perto}
     for v, c in nc.items(): v.co = v.co * 0.5 + c * 0.5
@@ -122,9 +133,10 @@ def ang(pnt, c_, T_, r_):
 AN = [ang(np.array(v.co), c0, T0, ref) for v in borda]
 if np.mean(np.diff(np.unwrap(AN))) < 0: borda.reverse(); AN = AN[::-1]
 AN = [AN[0] + 2 * math.pi * j / len(AN) for j in range(len(AN))]   # ângulos iguais: a ordem da borda volta para trás em alguns pontos e dobrava os anéis
-PAR = {}; xs = np.arange(CORTE + PASSO, TOT - 0.008, PASSO); ant = borda; refk = ref; novos = []
+PAR = {}; xs = np.concatenate([np.arange(CORTE + 0.026, 0.75 * TOT, 0.026), np.arange(0.75 * TOT, TOT - 0.008, PASSO)]); ant = borda;   # anéis mais juntos só na espiral da ponta
+refk = ref; novos = []
 for x in xs:
-    Tn = tang(x); refk = refk - Tn * (refk @ Tn); refk /= np.linalg.norm(refk); c_ = em(x); bn = np.cross(Tn, refk); rr = float(np.interp(x, s, R))
+    Tn = tang(x); refk = refk - Tn * (refk @ Tn); refk /= np.linalg.norm(refk); c_ = em(x); bn = np.cross(Tn, refk); rr = float(np.interp(x, s, RL))
     anel = []
     for a_ in AN:
         vn = bm.verts.new((c_ + rr * (math.cos(a_) * refk + math.sin(a_) * bn)).tolist()); vn[lc] = 1; vn[lsv] = x; PAR[vn] = (x, a_); anel.append(vn)
@@ -136,16 +148,20 @@ bmesh.ops.delete(bm, geom=[e for e in bm.edges if not e.link_faces], context='ED
 bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
 # ---- UV dos anéis: projeta cada face nova na cauda original (triângulo mais próximo) e lê a UV dali: pintura exata, sem emenda
 from mathutils.bvhtree import BVHTree
-from mathutils.geometry import barycentric_transform
+from mathutils.geometry import barycentric_transform, closest_point_on_tri
 bv = [c for tr in OLDT for c in tr[0]]; bt = [(3 * i, 3 * i + 1, 3 * i + 2) for i in range(len(OLDT))]
 arv = BVHTree.FromPolygons([tuple(c) for c in bv], bt); sn = set(novos)
 for f in bm.faces:
     if not any(v in sn for v in f.verts): continue
-    cen_ = sum((v.co for v in f.verts), Vector()) / len(f.verts); loc, nor, idx, dist = arv.find_nearest(cen_)
-    if idx is None: continue
-    P3, U3 = OLDT[idx]
-    for l in f.loops:
-        u3 = barycentric_transform(l.vert.co, P3[0], P3[1], P3[2], U3[0], U3[1], U3[2]); l[uvl].uv = (u3.x, u3.y)
+    def uv_em(co, i_):   # UV do ponto mais próximo dentro do triângulo i_
+        P3, U3 = OLDT[i_]; return barycentric_transform(closest_point_on_tri(co, P3[0], P3[1], P3[2]), P3[0], P3[1], P3[2], U3[0], U3[1], U3[2])
+    uvs = []
+    for l in f.loops:   # cada canto lê a pintura do ponto mais próximo dele na cauda original
+        _, _, i_, _ = arv.find_nearest(l.vert.co); uvs.append(uv_em(l.vert.co, i_))
+    if max((p_ - q_).length for p_ in uvs for q_ in uvs) > 0.08:   # cantos em ilhas diferentes (costura): usa um triângulo só, por extrapolação
+        cen_ = sum((v.co for v in f.verts), Vector()) / len(f.verts); _, _, i_, _ = arv.find_nearest(cen_); P3, U3 = OLDT[i_]
+        uvs = [barycentric_transform(l.vert.co, P3[0], P3[1], P3[2], U3[0], U3[1], U3[2]) for l in f.loops]
+    for l, u3 in zip(f.loops, uvs): l[uvl].uv = (u3.x, u3.y)
     f.smooth = True
 print('PONTA_EM_ANEIS', len(xs), 'aneis de', len(AN))
 bm.to_mesh(corpo.data); bm.free(); corpo.data.update()
