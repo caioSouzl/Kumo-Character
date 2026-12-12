@@ -26,8 +26,10 @@ PERFIL_T = [0.0, 0.2, 0.4, 0.55, 0.7, 0.85, 1.0]
 PERFIL_H = [0.07, 0.04, 0.05, 0.09, 0.14, 0.20, 0.29]
 FOLGA = 0.005      # casca acima do ponto mais alto da cúpula (a cúpula foge até ~1,8 cm da esfera)
 ESPESSURA = 0.006  # beira da pálpebra
-NC = 4             # colunas da casca (poucas: limite de triângulos do Roblox)
-NF = 2             # faixas da pálpebra de cima
+NC = 4             # colunas da pálpebra de cima (poucas: limite de triângulos do Roblox)
+NF = 3             # faixas da pálpebra de cima, acima da linha
+NC_INF = 3         # colunas da pálpebra de baixo
+LINHA_GRAUS = 4.0  # largura da linha escura de fechamento (na peça: 5 a 6 graus)
 
 # ---- cor da textura em cada vértice
 img = next(n.image for n in o.material_slots[0].material.node_tree.nodes if n.type == 'TEX_IMAGE')
@@ -99,6 +101,20 @@ def uv_liso(alvo, viz=6):
     return melhor[1]
 
 
+def uv_preto(viz=4):
+    # pixel preto uniforme: o da pupila (vértice mais escuro da cúpula), conferindo o entorno
+    melhor = None
+    for i in sorted(cupula, key=lambda i: col[i].mean())[:30]:
+        u, v = uv_v[i]; x = int(u % 1 * W); y = int(v % 1 * H)
+        bloco = px[max(0, y - viz):y + viz + 1, max(0, x - viz):x + viz + 1, :3]
+        m = float(bloco.mean())
+        if melhor is None or m < melhor[0]: melhor = (m, (u, v))
+    print('UV_PRETO media', round(melhor[0], 3)); return melhor[1]
+
+
+UV_PRETO = uv_preto()
+
+
 bm = bmesh.new(); bm.from_mesh(me); uvb = bm.loops.layers.uv.active
 dl = bm.verts.layers.deform.verify()
 grupos = {}
@@ -116,9 +132,11 @@ for lado, e in olhos.items():
     dfi = fis[1] - fis[0]; dth = max(topo - min(tl), max(tl) - base) / NF
     R = R / (math.cos(dfi / 2) * math.cos(dth / 2))
     # casca de cima: da linha até acima do topo (3 faixas) + beira grossa na linha
-    linhas_sup = [[ponto(e, fi, t0 + (topo - t0) * k / NF, R) for fi, t0 in zip(fis, tl)] for k in range(NF + 1)]
-    beira = [ponto(e, fi, t0, R - ESPESSURA) for fi, t0 in zip(fis, tl)]
-    linhas_inf = [[ponto(e, fi, base, R - 0.003) for fi in fis], [ponto(e, fi, t0 + math.radians(2), R - 0.003) for fi, t0 in zip(fis, tl)]]
+    lw = math.radians(LINHA_GRAUS)
+    linhas_sup = [[ponto(e, fi, t0 + lw + (topo - t0 - lw) * k / NF, R) for fi, t0 in zip(fis, tl)] for k in range(NF + 1)]
+    beira = [ponto(e, fi, t0, R) for fi, t0 in zip(fis, tl)]   # faixa escura: da linha até lw acima
+    fis_i = np.linspace(fis[0], fis[-1], NC_INF + 1); tl_i = [theta_linha(e, fi) for fi in fis_i]
+    linhas_inf = [[ponto(e, fi, base, R - 0.003) for fi in fis_i], [ponto(e, fi, t0 + math.radians(2), R - 0.003) for fi, t0 in zip(fis_i, tl_i)]]
     # abrir: gira a casca para dentro da pele (de cima para cima, de baixo para baixo)
     ang_sup = (e['tmax'] + math.radians(6)) - min(tl)
     ang_inf = max(tl) + math.radians(2) - (e['tmin'] - math.radians(4))
@@ -134,13 +152,13 @@ for lado, e in olhos.items():
     else: s_sup = 1
     Mi = Matrix.Rotation(-s_sup * ang_inf, 3, ax)
 
-    def novo(p, M, grupo):
+    def novo(p, M, grupo, uvx=None):
         q = c + M @ (Vector(p) - c); v = bm.verts.new(mw_inv @ q); v[dl][grupos[grupo]] = 1.0
-        return v, UV_LISO[grupo]
+        return v, (uvx or UV_LISO[grupo])
 
-    def tira(A, B, M, grupo):
-        va = [novo(p, M, grupo) for p in A]; vb = [novo(p, M, grupo) for p in B]
-        for j in range(NC):
+    def tira(A, B, M, grupo, uvx=None):
+        va = [novo(p, M, grupo, uvx) for p in A]; vb = [novo(p, M, grupo, uvx) for p in B]
+        for j in range(len(A) - 1):
             fc = bm.faces.new((va[j][0], va[j + 1][0], vb[j + 1][0], vb[j][0]))
             for l, (_, uvv) in zip(fc.loops, (va[j], va[j + 1], vb[j + 1], vb[j])): l[uvb].uv = uvv
         return va, vb
@@ -152,7 +170,7 @@ for lado, e in olhos.items():
     prev = None
     for k in range(NF):   # faixas de cima (vértices repetidos nas emendas são soldados depois)
         tira(linhas_sup[k], linhas_sup[k + 1], Mp, gs)
-    tira(beira, linhas_sup[0], Mp, gs)
+    tira(beira, linhas_sup[0], Mp, gs, UV_PRETO)   # linha de fechamento escura, como o traço da peça
     tira(linhas_inf[0], linhas_inf[1], Mi, gi)
     ficha['olhos'][lado] = {'centro': [round(float(x), 4) for x in e['c']], 'raio': round(e['r'], 4), 'frente': [round(float(x), 3) for x in e['f']],
                             'eixo': [round(float(x), 3) for x in e['h']], 'abrir_sup_graus': round(math.degrees(ang_sup), 1),

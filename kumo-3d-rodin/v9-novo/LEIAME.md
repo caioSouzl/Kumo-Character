@@ -69,10 +69,29 @@ Na pose reta, os 4 primeiros ossos saíam de lado, como na cauda enrolada, e só
 
 ## Pálpebras (estudo da peça `olho_fechado`, feitas na própria cabeça)
 
-- Estudo da peça: a pálpebra fechada cobre o olho inteiro; a linha de fechamento fica baixa, perto do fundo do olho, e sobe do canto de dentro (0,07 da altura) para o de fora (0,29). Perfil em `estudo/palpebra/ficha_palpebra.json`.
-- No v9, nada da peça foi colado. `src/palpebras.py` acha a cúpula pintada de cada olho na textura, ajusta uma esfera e cria uma casca fina em volta dela: em cima, 2 faixas e uma beira; embaixo, 1 faixa.
-- Ossos `palpebra_sup/inf.L/R` giram a casca em volta do centro do olho. Aberta, fica escondida sob a pele, e o Kumo parado não muda. Ação `Piscar`: 1 aberta, 3 e 4 fechada, 7 aberta.
-- As UVs usam um ponto só de pele verde lisa por pálpebra. Com uma UV por vértice, a pálpebra cruzava ilhas da textura e mostrava a pintura do olho.
-- O raio da casca é aumentado para a face plana passar por fora da esfera; senão a pupila aparecia entre as colunas.
-- Total: 10.728 triângulos, abaixo do limite de 10.742. São 4 colunas por pálpebra por causa do limite, então a pálpebra fica facetada.
-- Fotos: `fotos/palpebras_piscar.png` (aberta, meio, fechada, frente), `palpebras_fechada_lado.png`, `palpebras_fechada_clay.png`.
+Estudo refeito em 2026-12-12. A peça foi alinhada à cabeça do v9 por ICP (escala, giro e posição; erro mediano de 2,8 cm fora dos olhos). Ferramentas em `estudo/palpebra/ferramentas/`. Cortes em `fotos/palpebras_estudo_cortes.png` e `estudo/palpebra/cortes.json`.
+
+O que a peça mostra:
+- **Pálpebra rente:** fechada, ela não estufa para fora. Fica rente ao olho, até um pouco para dentro (0,65 a 0,9 do raio do olho do v9) e mais achatada que a esfera.
+- **Linha escura:** o fechamento é um traço preto fino, de 5 a 6 graus de altura, num corte raso, e não uma beira verde.
+- **Linha baixa:** a linha fica perto do fundo do olho e sobe do canto de dentro (0,07 da altura) para o de fora (0,29). Esse é o perfil da ficha.
+- **Mesma pele:** a pálpebra tem a mesma pele camuflada. Em volta continua o anel da órbita.
+
+Como foi aplicado no v9 (`src/palpebras.py`):
+- A cúpula pintada do olho não pode afundar, porque a textura é do olho aberto. Por isso a pálpebra é uma casca rente por fora dela. Nada da peça foi colado.
+- **Pálpebra de cima:**
+  - 3 faixas verdes;
+  - uma faixa preta de 4 graus na linha de fechamento, com a UV no preto da pupila. É o traço da peça.
+- **Pálpebra de baixo:** 1 faixa de 3 colunas.
+- **UV:** um ponto só de pele verde lisa por pálpebra. Com uma UV por vértice, a pálpebra cruzava ilhas da textura e mostrava a tinta do olho.
+- **Raio:** é aumentado só o bastante para as faces planas passarem por fora da cúpula. Com 3 faixas em vez de 2, a pálpebra estufa menos que na versão anterior.
+- **Ossos:** `palpebra_sup/inf.L/R` giram em volta do centro do olho. Aberta, a pálpebra fica sob a pele, e o Kumo parado não muda.
+- **Ação `Piscar`:** 1 aberta, 3 e 4 fechada, 7 aberta.
+- **Triângulos:** 10.740, abaixo do limite de 10.742.
+- **Limites:**
+  - a pálpebra ainda fica facetada (4 colunas);
+  - a faixa preta pega o brilho da pupila em alguns ângulos.
+  - Para ficar mais lisa, é preciso tirar triângulos da cauda.
+- **Fotos:**
+  - `fotos/palpebras_piscar.png`: aberta, meio, fechada, fechada de frente, fechada de lado;
+  - `fotos/palpebras_fechada_lado.png`.
