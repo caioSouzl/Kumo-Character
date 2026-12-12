@@ -17,3 +17,11 @@ Entradas recortadas da cartilha do Caio (`entrada.png` em cada pasta). Gen-2.5-M
 - ID 1918de2e-e190-4839-a29a-9e8cadd3b85d, 0,5 crédito (20,5 → 20). 5318 vértices, 9468 triângulos, 1146 não-manifold.
 - Entrada: mão aberta da cartilha sem o dedinho, palma refeita em curva.
 - Polegar + 3 dedos, igual à mão fechada. Defeitos: farpa fina na lateral (vem da linha da entrada) e leve volume onde era o dedinho; limpar no Blender.
+
+## Caudas
+| Peça | ID | Vértices | Triângulos | Não-manifold |
+|---|---|---|---|---|
+| cauda_esticada | 1663ff59-a8bc-4574-b106-c87f847fbaba | 5076 | 9370 | 770 |
+| cauda_enrolada | da4ac27e-b085-41e3-b7c2-d0fdc335eec2 | 5349 | 9762 | 920 |
+
+1 crédito (20 → 19). Fiéis à cartilha; base fechada por uma tampa plana. Uso: alvo de forma para a cadeia de ossos da cauda do Kumo a7ccd1c3 (enrolada ↔ esticada). `folha_caudas.png`.

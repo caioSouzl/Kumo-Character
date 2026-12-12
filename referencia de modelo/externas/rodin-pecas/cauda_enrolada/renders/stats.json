@@ -1,0 +1,26 @@
+{
+ "model": "referencia de modelo/externas/rodin-pecas/cauda_enrolada/base_basic_pbr.glb",
+ "meshes": [
+  {
+   "name": "model",
+   "vertices": 5349,
+   "faces": 9762,
+   "face_sides": {
+    "3": 9762
+   },
+   "non_manifold_edges": 920
+  }
+ ],
+ "bbox": [
+  [
+   -0.9489539861679077,
+   -0.2765839993953705,
+   -0.42431899905204773
+  ],
+  [
+   0.9494389891624451,
+   0.2765829861164093,
+   0.4225659966468811
+  ]
+ ]
+}

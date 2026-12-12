@@ -1,0 +1,26 @@
+{
+ "model": "referencia de modelo/externas/rodin-pecas/cauda_esticada/base_basic_pbr.glb",
+ "meshes": [
+  {
+   "name": "model",
+   "vertices": 5076,
+   "faces": 9370,
+   "face_sides": {
+    "3": 9370
+   },
+   "non_manifold_edges": 770
+  }
+ ],
+ "bbox": [
+  [
+   -0.9488189816474915,
+   -0.20760999619960785,
+   -0.25241801142692566
+  ],
+  [
+   0.9493839740753174,
+   0.2102620005607605,
+   0.25114500522613525
+  ]
+ ]
+}
