@@ -1,0 +1,271 @@
+"""v9: aplica o estudo da cauda (estudo/cauda) na cauda do PRÓPRIO corpo inteiro. Nenhuma peça é colada.
+
+  blender -b <v9_pesos.blend> --python cauda_corpo.py -- <perfil_enrolada> <perfil_esticada> <cauda_antiga_vertices.npy> <encaixe_cauda.json> <saida.blend> <rel.json>
+
+1. Linha central = espiral da peça encaixada na cauda do corpo (encaixe_cauda.json).
+2. Cada ponto da cauda ganha sua posição na linha (superfície mais próxima + continuidade pela malha).
+3. Pontes: faces que ligam duas voltas grudadas são cortadas, e cada lado é fechado; pontos do disco grudado voltam para a superfície.
+4. Só a ponta (a partir de 76%) é refeita em anéis; a pintura vem dos pontos antigos mais próximos.
+5. 26 ossos ao longo da linha (eixo X = normal da espiral); pesos entre 2 ossos vizinhos, alisados só na mesma volta;
+   a raiz mistura com os pesos do corpo, e a pele das costas em volta segue o quadril.
+6. Ação Cauda_Esticar: 1 enrolada, 24 esticada (peça esticada, alinhada pela ponta), 36 toda reta.
+"""
+import bpy, bmesh, sys, json, math
+import numpy as np
+from mathutils import Vector, Quaternion, kdtree
+a = sys.argv[sys.argv.index('--') + 1:]
+PE, PS, TAILV, ENCJ, SAIDA, REL = a
+sys.path.insert(0, __file__.rsplit('/', 1)[0]); import perfil_cauda as pc
+N = 26; ZONA = 0.15; CORTE_FRAC = 0.76; PASSO = 0.02; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
+rig = bpy.data.objects['Kumo_Rig']; corpo = bpy.data.objects['Kumo']
+enc = json.load(open(ENCJ))
+t_, p2, A_, RR, _ = pc.linha2d(PE, enc['reto'], 0.02)
+L, M = pc.coloca(p2, enc); s = t_ * enc['esc']; R = RR * enc['esc'] * enc['afina']; TOT = float(s[-1])
+NP = Vector((-M[:, 1]).tolist()) * (-1 if enc.get('espelho') else 1)
+seg = np.linalg.norm(L[1:] - L[:-1], axis=1); a0 = L[:-1]; ab = L[1:] - a0
+def proj(p):
+    tt = np.clip(((p - a0) * ab).sum(1) / (ab * ab).sum(1), 0, 1); q = a0 + ab * tt[:, None]; dd = np.linalg.norm(q - p, axis=1)
+    rr = np.interp(s[:-1] + tt * seg, s, R); k = int(np.argmin(np.abs(dd - rr) + 0.3 * np.maximum(0, dd - rr * 1.6)))
+    return float(dd[k]), float(s[k] + tt[k] * seg[k])
+def em(x): return np.array([np.interp(x, s, L[:, k]) for k in range(3)])
+def tang(x):
+    v_ = em(min(x + 0.01, TOT)) - em(max(x - 0.01, 0)); return v_ / np.linalg.norm(v_)
+
+# ---------- 1-2. posição de cada ponto da cauda na linha
+bm = bmesh.new(); bm.from_mesh(corpo.data); bm.verts.ensure_lookup_table()
+lc = bm.verts.layers.int.new('cauda'); lsv = bm.verts.layers.float.new('sv')
+uvl = bm.loops.layers.uv.active
+for i in np.load(TAILV).tolist():
+    v = bm.verts[i]; v[lc] = 1; v[lsv] = proj(np.array(v.co))[1]
+cauda = [v for v in bm.verts if v[lc]]
+for it in range(30):   # continuidade pela malha: ponto ligado à volta errada vai para a mediana dos vizinhos
+    mud = {}
+    for v in cauda:
+        nb = [e.other_vert(v)[lsv] for e in v.link_edges if e.other_vert(v)[lc]]
+        if nb and abs(v[lsv] - np.median(nb)) > 0.04: mud[v] = float(np.median(nb))
+    for v, x in mud.items(): v[lsv] = x
+    if not mud: break
+print('VOLTA_ERRADA_IT', it)
+
+# ---------- 3. pontes entre voltas grudadas
+def spread(f): xs = [v[lsv] for v in f.verts]; return max(xs) - min(xs)
+pontes = [f for f in bm.faces if all(v[lc] for v in f.verts) and spread(f) > LIM_PONTE]
+bmesh.ops.delete(bm, geom=pontes, context='FACES_ONLY')
+bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context='VERTS')
+print('PONTES_CORTADAS', len(pontes))
+puxados = 0
+for v in bm.verts:   # disco grudado: ponto longe da linha volta para a superfície
+    if not v[lc]: continue
+    x = v[lsv]; c_ = em(x); rr = np.interp(x, s, R); w_ = np.array(v.co) - c_; n_ = np.linalg.norm(w_)
+    if n_ > 1.4 * rr and x > 0.15: v.co = (c_ + w_ / n_ * 1.1 * rr).tolist(); puxados += 1
+print('PUXADOS', puxados)
+
+# ---------- 4. só a ponta em anéis
+CORTE = TOT * CORTE_FRAC
+uv_v = {}
+for f in bm.faces:
+    for l in f.loops: uv_v.setdefault(l.vert, l[uvl].uv.copy())
+velhos = [(np.array(v.co), uv_v.get(v)) for v in bm.verts if v[lc] and v[lsv] > CORTE - 0.03 and v in uv_v]
+bmesh.ops.delete(bm, geom=[v for v in bm.verts if v[lc] and v[lsv] > CORTE], context='VERTS')   # inclusive onde a ponta velha encostava no corpo
+bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context='VERTS')
+# ilhas soltas (pedaços do disco) fora
+bm.verts.ensure_lookup_table(); vistos = set(); ilhas = []
+for v in bm.verts:
+    if v in vistos: continue
+    pilha = [v]; ilha = []; vistos.add(v)
+    while pilha:
+        x = pilha.pop(); ilha.append(x)
+        for e in x.link_edges:
+            w = e.other_vert(x)
+            if w not in vistos: vistos.add(w); pilha.append(w)
+    ilhas.append(ilha)
+ilhas.sort(key=len)
+for il in ilhas[:-1]: bmesh.ops.delete(bm, geom=il, context='VERTS')
+print('ILHAS_APAGADAS', sum(len(i) for i in ilhas[:-1]))
+# laços de borda (só da cauda)
+usados = set(); lacos = []
+for e0 in [e for e in bm.edges if e.is_boundary]:
+    if e0 in usados: continue
+    laco = [e0.verts[0]]; v = e0.verts[1]; usados.add(e0)
+    while v != laco[0]:
+        laco.append(v); prox = [x for x in v.link_edges if x.is_boundary and x not in usados]
+        if not prox: break
+        usados.add(prox[0]); v = prox[0].other_vert(v)
+    lacos.append(laco)
+# o laço da ponta é o que tem a maior posição média na linha; os outros (cortes das pontes) são fechados
+print('LACOS_SV', [(len(lp), round(min(v[lsv] for v in lp) / TOT, 2), round(max(v[lsv] for v in lp) / TOT, 2), round(float(np.mean([np.linalg.norm(np.array(v.co) - em(CORTE)) for v in lp])), 3)) for lp in lacos])
+lacos.sort(key=lambda lp: -np.mean([np.linalg.norm(np.array(v.co) - em(CORTE)) for v in lp]))   # o da ponta é o mais perto do corte
+borda = lacos[-1]
+for lp in lacos[:-1]:
+    r = bmesh.ops.holes_fill(bm, edges=[e for e in bm.edges if e.is_boundary and e.verts[0] in set(lp) and e.verts[1] in set(lp)], sides=0)
+    bmesh.ops.triangulate(bm, faces=r['faces'])
+print('LACOS', [len(lp) for lp in lacos], 'borda_ponta', len(borda), 'sv_medio', round(float(np.mean([v[lsv] for v in borda]) / TOT), 2))
+c0 = em(CORTE); T0 = tang(CORTE); R0 = float(np.interp(CORTE, s, R))
+for v in borda:
+    w_ = np.array(v.co) - c0; w_ -= T0 * (w_ @ T0); v.co = (c0 + w_ / np.linalg.norm(w_) * R0).tolist(); v[lsv] = CORTE
+sb = set(borda); perto = [v for v in bm.verts if v[lc] and CORTE - ZONA < v[lsv] < CORTE and v not in sb]
+for v in perto:   # aproxima do tubo perto do corte: tira as dobras que viram vinco escuro na pose reta
+    x = v[lsv]; k = 1 - (CORTE - x) / ZONA; c_ = em(x); T_ = tang(x); w_ = np.array(v.co) - c_; w_ -= T_ * (w_ @ T_)
+    alvo = c_ + w_ / max(np.linalg.norm(w_), 1e-6) * float(np.interp(x, s, R)); v.co = (np.array(v.co) * (1 - k) + alvo * k).tolist()
+for _ in range(10):
+    nc = {v: sum((e.other_vert(v).co for e in v.link_edges), v.co * 0) / len(v.link_edges) for v in perto}
+    for v, c in nc.items(): v.co = v.co * 0.5 + c * 0.5
+ref = np.array(borda[0].co) - c0; ref -= T0 * (ref @ T0); ref /= np.linalg.norm(ref)
+def ang(pnt, c_, T_, r_):
+    w_ = pnt - c_; w_ -= T_ * (w_ @ T_); b_ = np.cross(T_, r_); return math.atan2(w_ @ b_, w_ @ r_)
+AN = [ang(np.array(v.co), c0, T0, ref) for v in borda]
+if np.mean(np.diff(np.unwrap(AN))) < 0: borda.reverse(); AN = AN[::-1]
+AN = [AN[0] + 2 * math.pi * j / len(AN) for j in range(len(AN))]   # ângulos iguais: a ordem da borda volta para trás em alguns pontos e dobrava os anéis
+xs = np.arange(CORTE + PASSO, TOT - 0.008, PASSO); ant = borda; refk = ref; novos = []
+for x in xs:
+    Tn = tang(x); refk = refk - Tn * (refk @ Tn); refk /= np.linalg.norm(refk); c_ = em(x); bn = np.cross(Tn, refk); rr = float(np.interp(x, s, R))
+    anel = []
+    for a_ in AN:
+        vn = bm.verts.new((c_ + rr * (math.cos(a_) * refk + math.sin(a_) * bn)).tolist()); vn[lc] = 1; vn[lsv] = x; anel.append(vn)
+    for j in range(len(anel)): bm.faces.new((ant[j], ant[(j + 1) % len(anel)], anel[(j + 1) % len(anel)], anel[j]))
+    ant = anel; novos += anel
+bico = bm.verts.new((em(TOT) + tang(TOT) * 0.006).tolist()); bico[lc] = 1; bico[lsv] = TOT; novos.append(bico)
+for j in range(len(ant)): bm.faces.new((ant[j], ant[(j + 1) % len(ant)], bico))
+bmesh.ops.delete(bm, geom=[e for e in bm.edges if not e.link_faces], context='EDGES')   # arestas soltas
+bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+kd = kdtree.KDTree(len(velhos))
+for i, (pp, _) in enumerate(velhos): kd.insert(pp.tolist(), i)
+kd.balance(); sn = set(novos)
+for f in bm.faces:
+    if not any(v in sn for v in f.verts): continue
+    uvs = [velhos[kd.find(l.vert.co)[1]][1].copy() if l.vert in sn else l[uvl].uv.copy() for l in f.loops]
+    if max((p - q).length for p in uvs for q in uvs) > 0.03: uvs = [uvs[0]] * len(uvs)
+    for l, u in zip(f.loops, uvs): l[uvl].uv = u
+    f.smooth = True
+print('PONTA_EM_ANEIS', len(xs), 'aneis de', len(AN))
+bm.to_mesh(corpo.data); bm.free(); corpo.data.update()
+me = corpo.data
+EC = np.array([x.value for x in me.attributes['cauda'].data]).astype(bool); SV = np.array([x.value for x in me.attributes['sv'].data])
+
+# ---------- 5. ossos e pesos
+r_ = (0.012 / 0.09) ** (1 / (N - 1)); comp = 0.09 * r_ ** np.arange(N); comp *= TOT / comp.sum(); cort = np.concatenate([[0], np.cumsum(comp)])
+bpy.context.view_layer.objects.active = rig; bpy.ops.object.mode_set(mode='EDIT'); eb = rig.data.edit_bones
+for i in range(N):
+    b = eb[f'tail_{i + 1:02d}']; b.use_connect = False; b.head = Vector(em(cort[i]).tolist()); b.tail = Vector(em(cort[i + 1]).tolist())
+    b.align_roll(NP.cross((b.tail - b.head).normalized())); b.use_connect = i > 0
+bpy.ops.object.mode_set(mode='OBJECT')
+G = {g.name: g for g in corpo.vertex_groups}
+for i in range(N):
+    nm = f'tail_{i + 1:02d}'
+    if nm in G: corpo.vertex_groups.remove(G[nm])
+G = {g.name: g for g in corpo.vertex_groups}; gidx = {g.index: g.name for g in corpo.vertex_groups}
+TG = [corpo.vertex_groups.new(name=f'tail_{i + 1:02d}') for i in range(N)]
+NV = len(me.vertices); Wt = np.zeros((NV, N))
+for vi in np.where(EC)[0]:
+    x = SV[vi]; k = min(int(np.searchsorted(cort, x, side='right') - 1), N - 1); cen = (cort[k] + cort[k + 1]) / 2
+    Wt[vi, k] = 1.0
+    if x > cen and k + 1 < N: u = (x - cen) / comp[k]; Wt[vi, k] = 1 - u * .5; Wt[vi, k + 1] = u * .5
+    elif x < cen and k > 0: u = (cen - x) / comp[k]; Wt[vi, k] = 1 - u * .5; Wt[vi, k - 1] = u * .5
+viz = [[] for _ in range(NV)]
+for e in me.edges:
+    i_, j_ = e.vertices
+    if EC[i_] and EC[j_] and abs(SV[i_] - SV[j_]) < MESMA_VOLTA: viz[i_].append(j_); viz[j_].append(i_)
+for _ in range(8):
+    Wn = Wt.copy()
+    for vi in np.where(EC)[0]:
+        if viz[vi]: Wn[vi] = 0.5 * Wt[vi] + 0.5 * Wt[viz[vi]].mean(0)
+    Wt = Wn
+# raiz: mistura com o corpo vizinho (não-cauda) nos primeiros RAIZ m
+RAIZ = 0.14; nc_idx = np.where(~EC)[0]; kdb = kdtree.KDTree(len(nc_idx))
+for i in nc_idx: kdb.insert(me.vertices[i].co, int(i))
+kdb.balance()
+def pesos_corpo(co):
+    acc = {}
+    for _, j, d in kdb.find_n(co, 6):
+        for g in me.vertices[j].groups:
+            nm = gidx.get(g.group, '')
+            if nm.startswith('tail_') or not nm: continue
+            acc[nm] = acc.get(nm, 0) + g.weight / (d + 1e-3)
+    t_ = sum(acc.values()) or 1; return {k: v / t_ for k, v in acc.items()} or {'hips': 1.0}
+for vi in np.where(EC)[0]:
+    v = me.vertices[vi]
+    for g in list(v.groups):
+        nm = gidx.get(g.group, '')
+        if nm and not nm.startswith('tail_'): corpo.vertex_groups[nm].remove([int(vi)])
+    f = min(1.0, SV[vi] / RAIZ); f = f * f * (3 - 2 * f); w_ = Wt[vi] / max(Wt[vi].sum(), 1e-9)
+    for k in np.nonzero(w_ > 0.01)[0]: TG[k].add([int(vi)], float(w_[k] * f), 'REPLACE')
+    if f < 1:
+        for nm, ww in pesos_corpo(v.co).items():
+            if ww > 0.02: corpo.vertex_groups[nm].add([int(vi)], ww * (1 - f), 'REPLACE')
+# pele das costas em volta da raiz: segue o quadril, não a coxa (senão vira aba no pulo)
+raiz_c = Vector(em(0.0).tolist()); ghip = corpo.vertex_groups['hips']
+for vi in nc_idx:
+    v = me.vertices[vi]; d = (v.co - raiz_c).length
+    if d > 0.16: continue
+    f = 1 - d / 0.16
+    gs = {gidx[g.group]: g.weight for g in v.groups if gidx.get(g.group)}
+    tot = sum(gs.values()) or 1
+    for nm, ww in gs.items(): corpo.vertex_groups[nm].add([int(vi)], ww / tot * (1 - f), 'REPLACE')
+    ghip.add([int(vi)], gs.get('hips', 0) / tot * (1 - f) + f, 'REPLACE')
+bpy.ops.object.select_all(action='DESELECT'); corpo.select_set(True); bpy.context.view_layer.objects.active = corpo
+bpy.ops.object.vertex_group_limit_total(group_select_mode='ALL', limit=4)
+bpy.ops.object.vertex_group_normalize_all(group_select_mode='ALL', lock_active=False)
+
+# ---------- 6. enrolar / esticar / reta
+u0 = np.array(M[:, 0]); v0 = np.array(M[:, 2])
+def angs(pts):
+    d_ = pts[1:] - pts[:-1]; an = np.unwrap(np.arctan2(d_ @ v0, d_ @ u0)); return [0.0] + [float(an[i] - an[i - 1]) for i in range(1, N)]
+pts_e = np.array([em(x) for x in cort]); ce = angs(pts_e)
+Ls = np.array(json.load(open(PS))['L']) * enc['esc']; c2 = Ls.mean(0); _, _, w2 = np.linalg.svd(Ls - c2)
+sl = np.concatenate([[0], np.cumsum(np.linalg.norm(Ls[1:] - Ls[:-1], axis=1))]); pos = np.clip(cort - (TOT - sl[-1]), 0, sl[-1])
+q2 = np.array([np.interp(pos, sl, Ls[:, k]) for k in range(3)]).T; d2 = q2[1:] - q2[:-1]; a2 = np.unwrap(np.arctan2(d2 @ w2[1], d2 @ w2[0]))
+cs = [0.0] + [float(a2[i] - a2[i - 1]) if pos[i] > 0 else 0.0 for i in range(1, N)]
+if np.sign(sum(cs[-6:])) != np.sign(sum(ce[-6:])): cs = [-x for x in cs]
+RETA = []
+for i in range(N):
+    b = rig.data.bones[f'tail_{i + 1:02d}']
+    if i == 0: RETA.append(Quaternion()); continue
+    rel = b.parent.matrix_local.inverted() @ b.matrix_local; y = (rel.inverted().to_3x3() @ Vector((0, 1, 0))).normalized()
+    RETA.append(Vector((0, 1, 0)).rotation_difference(y))
+def pose(fator, reta, sinal):
+    for i in range(N):
+        pb = rig.pose.bones[f'tail_{i + 1:02d}']; pb.rotation_mode = 'QUATERNION'
+        q = Quaternion((1, 0, 0), (cs[i] - ce[i]) * fator * sinal); pb.rotation_quaternion = q.slerp(RETA[i], reta) if reta else q
+    bpy.context.view_layer.update()
+    if fator > 0: ergue()
+def menor_z():   # ponto mais baixo da superfície (cadeia de ossos menos o raio)
+    zs = []
+    for i in range(N):
+        pb = rig.pose.bones[f'tail_{i + 1:02d}']; h = rig.matrix_world @ pb.tail
+        zs.append(h.z - float(np.interp(cort[i + 1], s, R)))
+    return min(zs)
+CHAO = 0.06
+def ergue():
+    """Gira a raiz (tail_01) para cima até a cauda inteira ficar acima do chão."""
+    pb = rig.pose.bones['tail_01']; base_q = pb.rotation_quaternion.copy()
+    d_ = (rig.matrix_world.to_3x3() @ (pb.tail - pb.head)); eixo_m = d_.cross(Vector((0, 0, 1)))
+    if eixo_m.length < 1e-6: return
+    eixo_l = (pb.bone.matrix_local.to_3x3().inverted() @ (rig.matrix_world.to_3x3().inverted() @ eixo_m)).normalized()
+    melhor = None
+    for sg in (1, -1):
+        for g in range(0, 82, 2):
+            pb.rotation_quaternion = Quaternion(eixo_l, math.radians(g * sg)) @ base_q; bpy.context.view_layer.update()
+            if menor_z() >= CHAO:
+                if melhor is None or g < melhor[0]: melhor = (g, sg)
+                break
+    g, sg = melhor or (0, 1)
+    pb.rotation_quaternion = Quaternion(eixo_l, math.radians(g * sg)) @ base_q; bpy.context.view_layer.update()
+    ERGUER[0] = max(ERGUER[0], g)
+ERGUER = [0]
+def dist_ponta():
+    return (rig.pose.bones['tail_26'].tail - rig.pose.bones['tail_01'].head).length
+CHAO_ = CHAO; CHAO = -9; pose(1, 0, 1); d1 = dist_ponta(); pose(1, 0, -1); d2_ = dist_ponta(); CHAO = CHAO_; SINAL = 1 if d1 >= d2_ else -1
+ac = bpy.data.actions.new('Cauda_Esticar'); ac.use_fake_user = True
+rig.animation_data_create(); antiga = rig.animation_data.action; rig.animation_data.action = ac
+for fr, f, rt in ((1, 0, 0), (24, 1, 0), (36, 1, 1)):
+    pose(f, rt, SINAL)
+    for i in range(N): rig.pose.bones[f'tail_{i + 1:02d}'].keyframe_insert('rotation_quaternion', frame=fr)
+for i in range(N):
+    pb = rig.pose.bones[f'tail_{i + 1:02d}']; pb['curva_enrolada'] = ce[i]; pb['curva_esticada'] = cs[i]
+rig.animation_data.action = antiga
+for i in range(N): rig.pose.bones[f'tail_{i + 1:02d}'].rotation_quaternion = Quaternion()
+rep = {'comprimento_m': round(TOT, 3), 'corte_ponta_frac': CORTE_FRAC, 'aneis_ponta': len(xs), 'pontos_por_anel': len(AN),
+       'pontes_cortadas': len(pontes), 'puxados': puxados, 'sinal_esticar': SINAL, 'raiz_erguida_graus': ERGUER[0],
+       'triangulos': sum(len(p.vertices) - 2 for p in me.polygons), 'max_ossos_por_vertice': max(sum(1 for g in v.groups if g.weight > 1e-4) for v in me.vertices)}
+json.dump(rep, open(REL, 'w'), indent=1); print(rep)
+bpy.ops.wm.save_as_mainfile(filepath=SAIDA)
