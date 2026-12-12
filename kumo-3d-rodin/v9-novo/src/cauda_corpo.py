@@ -66,6 +66,12 @@ uv_v = {}
 for f in bm.faces:
     for l in f.loops: uv_v.setdefault(l.vert, l[uvl].uv.copy())
 velhos = [(np.array(v.co), uv_v.get(v), v[lsv]) for v in bm.verts if v[lc] and v[lsv] > CORTE - 0.03 and v in uv_v]
+OLDT = []   # triângulos da cauda original (posição + UV de cada canto), para passar a pintura por projeção
+for f in bm.faces:
+    if all(v[lc] and v[lsv] > CORTE - 0.12 for v in f.verts):
+        ls_ = list(f.loops)
+        for k in range(1, len(ls_) - 1):
+            tri = (ls_[0], ls_[k], ls_[k + 1]); OLDT.append(([Vector(l.vert.co) for l in tri], [Vector((l[uvl].uv[0], l[uvl].uv[1], 0)) for l in tri]))
 bmesh.ops.delete(bm, geom=[v for v in bm.verts if v[lc] and v[lsv] > CORTE], context='VERTS')   # inclusive onde a ponta velha encostava no corpo
 bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context='VERTS')
 # ilhas soltas (pedaços do disco) fora
@@ -116,33 +122,30 @@ def ang(pnt, c_, T_, r_):
 AN = [ang(np.array(v.co), c0, T0, ref) for v in borda]
 if np.mean(np.diff(np.unwrap(AN))) < 0: borda.reverse(); AN = AN[::-1]
 AN = [AN[0] + 2 * math.pi * j / len(AN) for j in range(len(AN))]   # ângulos iguais: a ordem da borda volta para trás em alguns pontos e dobrava os anéis
-xs = np.arange(CORTE + PASSO, TOT - 0.008, PASSO); ant = borda; refk = ref; novos = []
+PAR = {}; xs = np.arange(CORTE + PASSO, TOT - 0.008, PASSO); ant = borda; refk = ref; novos = []
 for x in xs:
     Tn = tang(x); refk = refk - Tn * (refk @ Tn); refk /= np.linalg.norm(refk); c_ = em(x); bn = np.cross(Tn, refk); rr = float(np.interp(x, s, R))
     anel = []
     for a_ in AN:
-        vn = bm.verts.new((c_ + rr * (math.cos(a_) * refk + math.sin(a_) * bn)).tolist()); vn[lc] = 1; vn[lsv] = x; anel.append(vn)
+        vn = bm.verts.new((c_ + rr * (math.cos(a_) * refk + math.sin(a_) * bn)).tolist()); vn[lc] = 1; vn[lsv] = x; PAR[vn] = (x, a_); anel.append(vn)
     for j in range(len(anel)): bm.faces.new((ant[j], ant[(j + 1) % len(anel)], anel[(j + 1) % len(anel)], anel[j]))
     ant = anel; novos += anel
-bico = bm.verts.new((em(TOT) + tang(TOT) * 0.006).tolist()); bico[lc] = 1; bico[lsv] = TOT; novos.append(bico)
+bico = bm.verts.new((em(TOT) + tang(TOT) * 0.006).tolist()); bico[lc] = 1; bico[lsv] = TOT; PAR[bico] = (TOT, 0.0); novos.append(bico)
 for j in range(len(ant)): bm.faces.new((ant[j], ant[(j + 1) % len(ant)], bico))
 bmesh.ops.delete(bm, geom=[e for e in bm.edges if not e.link_faces], context='EDGES')   # arestas soltas
 bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
-kd = kdtree.KDTree(len(velhos))
-for i, (pp, _, _) in enumerate(velhos): kd.insert(pp.tolist(), i)
-kd.balance(); sn = set(novos); uv_novo = {}
-def uv_idw(v):   # média ponderada dos vizinhos velhos da mesma ilha de UV e da mesma posição na linha: pintura contínua, sem blocos
-    viz_ = kd.find_n(v.co, 10); i0 = viz_[0][1]; u0 = velhos[i0][1]; acc = Vector((0, 0)); ws = 0
-    for _, j, d in viz_:
-        if (velhos[j][1] - u0).length > 0.10 or abs(velhos[j][2] - v[lsv]) > 0.06: continue
-        w_ = 1 / (d + 1e-3) ** 2; acc += velhos[j][1] * w_; ws += w_
-    return acc / ws if ws else u0.copy()
-for v in novos: uv_novo[v] = uv_idw(v)
+# ---- UV dos anéis: projeta cada face nova na cauda original (triângulo mais próximo) e lê a UV dali: pintura exata, sem emenda
+from mathutils.bvhtree import BVHTree
+from mathutils.geometry import barycentric_transform
+bv = [c for tr in OLDT for c in tr[0]]; bt = [(3 * i, 3 * i + 1, 3 * i + 2) for i in range(len(OLDT))]
+arv = BVHTree.FromPolygons([tuple(c) for c in bv], bt); sn = set(novos)
 for f in bm.faces:
     if not any(v in sn for v in f.verts): continue
-    uvs = [uv_novo[l.vert].copy() if l.vert in sn else l[uvl].uv.copy() for l in f.loops]
-    if max((p - q).length for p in uvs for q in uvs) > 0.12: uvs = [uvs[0]] * len(uvs)
-    for l, u in zip(f.loops, uvs): l[uvl].uv = u
+    cen_ = sum((v.co for v in f.verts), Vector()) / len(f.verts); loc, nor, idx, dist = arv.find_nearest(cen_)
+    if idx is None: continue
+    P3, U3 = OLDT[idx]
+    for l in f.loops:
+        u3 = barycentric_transform(l.vert.co, P3[0], P3[1], P3[2], U3[0], U3[1], U3[2]); l[uvl].uv = (u3.x, u3.y)
     f.smooth = True
 print('PONTA_EM_ANEIS', len(xs), 'aneis de', len(AN))
 bm.to_mesh(corpo.data); bm.free(); corpo.data.update()
@@ -163,10 +166,10 @@ for i in range(N):
 G = {g.name: g for g in corpo.vertex_groups}; gidx = {g.index: g.name for g in corpo.vertex_groups}
 TG = [corpo.vertex_groups.new(name=f'tail_{i + 1:02d}') for i in range(N)]
 NV = len(me.vertices); Wt = np.zeros((NV, N))
-cen_k = (cort[:-1] + cort[1:]) / 2; sig_k = np.array([0.75 * np.mean(comp[max(i - 1, 0):i + 2]) for i in range(N)])
+cen_k = (cort[:-1] + cort[1:]) / 2; sig_k = np.array([1.1 * np.mean(comp[max(i - 1, 0):i + 2]) for i in range(N)])
 for vi in np.where(EC)[0]:   # peso gaussiano: cada ponto sente 3 ossos, o tubo dobra em curva e não em quinas
     x = SV[vi]; w = np.exp(-((x - cen_k) / sig_k) ** 2); w[w < 0.02] = 0
-    top = np.argsort(-w)[:3]; m = np.zeros(N); m[top] = w[top]; Wt[vi] = m / max(m.sum(), 1e-9)
+    top = np.argsort(-w)[:4]; m = np.zeros(N); m[top] = w[top]; Wt[vi] = m / max(m.sum(), 1e-9)
 viz = [[] for _ in range(NV)]
 for e in me.edges:
     i_, j_ = e.vertices

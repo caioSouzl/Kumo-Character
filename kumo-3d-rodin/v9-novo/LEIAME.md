@@ -16,7 +16,7 @@ Ordem: base → rig → pesos → cauda do próprio corpo (`src/cauda_corpo.py`)
   - ao esticar, a raiz sobe 14° para a cauda não passar do chão.
 - A raiz da cauda e a pele das costas em volta seguem o quadril.
 - No máximo 4 ossos por vértice.
-- Total: 10.096 triângulos, abaixo do limite de 10.742 do Roblox.
+- Total: 10.404 triângulos, abaixo do limite de 10.742 do Roblox.
 - Fotos das três poses: `fotos/cauda_corpo_poses.png`.
 
 ## Falta
@@ -25,3 +25,6 @@ Ordem: base → rig → pesos → cauda do próprio corpo (`src/cauda_corpo.py`)
 - Ossos do rosto, boca e pálpebras a partir dos moldes.
 - Conferir IK e limites.
 - Mãos (ver PENDENTES.md).
+
+## Dream-loop da cauda
+`src/dl_render.py` renderiza só a cauda (alvo: a peça esticada real do Rodin; produto: a cauda do corpo). Um juiz independente dá nota de 0 a 10. Fotos em `.dream-loop/`. Rodada 1: 2,8. Rodada 2: 4,2. Depois: pintura passada por projeção na cauda original (sem blocos nem emenda), pesos suaves em 3-4 ossos.
