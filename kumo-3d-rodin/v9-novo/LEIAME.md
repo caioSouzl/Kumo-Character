@@ -39,3 +39,15 @@ Cauda reta (quadro 36): raio da peça medido tinha ondas e crescia para a ponta;
 ## Base da cauda e cauda reta para trás (12/12)
 - A malha antiga do Rodin entre 15% e 40% da cauda tinha poucos pontos e ficava fora do centro dos ossos, o que fazia o afundado perto da base. Agora a cauda é refeita em anéis a partir de 15% (`CORTE_FRAC = 0.15`), com 10.564 triângulos (limite do Roblox: 10.742).
 - Na pose reta (quadro 36), os ossos `tail_02` a `tail_09` giram em torno do eixo vertical até a cauda apontar direto para trás. A raiz `tail_01` fica parada para não esticar a pele do quadril. A onda e a curva foram refeitas por cima disso.
+
+## Revisão da base da cauda (método do repositório de revisão)
+Contrato congelado em `revisao/contrato_cauda.json`, medido por `src/medir_cauda.py` e conferido por `revisao/verificar.py`. As medidas finais estão em `revisao/medidas_1.json`.
+- O que mudou em `src/cauda_corpo.py`:
+  - os anéis começam a 10% da cauda e saem do formato real da borda do quadril, virando círculo em 25 cm;
+  - o peso da cauda começa na borda, e não antes dela: isso tirou a quina de tubo encaixado;
+  - os pesos da raiz são alisados já com o limite de 4 ossos, e a pele do quadril não segue mais os dedos;
+  - a aba dobrada embaixo da junção foi relaxada;
+  - a espessura respeita o raio da curva, o que tirou as dobras do caracol.
+- Resultado: 10.664 triângulos, 0 dobras nas duas poses, cauda reta com 0,25 cm de desvio, 0,2° de direção para trás e −5° de inclinação. O crítico independente deu 7/10 para a junção, sem defeito grande.
+- **Pendente:** a medida "afundado" (≥ 0,80) ainda reprova, com 0,52. A faixa que reprova é a dos 3 primeiros cm, que só tem pontos da pele do quadril (até 50 cm de altura), não do tubo da cauda. A partir dela, os anéis ficam entre 0,88 e 1,0. O contrato não foi mudado; mudar essa medida depende da aprovação do Caio.
+- Fotos: `fotos/cauda_base_enrolada.png`, `fotos/cauda_base_reta.png`, `fotos/cauda_corpo_poses.png`.

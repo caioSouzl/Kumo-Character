@@ -16,7 +16,7 @@ from mathutils import Vector, Quaternion, kdtree
 a = sys.argv[sys.argv.index('--') + 1:]
 PE, PS, TAILV, ENCJ, SAIDA, REL = a
 sys.path.insert(0, __file__.rsplit('/', 1)[0]); import perfil_cauda as pc
-N = 26; ZONA = 0.3; CORTE_FRAC = 0.15; PASSO = 0.018; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
+N = 26; ZONA = 0.3; CORTE_FRAC = 0.10; PASSO = 0.022; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
 rig = bpy.data.objects['Kumo_Rig']; corpo = bpy.data.objects['Kumo']
 enc = json.load(open(ENCJ))
 t_, p2, A_, RR, _ = pc.linha2d(PE, enc['reto'], 0.02)
@@ -43,6 +43,8 @@ RL = np.where(s > _c, _r0 * (1 - 0.5 * (3 * _u ** 2 - 2 * _u ** 3) - 0.0 * _u), 
 _p = TOT - 0.07; _f = np.clip((s - _p) / 0.07, 0, 1); RL = RL * np.sqrt(np.clip(1 - _f ** 2, 0.04, 1))   # ponta arredondada
 def tang(x):
     v_ = em(min(x + 0.01, TOT)) - em(max(x - 0.01, 0)); return v_ / np.linalg.norm(v_)
+_curv = np.array([math.acos(float(np.clip(tang(max(x - 0.015, 0)) @ tang(min(x + 0.015, TOT)), -1, 1))) / 0.03 for x in s])
+RL = np.minimum(RL, 0.5 / np.maximum(_curv, 1e-6))   # espiral fechada: raio menor que a curva, senão o lado de dentro do anel se cruza (dobra)
 
 # ---------- 1-2. posição de cada ponto da cauda na linha
 bm = bmesh.new(); bm.from_mesh(corpo.data); bm.verts.ensure_lookup_table()
@@ -120,13 +122,24 @@ for lp in lacos[:-1]:
     bmesh.ops.triangulate(bm, faces=r['faces'])
 print('LACOS', [len(lp) for lp in lacos], 'borda_ponta', len(borda), 'sv_medio', round(float(np.mean([v[lsv] for v in borda]) / TOT), 2))
 c0 = em(CORTE); T0 = tang(CORTE); R0 = float(np.interp(CORTE, s, RL))
+RB = float(np.mean([np.linalg.norm((np.array(v.co) - c0) - T0 * ((np.array(v.co) - c0) @ T0)) for v in borda]))   # raio real da saída do quadril
+ALARGA = 0.20
+def raio(x):   # raio do tubo: começa no raio da saída do quadril e vai até o perfil da cauda em ALARGA metros (sem lábio nem degrau)
+    u_ = min(1.0, max(0.0, (x - CORTE) / ALARGA)); f_ = 1 - u_ * u_ * (3 - 2 * u_)
+    return float(np.interp(x, s, RL)) + (RB - R0) * f_
 for v in borda:
-    w_ = np.array(v.co) - c0; w_ -= T0 * (w_ @ T0); v.co = (c0 + w_ / np.linalg.norm(w_) * R0).tolist(); v[lsv] = CORTE
-ZONA = CORTE - 0.12   # da raiz (que segue o corpo) até o corte, a cauda velha vai virando tubo liso
+    v[lsv] = CORTE   # a borda fica onde está, colada no quadril; os anéis é que saem do formato dela
+print('RAIO_SAIDA', round(RB, 3), 'raio_cauda_no_corte', round(R0, 3))
+ZONA = 1e-6   # sem puxar a malha velha: a transição é feita pelos anéis   # da raiz (que segue o corpo) até o corte, a cauda velha vai virando tubo liso
 sb = set(borda); perto = [v for v in bm.verts if v[lc] and CORTE - ZONA < v[lsv] < CORTE and v not in sb]
+sobra = [v for v in bm.verts if v[lc] and v[lsv] < CORTE and v not in sb and not v.is_boundary]   # malha velha entre o quadril e a borda: tira pontas soltas
+for _ in range(20):
+    nc_ = {v: sum((e.other_vert(v).co for e in v.link_edges), v.co * 0) / len(v.link_edges) for v in sobra}
+    for v, c in nc_.items(): v.co = v.co * 0.5 + c * 0.5
+print('SOBRA_ALISADA', len(sobra))
 for v in perto:   # aproxima do tubo perto do corte: tira as dobras que viram vinco escuro na pose reta
     x = v[lsv]; k = 1 - (CORTE - x) / ZONA; k = k * k * (3 - 2 * k); c_ = em(x); T_ = tang(x); w_ = np.array(v.co) - c_; w_ -= T_ * (w_ @ T_)
-    alvo = c_ + w_ / max(np.linalg.norm(w_), 1e-6) * float(np.interp(x, s, RL)); v.co = (np.array(v.co) * (1 - k) + alvo * k).tolist()
+    alvo = c_ + w_ / max(np.linalg.norm(w_), 1e-6) * raio(x); v.co = (np.array(v.co) * (1 - k) + alvo * k).tolist()
 for _ in range(30):
     nc = {v: sum((e.other_vert(v).co for e in v.link_edges), v.co * 0) / len(v.link_edges) for v in perto}
     for v, c in nc.items(): v.co = v.co * 0.5 + c * 0.5
@@ -135,14 +148,28 @@ def ang(pnt, c_, T_, r_):
     w_ = pnt - c_; w_ -= T_ * (w_ @ T_); b_ = np.cross(T_, r_); return math.atan2(w_ @ b_, w_ @ r_)
 AN = [ang(np.array(v.co), c0, T0, ref) for v in borda]
 if np.mean(np.diff(np.unwrap(AN))) < 0: borda.reverse(); AN = AN[::-1]
-AN = [AN[0] + 2 * math.pi * j / len(AN) for j in range(len(AN))]   # ângulos iguais: a ordem da borda volta para trás em alguns pontos e dobrava os anéis
+ACT = np.unwrap(AN); AN = [AN[0] + 2 * math.pi * j / len(AN) for j in range(len(AN))]
+ACT = ACT - 2 * math.pi * np.round((ACT - np.array(AN)) / (2 * math.pi))
+HB = [float((np.array(v.co) - c0) @ T0) for v in borda]
+RHO = [float(np.linalg.norm((np.array(v.co) - c0) - T0 * h)) for v, h in zip(borda, HB)]
+def circ_suave(a, n=6):   # média circular com os vizinhos: a borda do quadril é torta (degraus de até 7 cm)
+    a = np.array(a, float)
+    for _ in range(n): a = 0.25 * np.roll(a, 1) + 0.5 * a + 0.25 * np.roll(a, -1)
+    return a
+DA = np.array(ACT) - np.array(AN); DA_s = circ_suave(DA); RHO_s = circ_suave(RHO); HB_s = circ_suave(HB)
+ALARGA = 0.25
+def fl(x): u_ = min(1.0, max(0.0, (x - CORTE) / ALARGA)); return 1 - u_ * u_ * (3 - 2 * u_)   # ângulos iguais: a ordem da borda volta para trás em alguns pontos e dobrava os anéis
 PAR = {}; xs = np.concatenate([np.arange(CORTE + 0.03, 0.75 * TOT, 0.03), np.arange(0.75 * TOT, TOT - 0.008, PASSO)]); ant = borda;   # anéis mais juntos só na espiral da ponta
 refk = ref; novos = []
 for x in xs:
-    Tn = tang(x); refk = refk - Tn * (refk @ Tn); refk /= np.linalg.norm(refk); c_ = em(x); bn = np.cross(Tn, refk); rr = float(np.interp(x, s, RL))
+    Tn = tang(x); refk = refk - Tn * (refk @ Tn); refk /= np.linalg.norm(refk); c_ = em(x); bn = np.cross(Tn, refk); rr = raio(x)
     anel = []
-    for a_ in AN:
-        vn = bm.verts.new((c_ + rr * (math.cos(a_) * refk + math.sin(a_) * bn)).tolist()); vn[lc] = 1; vn[lsv] = x; PAR[vn] = (x, a_); anel.append(vn)
+    f_ = fl(x); r0 = float(np.interp(x, s, RL))
+    for j, a0 in enumerate(AN):   # cada anel sai do formato real da borda do quadril e vira círculo em ALARGA metros
+        g_ = f_ ** 4   # só bem junto da borda segue o formato torto; logo depois já é a versão alisada
+        da = g_ * DA[j] + (1 - g_) * DA_s[j]; rh = g_ * RHO[j] + (1 - g_) * RHO_s[j]; hb = g_ * HB[j] + (1 - g_) * HB_s[j]
+        a_ = a0 + f_ * da; r_ = r0 + f_ * (rh - R0)
+        vn = bm.verts.new((c_ + r_ * (math.cos(a_) * refk + math.sin(a_) * bn) + Tn * (f_ * hb)).tolist()); vn[lc] = 1; vn[lsv] = x; PAR[vn] = (x, a0); anel.append(vn)
     for j in range(len(anel)): bm.faces.new((ant[j], ant[(j + 1) % len(anel)], anel[(j + 1) % len(anel)], anel[j]))
     ant = anel; novos += anel
 emenda = [v for v in bm.verts if v[lc] and CORTE - 0.15 < v[lsv] < CORTE + 0.08]   # alisa a emenda cauda velha / anéis (sem degrau)
@@ -153,6 +180,18 @@ bico = bm.verts.new((em(TOT) + tang(TOT) * 0.006).tolist()); bico[lc] = 1; bico[
 for j in range(len(ant)): bm.faces.new((ant[j], ant[(j + 1) % len(ant)], bico))
 bmesh.ops.delete(bm, geom=[e for e in bm.edges if not e.link_faces], context='EDGES')   # arestas soltas
 bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+# aba dobrada na emenda (faces viradas uma contra a outra perto da raiz): relaxa esses vértices e os vizinhos
+_rc = Vector(em(0.0).tolist())
+for it_ in range(15):
+    bm.normal_update()
+    dob = [v for v in bm.verts if (v.co - _rc).length < 0.35 and len(v.link_faces) > 1 and not v.is_boundary
+           and min(f1.normal.dot(f2.normal) for f1 in v.link_faces for f2 in v.link_faces) < -0.3]
+    if not dob: break
+    alvo_ = set(dob) | {e.other_vert(v) for v in dob for e in v.link_edges if not e.other_vert(v).is_boundary}
+    for _ in range(5):
+        nc_ = {v: sum((e.other_vert(v).co for e in v.link_edges), v.co * 0) / len(v.link_edges) for v in alvo_}
+        for v, c in nc_.items(): v.co = v.co * 0.4 + c * 0.6
+print('ABA_DOBRADA_IT', it_, 'restam', len(dob))
 # ---- UV dos anéis: projeta cada face nova na cauda original (triângulo mais próximo) e lê a UV dali: pintura exata, sem emenda
 from mathutils.bvhtree import BVHTree
 from mathutils.geometry import barycentric_transform, closest_point_on_tri
@@ -203,7 +242,7 @@ for _ in range(8):
         if viz[vi]: Wn[vi] = 0.5 * Wt[vi] + 0.5 * Wt[viz[vi]].mean(0)
     Wt = Wn
 # raiz: mistura com o corpo vizinho (não-cauda) nos primeiros RAIZ m
-RAIZ = 0.14; nc_idx = np.where(~EC)[0]; kdb = kdtree.KDTree(len(nc_idx))
+RAIZ = 0.22; nc_idx = np.where(~EC)[0]; kdb = kdtree.KDTree(len(nc_idx))
 for i in nc_idx: kdb.insert(me.vertices[i].co, int(i))
 kdb.balance()
 def pesos_corpo(co):
@@ -219,7 +258,7 @@ for vi in np.where(EC)[0]:
     for g in list(v.groups):
         nm = gidx.get(g.group, '')
         if nm and not nm.startswith('tail_'): corpo.vertex_groups[nm].remove([int(vi)])
-    f = min(1.0, SV[vi] / RAIZ); f = f * f * (3 - 2 * f); w_ = Wt[vi] / max(Wt[vi].sum(), 1e-9)
+    f = min(1.0, max(0.0, (SV[vi] - (CORTE - 0.04)) / RAIZ)); f = f * f * (3 - 2 * f); w_ = Wt[vi] / max(Wt[vi].sum(), 1e-9)   # o peso da cauda começa na borda (não antes dela): sem quina de tubo rígido na emenda
     for k in np.nonzero(w_ > 0.01)[0]: TG[k].add([int(vi)], float(w_[k] * f), 'REPLACE')
     if f < 1:
         for nm, ww in pesos_corpo(v.co).items():
@@ -234,6 +273,40 @@ for vi in nc_idx:
     tot = sum(gs.values()) or 1
     for nm, ww in gs.items(): corpo.vertex_groups[nm].add([int(vi)], ww / tot * (1 - f), 'REPLACE')
     ghip.add([int(vi)], gs.get('hips', 0) / tot * (1 - f) + f, 'REPLACE')
+# raiz: alisa os pesos pela malha numa bola em volta da raiz (pele do quadril + começo da cauda), para a cauda
+# não girar como tubo rígido encaixado (quina, lábio e calombo na emenda). Os vértices na borda da bola ficam fixos.
+RAIO_ALISA = 0.24
+gidx = {g.index: g.name for g in corpo.vertex_groups}   # inclui os tail_XX criados depois
+sel = [vi for vi in range(NV) if (me.vertices[vi].co - raiz_c).length < RAIO_ALISA and (not EC[vi] or SV[vi] < 0.30)]
+ssel = set(sel); nomes = sorted({gidx[g.group] for vi in sel for g in me.vertices[vi].groups if gidx.get(g.group)})
+gi_ = {n: k for k, n in enumerate(nomes)}
+viz2 = {vi: [] for vi in sel}
+for e in me.edges:
+    a_, b_ = e.vertices
+    if a_ in ssel: viz2[a_].append(b_)
+    if b_ in ssel: viz2[b_].append(a_)
+todos = ssel | {j for l in viz2.values() for j in l}
+Wr = {vi: np.zeros(len(nomes)) for vi in todos}
+for vi in todos:
+    for g in me.vertices[vi].groups:
+        n = gidx.get(g.group)
+        if n in gi_: Wr[vi][gi_[n]] = g.weight
+MAO = np.array([n.startswith(('dedo', 'metacarpo', 'polegar', 'hand', 'mao')) for n in nomes])
+for vi in todos:
+    if vi in ssel: Wr[vi][MAO] = 0   # pele do quadril não segue os dedos (a mão só encosta ali)
+    Wr[vi] /= max(Wr[vi].sum(), 1e-9)
+def top4(w):   # já no limite de 4 ossos dentro do alisamento: cortar depois deixava pontas na emenda
+    if (w > 0).sum() > 4: w = w.copy(); w[np.argsort(w)[:-4]] = 0
+    return w / max(w.sum(), 1e-9)
+for it_ in range(40):
+    Wn = {vi: 0.5 * Wr[vi] + 0.5 * np.mean([Wr[j] for j in viz2[vi]], axis=0) if viz2[vi] else Wr[vi] for vi in sel}
+    if it_ >= 30: Wn = {vi: top4(w) for vi, w in Wn.items()}
+    Wr.update(Wn)
+for vi in sel:
+    for n, k in gi_.items():
+        if Wr[vi][k] > 0.01: corpo.vertex_groups[n].add([int(vi)], float(Wr[vi][k]), 'REPLACE')
+        else: corpo.vertex_groups[n].remove([int(vi)])
+print('ALISA_RAIZ', len(sel), nomes)
 bpy.ops.object.select_all(action='DESELECT'); corpo.select_set(True); bpy.context.view_layer.objects.active = corpo
 bpy.ops.object.vertex_group_limit_total(group_select_mode='ALL', limit=4)
 bpy.ops.object.vertex_group_normalize_all(group_select_mode='ALL', lock_active=False)
@@ -261,20 +334,20 @@ def pose(fator, reta, sinal):
     bpy.context.view_layer.update()
     if fator > 0: ergue()
     if reta: para_tras(reta)
-def para_tras(peso, i0=1, k=8):
-    """Pose reta: gira os k primeiros ossos em torno do eixo vertical (dividido entre eles, sem quina na raiz)
-    até a corda raiz-ponta apontar para trás do Kumo (+Y). peso = quanto da pose reta (0..1)."""
-    for _ in range(3):
-        h = rig.matrix_world @ rig.pose.bones['tail_01'].head; t_ = rig.matrix_world @ rig.pose.bones['tail_26'].tail
-        d_ = t_ - h; ang = math.atan2(-d_.x, d_.y) * peso   # quanto falta para ficar em +Y (vista de cima)
-        if abs(ang) < 1e-4: break
-        for i in range(i0, i0 + k):   # a raiz (tail_01) fica parada: girar ali estica a pele do quadril
-            pb = rig.pose.bones[f'tail_{i + 1:02d}']
-            W = (rig.matrix_world @ pb.matrix).to_3x3().normalized()
-            eixo = (W.inverted() @ Vector((0, 0, 1))).normalized()
-            pb.rotation_quaternion = pb.rotation_quaternion @ Quaternion(eixo, -ang / k)
-            bpy.context.view_layer.update()
-        if peso < 1: break
+def para_tras(peso, n_curva=6, incl=-5.0):
+    """Pose reta: do osso n_curva+1 em diante, todos apontam numa direção só (para trás, +Y, inclinação incl graus);
+    os n_curva primeiros fazem a curva de saída do quadril até essa direção. peso < 1 não mexe (quadros intermediários)."""
+    if peso < 1: return
+    D = Vector((0, math.cos(math.radians(incl)), math.sin(math.radians(incl))))
+    for i in range(N):
+        pb = rig.pose.bones[f'tail_{i + 1:02d}']
+        W = (rig.matrix_world @ pb.matrix).to_3x3().normalized(); cur = W.col[1].normalized()
+        t_ = min(1.0, (i + 1) / (n_curva + 1)); t_ = t_ * t_ * (3 - 2 * t_)
+        alvo = cur.slerp(D, t_) if (cur - D).length > 1e-6 else D
+        qw = cur.rotation_difference(alvo)
+        ql = (W.inverted() @ qw.to_matrix() @ W).to_quaternion()
+        pb.rotation_quaternion = pb.rotation_quaternion @ ql
+        bpy.context.view_layer.update()
 def menor_z():   # ponto mais baixo da superfície (cadeia de ossos menos o raio)
     zs = []
     for i in range(N):
