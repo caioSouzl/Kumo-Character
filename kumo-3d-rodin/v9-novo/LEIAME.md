@@ -66,3 +66,13 @@ Contrato congelado em `revisao/contrato_cauda.json`, medido por `src/medir_cauda
 Na pose reta, os 4 primeiros ossos saíam de lado, como na cauda enrolada, e só depois viravam para trás. Por isso a cauda ficava 23 cm deslocada para a esquerda: torta vista de trás. Agora `para_tras` usa `n_curva=0`: todos os ossos apontam direto para trás desde a raiz, alinhados ao centro do corpo, com inclinação de −5°.
 - Medidas em `revisao/medidas_4.json`: desvio 0, direção 0°, afundado no tubo 0,90 (enrolada) e 0,82 (reta).
 - **Contrato v2: VERIFICADO**, com os 12 itens passando.
+
+## Pálpebras (estudo da peça `olho_fechado`, feitas na própria cabeça)
+
+- Estudo da peça: a pálpebra fechada cobre o olho inteiro; a linha de fechamento fica baixa, perto do fundo do olho, e sobe do canto de dentro (0,07 da altura) para o de fora (0,29). Perfil em `estudo/palpebra/ficha_palpebra.json`.
+- No v9, nada da peça foi colado. `src/palpebras.py` acha a cúpula pintada de cada olho na textura, ajusta uma esfera e cria uma casca fina em volta dela: em cima, 2 faixas e uma beira; embaixo, 1 faixa.
+- Ossos `palpebra_sup/inf.L/R` giram a casca em volta do centro do olho. Aberta, fica escondida sob a pele, e o Kumo parado não muda. Ação `Piscar`: 1 aberta, 3 e 4 fechada, 7 aberta.
+- As UVs usam um ponto só de pele verde lisa por pálpebra. Com uma UV por vértice, a pálpebra cruzava ilhas da textura e mostrava a pintura do olho.
+- O raio da casca é aumentado para a face plana passar por fora da esfera; senão a pupila aparecia entre as colunas.
+- Total: 10.728 triângulos, abaixo do limite de 10.742. São 4 colunas por pálpebra por causa do limite, então a pálpebra fica facetada.
+- Fotos: `fotos/palpebras_piscar.png` (aberta, meio, fechada, frente), `palpebras_fechada_lado.png`, `palpebras_fechada_clay.png`.

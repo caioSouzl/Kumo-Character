@@ -9,3 +9,5 @@ blender -b $T/v9_pesos.blend --python src/cauda_corpo.py -- perfil_cauda_enrolad
 cp $T/v9_cc.blend kumo_v9.blend
 # controles da cauda (onda por driver + curva Spline IK), assados em chaves
 blender -b kumo_v9.blend --python src/cauda_controles.py -- $T/v9_ctrl.blend estudo/cauda/controles_cauda.blend && cp $T/v9_ctrl.blend kumo_v9.blend
+# pálpebras feitas da própria cabeça (estudo da peça olho_fechado), ação Piscar
+blender -b kumo_v9.blend --python src/palpebras.py -- $T/v9_palp.blend estudo/palpebra/ficha_palpebra.json && cp $T/v9_palp.blend kumo_v9.blend
