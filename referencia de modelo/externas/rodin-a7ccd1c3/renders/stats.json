@@ -1,0 +1,26 @@
+{
+ "model": "referencia de modelo/externas/rodin-a7ccd1c3/base_basic_pbr.glb",
+ "meshes": [
+  {
+   "name": "model",
+   "vertices": 5508,
+   "faces": 9542,
+   "face_sides": {
+    "3": 9542
+   },
+   "non_manifold_edges": 1430
+  }
+ ],
+ "bbox": [
+  [
+   -0.5519559979438782,
+   -0.5115999579429626,
+   -0.9465500116348267
+  ],
+  [
+   0.5494719743728638,
+   0.5100899338722229,
+   0.9401699900627136
+  ]
+ ]
+}
