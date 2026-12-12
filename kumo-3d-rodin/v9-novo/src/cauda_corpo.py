@@ -335,7 +335,7 @@ def pose(fator, reta, sinal):
     bpy.context.view_layer.update()
     if fator > 0: ergue()
     if reta: para_tras(reta)
-def para_tras(peso, n_curva=6, incl=-5.0):
+def para_tras(peso, n_curva=0, incl=-5.0):
     """Pose reta: do osso n_curva+1 em diante, todos apontam numa direção só (para trás, +Y, inclinação incl graus);
     os n_curva primeiros fazem a curva de saída do quadril até essa direção. peso < 1 não mexe (quadros intermediários)."""
     if peso < 1: return

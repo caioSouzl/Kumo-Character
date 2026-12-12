@@ -61,3 +61,8 @@ Contrato congelado em `revisao/contrato_cauda.json`, medido por `src/medir_cauda
 - **B:** o tubo preso nos ossos da cauda; o alisamento dos pesos fica só antes do primeiro anel. Linha dos ossos: 0,75; centro do anel: 0,75 e 0,75.
 - Comparação cega do crítico: **B 7,5 × A 6,5** (junção mais suave na cauda reta; enrolada igual). **B foi aplicada** em `kumo_v9.blend`.
 - Contrato v2 (linha dos ossos, mínimo 0,80): as duas reprovam. Proposta v3 (`revisao/contrato_cauda_v3_proposta.json`, não congelada): centro do anel, mínimo 0,70. B passa nos 12 itens. Falta a aprovação do Caio para congelar a v3.
+
+### Cauda reta centralizada (12/12)
+Na pose reta, os 4 primeiros ossos saíam de lado, como na cauda enrolada, e só depois viravam para trás. Por isso a cauda ficava 23 cm deslocada para a esquerda: torta vista de trás. Agora `para_tras` usa `n_curva=0`: todos os ossos apontam direto para trás desde a raiz, alinhados ao centro do corpo, com inclinação de −5°.
+- Medidas em `revisao/medidas_4.json`: desvio 0, direção 0°, afundado no tubo 0,90 (enrolada) e 0,82 (reta).
+- **Contrato v2: VERIFICADO**, com os 12 itens passando.
