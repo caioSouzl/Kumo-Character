@@ -16,7 +16,7 @@ from mathutils import Vector, Quaternion, kdtree
 a = sys.argv[sys.argv.index('--') + 1:]
 PE, PS, TAILV, ENCJ, SAIDA, REL = a
 sys.path.insert(0, __file__.rsplit('/', 1)[0]); import perfil_cauda as pc
-N = 26; ZONA = 0.3; CORTE_FRAC = 0.55; PASSO = 0.02; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
+N = 26; ZONA = 0.3; CORTE_FRAC = 0.55; PASSO = 0.016; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
 rig = bpy.data.objects['Kumo_Rig']; corpo = bpy.data.objects['Kumo']
 enc = json.load(open(ENCJ))
 t_, p2, A_, RR, _ = pc.linha2d(PE, enc['reto'], 0.02)
@@ -65,7 +65,7 @@ CORTE = TOT * CORTE_FRAC
 uv_v = {}
 for f in bm.faces:
     for l in f.loops: uv_v.setdefault(l.vert, l[uvl].uv.copy())
-velhos = [(np.array(v.co), uv_v.get(v)) for v in bm.verts if v[lc] and v[lsv] > CORTE - 0.03 and v in uv_v]
+velhos = [(np.array(v.co), uv_v.get(v), v[lsv]) for v in bm.verts if v[lc] and v[lsv] > CORTE - 0.03 and v in uv_v]
 bmesh.ops.delete(bm, geom=[v for v in bm.verts if v[lc] and v[lsv] > CORTE], context='VERTS')   # inclusive onde a ponta velha encostava no corpo
 bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context='VERTS')
 # ilhas soltas (pedaços do disco) fora
@@ -129,12 +129,19 @@ for j in range(len(ant)): bm.faces.new((ant[j], ant[(j + 1) % len(ant)], bico))
 bmesh.ops.delete(bm, geom=[e for e in bm.edges if not e.link_faces], context='EDGES')   # arestas soltas
 bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
 kd = kdtree.KDTree(len(velhos))
-for i, (pp, _) in enumerate(velhos): kd.insert(pp.tolist(), i)
-kd.balance(); sn = set(novos)
+for i, (pp, _, _) in enumerate(velhos): kd.insert(pp.tolist(), i)
+kd.balance(); sn = set(novos); uv_novo = {}
+def uv_idw(v):   # média ponderada dos vizinhos velhos da mesma ilha de UV e da mesma posição na linha: pintura contínua, sem blocos
+    viz_ = kd.find_n(v.co, 10); i0 = viz_[0][1]; u0 = velhos[i0][1]; acc = Vector((0, 0)); ws = 0
+    for _, j, d in viz_:
+        if (velhos[j][1] - u0).length > 0.10 or abs(velhos[j][2] - v[lsv]) > 0.06: continue
+        w_ = 1 / (d + 1e-3) ** 2; acc += velhos[j][1] * w_; ws += w_
+    return acc / ws if ws else u0.copy()
+for v in novos: uv_novo[v] = uv_idw(v)
 for f in bm.faces:
     if not any(v in sn for v in f.verts): continue
-    uvs = [velhos[kd.find(l.vert.co)[1]][1].copy() if l.vert in sn else l[uvl].uv.copy() for l in f.loops]
-    if max((p - q).length for p in uvs for q in uvs) > 0.03: uvs = [uvs[0]] * len(uvs)
+    uvs = [uv_novo[l.vert].copy() if l.vert in sn else l[uvl].uv.copy() for l in f.loops]
+    if max((p - q).length for p in uvs for q in uvs) > 0.12: uvs = [uvs[0]] * len(uvs)
     for l, u in zip(f.loops, uvs): l[uvl].uv = u
     f.smooth = True
 print('PONTA_EM_ANEIS', len(xs), 'aneis de', len(AN))
@@ -156,11 +163,10 @@ for i in range(N):
 G = {g.name: g for g in corpo.vertex_groups}; gidx = {g.index: g.name for g in corpo.vertex_groups}
 TG = [corpo.vertex_groups.new(name=f'tail_{i + 1:02d}') for i in range(N)]
 NV = len(me.vertices); Wt = np.zeros((NV, N))
-for vi in np.where(EC)[0]:
-    x = SV[vi]; k = min(int(np.searchsorted(cort, x, side='right') - 1), N - 1); cen = (cort[k] + cort[k + 1]) / 2
-    Wt[vi, k] = 1.0
-    if x > cen and k + 1 < N: u = (x - cen) / comp[k]; Wt[vi, k] = 1 - u * .5; Wt[vi, k + 1] = u * .5
-    elif x < cen and k > 0: u = (cen - x) / comp[k]; Wt[vi, k] = 1 - u * .5; Wt[vi, k - 1] = u * .5
+cen_k = (cort[:-1] + cort[1:]) / 2; sig_k = np.array([0.75 * np.mean(comp[max(i - 1, 0):i + 2]) for i in range(N)])
+for vi in np.where(EC)[0]:   # peso gaussiano: cada ponto sente 3 ossos, o tubo dobra em curva e não em quinas
+    x = SV[vi]; w = np.exp(-((x - cen_k) / sig_k) ** 2); w[w < 0.02] = 0
+    top = np.argsort(-w)[:3]; m = np.zeros(N); m[top] = w[top]; Wt[vi] = m / max(m.sum(), 1e-9)
 viz = [[] for _ in range(NV)]
 for e in me.edges:
     i_, j_ = e.vertices
