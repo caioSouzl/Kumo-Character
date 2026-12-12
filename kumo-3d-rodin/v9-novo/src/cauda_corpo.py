@@ -16,7 +16,7 @@ from mathutils import Vector, Quaternion, kdtree
 a = sys.argv[sys.argv.index('--') + 1:]
 PE, PS, TAILV, ENCJ, SAIDA, REL = a
 sys.path.insert(0, __file__.rsplit('/', 1)[0]); import perfil_cauda as pc
-N = 26; ZONA = 0.15; CORTE_FRAC = 0.76; PASSO = 0.02; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
+N = 26; ZONA = 0.3; CORTE_FRAC = 0.55; PASSO = 0.02; LIM_PONTE = 0.12; MESMA_VOLTA = 0.04
 rig = bpy.data.objects['Kumo_Rig']; corpo = bpy.data.objects['Kumo']
 enc = json.load(open(ENCJ))
 t_, p2, A_, RR, _ = pc.linha2d(PE, enc['reto'], 0.02)
