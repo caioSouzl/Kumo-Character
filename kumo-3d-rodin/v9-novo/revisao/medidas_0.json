@@ -1,0 +1,13 @@
+{
+ "triangulos": 10564,
+ "nao_manifold": 0,
+ "max_ossos_por_vertice": 4,
+ "afundado_base_repouso": 0.619,
+ "afundado_base_reta": 0.619,
+ "dobras_reta": 0,
+ "dobras_repouso": 4,
+ "reta_desvio_max_m": 0.0796,
+ "direcao_graus_de_tras": 17.05,
+ "inclinacao_graus": -14.21,
+ "chao_min_m": 0.108
+}

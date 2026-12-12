@@ -1,0 +1,18 @@
+{
+ "contract_id": "cauda-v9-base-e-reta",
+ "titulo": "Cauda do v9 sem afundado na base e reta apontando para trás",
+ "metodo": "THE LOOP (watch-skill): critérios congelados antes, checagem determinística; juiz visual só opina",
+ "checks": [
+  {"id": "triangulos", "max": 10742},
+  {"id": "nao_manifold", "max": 0},
+  {"id": "max_ossos_por_vertice", "max": 4},
+  {"id": "afundado_base_repouso", "min": 0.80},
+  {"id": "afundado_base_reta", "min": 0.80},
+  {"id": "dobras_repouso", "max": 0},
+  {"id": "dobras_reta", "max": 0},
+  {"id": "reta_desvio_max_m", "max": 0.015},
+  {"id": "direcao_graus_de_tras", "max": 5},
+  {"id": "inclinacao_graus", "min": -10, "max": 10},
+  {"id": "chao_min_m", "min": 0.03}
+ ]
+}
