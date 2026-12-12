@@ -16,13 +16,14 @@ Ordem: base → rig → pesos → cauda do próprio corpo (`src/cauda_corpo.py`)
   - ao esticar, a raiz sobe 14° para a cauda não passar do chão.
 - A raiz da cauda e a pele das costas em volta seguem o quadril.
 - No máximo 4 ossos por vértice.
-- Total: 10.564 triângulos, abaixo do limite de 10.742 do Roblox.
+- Total: 10.684 triângulos (com pálpebras e boca), abaixo do limite de 10.742 do Roblox.
 - Fotos das três poses: `fotos/cauda_corpo_poses.png`.
 
 ## Falta
 - Ajustar as animações do v8 à cauda nova.
 - Pesos dos ossos corretivos.
-- Ossos do rosto, boca e pálpebras a partir dos moldes.
+- Expressões da boca (sorriso, fala) por shape keys.
+- Língua (Lingua_Lancar) dentro da boca nova.
 - Conferir IK e limites.
 - Mãos (ver PENDENTES.md).
 
@@ -110,3 +111,24 @@ Como foi aplicado no v9 (`src/palpebras.py`, refeito no mesmo dia pela regra do 
   - Conferido: fechada, a normal suave fica a 8° da face na mediana e a no máximo 20° (`estudo/palpebra/ferramentas/conferir_normais.py`).
   - A frente das faces também é decidida na forma fechada.
   - O Blender recalcula normais personalizadas na malha deformada, então o render direto mostra manchas que não existem no jogo. As fotos usam `previa_jogo.py`, que assa o quadro com as normais do jogo.
+
+## Boca (estudo da peça `boca_aberta`, aberta na própria cabeça)
+
+> "Ótimo agora vamos trabalhar a boca, o mais difícil até agora e o que me forçou a trazer esse novo modelo."
+
+Nada da peça foi colado. Da peça veio: a largura da abertura (quase a distância entre os olhos), o céu
+vermelho-escuro, a língua rosa enchendo o chão e o lábio de cima quase reto.
+
+`src/boca.py`:
+- a linha dos lábios é o vinco que o v9 já tem, alisado como z = 1,3745 − 1,4444u² + 7,1898u⁴ (u = x + 0,0917);
+- a malha é cortada nessa linha entre os cantos (|u| < 0,37) e o lábio de baixo ganha vértices próprios; os cantos ficam presos;
+- o lábio de baixo é achado andando pela malha a partir do corte (não basta "abaixo da linha": a beira do lábio de cima dobra para baixo dela) e vai para o osso `jaw`, que passa a girar num pivô atrás dos cantos;
+- dentro, uma bolsa fechada (sem buracos): céu e garganta vermelhos, chão rosa (língua). Perto dos cantos o chão vai passando da mandíbula para a cabeça, como o lábio;
+- nos lados o fundo do olho chega até a linha da boca. As pálpebras não são mexidas (afundar a parte escondida delas muda o piscar); o céu da boca é que passa por baixo delas, com uma fileira logo atrás do lábio;
+- cor da bolsa: um canto livre da textura pintado de vermelho e de rosa (normal map plano ali);
+- ação `Boca_Abrir` (já existia): abre nos quadros 7–19, ~32°.
+
+`src/simplificar_cabeca.py`: a bolsa passa do limite; dissolvem-se só vértices da cabeça (osso head sozinho), longe dos olhos e da boca, em regiões quase planas (1,5°), sem cruzar costura de UV. As normais ficam as de antes.
+
+Conferido: 10.684 triângulos; no máximo 4 ossos por vértice; boca fechada e piscar iguais aos de antes (diferença só na própria linha do lábio).
+Fotos: `fotos/boca_aberta_fechada.png` (em cima aberta, embaixo fechada) e `fotos/boca_abrir.gif`.

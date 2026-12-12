@@ -343,6 +343,9 @@ for fr in (1, 2, 3):
     print('QUADRO', fr, 'vertices da palpebra fora da pele original', fora, 'de', len(novos))
     ficha[f'fora_da_pele_q{fr}'] = fora
 rig.animation_data.action = ant; sc.frame_set(1)
+# sem ação, a pose fica a do último quadro avaliado (fechado): volta os ossos para o repouso (aberto)
+for lado in olhos:
+    for n_, _ in ossos[lado]: rig.pose.bones[n_].rotation_quaternion = (1, 0, 0, 0)
 tri = sum(len(p.vertices) - 2 for p in me.polygons)
 ficha['triangulos'] = tri; print('TRIANGULOS', tri)
 json.dump(ficha, open(FICHA, 'w'), indent=1)
