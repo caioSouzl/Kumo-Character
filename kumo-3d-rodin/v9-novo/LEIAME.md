@@ -135,3 +135,9 @@ Fotos: `fotos/boca_aberta_fechada.png` (em cima aberta, embaixo fechada) e `foto
 
 ### Marcação da boca pela Central (13/12)
 `src/boca.py` aceita `MARCAS=<json>` com a linha e a área marcadas na aba Kumo v9 da Central. Rodar sobre `estudo/boca/v9_antes_da_boca.blend` (o v9 com pálpebras, antes da boca); depois `src/simplificar_cabeca.py`.
+
+### Corte pela marcação do Caio (13/12)
+
+Marcação lida do banco da Central (`estudo/boca/marcas_caio.json`: linha com 32 pontos, área com 27). Boca mais estreita que o corte anterior (cantos em x −0,256 e 0,083). `boca.py` agora aceita a linha na borda da área (margem de 3 cm para o corte; pesos da mandíbula caem suavemente em 3 cm fora da área, e a linha desce inteira).
+
+Resultado em teste: `estudo/boca/v9_marcacao_caio.blend` (10.666 triângulos), foto `fotos/boca_marcacao_caio.png`. A Central já mostra este v9 (`central/kumo_v9.glb`); o GLB do corte anterior ficou em `central/kumo_v9_corte_antigo.glb`. O `kumo_v9.blend` só é trocado depois da aprovação.

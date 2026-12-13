@@ -54,6 +54,26 @@ def na_area(p):
         (x1, z1), (x2, z2) = AREA[i], AREA[(i + 1) % n]
         if (z1 > z) != (z2 > z) and x < x1 + (z - z1) * (x2 - x1) / (z2 - z1): dentro = not dentro
     return dentro
+def dist_area(p):
+    # 0 dentro da área; fora, a distância até a borda (plano x-z)
+    if AREA is None or na_area(p): return 0.0
+    x, z = p.x, p.z; n = len(AREA); best = 1e9
+    for i in range(n):
+        (x1, z1), (x2, z2) = AREA[i], AREA[(i + 1) % n]
+        dx, dz = x2 - x1, z2 - z1; L = dx * dx + dz * dz or 1e-12
+        t = max(0.0, min(1.0, ((x - x1) * dx + (z - z1) * dz) / L))
+        best = min(best, ((x - x1 - t * dx) ** 2 + (z - z1 - t * dz) ** 2) ** 0.5)
+    return best
+def perto_area(p, m=0.03):
+    # dentro da área ou a menos de m dela (no plano x-z): a linha marcada fica na própria borda de cima da área
+    if AREA is None or na_area(p): return True
+    x, z = p.x, p.z; n = len(AREA)
+    for i in range(n):
+        (x1, z1), (x2, z2) = AREA[i], AREA[(i + 1) % n]
+        dx, dz = x2 - x1, z2 - z1; L = dx * dx + dz * dz or 1e-12
+        t = max(0.0, min(1.0, ((x - x1) * dx + (z - z1) * dz) / L))
+        if (x - x1 - t * dx) ** 2 + (z - z1 - t * dz) ** 2 < m * m: return True
+    return False
 
 
 mw = o.matrix_world; mwi = mw.inverted()
@@ -79,7 +99,7 @@ while fila_:
 print('PALPEBRAS vertices', len(PALV))
 # (a pálpebra não é mexida: afundar a parte escondida dela muda o piscar)
 def na_regiao(v):
-    if not na_area(W(v)): return False
+    if not perto_area(W(v)): return False
     if v in PALV: return False
     p = W(v); return p.y < REG_Y and REG_Z[0] < p.z < REG_Z[1] and abs(p.x - XC) < U_CANTO + 0.08
 
@@ -151,7 +171,8 @@ for v in bm.verts:
     s2 = suave((U_CANTO + 0.04 - u) / 0.12)
     s3 = suave((0.02 - p.y) / 0.12)
     s4 = suave((p.z - 1.02) / 0.08)          # o pescoço fica com a cabeça/pescoço
-    sh = s1 * s2 * s3 * s4 * (1.0 if na_area(p) else 0.0)
+    ga = 1.0 if v in copias else 1.0 - suave(dist_area(p) / 0.03)   # a linha marcada fica na borda da área: ela desce inteira
+    sh = s1 * s2 * s3 * s4 * ga
     if sh <= 0.001: continue
     hw = v[dl][Hh]; v[dl][J] = hw * sh; v[dl][Hh] = hw * (1 - sh)
     if v[dl][Hh] < 1e-4: del v[dl][Hh]
