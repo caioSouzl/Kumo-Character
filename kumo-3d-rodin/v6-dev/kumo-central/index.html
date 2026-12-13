@@ -42,7 +42,19 @@ body { background: var(--bg); color: var(--ink); font-family: var(--font-body); 
 .pisca-h { width: 20px; height: 20px; margin: -10px 0 0 -10px; background: #fff7e6; border-color: var(--amber, #f4b642); border-width: 3px; cursor: ns-resize; }
 .pisca-h.on { background: var(--amber, #f4b642); }
 .gaze-h:active { cursor: grabbing; }
-body.v9 .gaze-h { display: none !important; }
+body.v9 .gaze-h, body.m-v9 .gaze-h { display: none !important; }
+body.m-v9 .so-v8, body.m-v8 .so-v9 { display: none !important; }
+.entrada { position: fixed; inset: 0; z-index: 50; background: var(--bg); overflow-y: auto; padding: max(20px, env(safe-area-inset-top, 0px)) 16px 24px; }
+.entrada-in { max-width: 760px; margin: 0 auto; display: grid; gap: 14px; }
+.entrada h1 { font-family: var(--font-display, inherit); font-size: 26px; margin: 8px 0 0; }
+.entrada .sub { color: var(--muted); margin: 0; }
+.modelos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.modelo { text-align: left; display: grid; gap: 6px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); font: inherit; cursor: pointer; }
+.modelo:hover, .modelo:focus-visible { border-color: var(--leaf); outline: none; }
+.modelo b { font-size: 18px; }
+.modelo .tag { justify-self: start; font-size: 11.5px; padding: 2px 8px; border-radius: 99px; background: var(--leaf-soft); color: var(--ink); }
+.modelo ul { margin: 2px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+.modelo .abrir { justify-self: start; margin-top: 4px; padding: 8px 14px; border-radius: 8px; background: var(--leaf); color: #fff; font-weight: 600; }
 .v9-marca { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
 .v9-lista { font-family: var(--font-data); font-size: 11.5px; color: var(--muted); overflow-wrap: anywhere; }
 .stage { position: relative; background: var(--stage); min-height: 0; overflow: hidden; }
@@ -233,12 +245,26 @@ button:disabled { opacity: 0.45; cursor: default; }
 }
 </style>
 
+<div class="entrada" id="entrada" role="dialog" aria-labelledby="entradaTit">
+  <div class="entrada-in">
+    <h1 id="entradaTit">Central do Kumo</h1>
+    <p class="sub">Escolha a versão do Kumo para trabalhar. Todas as abas (pose, mãos, rosto, animação, componentes…) passam a usar o modelo escolhido. Para trocar depois, use o botão “Trocar modelo” no alto do palco.</p>
+    <div class="modelos" id="modelos">
+      <button class="modelo" data-modelo="v9"><span class="tag">Novo</span><b>Kumo v9</b><span>Modelo novo, numa malha só.</span>
+        <ul><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>10 animações (piscar, cauda, caminhar…)</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
+      <button class="modelo" data-modelo="v8"><span class="tag">Anterior</span><b>Kumo v8 · em movimento</b><span>O Kumo que a Central sempre usou.</span>
+        <ul><li>Olhos em calota (olhar com losangos)</li><li>Boca e língua em peças</li><li>Corretivas das mãos e contorno de jogo</li><li>6 animações</li></ul><span class="abrir">Trabalhar no v8</span></button>
+    </div>
+  </div>
+</div>
+
 <div class="app">
   <section class="stage" aria-label="Palco 3D">
     <canvas id="c"></canvas>
-    <div class="loading" id="loading">Carregando o Kumo…</div>
+    <div class="loading" id="loading" hidden>Carregando o Kumo…</div>
     <div class="hud hud-top">
-      <div class="brand">Kumo <small>central de desenvolvimento · teste</small></div>
+      <div class="brand">Kumo <small id="modeloNome">central de desenvolvimento</small></div>
+      <button id="trocarModelo" title="Volta à entrada para escolher outra versão do Kumo">Trocar modelo</button>
       <div class="sel-chip" id="selChip"><span>Articulação:</span> nenhuma</div>
     </div>
     <div class="hud toolbar" role="toolbar" aria-label="Visualização">
@@ -276,7 +302,7 @@ button:disabled { opacity: 0.45; cursor: default; }
       <button class="tab" role="tab" aria-selected="false" data-tab="maos">Mãos</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="rosto">Rosto</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="anim">Animação</button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="v9">Kumo v9</button>
+      <button class="tab so-v9" role="tab" aria-selected="false" data-tab="v9">Marcar boca</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="comp">Componentes</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="ver">Versões</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="etapas">Etapas</button>
@@ -329,21 +355,21 @@ button:disabled { opacity: 0.45; cursor: default; }
     </div>
 
     <div class="pane" data-pane="rosto" hidden>
-      <p class="hint">Olhos, boca e língua. Os losangos âmbar sobre os olhos também movem o olhar.</p>
+      <p class="hint"><span class="so-v8">Olhos, boca e língua. Os losangos âmbar sobre os olhos também movem o olhar.</span><span class="so-v9">Pálpebras e boca do v9. Para marcar onde cortar a boca, use a aba <b>Marcar boca</b>.</span></p>
       <div class="group">
         <div class="group-label">Olhos</div>
         <div class="slider"><label for="pisE">Piscar esquerdo</label><input type="range" id="pisE" min="0" max="1" step="0.01" value="0"><output id="opisE">0%</output></div>
         <div class="slider"><label for="pisD">Piscar direito</label><input type="range" id="pisD" min="0" max="1" step="0.01" value="0"><output id="opisD">0%</output></div>
-        <div class="slider"><label for="olhX">Olhar ← →</label><input type="range" id="olhX" min="-1" max="1" step="0.01" value="0"><output id="oolhX">0</output></div>
-        <div class="slider"><label for="olhY">Olhar ↓ ↑</label><input type="range" id="olhY" min="-1" max="1" step="0.01" value="0"><output id="oolhY">0</output></div>
-        <div class="chips"><button class="chip" id="olhAbrir">Olhos abertos</button><button class="chip" id="olhPiscar">Piscar os dois</button><button class="chip" id="olhCentro">Olhar para frente</button></div>
+        <div class="slider so-v8"><label for="olhX">Olhar ← →</label><input type="range" id="olhX" min="-1" max="1" step="0.01" value="0"><output id="oolhX">0</output></div>
+        <div class="slider so-v8"><label for="olhY">Olhar ↓ ↑</label><input type="range" id="olhY" min="-1" max="1" step="0.01" value="0"><output id="oolhY">0</output></div>
+        <div class="chips"><button class="chip" id="olhAbrir">Olhos abertos</button><button class="chip" id="olhPiscar">Piscar os dois</button><button class="chip so-v8" id="olhCentro">Olhar para frente</button></div>
       </div>
       <div class="group">
         <div class="group-label">Boca e língua</div>
         <div class="slider"><label for="bocaAbrir">Abrir a boca</label><input type="range" id="bocaAbrir" min="0" max="35" step="1" value="0"><output id="obocaAbrir">0°</output></div>
-        <div class="slider"><label for="linguaAlc">Língua</label><input type="range" id="linguaAlc" min="0" max="2.4" step="0.02" value="0"><output id="olinguaAlc">0,00 m</output></div>
-        <div class="chips"><button class="chip" id="bocaFechar">Fechar a boca</button><button class="chip" id="linguaMira">Mirar</button><button class="chip" id="linguaLancar">Lançar a língua</button></div>
-        <p class="hint">A língua fica guardada no chão da boca. Abra a boca antes de lançar.</p>
+        <div class="slider so-v8"><label for="linguaAlc">Língua</label><input type="range" id="linguaAlc" min="0" max="2.4" step="0.02" value="0"><output id="olinguaAlc">0,00 m</output></div>
+        <div class="chips"><button class="chip" id="bocaFechar">Fechar a boca</button><button class="chip" class="chip so-v8" id="linguaMira">Mirar</button><button class="chip so-v8" id="linguaLancar">Lançar a língua</button></div>
+        <p class="hint so-v8">A língua fica guardada no chão da boca. Abra a boca antes de lançar.</p>
       </div>
     </div>
 
@@ -374,19 +400,9 @@ button:disabled { opacity: 0.45; cursor: default; }
     </div>
 
     <div class="pane" data-pane="v9" hidden>
-      <p class="hint">O modelo novo (v9), com pálpebras e boca feitas da própria cabeça. Enquanto esta aba está aberta, o palco mostra o v9; nas outras abas volta o Kumo antigo, que continua igual.</p>
-      <p class="status" id="v9Status">Carregando o v9…</p>
-      <div class="group">
-        <div class="group-label">Rosto</div>
-        <div class="slider"><label for="v9Boca">Abrir a boca</label><input type="range" id="v9Boca" min="0" max="1" step="0.01" value="0"><output id="ov9Boca">0%</output></div>
-        <div class="slider"><label for="v9Pisca">Piscar</label><input type="range" id="v9Pisca" min="0" max="1" step="0.01" value="0"><output id="ov9Pisca">0%</output></div>
-        <div class="chips"><button class="chip" id="v9Rosto">Ver o rosto</button><button class="chip" id="v9Corpo">Ver o corpo</button></div>
-      </div>
-      <div class="group">
-        <div class="group-label">Animações do v9</div>
-        <div class="chips" id="v9Anims"></div>
-        <div class="row"><button id="v9Parar" disabled>■ Parar e voltar ao repouso</button></div>
-      </div>
+      <p class="hint">Marque no próprio Kumo onde a boca deve ser cortada. Enquanto esta aba está aberta, os pontos das articulações somem para os toques caírem na pele.</p>
+      <p class="status" id="v9Status"></p>
+      <div class="chips"><button class="chip" id="v9Rosto">Ver o rosto</button><button class="chip" id="v9Corpo">Ver o corpo</button></div>
       <div class="group">
         <div class="group-label">Marcar a boca</div>
         <p class="hint">Escolha o que marcar e toque no Kumo (a boca fica fechada enquanto você marca). <b>Linha do corte</b>: toque de um canto da boca ao outro, na ordem; o primeiro e o último ponto são os cantos. <b>Área da boca</b>: toque em volta da região que a boca pode usar; o que fica dentro da área e abaixo da linha desce com a mandíbula, e nada fora dela se mexe. A linha cinza é o corte que está no modelo agora.</p>
@@ -694,7 +710,32 @@ button:disabled { opacity: 0.45; cursor: default; }
     if (modo === 'QUATERNION') { const q = delta(osso), sg = q.w < 0 ? -1 : 1; return sg * { W: q.w, X: q.x, Y: q.y, Z: q.z }[canal[4]]; }   // q e −q são o mesmo giro; o Blender usa w ≥ 0
     return eulerOf(osso)[canal[4].toLowerCase()];
   }
+  // v9: as pálpebras são ossos. A pose fechada vem da ação Piscar do arquivo; o controle_olhos (x = esquerdo, y = direito) mistura repouso e fechado
+  const PISCA9 = {};
+  function prepararPisca9() {
+    const clip = clipes.find((c) => c.name === 'Piscar'); if (!clip) return;
+    const nomes = order.filter((n) => /^palpebra_/.test(n)); if (!nomes.length) return;
+    const a = mixer.clipAction(clip); a.play(); a.paused = true;
+    let melhor = 0, tMax = 0;
+    for (let t = 0; t <= clip.duration + 1e-6; t += 1 / 24) {
+      a.time = t; mixer.update(0); const d = 1 - Math.abs(bones[nomes[0]].quaternion.dot(rest[nomes[0]])) + bones[nomes[0]].position.distanceTo(restPos[nomes[0]]);
+      if (d > melhor) { melhor = d; tMax = t; }
+    }
+    a.time = tMax; mixer.update(0);
+    for (const n of nomes) PISCA9[n] = { q: bones[n].quaternion.clone(), p: bones[n].position.clone(), s: n.slice(-1) };
+    mixer.stopAllAction();
+    for (const n of order) { bones[n].quaternion.copy(rest[n]); bones[n].position.copy(restPos[n]); bones[n].scale.set(1, 1, 1); }
+  }
+  function pisca9() {
+    if (tocandoArquivo || !bones.controle_olhos) return;
+    const [pe, pd] = ctrlGet('controle_olhos');
+    for (const [n, f] of Object.entries(PISCA9)) {
+      const k = Math.max(0, Math.min(1, f.s === 'L' ? pe : pd));
+      bones[n].quaternion.copy(rest[n]).slerp(f.q, k); bones[n].position.copy(restPos[n]).lerp(f.p, k);
+    }
+  }
   function updateMorphs() {
+    if (MODELO === 'v9') pisca9();
     for (const d of DRIVERS) {
       const ms = morphAlvos[d.o]; if (!ms) continue;
       let w = d.f(Math.max, Math.min, Math.atan2, sstep, Math.abs, Math.floor, ...d.v.map(lerVar));
@@ -755,14 +796,25 @@ button:disabled { opacity: 0.45; cursor: default; }
   // ---------- carregar o modelo
   // o modelo é o GLB; no claude.ai ele vai publicado como kumo.wasm (mesmo conteúdo binário), então tenta os dois nomes
   // o modelo: publicado como kumo.wasm; no computador, o GLB da pasta dos olhos novos (ou o do Estúdio, com os olhos antigos)
-  const FONTES = ['kumo.wasm', '../movimento/central/kumo_central.glb', '../olhos-novos/calota/central/kumo_central.glb', '../kumo-studio/kumo.glb'];
+  const MODELOS = {
+    v8: { nome: 'v8 · em movimento', fontes: ['kumo.wasm', '../movimento/central/kumo_central.glb', '../olhos-novos/calota/central/kumo_central.glb', '../kumo-studio/kumo.glb'] },
+    v9: { nome: 'v9 · novo', fontes: ['kumo_v9.wasm', '../../v9-novo/central/kumo_v9.glb'] } };
+  let MODELO = null, FONTES = [];
   let fonteUsada = 0;
   function carregar(i) {
     fonteUsada = i; new THREE.GLTFLoader().load(FONTES[i], montar,
       (e) => { if (e.total) $('loading').textContent = `Carregando o Kumo… ${Math.round(e.loaded / e.total * 100)}%`; },
       () => { if (i + 1 < FONTES.length) carregar(i + 1); else $('loading').textContent = 'Não consegui abrir o modelo. No computador, abra a página por um servidor local (veja o LEIAME).'; });
   }
-  carregar(0);
+  function escolherModelo(id) {
+    if (MODELO || !MODELOS[id]) return;
+    MODELO = id; FONTES = MODELOS[id].fontes; document.body.classList.add('m-' + id);
+    $('modeloNome').textContent = 'Kumo ' + MODELOS[id].nome; $('entrada').hidden = true; $('loading').hidden = false;
+    if (id === 'v9') ORIGEM.corpo = ['Kumo v9: modelo novo, malha única com pálpebras e boca', 'kumo-3d-rodin/v9-novo/LEIAME.md'];
+    carregar(0); resize();
+  }
+  document.querySelectorAll('#modelos .modelo').forEach((b) => { b.onclick = () => escolherModelo(b.dataset.modelo); });
+  $('trocarModelo').onclick = () => { if (!MODELO) return; if (keys.length && !confirm('Trocar de modelo recarrega a página. Os quadros gravados ficam no rascunho deste navegador. Continuar?')) return; location.reload(); };
   // ---------- olhos em calota (arte do Caio; kumo-3d-rodin/v6-dev/olhos-novos/calota): o globo é uma esfera presa ao
   // osso olho.L/.R. O GLB não leva constraints, então a página faz o que o rig do Blender faz: o alvo anda com
   // controle_olhar (Transformation) e o osso do olho gira para mirar o alvo (Damped Track, o menor giro).
@@ -770,7 +822,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   const OLHOS = {"L":{"H":[0.161023,1.355465,0.143608],"S":[0.24584,1.366774,0.195358],"T0":[1.306061,1.508141,0.842234],"ex":[0.520843,0.0,-0.853653],"ez":[0.096543,-0.993584,0.058904],"Lx":0.2624134123325348,"Lz":-0.2624134123325348,"Rg":0.372,"P":[0.395116,1.391131,0.42347]},"R":{"H":[-0.10957,1.336502,0.340518],"S":[-0.172241,1.353103,0.416653],"T0":[-0.955638,1.560619,1.36835],"ex":[0.772071,-0.0,0.635537],"ez":[-0.105507,-0.986124,0.128173],"Lx":0.2624134123325348,"Lz":-0.2624134123325348,"Rg":0.2909,"P":[-0.206777,1.383103,0.604242]}};
   const olhoRest = {};      // giro do osso do olho no mundo, em repouso (anotado ao montar)
   function olharOlhos() {
-    if (!bones.controle_olhar) return;
+    if (!bones.controle_olhar || MODELO === 'v9') return;   // as contas do olhar (OLHOS) são do v8
     const [gx, gy] = ctrlGet('controle_olhar'), V = (a) => new THREE.Vector3(a[0], a[1], a[2]);
     for (const side of ['L', 'R']) {
       const b = bones['olho.' + side], W = olhoRest[side]; if (!b || !W) continue; const p = OLHOS[side];
@@ -819,7 +871,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     const clip = clipes.find((c) => c.name === nome); if (!clip || !mixer) return;
     if (!tocandoArquivo) poseAntesArquivo = pose();
     playing = false; updatePlay(); mixer.stopAllAction();
-    const a = mixer.clipAction(clip); const loop = /Caminhar|Correr/.test(nome);
+    const a = mixer.clipAction(clip); const loop = /Caminhar|Correr|Onda/.test(nome);
     a.reset(); a.setLoop(loop ? THREE.LoopRepeat : THREE.LoopOnce, Infinity); a.clampWhenFinished = true; a.play();
     tocandoArquivo = nome; $('pararArquivo').disabled = false;
     document.querySelectorAll('#animsArquivo .chip').forEach((b) => b.setAttribute('aria-pressed', String(b.textContent === nome)));
@@ -832,7 +884,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   }
   function buildAnimsArquivo() {
     const box = $('animsArquivo'); if (!box) return; box.innerHTML = '';
-    const NOMES = { Caminhar: 'Caminhar', Correr: 'Correr', Pular: 'Pular', Boca_Abrir: 'Abrir a boca', Lingua_Lancar: 'Lançar a língua' };
+    const NOMES = { Caminhar: 'Caminhar', Correr: 'Correr', Pular: 'Pular', Boca_Abrir: 'Abrir a boca', Lingua_Lancar: 'Lançar a língua', Piscar: 'Piscar', Cauda_Esticar: 'Esticar a cauda', Cauda_Onda: 'Cauda em onda', Cauda_Curva: 'Cauda em curva', Pose_Apresentacao: 'Pose de apresentação' };
     for (const c of clipes) {
       if (!NOMES[c.name]) continue;
       const b = document.createElement('button'); b.className = 'chip'; b.textContent = c.name; b.title = NOMES[c.name]; b.setAttribute('aria-pressed', 'false');
@@ -877,6 +929,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     for (const side of ['L', 'R']) if (bones['olho.' + side]) olhoRest[side] = bones['olho.' + side].getWorldQuaternion(new THREE.Quaternion());
     if (bones.head) { headRest = bones.head.matrixWorld.clone(); headRestQ = bones.head.getWorldQuaternion(new THREE.Quaternion()); }
     if (bones.hips) hipsRestQ = bones.hips.getWorldQuaternion(new THREE.Quaternion());
+    if (MODELO === 'v9') prepararPisca9();
     buildDots(); buildUI(); buildGaze(); buildComponentes(); buildAnimsArquivo(); carregarVersoes(); afterPose(); histPush();
     $('loading').hidden = true;
     loadDraft();
@@ -1910,7 +1963,7 @@ ${fila}`;
   }
   resize(); requestAnimationFrame(frame);
   window.__camera = camera;
-  window.__kumo = { scene, orbit, canvas, camera: () => camera, raizV8: () => raizV8, abrirAba, el, OLHOS, olhoRest, restPos, CORRETIVOS, corretivos, aplicaCauda, tocarArquivo, pararArquivo, mixer: () => mixer, clipes: () => clipes, ctrlSet, olharOlhos, bones, rest, select, PRESETS, afterPose, pose: () => pose(), keys, dots: () => dots, mirrorAll, setAxis, histGo, applyPoseExt: (p) => applyPose(p),
+  window.__kumo = { modelo: () => MODELO, escolherModelo, meshes: () => meshes, scene, orbit, canvas, camera: () => camera, raizV8: () => raizV8, abrirAba, el, OLHOS, olhoRest, restPos, CORRETIVOS, corretivos, aplicaCauda, tocarArquivo, pararArquivo, mixer: () => mixer, clipes: () => clipes, ctrlSet, olharOlhos, bones, rest, select, PRESETS, afterPose, pose: () => pose(), keys, dots: () => dots, mirrorAll, setAxis, histGo, applyPoseExt: (p) => applyPose(p),
     morphs: () => { const o = {}; for (const [ob, ms] of Object.entries(morphAlvos)) for (const [k, i] of Object.entries(ms[0].morphTargetDictionary)) o[ob + '|' + k] = ms[0].morphTargetInfluences[i]; return o; } };   // usado pelos testes
 })();
 </script>
@@ -1926,78 +1979,32 @@ ${fila}`;
   const paraBlender = (v) => [+(v.x.toFixed(4)), +(-v.z).toFixed(4), +(v.y.toFixed(4))];
   const doBlender = (a) => new THREE.Vector3(a[0], a[2], -a[1]);
   const LINHA_ATUAL = { xc: -0.0917, z: [1.3745, -1.4444, 7.1898], u: 0.37 };   // estudo/boca/ficha_boca.json
-  let raiz = null, malhas = [], mixer = null, clipes = {}, tocando = null, carregado = false, ativo = false;
+  let raiz = null, malhas = [], ativo = false;
   let modo = 'nada', linha = [], area = [], salvo = null, db = null, podeEscrever = false;
   const grupoMarcas = new THREE.Group(); grupoMarcas.renderOrder = 20; scene.add(grupoMarcas); grupoMarcas.visible = false;
   const NOMES = { Piscar: 'Piscar', Boca_Abrir: 'Abrir a boca', Lingua_Lancar: 'Lançar a língua', Cauda_Esticar: 'Esticar a cauda', Cauda_Onda: 'Cauda em onda', Cauda_Curva: 'Cauda em curva', Caminhar: 'Caminhar', Correr: 'Correr', Pular: 'Pular', Pose_Apresentacao: 'Apresentação' };
 
   function status(t) { $('v9Status').textContent = t; }
-  function carregar(i) {
-    const fontes = ['kumo_v9.wasm', '../../v9-novo/central/kumo_v9.glb'];
-    new THREE.GLTFLoader().load(fontes[i], montar, (e) => { if (e.total) status(`Carregando o v9… ${Math.round(e.loaded / e.total * 100)}%`); },
-      () => { if (i + 1 < fontes.length) carregar(i + 1); else status('Não consegui abrir o modelo v9.'); });
+  // o modelo é o mesmo da Central (escolhido na entrada); a marcação só existe no v9
+  function prender() {
+    if (raiz || K.modelo() !== 'v9' || !K.raizV8()) return;
+    raiz = K.raizV8(); malhas = K.meshes(); desenharAtual(); desenhar();
   }
-  function montar(g) {
-    raiz = g.scene; raiz.visible = ativo; scene.add(raiz);
-    raiz.traverse((o) => { if (o.isMesh) { o.frustumCulled = false; malhas.push(o); } });
-    mixer = new THREE.AnimationMixer(raiz);
-    for (const c of g.animations) clipes[c.name] = c;
-    const box = $('v9Anims');
-    for (const n of Object.keys(NOMES)) if (clipes[n]) {
-      const b = document.createElement('button'); b.className = 'chip'; b.textContent = NOMES[n]; b.setAttribute('aria-pressed', 'false');
-      b.onclick = () => tocar(n, b); box.appendChild(b);
-    }
-    carregado = true; status(''); desenharAtual(); desenhar();
-  }
-  // poses paradas a partir das ações do arquivo (mesmas contas do Blender): boca e piscar
-  const FPS = 24;
-  const fixas = {};
-  function fixa(nome, quadro) {
-    if (!clipes[nome]) return;
-    const a = fixas[nome] || (fixas[nome] = mixer.clipAction(clipes[nome]));
-    a.enabled = true; a.setEffectiveWeight(quadro > 0 ? 1 : 0); a.play(); a.paused = true; a.time = Math.max(0, quadro - 1) / FPS;
-  }
-  function aplicarSliders() {
-    if (!mixer || tocando) return;
-    const b = +$('v9Boca').value, p = +$('v9Pisca').value;
-    $('ov9Boca').textContent = Math.round(b * 100) + '%'; $('ov9Pisca').textContent = Math.round(p * 100) + '%';
-    fixa('Boca_Abrir', b > 0 ? 1 + 6 * b : 0); fixa('Piscar', p > 0 ? 1 + 3 * p : 0);
-    mixer.update(0);
-  }
-  function repouso() {
-    if (!mixer) return; mixer.stopAllAction(); for (const k in fixas) delete fixas[k];
-    tocando = null; $('v9Parar').disabled = true; document.querySelectorAll('#v9Anims .chip').forEach((x) => x.setAttribute('aria-pressed', 'false'));
-    raiz.traverse((o) => { if (o.isSkinnedMesh) o.skeleton.pose(); });
-  }
-  function tocar(nome, btn) {
-    if (modo !== 'nada') escolherModo('nada');
-    repouso(); $('v9Boca').value = 0; $('v9Pisca').value = 0; aplicarSliders();
-    const a = mixer.clipAction(clipes[nome]); a.reset(); a.setLoop(/Caminhar|Correr|Onda/.test(nome) ? THREE.LoopRepeat : THREE.LoopOnce); a.clampWhenFinished = true; a.play();
-    tocando = nome; $('v9Parar').disabled = false; btn.setAttribute('aria-pressed', 'true');
-  }
-  $('v9Parar').onclick = () => { repouso(); aplicarSliders(); };
-  $('v9Boca').oninput = aplicarSliders; $('v9Pisca').oninput = aplicarSliders;
-  function olhar(alvo, dist) {
-    const cam = K.camera(); const dir = cam.position.clone().sub(orbit.target).normalize();
-    orbit.target.copy(alvo); cam.position.copy(alvo).add(dir.multiplyScalar(dist)); orbit.update();
-  }
+  function repouso() { if (K.pararArquivo) K.pararArquivo(); }
   $('v9Rosto').onclick = () => { const cam = K.camera(); orbit.target.set(-0.09, 1.38, 0.15); cam.position.set(-0.09 + 0.35, 1.45, 1.45); orbit.update(); };
   $('v9Corpo').onclick = () => { const cam = K.camera(); orbit.target.set(0, 1.0, 0); cam.position.set(1.4, 1.3, 4.2); orbit.update(); };
 
-  // ---------- trocar de modelo com a aba
   window.__v9aba = (id) => {
-    ativo = id === 'v9'; window.__v9ativo = ativo; document.body.classList.toggle('v9', ativo);
-    const v8 = K.raizV8(); if (v8) v8.visible = !ativo;
-    if (raiz) raiz.visible = ativo; grupoMarcas.visible = ativo;
-    if (ativo) { K.select && K.select(null); if (!raiz && !carregar.feito) { carregar.feito = true; carregar(0); } }
+    ativo = id === 'v9' && K.modelo() === 'v9'; window.__v9ativo = ativo; document.body.classList.toggle('v9', ativo);
+    if (ativo) { K.select && K.select(null); prender(); if (!raiz) status('O modelo ainda está carregando.'); else status(''); }
+    grupoMarcas.visible = ativo;
   };
-  window.__v9tick = (dt) => { if (ativo && mixer && tocando) mixer.update(dt); };
 
   // ---------- marcação
   function escolherModo(m) {
     modo = m;
     for (const [id, v] of [['v9mLinha', 'linha'], ['v9mArea', 'area'], ['v9mNada', 'nada']]) $(id).setAttribute('aria-pressed', String(m === v));
-    if (m !== 'nada') { repouso(); $('v9Boca').value = 0; $('v9Pisca').value = 0; aplicarSliders(); }   // marca-se com a boca fechada (posição de repouso)
+    if (m !== 'nada') { repouso(); $('bocaFechar').click(); $('olhAbrir').click(); }   // marca-se com a boca fechada e os olhos abertos (a pele em repouso)
     contar();
   }
   $('v9mLinha').onclick = () => escolherModo('linha'); $('v9mArea').onclick = () => escolherModo('area'); $('v9mNada').onclick = () => escolherModo('nada');

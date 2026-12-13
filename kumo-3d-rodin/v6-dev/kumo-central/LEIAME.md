@@ -142,3 +142,9 @@ Navegador automático, em tela de computador e de celular:
   - Coordenadas do Blender (x, y, z), em metros.
   - Para usar: baixar o documento como JSON e rodar `MARCAS=<json> blender -b v9-novo/estudo/boca/v9_antes_da_boca.blend --python v9-novo/src/boca.py -- <saida> <ficha>` (a linha marcada substitui a curva; fora da área nada é cortado nem vai para a mandíbula).
 - **Testes:** celular (412 px), sem erros de script e sem rolagem lateral: troca de modelo, marcação de 3 pontos na linha (caíram em z ≈ 1,31, na linha do lábio), boca aberta pela régua, volta ao Kumo antigo. Banco: gravação de visitante recusada.
+
+## Entrada com as versões (13/12)
+
+A Central abre numa tela de entrada com as versões do Kumo (v9 novo e v8 em movimento). O modelo escolhido vale para todas as abas. "Trocar modelo", no alto do palco, recarrega a página e volta à entrada.
+
+No v9: o piscar (régua e "Piscar os dois") mistura o repouso das pálpebras com a pose fechada tirada da ação Piscar; a boca usa a mandíbula como no v8; olhar e língua ficam escondidos (as contas são do v8). A aba "Marcar boca" só aparece no v9 e marca sobre o próprio modelo carregado.
