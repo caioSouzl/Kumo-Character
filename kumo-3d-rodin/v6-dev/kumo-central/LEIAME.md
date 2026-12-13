@@ -132,3 +132,13 @@ Navegador automático, em tela de computador e de celular:
   - a página ainda tinha uma regra dos olhos antigos em camadas, que desenhava as peças "Palpebra" e "Iris" por cima de tudo, atravessando a pele;
   - agora essa regra vale só para o modelo antigo do Estúdio;
   - os olhos em calota usam a profundidade normal, e vistos de baixo não aparecem mais.
+
+## Aba Kumo v9 e marcação da boca (13/12)
+- **Aba Kumo v9:** com ela aberta, o palco mostra o modelo novo (`kumo_v9.wasm` = `../../v9-novo/central/kumo_v9.glb`, exportado por `v9-novo/central/exportar_central.py`). Nas outras abas volta o Kumo antigo, sem mudança.
+  - réguas de abrir a boca e piscar (tiradas das ações `Boca_Abrir` e `Piscar` do arquivo);
+  - as 10 ações do v9 (piscar, boca, língua, cauda, caminhar, correr, pular, apresentação);
+  - "Ver o rosto" e "Ver o corpo".
+- **Marcar a boca:** o Caio toca no Kumo para marcar a **linha do corte** (de um canto ao outro) e a **área da boca** (contorno). A linha cinza é o corte atual do modelo. "Salvar marcação" grava em `boca_marcas/atual` (e uma cópia com a data) no banco da página; só o dono grava.
+  - Coordenadas do Blender (x, y, z), em metros.
+  - Para usar: baixar o documento como JSON e rodar `MARCAS=<json> blender -b v9-novo/estudo/boca/v9_antes_da_boca.blend --python v9-novo/src/boca.py -- <saida> <ficha>` (a linha marcada substitui a curva; fora da área nada é cortado nem vai para a mandíbula).
+- **Testes:** celular (412 px), sem erros de script e sem rolagem lateral: troca de modelo, marcação de 3 pontos na linha (caíram em z ≈ 1,31, na linha do lábio), boca aberta pela régua, volta ao Kumo antigo. Banco: gravação de visitante recusada.

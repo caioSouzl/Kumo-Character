@@ -132,3 +132,6 @@ vermelho-escuro, a língua rosa enchendo o chão e o lábio de cima quase reto.
 
 Conferido: 10.684 triângulos; no máximo 4 ossos por vértice; boca fechada e piscar iguais aos de antes (diferença só na própria linha do lábio).
 Fotos: `fotos/boca_aberta_fechada.png` (em cima aberta, embaixo fechada) e `fotos/boca_abrir.gif`.
+
+### Marcação da boca pela Central (13/12)
+`src/boca.py` aceita `MARCAS=<json>` com a linha e a área marcadas na aba Kumo v9 da Central. Rodar sobre `estudo/boca/v9_antes_da_boca.blend` (o v9 com pálpebras, antes da boca); depois `src/simplificar_cabeca.py`.

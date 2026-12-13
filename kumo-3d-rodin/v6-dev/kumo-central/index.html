@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <meta charset="utf-8">
 <title>Central do Kumo</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -41,6 +42,9 @@ body { background: var(--bg); color: var(--ink); font-family: var(--font-body); 
 .pisca-h { width: 20px; height: 20px; margin: -10px 0 0 -10px; background: #fff7e6; border-color: var(--amber, #f4b642); border-width: 3px; cursor: ns-resize; }
 .pisca-h.on { background: var(--amber, #f4b642); }
 .gaze-h:active { cursor: grabbing; }
+body.v9 .gaze-h { display: none !important; }
+.v9-marca { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.v9-lista { font-family: var(--font-data); font-size: 11.5px; color: var(--muted); overflow-wrap: anywhere; }
 .stage { position: relative; background: var(--stage); min-height: 0; overflow: hidden; }
 #c { display: block; width: 100%; height: 100%; touch-action: none; }
 .hud { position: absolute; display: flex; gap: 8px; align-items: center; }
@@ -272,6 +276,7 @@ button:disabled { opacity: 0.45; cursor: default; }
       <button class="tab" role="tab" aria-selected="false" data-tab="maos">Mãos</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="rosto">Rosto</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="anim">Animação</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="v9">Kumo v9</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="comp">Componentes</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="ver">Versões</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="etapas">Etapas</button>
@@ -366,6 +371,37 @@ button:disabled { opacity: 0.45; cursor: default; }
         </div>
       </div>
       <p class="status" id="draftStatus"></p>
+    </div>
+
+    <div class="pane" data-pane="v9" hidden>
+      <p class="hint">O modelo novo (v9), com pálpebras e boca feitas da própria cabeça. Enquanto esta aba está aberta, o palco mostra o v9; nas outras abas volta o Kumo antigo, que continua igual.</p>
+      <p class="status" id="v9Status">Carregando o v9…</p>
+      <div class="group">
+        <div class="group-label">Rosto</div>
+        <div class="slider"><label for="v9Boca">Abrir a boca</label><input type="range" id="v9Boca" min="0" max="1" step="0.01" value="0"><output id="ov9Boca">0%</output></div>
+        <div class="slider"><label for="v9Pisca">Piscar</label><input type="range" id="v9Pisca" min="0" max="1" step="0.01" value="0"><output id="ov9Pisca">0%</output></div>
+        <div class="chips"><button class="chip" id="v9Rosto">Ver o rosto</button><button class="chip" id="v9Corpo">Ver o corpo</button></div>
+      </div>
+      <div class="group">
+        <div class="group-label">Animações do v9</div>
+        <div class="chips" id="v9Anims"></div>
+        <div class="row"><button id="v9Parar" disabled>■ Parar e voltar ao repouso</button></div>
+      </div>
+      <div class="group">
+        <div class="group-label">Marcar a boca</div>
+        <p class="hint">Escolha o que marcar e toque no Kumo (a boca fica fechada enquanto você marca). <b>Linha do corte</b>: toque de um canto da boca ao outro, na ordem; o primeiro e o último ponto são os cantos. <b>Área da boca</b>: toque em volta da região que a boca pode usar; o que fica dentro da área e abaixo da linha desce com a mandíbula, e nada fora dela se mexe. A linha cinza é o corte que está no modelo agora.</p>
+        <div class="v9-marca" role="group" aria-label="O que marcar">
+          <button id="v9mLinha" aria-pressed="false">Linha do corte</button>
+          <button id="v9mArea" aria-pressed="false">Área da boca</button>
+          <button id="v9mNada" aria-pressed="true">Só olhar</button>
+        </div>
+        <div class="row"><button id="v9mDesfazer">↶ Tirar o último ponto</button><button id="v9mLimpar">Limpar esta marcação</button><label class="row"><input type="checkbox" id="v9mAtual" checked> Mostrar o corte atual</label></div>
+        <p class="v9-lista" id="v9mConta"></p>
+        <textarea id="v9mNota" rows="2" maxlength="500" placeholder="Observação para o Claude (opcional). Ex.: o canto esquerdo pode ir mais para fora." style="min-height:44px;font-family:var(--font-body);font-size:13px"></textarea>
+        <div class="row"><button class="primary" id="v9mSalvar">Salvar marcação</button><button id="v9mVoltar">Voltar à última salva</button></div>
+        <p class="status" id="v9mStatus"></p>
+        <p class="hint">Depois de salvar, peça na conversa: “use a marcação da boca”. Eu leio daqui e refaço o corte no modelo.</p>
+      </div>
     </div>
 
     <div class="pane" data-pane="comp" hidden>
@@ -804,8 +840,9 @@ button:disabled { opacity: 0.45; cursor: default; }
     }
     $('pararArquivo').onclick = pararArquivo;
   }
+  let raizV8 = null;
   function montar(gltf) {
-    const root = gltf.scene; scene.add(root);
+    const root = gltf.scene; scene.add(root); raizV8 = root;
     const temCalota = (gltf.parser.json.nodes || []).some((n) => /^KumoOlho_/.test(n.name || ''));   // olhos em calota no arquivo?
     const assoc = gltf.parser.associations;
     root.traverse((o) => {
@@ -1262,7 +1299,7 @@ ${fila}`;
     const lado = selected && /\.(L|R)$/.test(selected) && /^(hand|forearm|dedo|polegar|metacarpo)/.test(selected) ? selected.slice(-1) : null;
     for (const d of dots) {
       const n = d.userData.bone;
-      d.visible = mostrarPontos && (!isFinger(n) || lado === n.slice(-1));      // pontos dos dedos aparecem quando a mão daquele lado está escolhida
+      d.visible = !window.__v9ativo && mostrarPontos && (!isFinger(n) || lado === n.slice(-1));      // pontos dos dedos aparecem quando a mão daquele lado está escolhida
       bones[n].getWorldPosition(tmp); d.position.copy(tmp);
       d.material.color.set(d.userData.bone === selected ? 0x5b3a2e : 0xf4b642);
     }
@@ -1271,6 +1308,7 @@ ${fila}`;
   let downAt = null;
   canvas.addEventListener('pointerdown', (e) => { downAt = [e.clientX, e.clientY]; });
   canvas.addEventListener('pointerup', (e) => {
+    if (window.__v9ativo) return;
     if (ik.dragging) return;
     if (!downAt || gizmo.dragging) return;
     if (Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 4) return;   // foi giro de câmera
@@ -1335,7 +1373,7 @@ ${fila}`;
     ombroAuto(); updateMorphs(); syncSliders();
   }
   canvas.addEventListener('pointerdown', (e) => {
-    if (!ik.on) return;
+    if (!ik.on || window.__v9ativo) return;
     const n = screenPick(e, Object.keys(CHAINS), e.pointerType === 'touch' ? 44 : 22); if (!n) return;
     ik.dragging = true; ik.end = n; ik.chain = CHAINS[n]; orbit.enabled = false; canvas.setPointerCapture(e.pointerId);
     const w = bones[n].getWorldPosition(new THREE.Vector3()); ik.plane.setFromNormalAndCoplanarPoint(camera.getWorldDirection(new THREE.Vector3()), w);
@@ -1351,6 +1389,7 @@ ${fila}`;
 
   // ---------- interface
   function select(n) {
+    if (n && window.__v9ativo) return;
     if (n && travados.has(n)) { $('selChip').innerHTML = `<span>Travada:</span> ${label(n)}`; return; }
     selected = n;
     if (n) { gizmo.attach(bones[n]); $('boneSel').value = n; } else gizmo.detach();
@@ -1647,6 +1686,7 @@ ${fila}`;
     const t = document.querySelector(`.tab[data-tab="${id}"]`); if (!t || t.hidden) return;
     document.querySelectorAll('.tab').forEach((x) => x.setAttribute('aria-selected', String(x === t)));
     document.querySelectorAll('.pane').forEach((p) => p.hidden = p.dataset.pane !== id);
+    if (window.__v9aba) window.__v9aba(id);
     const bar = t.parentElement; bar.scrollLeft = Math.max(0, t.offsetLeft - (bar.clientWidth - t.offsetWidth) / 2);
   }
   document.querySelectorAll('.tab').forEach((t) => t.onclick = () => abrirAba(t.dataset.tab));
@@ -1864,12 +1904,188 @@ ${fila}`;
       evalAt(time); updateTime();
     }
     if (tocandoArquivo && mixer) { mixer.update(dt); updateMorphs(); }
+    if (window.__v9tick) window.__v9tick(dt);
     orbit.update(); updateDots(); renderer.render(scene, camera);
     requestAnimationFrame(frame);
   }
   resize(); requestAnimationFrame(frame);
   window.__camera = camera;
-  window.__kumo = { OLHOS, olhoRest, restPos, CORRETIVOS, corretivos, aplicaCauda, tocarArquivo, pararArquivo, mixer: () => mixer, clipes: () => clipes, ctrlSet, olharOlhos, bones, rest, select, PRESETS, afterPose, pose: () => pose(), keys, dots: () => dots, mirrorAll, setAxis, histGo, applyPoseExt: (p) => applyPose(p),
+  window.__kumo = { scene, orbit, canvas, camera: () => camera, raizV8: () => raizV8, abrirAba, el, OLHOS, olhoRest, restPos, CORRETIVOS, corretivos, aplicaCauda, tocarArquivo, pararArquivo, mixer: () => mixer, clipes: () => clipes, ctrlSet, olharOlhos, bones, rest, select, PRESETS, afterPose, pose: () => pose(), keys, dots: () => dots, mirrorAll, setAxis, histGo, applyPoseExt: (p) => applyPose(p),
     morphs: () => { const o = {}; for (const [ob, ms] of Object.entries(morphAlvos)) for (const [k, i] of Object.entries(ms[0].morphTargetDictionary)) o[ob + '|' + k] = ms[0].morphTargetInfluences[i]; return o; } };   // usado pelos testes
 })();
 </script>
+
+
+<script>
+// ---------- Aba Kumo v9: o modelo novo no mesmo palco, e a marcação da boca (linha do corte e área), salva no banco
+(() => {
+  const K = window.__kumo; if (!K) return;
+  const $ = (id) => document.getElementById(id);
+  const { scene, orbit, canvas } = K;
+  // coordenadas: o GLB tem y para cima; o Blender, z para cima e a frente do Kumo em −y
+  const paraBlender = (v) => [+(v.x.toFixed(4)), +(-v.z).toFixed(4), +(v.y.toFixed(4))];
+  const doBlender = (a) => new THREE.Vector3(a[0], a[2], -a[1]);
+  const LINHA_ATUAL = { xc: -0.0917, z: [1.3745, -1.4444, 7.1898], u: 0.37 };   // estudo/boca/ficha_boca.json
+  let raiz = null, malhas = [], mixer = null, clipes = {}, tocando = null, carregado = false, ativo = false;
+  let modo = 'nada', linha = [], area = [], salvo = null, db = null, podeEscrever = false;
+  const grupoMarcas = new THREE.Group(); grupoMarcas.renderOrder = 20; scene.add(grupoMarcas); grupoMarcas.visible = false;
+  const NOMES = { Piscar: 'Piscar', Boca_Abrir: 'Abrir a boca', Lingua_Lancar: 'Lançar a língua', Cauda_Esticar: 'Esticar a cauda', Cauda_Onda: 'Cauda em onda', Cauda_Curva: 'Cauda em curva', Caminhar: 'Caminhar', Correr: 'Correr', Pular: 'Pular', Pose_Apresentacao: 'Apresentação' };
+
+  function status(t) { $('v9Status').textContent = t; }
+  function carregar(i) {
+    const fontes = ['kumo_v9.wasm', '../../v9-novo/central/kumo_v9.glb'];
+    new THREE.GLTFLoader().load(fontes[i], montar, (e) => { if (e.total) status(`Carregando o v9… ${Math.round(e.loaded / e.total * 100)}%`); },
+      () => { if (i + 1 < fontes.length) carregar(i + 1); else status('Não consegui abrir o modelo v9.'); });
+  }
+  function montar(g) {
+    raiz = g.scene; raiz.visible = ativo; scene.add(raiz);
+    raiz.traverse((o) => { if (o.isMesh) { o.frustumCulled = false; malhas.push(o); } });
+    mixer = new THREE.AnimationMixer(raiz);
+    for (const c of g.animations) clipes[c.name] = c;
+    const box = $('v9Anims');
+    for (const n of Object.keys(NOMES)) if (clipes[n]) {
+      const b = document.createElement('button'); b.className = 'chip'; b.textContent = NOMES[n]; b.setAttribute('aria-pressed', 'false');
+      b.onclick = () => tocar(n, b); box.appendChild(b);
+    }
+    carregado = true; status(''); desenharAtual(); desenhar();
+  }
+  // poses paradas a partir das ações do arquivo (mesmas contas do Blender): boca e piscar
+  const FPS = 24;
+  const fixas = {};
+  function fixa(nome, quadro) {
+    if (!clipes[nome]) return;
+    const a = fixas[nome] || (fixas[nome] = mixer.clipAction(clipes[nome]));
+    a.enabled = true; a.setEffectiveWeight(quadro > 0 ? 1 : 0); a.play(); a.paused = true; a.time = Math.max(0, quadro - 1) / FPS;
+  }
+  function aplicarSliders() {
+    if (!mixer || tocando) return;
+    const b = +$('v9Boca').value, p = +$('v9Pisca').value;
+    $('ov9Boca').textContent = Math.round(b * 100) + '%'; $('ov9Pisca').textContent = Math.round(p * 100) + '%';
+    fixa('Boca_Abrir', b > 0 ? 1 + 6 * b : 0); fixa('Piscar', p > 0 ? 1 + 3 * p : 0);
+    mixer.update(0);
+  }
+  function repouso() {
+    if (!mixer) return; mixer.stopAllAction(); for (const k in fixas) delete fixas[k];
+    tocando = null; $('v9Parar').disabled = true; document.querySelectorAll('#v9Anims .chip').forEach((x) => x.setAttribute('aria-pressed', 'false'));
+    raiz.traverse((o) => { if (o.isSkinnedMesh) o.skeleton.pose(); });
+  }
+  function tocar(nome, btn) {
+    if (modo !== 'nada') escolherModo('nada');
+    repouso(); $('v9Boca').value = 0; $('v9Pisca').value = 0; aplicarSliders();
+    const a = mixer.clipAction(clipes[nome]); a.reset(); a.setLoop(/Caminhar|Correr|Onda/.test(nome) ? THREE.LoopRepeat : THREE.LoopOnce); a.clampWhenFinished = true; a.play();
+    tocando = nome; $('v9Parar').disabled = false; btn.setAttribute('aria-pressed', 'true');
+  }
+  $('v9Parar').onclick = () => { repouso(); aplicarSliders(); };
+  $('v9Boca').oninput = aplicarSliders; $('v9Pisca').oninput = aplicarSliders;
+  function olhar(alvo, dist) {
+    const cam = K.camera(); const dir = cam.position.clone().sub(orbit.target).normalize();
+    orbit.target.copy(alvo); cam.position.copy(alvo).add(dir.multiplyScalar(dist)); orbit.update();
+  }
+  $('v9Rosto').onclick = () => { const cam = K.camera(); orbit.target.set(-0.09, 1.38, 0.15); cam.position.set(-0.09 + 0.35, 1.45, 1.45); orbit.update(); };
+  $('v9Corpo').onclick = () => { const cam = K.camera(); orbit.target.set(0, 1.0, 0); cam.position.set(1.4, 1.3, 4.2); orbit.update(); };
+
+  // ---------- trocar de modelo com a aba
+  window.__v9aba = (id) => {
+    ativo = id === 'v9'; window.__v9ativo = ativo; document.body.classList.toggle('v9', ativo);
+    const v8 = K.raizV8(); if (v8) v8.visible = !ativo;
+    if (raiz) raiz.visible = ativo; grupoMarcas.visible = ativo;
+    if (ativo) { K.select && K.select(null); if (!raiz && !carregar.feito) { carregar.feito = true; carregar(0); } }
+  };
+  window.__v9tick = (dt) => { if (ativo && mixer && tocando) mixer.update(dt); };
+
+  // ---------- marcação
+  function escolherModo(m) {
+    modo = m;
+    for (const [id, v] of [['v9mLinha', 'linha'], ['v9mArea', 'area'], ['v9mNada', 'nada']]) $(id).setAttribute('aria-pressed', String(m === v));
+    if (m !== 'nada') { repouso(); $('v9Boca').value = 0; $('v9Pisca').value = 0; aplicarSliders(); }   // marca-se com a boca fechada (posição de repouso)
+    contar();
+  }
+  $('v9mLinha').onclick = () => escolherModo('linha'); $('v9mArea').onclick = () => escolherModo('area'); $('v9mNada').onclick = () => escolherModo('nada');
+  const lista = () => (modo === 'area' ? area : linha);
+  $('v9mDesfazer').onclick = () => { (modo === 'area' ? area : linha).pop(); desenhar(); };
+  $('v9mLimpar').onclick = () => { if (modo === 'area') area = []; else if (modo === 'linha') linha = []; else { linha = []; area = []; } desenhar(); };
+  $('v9mAtual').onchange = () => { if (atual) atual.visible = $('v9mAtual').checked; };
+
+  const ray = new THREE.Raycaster(), ptr = new THREE.Vector2(); let baixo = null;
+  canvas.addEventListener('pointerdown', (e) => { if (ativo) baixo = [e.clientX, e.clientY]; });
+  canvas.addEventListener('pointerup', (e) => {
+    if (!ativo || modo === 'nada' || !baixo || !raiz) return;
+    if (Math.hypot(e.clientX - baixo[0], e.clientY - baixo[1]) > 6) return;     // foi giro de câmera
+    const r = canvas.getBoundingClientRect();
+    ptr.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    ray.setFromCamera(ptr, K.camera());
+    const hit = ray.intersectObjects(malhas, false)[0]; if (!hit) return;
+    lista().push(paraBlender(hit.point)); desenhar();
+  });
+
+  const geoPt = new THREE.SphereGeometry(1, 12, 8);
+  const cores = { linha: 0xf4b642, area: 0x2f9e5b, atual: 0x8a8a8a };
+  function bolinha(p, cor, r) { const m = new THREE.Mesh(geoPt, new THREE.MeshBasicMaterial({ color: cor, depthTest: false, transparent: true, opacity: 0.95 })); m.position.copy(p); m.scale.setScalar(r); m.renderOrder = 21; return m; }
+  function traco(pts, cor, fechado) {
+    const g = new THREE.BufferGeometry().setFromPoints(fechado && pts.length > 2 ? [...pts, pts[0]] : pts);
+    const l = new THREE.Line(g, new THREE.LineBasicMaterial({ color: cor, depthTest: false, transparent: true })); l.renderOrder = 21; return l;
+  }
+  const marcas = new THREE.Group(); grupoMarcas.add(marcas);
+  function desenhar() {
+    marcas.clear();
+    const L = linha.map(doBlender), A = area.map(doBlender);
+    L.forEach((p, i) => marcas.add(bolinha(p, cores.linha, i === 0 || i === L.length - 1 ? 0.011 : 0.007)));
+    if (L.length > 1) marcas.add(traco(L, cores.linha, false));
+    A.forEach((p) => marcas.add(bolinha(p, cores.area, 0.007)));
+    if (A.length > 1) marcas.add(traco(A, cores.area, true));
+    contar();
+  }
+  function contar() {
+    const t = { linha: 'Marcando a linha do corte', area: 'Marcando a área da boca', nada: 'Só olhando' }[modo];
+    $('v9mConta').textContent = `${t} · linha: ${linha.length} pontos · área: ${area.length} pontos` + (salvo ? ` · última salva: ${new Date(salvo.atualizado).toLocaleString('pt-BR')}` : '');
+  }
+  // o corte que está no modelo agora: a curva da ficha, posta na pele por um raio vindo da frente
+  let atual = null;
+  function desenharAtual() {
+    const pts = [], rc = new THREE.Raycaster();
+    raiz.updateMatrixWorld(true);
+    for (let k = 0; k <= 40; k++) {
+      const u = -LINHA_ATUAL.u + 2 * LINHA_ATUAL.u * k / 40, x = LINHA_ATUAL.xc + u, z = LINHA_ATUAL.z[0] + LINHA_ATUAL.z[1] * u * u + LINHA_ATUAL.z[2] * u ** 4;
+      rc.set(new THREE.Vector3(x, z, 2), new THREE.Vector3(0, 0, -1));
+      const h = rc.intersectObjects(malhas, false)[0]; if (h) pts.push(h.point);
+    }
+    atual = new THREE.Group(); atual.add(traco(pts, cores.atual, false)); pts.forEach((q) => atual.add(bolinha(q, 0x4a4a4a, 0.0035))); atual.visible = $('v9mAtual').checked; grupoMarcas.add(atual);
+  }
+
+  // ---------- banco: coleção boca_marcas (documento "atual" + um histórico por data)
+  async function iniciarBanco() {
+    if (!window.claude || !window.claude.use) { $('v9mStatus').textContent = 'Para salvar, abra a página pelo claude.ai.'; $('v9mSalvar').disabled = true; return; }
+    db = await claude.use('db');
+    if (!db) { $('v9mStatus').textContent = 'Entre na sua conta do claude.ai para salvar a marcação.'; $('v9mSalvar').disabled = true; return; }
+    const u = await claude.use('user'); podeEscrever = !!(u && (u.isOwner() || u.can('data.write') === true));
+    $('v9mSalvar').disabled = !podeEscrever; if (!podeEscrever) $('v9mStatus').textContent = 'Só o dono da página salva marcações.';
+    db.collection('boca_marcas').doc('atual').onSnapshot((d) => {
+      const novo = d.exists ? d.data() : null; const primeira = salvo === null;
+      salvo = novo;
+      if (primeira && novo && !linha.length && !area.length) voltar();
+      contar();
+    }, () => {});
+  }
+  function voltar() {
+    if (!salvo) { $('v9mStatus').textContent = 'Ainda não há marcação salva.'; return; }
+    linha = (salvo.linha || []).map((p) => p.slice()); area = (salvo.area || []).map((p) => p.slice()); $('v9mNota').value = salvo.nota || ''; desenhar();
+  }
+  $('v9mVoltar').onclick = voltar;
+  $('v9mSalvar').onclick = async () => {
+    if (!db || !podeEscrever) return;
+    if (linha.length && linha.length < 3) { $('v9mStatus').textContent = 'A linha do corte precisa de pelo menos 3 pontos (os dois cantos e o meio).'; return; }
+    if (area.length && area.length < 4) { $('v9mStatus').textContent = 'A área precisa de pelo menos 4 pontos em volta da boca.'; return; }
+    const doc = { linha, area, nota: $('v9mNota').value.trim(), modelo: 'v9', coordenadas: 'blender (x, y, z), metros, frente em -y', atualizado: new Date().toISOString() };
+    $('v9mSalvar').disabled = true; $('v9mStatus').textContent = 'Salvando…';
+    try {
+      await db.collection('boca_marcas').doc('atual').set(doc);
+      await db.collection('boca_marcas').doc('h' + Date.now()).set(doc);
+      $('v9mStatus').textContent = 'Marcação salva. Peça na conversa: “use a marcação da boca”.';
+    } catch (err) { $('v9mStatus').textContent = 'Não consegui salvar: ' + (err && err.code ? err.code : 'erro'); }
+    $('v9mSalvar').disabled = false;
+  };
+  iniciarBanco(); escolherModo('nada');
+  window.__v9 = { linha: () => linha, area: () => area, escolherModo, raiz: () => raiz };   // usado pelos testes
+})();
+</script>
+</body></html>

@@ -28,6 +28,34 @@ REG_Z = (1.12, 1.50)
 def z_linha(u): return LINHA[0] + LINHA[1] * u * u + LINHA[2] * u ** 4
 
 
+# ---- marcação do Caio na Central (aba Kumo v9 → Marcar a boca), salva em JSON:
+#   MARCAS=estudo/boca/marcas_caio.json  (linha: pontos de um canto ao outro; area: contorno; coordenadas do Blender)
+# a linha marcada substitui a curva: z na linha = interpolação dos pontos por x; os cantos são o 1º e o último ponto.
+# a área limita o corte e a mandíbula: fora dela (vista de frente, em x-z) nada se mexe.
+import os
+MARCAS = None
+if os.environ.get('MARCAS'):
+    MARCAS = json.load(open(os.environ['MARCAS']))
+AREA = None
+if MARCAS and len(MARCAS.get('linha') or []) >= 3:
+    _L = sorted(MARCAS['linha'], key=lambda q: q[0])
+    _xs = [q[0] for q in _L]; _zs = [q[2] for q in _L]
+    XC = (_xs[0] + _xs[-1]) / 2; U_CANTO = (_xs[-1] - _xs[0]) / 2
+    def z_linha(u):
+        return float(np.interp(XC + u, _xs, _zs))
+    print('MARCAS linha', len(_L), 'xc', round(XC, 4), 'u_canto', round(U_CANTO, 4))
+if MARCAS and len(MARCAS.get('area') or []) >= 4:
+    AREA = [(q[0], q[2]) for q in MARCAS['area']]
+    print('MARCAS area', len(AREA))
+def na_area(p):
+    if AREA is None: return True
+    x, z = p.x, p.z; dentro = False; n = len(AREA)
+    for i in range(n):
+        (x1, z1), (x2, z2) = AREA[i], AREA[(i + 1) % n]
+        if (z1 > z) != (z2 > z) and x < x1 + (z - z1) * (x2 - x1) / (z2 - z1): dentro = not dentro
+    return dentro
+
+
 mw = o.matrix_world; mwi = mw.inverted()
 # normais personalizadas por vértice (o corte cria laços novos; no fim são refeitas)
 cn_v = {}
@@ -51,6 +79,7 @@ while fila_:
 print('PALPEBRAS vertices', len(PALV))
 # (a pálpebra não é mexida: afundar a parte escondida dela muda o piscar)
 def na_regiao(v):
+    if not na_area(W(v)): return False
     if v in PALV: return False
     p = W(v); return p.y < REG_Y and REG_Z[0] < p.z < REG_Z[1] and abs(p.x - XC) < U_CANTO + 0.08
 
@@ -122,7 +151,7 @@ for v in bm.verts:
     s2 = suave((U_CANTO + 0.04 - u) / 0.12)
     s3 = suave((0.02 - p.y) / 0.12)
     s4 = suave((p.z - 1.02) / 0.08)          # o pescoço fica com a cabeça/pescoço
-    sh = s1 * s2 * s3 * s4
+    sh = s1 * s2 * s3 * s4 * (1.0 if na_area(p) else 0.0)
     if sh <= 0.001: continue
     hw = v[dl][Hh]; v[dl][J] = hw * sh; v[dl][Hh] = hw * (1 - sh)
     if v[dl][Hh] < 1e-4: del v[dl][Hh]
