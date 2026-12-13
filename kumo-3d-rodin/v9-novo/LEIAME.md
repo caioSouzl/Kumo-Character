@@ -141,3 +141,13 @@ Fotos: `fotos/boca_aberta_fechada.png` (em cima aberta, embaixo fechada) e `foto
 Marcação lida do banco da Central (`estudo/boca/marcas_caio.json`: linha com 32 pontos, área com 27). Boca mais estreita que o corte anterior (cantos em x −0,256 e 0,083). `boca.py` agora aceita a linha na borda da área (margem de 3 cm para o corte; pesos da mandíbula caem suavemente em 3 cm fora da área, e a linha desce inteira).
 
 Resultado em teste: `estudo/boca/v9_marcacao_caio.blend` (10.666 triângulos), foto `fotos/boca_marcacao_caio.png`. A Central já mostra este v9 (`central/kumo_v9.glb`); o GLB do corte anterior ficou em `central/kumo_v9_corte_antigo.glb`. O `kumo_v9.blend` só é trocado depois da aprovação.
+
+### Boca mais anatômica (13/12)
+
+Pedido do Caio sobre a marcação dele:
+- A abertura agora tem forma de lente, e não de retângulo. O queixo desce inteiro, como uma mandíbula rígida. A beira do lábio de baixo segue um arco: abre por inteiro no meio e vai a zero nos cantos, então a comissura estica.
+- Por dentro, o céu da boca tem forma de cúpula, a língua é abaulada (ponta e dorso), a garganta é mais funda e há um sulco atrás do lábio de baixo. Todos os perfis são redondos, com 18 colunas.
+- O fundo da boca (K) fica na altura da linha. Antes, a costura do céu da boca cruzava o lábio de baixo e aparecia como pontinhos com a boca fechada.
+- Cada face é posta de um lado da linha pelos vértices que não estão nela. Isso tirou um filete verde que esticava no canto esquerdo. Perto dos cantos, o que fica acima da linha não vai para a mandíbula.
+
+Resultado: `estudo/boca/v9_marcacao_caio.blend` (10.692 triângulos), foto em `fotos/boca_anatomica.png`. O resultado já está na Central.

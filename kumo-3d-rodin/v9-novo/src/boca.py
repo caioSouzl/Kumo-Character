@@ -136,8 +136,10 @@ for v in linha:
 uvl = bm.loops.layers.uv.active
 for fc in list(bm.faces):
     if not any(v in copia for v in fc.verts): continue
-    cen = sum((W(v) for v in fc.verts), Vector()) / len(fc.verts)
-    if cen.z - z_linha(cen.x - XC) >= 0: continue          # face de cima: fica
+    fora = [v for v in fc.verts if v not in novos]      # o lado da face vem dos vértices que não estão na linha
+    if fora: lado = sum(f(v) for v in fora) / len(fora)
+    else: cen = sum((W(v) for v in fc.verts), Vector()) / len(fc.verts); lado = cen.z - z_linha(cen.x - XC)
+    if lado >= 0: continue          # face de cima: fica
     vs = [copia.get(v, v) for v in fc.verts]; uvs = [l[uvl].uv.copy() for l in fc.loops]
     smooth = fc.smooth; mat = fc.material_index
     bm.faces.remove(fc)
@@ -160,15 +162,20 @@ while fila:
         w = e.other_vert(v)
         if w in baixo or w in cantos or w in copia: continue      # copia (chaves) = vértices de cima da linha
         p = W(w)
+        if f(w) > -0.002 and abs(W(w).x - XC) > 0.5 * U_CANTO: continue   # perto dos cantos, acima da linha (o corte não separou ali): é lábio de cima
         if abs(p.x - XC) < U_CANTO - 0.005 and p.y < 0.02 and p.z > 1.02: baixo.add(w); fila.append(w)
 print('LABIO_BAIXO', len(baixo))
 for v in bm.verts:
     if dl is None or Hh not in v[dl] or v in PALV: continue
     p = W(v); u = abs(p.x - XC)
-    if v in baixo: s1 = 1.0
-    elif u >= U_CANTO - 0.005: s1 = suave((-f(v) - 0.04) / 0.03)    # bochecha além dos cantos, só bem abaixo da linha
-    else: s1 = 0.0
-    s2 = suave((U_CANTO + 0.04 - u) / 0.12)
+    # abertura anatômica: o queixo desce inteiro (mandíbula rígida) e a beira do lábio de baixo segue um arco,
+    # cheia no meio e indo a zero nos cantos (a comissura estica): a boca abre em forma de lente, não de retângulo
+    if v in baixo:
+        w_borda = max(0.0, 1.0 - (u / U_CANTO) ** 2) ** 0.5
+        s1 = w_borda + (1.0 - w_borda) * suave(-f(v) / 0.07); s2 = 1.0
+    else:
+        s1 = suave((-f(v) - 0.04) / 0.03) if u >= U_CANTO - 0.005 else 0.0    # bochecha além dos cantos, só bem abaixo da linha
+        s2 = suave((U_CANTO + 0.04 - u) / 0.12)
     s3 = suave((0.02 - p.y) / 0.12)
     s4 = suave((p.z - 1.02) / 0.08)          # o pescoço fica com a cabeça/pescoço
     ga = 1.0 if v in copias else 1.0 - suave(dist_area(p) / 0.03)   # a linha marcada fica na borda da área: ela desce inteira
@@ -203,8 +210,9 @@ while True:
     ordem.append(nx[0]); vist.add(nx[0])
 print('ORDEM', len(ordem), 'fim é canto', ordem[-1] in cantos)
 cima = ordem; baixo_l = [copia.get(v, v) for v in ordem]
-K = Vector((XC, 0.02, 1.30))          # para onde a boca afunda (dentro da cabeça, atrás dos cantos)
-M = 12                                 # colunas da bolsa
+K = Vector((XC, 0.02, sum(W(v).z for v in cima) / len(cima) - 0.015))   # para onde a boca afunda: atrás dos cantos, na altura da linha
+# (abaixo dela, a costura do céu da boca cruzava o lábio de baixo e aparecia como pontinhos com a boca fechada)
+M = 18                                 # colunas da bolsa
 def reamostra(vs, m):
     P_ = [W(v) for v in vs]; d = [0.0]
     for i in range(1, len(P_)): d.append(d[-1] + (P_[i] - P_[i - 1]).length)
@@ -218,9 +226,13 @@ def fila(frac, dz):
     pts = []
     for k, p in enumerate(base):
         borda = min(k, M - k) / (M / 2)      # 0 nos cantos, 1 no meio
-        q = p.lerp(K, frac * (0.35 + 0.65 * borda)); q.z += dz * borda; pts.append(q)
+        r = 1 - (1 - borda) ** 2                # perfil redondo (cúpula / língua abaulada), não em V
+        q = p.lerp(K, frac * (0.35 + 0.65 * r)); q.z += dz * r; pts.append(q)
     return pts
-F_U1, F_U2, F_L2, F_L1 = fila(0.45, 0.03), fila(0.85, 0.04), fila(0.85, -0.06), fila(0.45, -0.05)
+F_U1, F_U2 = fila(0.45, 0.035), fila(0.85, 0.045)          # céu da boca em cúpula
+F_L3 = fila(0.95, -0.08)                                     # fundo da garganta, mais baixo que a língua
+F_T2, F_T1 = fila(0.65, -0.012), fila(0.32, -0.018)          # dorso e ponta da língua (abaulada)
+F_L1 = fila(0.10, -0.035)                                    # sulco atrás do lábio de baixo
 # nos lados o fundo do olho chega perto da linha da boca: a pálpebra de baixo (escondida sob a pele) e
 # as bordas soltas da órbita ficam logo acima ou abaixo da linha. O céu da boca passa por baixo delas,
 # com a altura alisada entre colunas (senão vira dobra).
@@ -238,8 +250,16 @@ def abaixo(pts, base_pts):
         for k in range(1, len(novo) - 1):
             novo[k].z = min(zz[k], (zz[k - 1] + 2 * zz[k] + zz[k + 1]) / 4)
     return novo
-F_U0 = abaixo(fila(0.12, 0.0), base); F_U1 = abaixo(F_U1, base); F_U2 = abaixo(F_U2, base)
-F_L2 = [l if l.z < u.z - 0.03 else Vector((l.x, l.y, u.z - 0.03)) for l, u in zip(F_L2, F_U2)]
+F_U0 = abaixo(fila(0.12, 0.008), base); F_U1 = abaixo(F_U1, base); F_U2 = abaixo(F_U2, base)
+F_T2 = [l if l.z < u.z - 0.02 else Vector((l.x, l.y, u.z - 0.02)) for l, u in zip(F_T2, F_U2)]
+F_T1 = [l if l.z < u.z - 0.02 else Vector((l.x, l.y, u.z - 0.02)) for l, u in zip(F_T1, F_U1)]
+F_L3 = [l if l.z < u.z - 0.04 else Vector((l.x, l.y, u.z - 0.04)) for l, u in zip(F_L3, F_U2)]
+def alisa(pts, n=3):
+    for _ in range(n):
+        zz = [q.z for q in pts]
+        for k in range(1, len(pts) - 1): pts[k].z = (zz[k - 1] + 2 * zz[k] + zz[k + 1]) / 4
+    return pts
+F_T2, F_T1, F_L3 = alisa(F_T2), alisa(F_T1), alisa(F_L3)
 print('TETO pontos', len(teto_pts), 'U0 z', [round(q.z, 3) for q in F_U0], 'U1 z', [round(q.z, 3) for q in F_U1])
 # vértices (os cantos são os mesmos da linha)
 gJ, gH = J, Hh
@@ -250,10 +270,11 @@ def vnovo(p, wj):
     return v
 def fila_vs(pts, jaw):
     # perto dos cantos o chão da boca acompanha o lábio de baixo, que ali vai passando da mandíbula para a cabeça
-    vs = [cantos_o[0]] + [vnovo(p, suave(min(k, M - k) / (M / 2) * 1.6) if jaw else 0.0) for k, p in enumerate(pts) if 0 < k < M] + [cantos_o[1]]; return vs
+    vs = [cantos_o[0]] + [vnovo(p, min(1.0, (1.0 - (1.0 - min(k, M - k) / (M / 2)) ** 2) ** 0.5 * 1.25) if jaw else 0.0) for k, p in enumerate(pts) if 0 < k < M] + [cantos_o[1]]; return vs
 cantos_o = (ordem[0], ordem[-1])
 U0 = fila_vs(F_U0, False)
-U1, U2, L2, L1 = fila_vs(F_U1, False), fila_vs(F_U2, False), fila_vs(F_L2, True), fila_vs(F_L1, True)
+U1, U2 = fila_vs(F_U1, False), fila_vs(F_U2, False)
+L3, T2, T1, L1 = fila_vs(F_L3, True), fila_vs(F_T2, True), fila_vs(F_T1, True), fila_vs(F_L1, True)
 # cor: céu e fundo vermelho escuro, chão rosa (língua). Pontos de UV no canto livre da textura (pintado abaixo)
 UV_VERM, UV_ROSA = (40 / 2048, 14 / 2048), (230 / 2048, 14 / 2048)
 bolsa = []
@@ -279,8 +300,8 @@ def ziper(A, B, uvp):
             face((A[i], A[i + 1], B[j]), uvp); i += 1
         else:
             face((A[i], B[j + 1], B[j]), uvp); j += 1
-ziper(cima, U0, UV_VERM); faixa(U0, U1, UV_VERM); faixa(U1, U2, UV_VERM); faixa(U2, L2, UV_VERM)
-faixa(L2, L1, UV_ROSA); ziper(baixo_l, L1, UV_ROSA)
+ziper(cima, U0, UV_VERM); faixa(U0, U1, UV_VERM); faixa(U1, U2, UV_VERM); faixa(U2, L3, UV_VERM)
+faixa(L3, T2, UV_VERM); faixa(T2, T1, UV_ROSA); faixa(T1, L1, UV_ROSA); ziper(baixo_l, L1, UV_ROSA)
 # normais da bolsa para dentro da boca (para o meio dela)
 Kb = sum((W(v) for fc in bolsa for v in fc.verts), Vector()) / sum(len(fc.verts) for fc in bolsa)
 for fc in bolsa:
