@@ -151,3 +151,20 @@ Pedido do Caio sobre a marcação dele:
 - Cada face é posta de um lado da linha pelos vértices que não estão nela. Isso tirou um filete verde que esticava no canto esquerdo. Perto dos cantos, o que fica acima da linha não vai para a mandíbula.
 
 Resultado: `estudo/boca/v9_marcacao_caio.blend` (10.692 triângulos), foto em `fotos/boca_anatomica.png`. O resultado já está na Central.
+
+## Cabeça alinhada, base da cauda e mandíbula em cunha (14/12)
+
+Pedidos do Caio (fotos da Central e desenho no IbisPaint):
+
+- **Cabeça alinhada com o tronco.** Vista de frente, o meio da cabeça ficava ~6 cm para a direita da linha da barriga. `src/alinhar.py` desloca a cabeça 6,5 cm (`DX=-0.065`), com transição suave no pescoço (z 1,04 → 1,18), e leva junto os ossos da cabeça (olhos, pálpebras, mandíbula, corretivos e `MCH_cabeca_*`). Também testei girar a cabeça em vez de deslocar: alinhava os olhos, mas alargava o contorno; o deslocamento ficou melhor.
+- **Base da cauda na linha das cristas.** A raiz da cauda nascia à esquerda da coluna. Ela vai 7 cm para o meio (`CAUDA_DX=-0.07`), e o deslocamento some ao longo dos 5 primeiros ossos da cauda; a ponta e o caracol não mudam.
+- **Mandíbula em cunha.** Antes, a parte de baixo descia como uma placa reta. Agora a articulação fica 13 cm atrás dos cantos da boca, na altura da parte de baixo da cabeça. Por isso o queixo gira inteiro e a parte de baixo desce em rampa da ponta até a garganta, como no desenho. A boca abre até 45° (ação `Boca_Abrir`), e o limite do osso passou a −50°. Variáveis em `src/boca.py`: `PIVO_DY`, `PIVO_Z`, `BOCA_GRAUS`.
+
+```
+DX=-0.065 CAUDA_DX=-0.07 blender -b estudo/boca/v9_antes_da_boca.blend --python src/alinhar.py -- alinhado.blend estudo/boca/marcas_caio.json marcas.json
+MARCAS=marcas.json blender -b alinhado.blend --python src/boca.py -- boca.blend ficha.json
+blender -b boca.blend --python src/simplificar_cabeca.py -- s.blend
+blender -b s.blend --python central/exportar_central.py -- central/kumo_v9.glb
+```
+
+Conferência: 10.588 triângulos (limite 10.742), no máximo 4 ossos por vértice, 1 face esticada (2,9×, no canto direito) a 45°, pálpebras sem mudança (só acompanham a cabeça). Resultado: `estudo/boca/v9_cunha_alinhado.blend`; fotos `fotos/alinhamento_cabeca_cauda.png` e `fotos/mandibula_cunha.png`. A Central abre a boca do v9 até 50° (o v8 continua até 35°). O `kumo_v9.blend` oficial só será trocado depois da aprovação.

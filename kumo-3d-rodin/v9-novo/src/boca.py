@@ -153,6 +153,14 @@ gid = {g.name: g.index for g in o.vertex_groups}
 if 'jaw' not in gid: gid['jaw'] = o.vertex_groups.new(name='jaw').index
 J, Hh = gid['jaw'], gid['head']
 n_jaw = 0
+# mandíbula em cunha (desenho do Caio, 14/12): a articulação fica nos cantos da boca, não atrás deles.
+# o queixo gira inteiro em volta dela; atrás e abaixo da articulação o peso some aos poucos,
+# então a parte de baixo desce em rampa da ponta do queixo até a garganta (sem degrau).
+_cc = [W(v) for v in cantos]
+PIVO_DY = float(os.environ.get('PIVO_DY', '0.13'))   # atrás dos cantos
+PIVO = Vector((XC, sum(q.y for q in _cc) / len(_cc) + PIVO_DY, float(os.environ.get('PIVO_Z', '1.24'))))
+print('PIVO', tuple(round(c, 3) for c in PIVO))
+Z_AREA_MIN = min(q[1] for q in AREA) if AREA else -1e9
 # lábio de baixo = o que está ligado às cópias sem passar pelo corte nem pelos cantos.
 # (não dá para usar só "abaixo da linha": a beira do lábio de cima dobra para baixo da linha)
 baixo = set(copias); fila = list(copias)
@@ -176,9 +184,9 @@ for v in bm.verts:
     else:
         s1 = suave((-f(v) - 0.04) / 0.03) if u >= U_CANTO - 0.005 else 0.0    # bochecha além dos cantos, só bem abaixo da linha
         s2 = suave((U_CANTO + 0.04 - u) / 0.12)
-    s3 = suave((0.02 - p.y) / 0.12)
-    s4 = suave((p.z - 1.02) / 0.08)          # o pescoço fica com a cabeça/pescoço
-    ga = 1.0 if v in copias else 1.0 - suave(dist_area(p) / 0.03)   # a linha marcada fica na borda da área: ela desce inteira
+    s3 = suave((PIVO.y + 0.03 - p.y) / 0.12)                  # atrás da articulação vai para a garganta
+    s4 = suave((p.z - (PIVO.z - 0.12)) / 0.10)                # bem abaixo dela fica o pescoço
+    ga = 1.0 if v in copias else 1.0 - suave(dist_area(p) / (0.10 if p.z < Z_AREA_MIN + 0.01 else 0.03))   # abaixo da área: rampa larga
     sh = s1 * s2 * s3 * s4 * ga
     if sh <= 0.001: continue
     hw = v[dl][Hh]; v[dl][J] = hw * sh; v[dl][Hh] = hw * (1 - sh)
@@ -197,8 +205,7 @@ for v in bm.verts:
     if tot > 0:
         for g in list(d.keys()): d[g] = d[g] / tot
 print('PESOS cortados', n_cort)
-PIVO = Vector((XC, -0.10, 1.31))
-ficha = {'pivo_mandibula': list(PIVO), 'jaw_vertices': n_jaw, 'linha': {'xc': XC, 'z_coef': LINHA, 'u_canto': U_CANTO}, 'vertices_linha': len(linha), 'separados': len(copia)}
+ficha = {'jaw_vertices': n_jaw, 'linha': {'xc': XC, 'z_coef': LINHA, 'u_canto': U_CANTO}, 'vertices_linha': len(linha), 'separados': len(copia)}
 
 # ---- 5) bolsa da boca: céu da boca, fundo (garganta) e chão com a língua, presa aos lábios
 # linha em ordem, de um canto ao outro (cadeia de arestas da linha)
@@ -269,8 +276,12 @@ def vnovo(p, wj):
     if wj < 0.999: v[dl][gH] = 1 - wj
     return v
 def fila_vs(pts, jaw):
-    # perto dos cantos o chão da boca acompanha o lábio de baixo, que ali vai passando da mandíbula para a cabeça
-    vs = [cantos_o[0]] + [vnovo(p, min(1.0, (1.0 - (1.0 - min(k, M - k) / (M / 2)) ** 2) ** 0.5 * 1.25) if jaw else 0.0) for k, p in enumerate(pts) if 0 < k < M] + [cantos_o[1]]; return vs
+    # perto dos cantos o chão da boca acompanha o lábio de baixo, que ali vai passando da mandíbula para a cabeça;
+    # no fundo (atrás da articulação) o chão fica com a cabeça: é a garganta
+    def wj(k, p):
+        borda = min(1.0, (1.0 - (1.0 - min(k, M - k) / (M / 2)) ** 2) ** 0.5 * 1.25)
+        return borda * (1.0 - suave((p.y - PIVO.y + 0.03) / 0.22))
+    vs = [cantos_o[0]] + [vnovo(p, wj(k, p) if jaw else 0.0) for k, p in enumerate(pts) if 0 < k < M] + [cantos_o[1]]; return vs
 cantos_o = (ordem[0], ordem[-1])
 U0 = fila_vs(F_U0, False)
 U1, U2 = fila_vs(F_U1, False), fila_vs(F_U2, False)
@@ -321,6 +332,22 @@ eb = rig.data.edit_bones; mi = rig.matrix_world.inverted(); j = eb['jaw']
 for ch in j.children: pass
 j.head = mi @ PIVO; j.tail = mi @ (PIVO + Vector((0, -0.12, 0))); j.align_roll(mi.to_3x3() @ Vector((0, 0, 1)))
 bpy.ops.object.mode_set(mode='OBJECT')
+GRAUS = float(os.environ.get('BOCA_GRAUS', '45'))
+for c in rig.pose.bones['jaw'].constraints:
+    if c.type == 'LIMIT_ROTATION': c.min_x = math.radians(-(GRAUS + 5))
+ac = bpy.data.actions.get('Boca_Abrir')
+if ac:
+    fcs = [fc for l in ac.layers for st in l.strips for cb in st.channelbags for fc in cb.fcurves if fc.data_path == 'pose.bones["jaw"].rotation_quaternion']
+    fw, fx = [fc for fc in fcs if fc.array_index == 0], [fc for fc in fcs if fc.array_index == 1]
+    if fw and fx:
+        for kw, kx in zip(fw[0].keyframe_points, fx[0].keyframe_points):
+            ang = 2 * math.atan2(-kx.co[1], kw.co[1])
+            if abs(ang) > 1e-4:
+                novo = math.radians(GRAUS) * ang / abs(ang) if abs(ang) > math.radians(20) else ang
+                kw.co[1] = math.cos(novo / 2); kx.co[1] = -math.sin(novo / 2)
+                for k in (kw, kx): k.handle_left[1] = k.co[1]; k.handle_right[1] = k.co[1]
+        print('BOCA_ABRIR graus', GRAUS)
+ficha['pivo_mandibula'] = list(PIVO); ficha['graus_abertura'] = GRAUS
 
 # normais: os vértices antigos mantêm as suas; os novos usam a média das faces
 me.update()
