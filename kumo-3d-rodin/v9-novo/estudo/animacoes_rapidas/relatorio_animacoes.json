@@ -1,0 +1,94 @@
+{
+ "Parado": {
+  "quadros": 48,
+  "loop": true,
+  "pe_deslize_mm": 0.0,
+  "cauda_z_min_m": 0.244,
+  "mao_R_ini_meio": [
+   [
+    -0.544,
+    0.043,
+    0.645
+   ],
+   [
+    -0.544,
+    0.043,
+    0.645
+   ]
+  ],
+  "loop_fecha": true
+ },
+ "Acenar": {
+  "quadros": 48,
+  "loop": true,
+  "pe_deslize_mm": 0.0,
+  "cauda_z_min_m": 0.243,
+  "mao_R_ini_meio": [
+   [
+    -0.668,
+    0.052,
+    1.119
+   ],
+   [
+    -0.668,
+    0.052,
+    1.119
+   ]
+  ],
+  "loop_fecha": true
+ },
+ "Comemorar": {
+  "quadros": 36,
+  "altura_m": 0.22,
+  "pe_deslize_mm": 0.0,
+  "cauda_z_min_m": 0.186,
+  "mao_R_ini_meio": [
+   [
+    -0.586,
+    0.029,
+    0.686
+   ],
+   [
+    -0.517,
+    0.139,
+    1.497
+   ]
+  ]
+ },
+ "Apontar": {
+  "quadros": 30,
+  "pe_deslize_mm": 0.0,
+  "cauda_z_min_m": 0.268,
+  "mao_R_ini_meio": [
+   [
+    -0.51,
+    0.079,
+    0.63
+   ],
+   [
+    -0.643,
+    0.005,
+    0.932
+   ]
+  ]
+ },
+ "Cair": {
+  "quadros": 24,
+  "loop": true,
+  "pe_deslize_mm": 0.0,
+  "cauda_z_min_m": 0.396,
+  "mao_R_ini_meio": [
+   [
+    -0.509,
+    0.235,
+    1.267
+   ],
+   [
+    -0.616,
+    0.18,
+    1.171
+   ]
+  ],
+  "loop_fecha": true
+ }
+}
