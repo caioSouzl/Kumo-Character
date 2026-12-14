@@ -65,7 +65,7 @@ topo = CA & (SV == 0.0)                                              # borda da 
 ANEL0 = CA & (abs(SV - INI) < 1e-4)
 
 # ---------------- linha central nova
-delta0 = rumo(tang(0.0)) - EIXO
+delta0 = math.radians(float(os.environ['DELTA0'])) if 'DELTA0' in os.environ else rumo(tang(0.0)) - EIXO   # DELTA0: giro do plano da cauda (graus)
 def delta(x): return delta0 * (1 - suave((x - S_GIRO) / (L_CURVA - S_GIRO))) if x > S_GIRO else delta0
 DS = 0.005; ss = np.arange(0, TOT + 1e-9, DS)
 def linha_nova(c_lat):
@@ -140,7 +140,7 @@ bpy.context.view_layer.objects.active = rig; bpy.ops.object.mode_set(mode='EDIT'
 for i in range(N):
     b = eb[f'tail_{i + 1:02d}']; b.use_connect = False
     b.head = Vector(pn(cort[i]).tolist()); b.tail = Vector(pn(cort[i + 1]).tolist())
-    b.align_roll(NP.cross((b.tail - b.head).normalized())); b.use_connect = i > 0
+    b.align_roll(Vector((Rz(delta(cort[i])) @ np.array(NP)).tolist()).cross((b.tail - b.head).normalized())); b.use_connect = i > 0
 bpy.ops.object.mode_set(mode='OBJECT')
 
 # ---------------- ações Cauda_*: dependem da orientação de repouso; refeitas
@@ -151,7 +151,7 @@ for i in range(N):
     pb = rig.pose.bones[f'tail_{i + 1:02d}']; pb.rotation_mode = 'QUATERNION'; pb.rotation_quaternion = Quaternion()
 bpy.context.view_layer.update()
 
-u0 = np.array(M[:, 0]); v0 = np.array(M[:, 2])
+u0 = Rz(delta0) @ np.array(M[:, 0]); v0 = Rz(delta0) @ np.array(M[:, 2])   # plano da cauda girado
 def angs(pts):
     d_ = pts[1:] - pts[:-1]; an = np.unwrap(np.arctan2(d_ @ v0, d_ @ u0)); return [0.0] + [float(an[i] - an[i - 1]) for i in range(1, N)]
 pts_e = np.array([pn(x) for x in cort]); ce = angs(pts_e)

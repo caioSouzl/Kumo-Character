@@ -35,3 +35,27 @@ Numa cópia de `estudo/boca/v9_antes_da_boca.blend`:
 4. Conferir: raiz a até 0,5 cm do eixo, rumo inicial e plano da espiral a até 3°, comprimento igual, folga da espiral, ≤ 10.742 triângulos, ≤ 4 ossos por vértice, 27 hashes.
 5. Depois, cabeça → boca → simplificação → Central.
 Prévia (só simulação): espiral atrás do corpo, vista de lado de costas; folga de 16,9 cm do corpo; y máx 0,73 m; ponto mais baixo z 0,20 m.
+
+## Execução (aprovada)
+```
+EIXO_GRAUS=0 EIXO_C=-0.09 DELTA0=62.8 S_GIRO=100 L_CURVA=101 RHO=0.16 blender -b estudo/boca/v9_antes_da_boca.blend --python src/alinhar_cauda.py -- g1.blend relatorio.json
+GIRO=-11.3 CAUDA_DX=0 blender -b g1.blend --python src/alinhar.py -- alinhado.blend estudo/boca/marcas_caio.json marcas.json
+MARCAS=marcas.json blender -b alinhado.blend --python src/boca.py -- boca.blend ficha.json
+blender -b boca.blend --python src/simplificar_cabeca.py -- s.blend
+blender -b s.blend --python central/exportar_central.py -- central/kumo_v9.glb
+```
+`DELTA0` gira o plano da cauda inteiro (tubo rígido); a rolagem dos ossos e o plano usado para reassar Cauda_Esticar giram junto.
+
+| | oficial | depois |
+|---|---|---|
+| raiz até o eixo | 19,7 cm | 0,0 cm |
+| direção inicial | 62° | −1° |
+| plano da espiral | 62,8° | 0,0° |
+| centro da espiral até o eixo | 47,6 cm | 0,9 cm |
+| comprimento | 1,147 m | 1,148 m |
+| folga espiral–corpo | 14,6 cm | 16,1 cm |
+| triângulos (final) | – | 10.696 |
+| ossos por vértice | 4 | 4 |
+
+Ações da cauda conferidas pelos ossos (`resultado/acoes_cauda.png`): Esticar abre a espiral para trás no plano do corpo, Onda balança para os dois lados, Curva enrola; ponto mais baixo dos ossos z = 0,145 m.
+Observação: de costas aparece o lado da espiral, onde a textura tem listras (a textura não foi mexida).
