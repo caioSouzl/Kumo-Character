@@ -167,4 +167,10 @@ blender -b boca.blend --python src/simplificar_cabeca.py -- s.blend
 blender -b s.blend --python central/exportar_central.py -- central/kumo_v9.glb
 ```
 
-Conferência: 10.696 triângulos (limite 10.742), no máximo 4 ossos por vértice, faces esticadas conferidas a 45° (ver ficha), pálpebras sem mudança (só acompanham a cabeça). Resultado: `estudo/boca/v9_cunha_alinhado.blend`; fotos `fotos/alinhamento_cabeca_cauda.png` e `fotos/mandibula_cunha.png`. A Central abre a boca do v9 até 50° (o v8 continua até 35°). O `kumo_v9.blend` oficial só será trocado depois da aprovação.
+Conferência: 10.696 triângulos (limite 10.742), no máximo 4 ossos por vértice, faces esticadas conferidas a 45° (ver ficha), pálpebras sem mudança (só acompanham a cabeça). Resultado: `estudo/boca/v9_cunha_alinhado.blend`; fotos `fotos/alinhamento_cabeca_cauda.png` e `fotos/mandibula_cunha.png`. A Central abre a boca do v9 até 50° (o v8 continua até 35°). O `kumo_v9.blend` oficial foi trocado em 14/12 (ver seção abaixo).
+
+## Cauda no eixo do corpo e troca do oficial (14/12)
+
+Segunda auditoria (`estudo/cauda_alinhamento/auditoria2/DIAGNOSTICO.md`): a cauda inteira estava num plano girado 62,8° em relação ao corpo, com a raiz 19,7 cm à esquerda do eixo (x = −0,09, rumo 0°). `src/alinhar_cauda.py` com `DELTA0=62.8` gira o plano da cauda como peça rígida (mesmo perfil, comprimento e espiral), põe a raiz no eixo e refaz só a emenda; ossos e Cauda_Esticar acompanham.
+Depois: cabeça (`GIRO=-11.3`), boca com as marcas do Caio, simplificação. Aprovado pelo Caio; `kumo_v9.blend` substituído e `src/refazer.sh` atualizado com esses passos.
+Conferência: raiz 0,0 cm do eixo, direção inicial −1°, plano da espiral 0°, 10.696 triângulos, no máximo 4 ossos por vértice. Central v28.
