@@ -47,3 +47,26 @@ Modelo analisado: `estudo/boca/v9_cunha_alinhado.blend` (o publicado) e `estudo/
 6. Imagens antes/depois: superior, frontal, lateral, perspectiva e aramado.
 
 **Compromisso a decidir:** com a raiz no eixo e uma curva suave, o trecho proximal avança menos para o lado do que a diagonal de hoje (+0,39 m aos 0,49 m de arco). Para manter comprimento e forma da espiral, a espiral inteira (sem girar, sem deformar) é transladada cerca de 15–20 cm na direção do corpo. A folga atual para a perna esquerda é de 0,26 m (x da perna ≤ 0,25), então ela cabe.
+
+## Execução (corrigido)
+
+Causa real: a cauda nascia do lado esquerdo do quadril (anel 0 a 19,3 cm do eixo) e saía a ~62° do eixo do corpo; a emenda era uma "língua" de pele (vértices R/O/Y) ligada a um laço de 26 vértices no glúteo esquerdo.
+
+Correção (`src/alinhar_cauda.py`, só raiz e porção proximal, sem girar o objeto):
+- direção da tangente girada em torno da vertical por δ(s): 52,5° até s=0,16 m, voltando a 0 em s=0,45 m (suave);
+- depois disso a espiral só é transladada, sem girar nem deformar; comprimento preservado (1,147 → 1,149 m);
+- laço e pele em volta acompanham, com 4 passos de Laplaciano só na emenda;
+- ossos tail_01..26 refeitos na nova linha e as ações Cauda_Esticar/Onda/Curva reassadas.
+
+Medidas (base `estudo/boca/v9_antes_da_boca.blend`):
+| | antes | depois |
+|---|---|---|
+| desvio lateral da raiz | 19,3 cm | 0,0 cm |
+| direção inicial vs. eixo (+9,7°) | 61,8° | 12,9° |
+| comprimento | 1,147 m | 1,149 m |
+| folga espiral–corpo | 14,6 cm | 14,5 cm |
+| triângulos | 10.716 | 10.716 |
+| ossos por vértice | 4 | 4 |
+
+Atenção: a espiral foi transladada ~27–31 cm (não 15–20 cm como eu havia dito antes) e fica atrás do corpo.
+Resultado em `resultado/` (comparações ANTES/DEPOIS, aramado da raiz, .blend e relatório).
