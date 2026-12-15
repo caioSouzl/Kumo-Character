@@ -653,6 +653,94 @@ function nuvemPontos(lista) {
   return pts;
 }
 
+// ---------- tampa das letras ----------
+// A ExtrudeGeometry (r187) triangula a tampa sobre o contorno recuado pelo bisel (11 px para
+// dentro). Onde a curva do contorno fecha mais que esse recuo, o contorno recuado dá uma laçada
+// e o earcut erra a triangulação: no "m" os triângulos cobriam o vão entre as pernas. A tampa é
+// refeita aqui com as laçadas desfeitas (cada laçada vira o ponto em que o contorno se cruza);
+// as laterais e o bisel ficam como a ExtrudeGeometry fez.
+function vetorBisel(p, a, b) { // getBevelVec da ExtrudeGeometry r187
+  const vpx = p.x - a.x, vpy = p.y - a.y, vnx = b.x - p.x, vny = b.y - p.y;
+  const lsq = vpx * vpx + vpy * vpy, c0 = vpx * vny - vpy * vnx;
+  let tx, ty, s;
+  if (Math.abs(c0) > Number.EPSILON) {
+    const lp = Math.sqrt(lsq), ln = Math.sqrt(vnx * vnx + vny * vny);
+    const psx = a.x - vpy / lp, psy = a.y + vpx / lp, nsx = b.x - vny / ln, nsy = b.y + vnx / ln;
+    const sf = ((nsx - psx) * vny - (nsy - psy) * vnx) / c0;
+    tx = psx + vpx * sf - p.x;
+    ty = psy + vpy * sf - p.y;
+    const l2 = tx * tx + ty * ty;
+    if (l2 <= 2) return new THREE.Vector2(tx, ty);
+    s = Math.sqrt(l2 / 2);
+  } else {
+    const mesmo = vpx > Number.EPSILON ? vnx > Number.EPSILON
+      : vpx < -Number.EPSILON ? vnx < -Number.EPSILON : Math.sign(vpy) === Math.sign(vny);
+    if (mesmo) { tx = -vpy; ty = vpx; s = Math.sqrt(lsq); } else { tx = vpx; ty = vpy; s = Math.sqrt(lsq / 2); }
+  }
+  return new THREE.Vector2(tx / s, ty / s);
+}
+function juntaSobrepostos(pts) { // mergeOverlappingPoints da ExtrudeGeometry r187
+  let ant = pts[0];
+  for (let i = 1; i <= pts.length; i++) {
+    const k = i % pts.length, p = pts[k];
+    const esc = Math.max(Math.abs(p.x), Math.abs(p.y), Math.abs(ant.x), Math.abs(ant.y));
+    if ((p.x - ant.x) ** 2 + (p.y - ant.y) ** 2 <= 1e-20 * esc * esc) { pts.splice(k, 1); i--; continue; }
+    ant = p;
+  }
+}
+function desfazLacadas(r) {
+  const n = r.length, janela = Math.min(80, Math.floor(n / 3));
+  const corta = (p1, p2, q1, q2) => {
+    const ax = p2.x - p1.x, ay = p2.y - p1.y, bx = q2.x - q1.x, by = q2.y - q1.y;
+    const den = ax * by - ay * bx;
+    if (Math.abs(den) < 1e-12) return null;
+    const ox = q1.x - p1.x, oy = q1.y - p1.y;
+    const t = (ox * by - oy * bx) / den, u = (ox * ay - oy * ax) / den;
+    return t > 0 && t < 1 && u > 0 && u < 1 ? new THREE.Vector2(p1.x + t * ax, p1.y + t * ay) : null;
+  };
+  for (let i = 0; i < n; i++) {
+    for (let k = 2; k <= janela; k++) {
+      const j = (i + k) % n, x = corta(r[i], r[(i + 1) % n], r[j], r[(j + 1) % n]);
+      if (x) for (let m = 1; m <= k; m++) r[(i + m) % n].copy(x);
+    }
+  }
+  return r;
+}
+function refazTampas(geo, formas, op) {
+  const P = geo.attributes.position.array, UV = geo.attributes.uv.array;
+  const pos = [], uv = [], grupos = [];
+  formas.forEach((forma, s) => {
+    const pts = forma.extractPoints(op.curveSegments);
+    let cont = pts.shape;
+    const furos = pts.holes;
+    if (!THREE.ShapeUtils.isClockWise(cont)) {
+      cont = cont.reverse();
+      for (let h = 0; h < furos.length; h++) if (THREE.ShapeUtils.isClockWise(furos[h])) furos[h] = furos[h].reverse();
+    }
+    juntaSobrepostos(cont);
+    furos.forEach(juntaSobrepostos);
+    const recua = (c) => desfazLacadas(c.map((p, i) =>
+      p.clone().addScaledVector(vetorBisel(p, c[(i + c.length - 1) % c.length], c[(i + 1) % c.length]), op.bevelOffset)));
+    const anel = recua(cont), aneis = furos.map(recua);
+    const faces = THREE.ShapeUtils.triangulateShape(anel, aneis);
+    const vs = anel.concat(...aneis);
+    const ini = pos.length / 3;
+    for (const [ordem, z] of [[[2, 1, 0], -op.bevelThickness], [[0, 1, 2], op.depth + op.bevelThickness]]) {
+      for (const f of faces) for (const o of ordem) { const p = vs[f[o]]; pos.push(p.x, p.y, z); uv.push(p.x, p.y); }
+    }
+    grupos.push([ini, pos.length / 3 - ini, 0]);
+    const lado = geo.groups[2 * s + 1];
+    grupos.push([pos.length / 3, lado.count, 1]);
+    for (let i = lado.start * 3; i < (lado.start + lado.count) * 3; i++) pos.push(P[i]);
+    for (let i = lado.start * 2; i < (lado.start + lado.count) * 2; i++) uv.push(UV[i]);
+  });
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+  geo.clearGroups();
+  for (const g of grupos) geo.addGroup(...g);
+  geo.computeVertexNormals();
+}
+
 // ---------- letras ----------
 const svg = new SVGLoader();
 const formas = {};
@@ -667,10 +755,12 @@ const letras = {};
 const grupoLetras = new THREE.Group();
 scene.add(grupoLetras);
 for (const k of ORDEM) {
-  const g = new THREE.ExtrudeGeometry(formas[k], {
+  const op = {
     depth: PROF, bevelEnabled: true, bevelThickness: BISEL, bevelSize: BISEL_L, bevelOffset: -BISEL_L,
     bevelSegments: 8, curveSegments: 12,
-  });
+  };
+  const g = new THREE.ExtrudeGeometry(formas[k], op);
+  refazTampas(g, formas[k], op);
   g.translate(0, 0, -(PROF + BISEL)); // a face da frente fica em z = 0 do objeto
   const mat = materialLetra(CANAL[k], k === 'u');
   const me = new THREE.Mesh(g, mat);

@@ -75,3 +75,13 @@ a mesma versão do three.js da página (0.187.0). Cada quadro é desenhado por
 - Fundo: `#FCF6E8`.
 - Vidro: material físico com verniz, iridescência leve e reflexo de um estúdio
   com caixas de luz; as laterais refletem verde, não cinza.
+
+## Geometria 3D
+
+- Cada letra é extrudada com bisel arredondado de 11 px (`ExtrudeGeometry` do
+  three.js).
+- A face da frente é refeita por `refazTampas` (em `cena.js`). O three.js
+  triangula essa face sobre o contorno recuado 11 px; onde uma curva fecha mais
+  que isso, o contorno recuado se cruza e a triangulação sai errada (o "m"
+  ficava com os vãos entre as pernas preenchidos). A função desfaz esses
+  cruzamentos antes de triangular; as laterais e o bisel não mudam.
