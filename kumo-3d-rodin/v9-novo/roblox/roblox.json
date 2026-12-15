@@ -5,8 +5,9 @@
     0,
     48
    ],
-   "kb": 1430,
+   "kb": 1431,
    "ossos": 99,
+   "ossos_com_chaves": 99,
    "quadros_lidos": [
     1,
     49
@@ -18,8 +19,9 @@
     0,
     48
    ],
-   "kb": 1398,
+   "kb": 1399,
    "ossos": 99,
+   "ossos_com_chaves": 99,
    "quadros_lidos": [
     1,
     49
@@ -33,6 +35,7 @@
    ],
    "kb": 1351,
    "ossos": 99,
+   "ossos_com_chaves": 99,
    "quadros_lidos": [
     1,
     37
@@ -46,6 +49,7 @@
    ],
    "kb": 1351,
    "ossos": 99,
+   "ossos_com_chaves": 99,
    "quadros_lidos": [
     1,
     31
@@ -59,6 +63,7 @@
    ],
    "kb": 1297,
    "ossos": 99,
+   "ossos_com_chaves": 99,
    "quadros_lidos": [
     1,
     25
@@ -72,6 +77,7 @@
    ],
    "kb": 1297,
    "ossos": 99,
+   "ossos_com_chaves": 99,
    "quadros_lidos": [
     1,
     25
@@ -83,8 +89,9 @@
     0,
     16
    ],
-   "kb": 1224,
+   "kb": 1225,
    "ossos": 99,
+   "ossos_com_chaves": 99,
    "quadros_lidos": [
     1,
     17
@@ -96,8 +103,9 @@
     0,
     36
    ],
-   "kb": 1349,
+   "kb": 1350,
    "ossos": 99,
+   "ossos_com_chaves": 99,
    "quadros_lidos": [
     1,
     37
@@ -109,8 +117,9 @@
     1,
     7
    ],
-   "kb": 1140,
+   "kb": 1141,
    "ossos": 99,
+   "ossos_com_chaves": 99,
    "quadros_lidos": [
     2,
     8
@@ -124,11 +133,124 @@
    ],
    "kb": 1309,
    "ossos": 99,
+   "ossos_com_chaves": 99,
    "quadros_lidos": [
     2,
     27
    ],
    "erro_mm": 0.0
+  },
+  "Cauda_Alegre": {
+   "quadros": [
+    0,
+    24
+   ],
+   "kb": 675,
+   "ossos": 99,
+   "ossos_com_chaves": 26,
+   "quadros_lidos": [
+    1,
+    25
+   ],
+   "erro_mm": 0.0
+  },
+  "Cauda_Balanco": {
+   "quadros": [
+    0,
+    48
+   ],
+   "kb": 694,
+   "ossos": 99,
+   "ossos_com_chaves": 26,
+   "quadros_lidos": [
+    1,
+    49
+   ],
+   "erro_mm": 0.0
+  },
+  "Cauda_Contracao": {
+   "quadros": [
+    0,
+    12
+   ],
+   "kb": 644,
+   "ossos": 99,
+   "ossos_com_chaves": 26,
+   "quadros_lidos": [
+    1,
+    12
+   ],
+   "erro_mm": 0.24
+  },
+  "Cauda_Curiosa": {
+   "quadros": [
+    0,
+    48
+   ],
+   "kb": 677,
+   "ossos": 99,
+   "ossos_com_chaves": 26,
+   "quadros_lidos": [
+    1,
+    49
+   ],
+   "erro_mm": 0.0
+  },
+  "Cauda_Extensao": {
+   "quadros": [
+    0,
+    24
+   ],
+   "kb": 648,
+   "ossos": 99,
+   "ossos_com_chaves": 26,
+   "quadros_lidos": [
+    1,
+    22
+   ],
+   "erro_mm": 0.03
+  },
+  "Cauda_Irritada": {
+   "quadros": [
+    0,
+    24
+   ],
+   "kb": 653,
+   "ossos": 99,
+   "ossos_com_chaves": 26,
+   "quadros_lidos": [
+    1,
+    25
+   ],
+   "erro_mm": 0.0
+  },
+  "Cauda_Medo": {
+   "quadros": [
+    0,
+    36
+   ],
+   "kb": 673,
+   "ossos": 99,
+   "ossos_com_chaves": 26,
+   "quadros_lidos": [
+    1,
+    37
+   ],
+   "erro_mm": 0.65
+  },
+  "Cauda_Repouso": {
+   "quadros": [
+    0,
+    48
+   ],
+   "kb": 686,
+   "ossos": 99,
+   "ossos_com_chaves": 26,
+   "quadros_lidos": [
+    1,
+    49
+   ],
+   "erro_mm": 0.18
   }
  },
  "triangulos": 10696,

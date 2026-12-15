@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 P, AC = sys.argv[1], sys.argv[2].split(',')
 f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 22); g = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 16)
 for nome in AC:
-    linhas = [sorted(glob.glob(f'{P}/{nome}_{v}_*.png')) for v in ('frente', 'reto', 'lado')]
+    linhas = [sorted(glob.glob(f'{P}/{nome}_{v}_*.png')) for v in os.environ.get('FOLHA_VISTAS', 'frente,reto,lado').split(',')]
     n = len(linhas[0]); W = Image.new('RGB', (360 * n, 40 + 480 * len(linhas)), 'white'); d = ImageDraw.Draw(W); d.text((10, 8), nome, fill='black', font=f)
     for r, fs in enumerate(linhas):
         for c, fp in enumerate(fs):

@@ -1,6 +1,6 @@
 # Animações rápidas do Kumo v9 (Roblox e Instagram)
 
-Cópia de trabalho: `kumo_v9_animacoes.blend` = `kumo_v9.blend` oficial + 5 ações novas. O oficial não foi alterado.
+Cópia de trabalho: `kumo_v9_animacoes.blend` = `kumo_v9.blend` oficial + 5 ações novas + biblioteca da cauda e movimento secundário (`../cauda_biblioteca/LEIAME.md`). O oficial não foi alterado.
 
 | Ação | Quadros (24 fps) | O que faz |
 |---|---|---|

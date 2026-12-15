@@ -4,7 +4,8 @@
 
 Saída:
   kumo_v9_roblox.fbx        malha + esqueleto, sem animação (para importar o personagem)
-  anim/Kumo_<Acao>.fbx      um arquivo por animação (malha + esqueleto + chaves, sem textura), para o importador de animação
+  anim/Kumo_<Acao>.fbx      um arquivo por animação (malha + esqueleto + chaves, sem textura), para o importador de animação;
+                            as Cauda_* só têm chaves nos 26 ossos da cauda (tocam por cima das animações do corpo)
   roblox.json               relatório: triângulos, ossos por vértice, ossos, quadros e erro da reimportação
 
 Só ossos e chaves vão para o arquivo. O exportador FBX grava a pose avaliada em cada quadro, então o IK das
@@ -18,6 +19,7 @@ from mathutils.kdtree import KDTree
 
 A = sys.argv[sys.argv.index('--') + 1:]; OUT = A[0]
 ACOES = A[1].split(',') if len(A) > 1 else ['Parado', 'Acenar', 'Comemorar', 'Apontar', 'Cair', 'Caminhar', 'Correr', 'Pular', 'Piscar', 'Boca_Abrir']
+ACOES += [a.name for a in bpy.data.actions if a.name.startswith('Cauda_') and a.name not in ACOES and len(A) <= 1 and a.get('loop') is not None]   # biblioteca da cauda (só ossos da cauda)
 os.makedirs(os.path.join(OUT, 'anim'), exist_ok=True)
 sc = bpy.context.scene; rig = bpy.data.objects['Kumo_Rig']; kumo = bpy.data.objects['Kumo']
 REP = {'acoes': {}}
@@ -60,7 +62,11 @@ for nome in ACOES:
     selecionar()
     fn = os.path.join(OUT, 'anim', f'Kumo_{nome}.fbx')
     bpy.ops.export_scene.fbx(filepath=fn, bake_anim=True, bake_anim_use_all_actions=False, bake_anim_use_nla_strips=False,
-                             bake_anim_force_startend_keying=True, bake_anim_step=1.0, bake_anim_simplify_factor=0.0, **(OPC | dict(embed_textures=False, path_mode='STRIP')))
+                             bake_anim_step=1.0, **(OPC | dict(embed_textures=False, path_mode='STRIP')),
+                             # ação só de cauda: o simplificador tira as curvas paradas, então só os ossos da cauda
+                             # ficam com chaves e a animação toca por cima das do corpo (camadas no Roblox)
+                             **(dict(bake_anim_force_startend_keying=False, bake_anim_simplify_factor=1.0) if nome.startswith('Cauda_')
+                                else dict(bake_anim_force_startend_keying=True, bake_anim_simplify_factor=0.0)))
     REP['acoes'][nome] = dict(quadros=[ini, fim], kb=os.path.getsize(fn) // 1024)
 
 # ---------------------------------------------------------------- reimportação
@@ -88,7 +94,8 @@ for nome in ACOES:
     if act is None: r['erro'] = 'sem animação'; continue
     i0 = int(round(act.frame_range[0])); bpy.context.scene.frame_set(i0 + meio - r['quadros'][0])
     P = pos(m) * esc + desl
-    r.update(ossos=len(a.data.bones), quadros_lidos=[int(round(x)) for x in act.frame_range],
+    animados = {fc.data_path.split('"')[1] for l in act.layers for st in l.strips for cb in st.channelbags for fc in cb.fcurves if '"' in fc.data_path}
+    r.update(ossos=len(a.data.bones), ossos_com_chaves=len(animados), quadros_lidos=[int(round(x)) for x in act.frame_range],
              erro_mm=round(float(np.linalg.norm(P[mapa] - ref, axis=1).max() * 1000), 2))
 
 json.dump(REP, open(os.path.join(OUT, 'roblox.json'), 'w'), indent=1, ensure_ascii=False)

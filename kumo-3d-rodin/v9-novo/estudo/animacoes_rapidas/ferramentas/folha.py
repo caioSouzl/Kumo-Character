@@ -1,4 +1,4 @@
-"""Folha de conferência: quadros de cada ação, vista de 3/4 pela frente, de frente reta e de lado.
+"""Folha de conferência: quadros de cada ação, vista de 3/4 pela frente, de frente reta e de lado (ou outras: FOLHA_VISTAS=lado,costas,cima).
   blender -b modelo.blend --python folha.py -- <pasta> <acao1,acao2,...> [quadros por ação]"""
 import bpy, sys, os, math
 from mathutils import Vector
@@ -11,7 +11,9 @@ w = bpy.data.worlds.new('w'); w.use_nodes = True; w.node_tree.nodes['Background'
 sun = bpy.data.objects.new('sol', bpy.data.lights.new('sol', 'SUN')); sc.collection.objects.link(sun); sun.data.energy = 2.2; sun.rotation_euler = (math.radians(50), 0, math.radians(-30))
 cam = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); sc.collection.objects.link(cam); sc.camera = cam
 cam.data.type = 'ORTHO'; cam.data.ortho_scale = 3.0
-VISTAS = {'frente': ((-1.9, -3.0, 1.3), (-0.08, 0.0, 1.05)), 'reto': ((-0.08, -4.0, 1.1), (-0.08, 0.0, 1.05)), 'lado': ((3.2, 0.3, 1.2), (-0.08, 0.2, 1.05))}
+VISTAS = {'frente': ((-1.9, -3.0, 1.3), (-0.08, 0.0, 1.05)), 'reto': ((-0.08, -4.0, 1.1), (-0.08, 0.0, 1.05)), 'lado': ((3.2, 0.3, 1.2), (-0.08, 0.2, 1.05)),
+          'costas': ((2.4, 3.4, 2.3), (-0.08, 0.3, 0.8)), 'cima': ((-0.08, 0.6, 5.0), (-0.08, 0.35, 0.5))}
+VISTAS = {k: VISTAS[k] for k in os.environ.get('FOLHA_VISTAS', 'frente,reto,lado').split(',')}   # escolha: FOLHA_VISTAS=lado,costas
 for nome in ACOES:
     ac = bpy.data.actions[nome]; rig.animation_data.action = ac
     f0, f1 = int(ac.frame_range[0]), int(ac.frame_range[1])
