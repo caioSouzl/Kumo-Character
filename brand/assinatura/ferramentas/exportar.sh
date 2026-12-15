@@ -1,11 +1,14 @@
 #!/bin/sh
 # Exporta todas as versões finais da assinatura do Kumo.
-# Uso: sh exportar.sh   (precisa de node + playwright e ffmpeg)
-# Saída: ../final/  (o MOV fica em ../final/mov/, fora do Git por ser pesado)
+# Uso: sh exportar.sh [icone]   (padrão: 6; precisa de node + playwright e ffmpeg)
+# Saída: ícone 6 (principal) em ../final/; os outros em ../final/outros-icones/icone-NN/
+# Os MOV ficam na subpasta mov/, fora do Git por serem pesados.
 set -e
 cd "$(dirname "$0")"
-OUT=../final
-TMP=${TMPDIR:-/tmp}/kumo-assinatura-quadros
+ICONE=${1:-6}
+NN=$(printf '%02d' "$ICONE")
+if [ "$ICONE" = 6 ]; then OUT=../final; PREF=kumo; else OUT=../final/outros-icones/icone-$NN; PREF=kumo-icone$NN; fi
+TMP=${TMPDIR:-/tmp}/kumo-assinatura-quadros-$NN
 FPS=30
 rm -rf "$TMP"
 mkdir -p "$OUT/webm" "$OUT/mov" "$OUT/marca-dagua"
@@ -24,15 +27,16 @@ marca-dagua-16x9|fundo=transparente&modo=solido&formato=16:9&posicao=sup-esq&tam
 
 echo "$VIDEOS" | while IFS='|' read -r nome params; do
   [ -z "$nome" ] && continue
-  node render.cjs "$TMP/$nome" "$params" $FPS < /dev/null
+  node render.cjs "$TMP/$nome" "icone=$ICONE&$params" $FPS < /dev/null
   ffmpeg -nostdin -v error -y -framerate $FPS -i "$TMP/$nome/q%04d.png" -c:v libvpx-vp9 -pix_fmt yuva420p \
-    -b:v 0 -crf 28 -auto-alt-ref 0 "$OUT/webm/kumo-$nome.webm"
+    -b:v 0 -crf 28 -auto-alt-ref 0 "$OUT/webm/$PREF-$nome.webm"
   ffmpeg -nostdin -v error -y -framerate $FPS -i "$TMP/$nome/q%04d.png" -c:v prores_ks -profile:v 4444 \
-    -pix_fmt yuva444p10le -qscale:v 9 "$OUT/mov/kumo-$nome.mov"
+    -pix_fmt yuva444p10le -qscale:v 9 "$OUT/mov/$PREF-$nome.mov"
   case "$nome" in marca-dagua-*)
-    cp "$TMP/$nome/$(ls "$TMP/$nome" | tail -1)" "$OUT/marca-dagua/kumo-$nome-estatica.png" ;;
+    cp "$TMP/$nome/$(ls "$TMP/$nome" | tail -1)" "$OUT/marca-dagua/$PREF-$nome-estatica.png" ;;
   esac
 done
 
-node estaticos.cjs "$OUT" 6
+node estaticos.cjs "$OUT" "$ICONE" "$PREF-assinatura"
+rm -rf "$TMP"
 echo "Pronto: $OUT"

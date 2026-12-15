@@ -1,4 +1,4 @@
 .godot/
 *.import
 export/
-brand/assinatura/final/mov/
+brand/assinatura/final/**/mov/

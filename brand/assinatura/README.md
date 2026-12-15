@@ -1,7 +1,8 @@
 # Assinatura animada do Kumo
 
 Brand mark animado: o ícone surge, pisca, inclina a cabeça e fica parado,
-pronto para virar marca d'água. Status: **aprovado** (ícone 6).
+pronto para virar marca d'água. Status: **aprovado**. Ícone principal: 6.
+Os outros 9 ícones têm o mesmo conjunto de versões em `final/outros-icones/`.
 
 ## Arquivos
 
@@ -16,14 +17,15 @@ pronto para virar marca d'água. Status: **aprovado** (ícone 6).
 | `final/mov/` | As mesmas em MOV ProRes 4444 com alpha. Fora do Git (pesado); cópia no Drive. |
 | `final/svg/`, `final/png/` | Ícone estático em preto, branco, verde e sólido (PNG 1024 px). |
 | `final/marca-dagua/` | Quadro final da marca d'água 9:16 e 16:9, para esticar no editor. |
-| `ferramentas/exportar.sh` | Refaz todas as versões de `final/` de uma vez. |
+| `final/outros-icones/icone-NN/` | Mesmas pastas e versões para os ícones 1 a 10 (exceto o 6). |
+| `ferramentas/exportar.sh` | Refaz todas as versões de um ícone de uma vez: `sh exportar.sh 3`. |
 | `prototipo/` | Prévia e storyboard aprovados. |
 
 ## Controles (painel ou URL)
 
 `assinatura.html?icone=6&cor=verde&modo=solido&posicao=inf-dir&tamanho=11&velocidade=1.2`
 
-- `icone`: 1 a 10 (só o 6 pisca por enquanto; os outros surgem e inclinam)
+- `icone`: 1 a 10. Os ícones com olhos piscam; 5 e 9 (espirais) giram ao entrar e pulsam. O movimento de cada um fica em `MOVIMENTO`.
 - `cor`: `preto`, `branco`, `verde`, `livre` (+ `corLivre=#rrggbb`)
 - `modo`: `vazado` (1 cor) ou `solido` (olhos preenchidos e contorno claro; legível em qualquer fundo)
 - `fundo`: `claro`, `escuro`, `transparente`
