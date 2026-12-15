@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kumo · lettering 3D</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #FCF6E8; overflow: hidden; }
+  canvas { display: block; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<!-- Abra por um servidor local (os dados são carregados com fetch).
+     ?t=7.5 mostra um instante; ?render deixa o tempo nas mãos de window.renderAt(t). -->
+<script type="module" src="cena.js"></script>
+</body>
+</html>
