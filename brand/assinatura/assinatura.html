@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assinatura Kumo</title>
+<style>
+  :root {
+    --terra: #2B2218; --tronco: #5E4C35; --musgo: #708C32; --papel: #FFFDF3; --areia: #D1B681;
+    --ui-bg: #F4F1EA; --ui-ink: #2B2218; --ui-line: #D9D3C6;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--ui-bg); color: var(--ui-ink);
+    font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .app { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px;
+    padding: 16px; min-height: 100vh; }
+  .stage-wrap { display: grid; place-items: center; min-width: 0; }
+  #stage { width: 100%; max-height: calc(100vh - 32px); display: block;
+    box-shadow: 0 0 0 1px var(--ui-line); }
+  .panel { display: flex; flex-direction: column; gap: 12px; }
+  .panel h1 { font-size: 16px; margin: 0 0 4px; }
+  label { display: grid; gap: 4px; font-size: 12px; font-weight: 600; }
+  select, input[type=color] { width: 100%; padding: 6px; font: inherit; border: 1px solid var(--ui-line);
+    background: #fff; border-radius: 6px; }
+  input[type=range] { width: 100%; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .icons { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .icons button { aspect-ratio: 1; padding: 4px; border: 1px solid var(--ui-line); background: #fff;
+    border-radius: 6px; cursor: pointer; }
+  .icons button[aria-pressed=true] { outline: 2px solid var(--musgo); outline-offset: 1px; }
+  .icons svg { width: 100%; height: 100%; display: block; }
+  .btns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btns button { flex: 1; padding: 8px 10px; font: inherit; font-weight: 600; border-radius: 6px;
+    border: 1px solid var(--terra); background: var(--terra); color: var(--papel); cursor: pointer; }
+  .btns button.ghost { background: #fff; color: var(--terra); }
+  .val { font-weight: 400; opacity: .7; }
+  @media (max-width: 760px) { .app { grid-template-columns: 1fr; } #stage { max-height: 70vh; } }
+  /* modo de render: só o palco, sem interface */
+  body.render { background: transparent; }
+  body.render .app { display: block; padding: 0; }
+  body.render .panel { display: none; }
+  body.render #stage { box-shadow: none; max-height: none; }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="stage-wrap"><svg id="stage" xmlns="http://www.w3.org/2000/svg"></svg></div>
+  <aside class="panel">
+    <h1>Assinatura Kumo</h1>
+    <div class="btns">
+      <button id="play">Repetir</button>
+      <button id="preset-assinatura" class="ghost">Assinatura</button>
+      <button id="preset-marca" class="ghost">Marca d'água</button>
+    </div>
+    <div><label>Ícone</label><div class="icons" id="icons"></div></div>
+    <div class="row">
+      <label>Cor <select id="cor">
+        <option value="preto">Preto</option><option value="branco">Branco</option>
+        <option value="verde">Verde Kumo</option><option value="livre">Livre</option></select></label>
+      <label>Cor livre <input type="color" id="corLivre" value="#2B2218"></label>
+    </div>
+    <div class="row">
+      <label>Estilo <select id="modo">
+        <option value="vazado">Vazado (1 cor)</option><option value="solido">Sólido com contorno</option></select></label>
+      <label>Fundo <select id="fundo">
+        <option value="claro">Claro</option><option value="escuro">Escuro</option>
+        <option value="transparente">Transparente</option></select></label>
+    </div>
+    <div class="row">
+      <label>Formato <select id="formato">
+        <option value="1:1">1:1</option><option value="9:16">9:16</option><option value="16:9">16:9</option></select></label>
+      <label>Posição <select id="posicao">
+        <option value="centro">Centro</option><option value="inf-dir">Inferior direita</option>
+        <option value="inf-esq">Inferior esquerda</option><option value="sup-dir">Superior direita</option>
+        <option value="sup-esq">Superior esquerda</option></select></label>
+    </div>
+    <label>Tamanho <span class="val" id="tamanhoV"></span><input type="range" id="tamanho" min="5" max="70" step="1"></label>
+    <label>Margem <span class="val" id="margemV"></span><input type="range" id="margem" min="0" max="15" step="0.5"></label>
+    <label>Velocidade <span class="val" id="velocidadeV"></span><input type="range" id="velocidade" min="0.5" max="2" step="0.05"></label>
+    <label>Opacidade final <span class="val" id="opacidadeV"></span><input type="range" id="opacidade" min="0.2" max="1" step="0.05"></label>
+  </aside>
+</div>
+<script src="icones.js"></script>
+<script>
+/* ===== Configuração ===================================================== */
+const CORES = { preto: '#2B2218', branco: '#FFFDF3', verde: '#708C32' };
+const FUNDOS = { claro: '#FFFDF3', escuro: '#2B2218', transparente: 'none' };
+const FORMATOS = { '1:1': [1080, 1080], '9:16': [1080, 1920], '16:9': [1920, 1080] };
+const PADRAO = { icone: 6, cor: 'preto', corLivre: '#2B2218', modo: 'vazado', fundo: 'claro',
+  formato: '1:1', posicao: 'centro', tamanho: 42, margem: 5, velocidade: 1, opacidade: 1 };
+const PRESETS = {
+  assinatura: { posicao: 'centro', tamanho: 42, opacidade: 1 },
+  marca: { posicao: 'inf-dir', tamanho: 11, margem: 5, opacidade: 0.85 },
+};
+
+/* Linha do tempo em segundos (velocidade 1). Mudar aqui muda a animação. */
+const TEMPO = {
+  entrada: [0, 0.5],       // opacidade 0→1, escala 80%→100%
+  piscaFecha: [0.95, 1.05],
+  piscaAbre: [1.09, 1.22],
+  inclina: [1.3, 1.85],    // vai a -5° e volta
+  duracao: 2.6,
+};
+const ESCALA_INICIAL = 0.8, INCLINACAO = -5;
+
+/* ===== Estado (URL ↔ controles) ======================================== */
+const q = new URLSearchParams(location.search);
+const S = { ...PADRAO };
+for (const k of Object.keys(PADRAO)) if (q.has(k)) S[k] = typeof PADRAO[k] === 'number' ? +q.get(k) : q.get(k);
+const RENDER = q.get('render') === '1';
+if (RENDER) { document.body.classList.add('render'); document.documentElement.style.background = 'transparent'; }
+
+/* ===== Curvas ========================================================== */
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const prog = (t, [a, b]) => clamp((t - a) / (b - a));
+const easeOutCubic = u => 1 - Math.pow(1 - u, 3);
+const easeInCubic = u => u * u * u;
+const easeInOut = u => u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+
+/* ===== Montagem do SVG ================================================= */
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs = {}, parent) => {
+  const n = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  if (parent) parent.appendChild(n);
+  return n;
+};
+const stage = document.getElementById('stage');
+let R = null; // referências da cena atual
+
+function corAtual() { return S.cor === 'livre' ? S.corLivre : CORES[S.cor]; }
+
+function montar() {
+  const [W, H] = FORMATOS[S.formato] || FORMATOS['1:1'];
+  const ic = KUMO_ICONES[S.icone];
+  const [iw, ih] = ic.vb;
+  stage.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  stage.setAttribute('width', W); stage.setAttribute('height', H);
+  stage.innerHTML = '';
+  if (RENDER) stage.style.width = W + 'px';
+
+  const defs = el('defs', {}, stage);
+  if (S.fundo === 'transparente' && !RENDER) {
+    const p = el('pattern', { id: 'xadrez', width: 40, height: 40, patternUnits: 'userSpaceOnUse' }, defs);
+    el('rect', { width: 40, height: 40, fill: '#ffffff' }, p);
+    el('rect', { width: 20, height: 20, fill: '#e6e2d9' }, p);
+    el('rect', { x: 20, y: 20, width: 20, height: 20, fill: '#e6e2d9' }, p);
+    el('rect', { width: W, height: H, fill: 'url(#xadrez)' }, stage);
+  } else if (S.fundo !== 'transparente') {
+    el('rect', { width: W, height: H, fill: FUNDOS[S.fundo] }, stage);
+  }
+
+  // Tamanho e posição
+  const lado = Math.min(W, H) * S.tamanho / 100;
+  const k = lado / Math.max(iw, ih);
+  const bw = iw * k, bh = ih * k, m = Math.min(W, H) * S.margem / 100;
+  let x = (W - bw) / 2, y = (H - bh) / 2;
+  if (S.posicao.includes('dir')) x = W - m - bw;
+  if (S.posicao.includes('esq')) x = m;
+  if (S.posicao.startsWith('inf')) y = H - m - bh;
+  if (S.posicao.startsWith('sup')) y = m;
+
+  const cor = corAtual();
+  const pos = el('g', { transform: `translate(${x} ${y}) scale(${k})` }, stage);
+  const anim = el('g', {}, pos);         // recebe escala, rotação e opacidade
+  if (S.modo === 'solido') {
+    el('path', { d: ic.sil, fill: CORES.branco, stroke: CORES.branco,
+      'stroke-width': Math.max(iw, ih) * 0.035, 'stroke-linejoin': 'round' }, anim);
+  }
+  el('path', { d: ic.body, fill: cor, 'fill-rule': 'evenodd' }, anim);
+
+  // Pálpebras (só nos ícones com olhos separados)
+  const palpebras = [];
+  ic.sockets.forEach((d, i) => {
+    // A pálpebra é o próprio contorno do olho (com borda de 6 unidades para não deixar fresta),
+    // revelado de cima para baixo por um retângulo de recorte que cresce.
+    const tmp = el('path', { d, fill: 'none' }, stage);
+    const bb = tmp.getBBox(); tmp.remove();
+    const cp = el('clipPath', { id: 'olho' + i }, defs);
+    const r = el('rect', { x: bb.x - 10, y: bb.y - 10, width: bb.width + 20, height: 0 }, cp);
+    el('path', { d, fill: cor, stroke: cor, 'stroke-width': 6, 'stroke-linejoin': 'round',
+      'clip-path': `url(#olho${i})` }, anim);
+    palpebras.push({ r, bb });
+  });
+  R = { anim, palpebras, iw, ih };
+}
+
+/* Desenha o quadro do instante t (segundos). Determinístico: serve ao render. */
+function desenhar(tReal) {
+  const t = tReal * S.velocidade;
+  const { anim, palpebras, iw, ih } = R;
+  const e = easeOutCubic(prog(t, TEMPO.entrada));
+  const esc = ESCALA_INICIAL + (1 - ESCALA_INICIAL) * e;
+  const ang = INCLINACAO * Math.sin(Math.PI * easeInOut(prog(t, TEMPO.inclina)));
+  const fim = prog(t, [TEMPO.duracao - 0.4, TEMPO.duracao]);
+  const op = e * (1 - (1 - S.opacidade) * easeInOut(fim));
+  const cx = iw / 2, cy = ih / 2, px = iw / 2, py = ih; // escala pelo centro, inclina pelo queixo
+  anim.setAttribute('transform',
+    `rotate(${ang} ${px} ${py}) translate(${cx} ${cy}) scale(${esc}) translate(${-cx} ${-cy})`);
+  anim.setAttribute('opacity', op.toFixed(4));
+  const fecha = easeInCubic(prog(t, TEMPO.piscaFecha));
+  const abre = easeOutCubic(prog(t, TEMPO.piscaAbre));
+  const p = fecha * (1 - abre);
+  for (const { r, bb } of palpebras) r.setAttribute('height', (bb.height + 20) * p);
+}
+window.renderAt = desenhar;
+window.duracao = () => TEMPO.duracao / S.velocidade;
+window.tamanhoCanvas = () => FORMATOS[S.formato];
+
+/* ===== Interface ======================================================= */
+let t0 = performance.now();
+function loop(now) {
+  const t = (now - t0) / 1000;
+  desenhar(Math.min(t, window.duracao()));
+  if (t < window.duracao() + 1.2) requestAnimationFrame(loop);
+}
+function tocar() { t0 = performance.now(); requestAnimationFrame(loop); }
+
+function sincronizar() {
+  for (const id of ['cor', 'corLivre', 'modo', 'fundo', 'formato', 'posicao', 'tamanho', 'margem', 'velocidade', 'opacidade']) {
+    const n = document.getElementById(id); n.value = S[id];
+    const v = document.getElementById(id + 'V');
+    if (v) v.textContent = id === 'velocidade' ? S[id] + '×' : id === 'opacidade' ? Math.round(S[id] * 100) + '%' : S[id] + '%';
+  }
+  document.querySelectorAll('#icons button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.id === +S.icone));
+  const u = new URLSearchParams();
+  for (const k of Object.keys(PADRAO)) if (S[k] != PADRAO[k]) u.set(k, S[k]);
+  history.replaceState(null, '', u.toString() ? '?' + u : location.pathname);
+}
+function mudou() { montar(); sincronizar(); tocar(); }
+
+if (!RENDER) {
+  const box = document.getElementById('icons');
+  for (const [id, ic] of Object.entries(KUMO_ICONES)) {
+    const b = document.createElement('button'); b.dataset.id = id; b.title = 'Ícone ' + id;
+    b.innerHTML = `<svg viewBox="0 0 ${ic.vb[0]} ${ic.vb[1]}"><path d="${ic.body}" fill="#2B2218" fill-rule="evenodd"/></svg>`;
+    b.onclick = () => { S.icone = +id; mudou(); };
+    box.appendChild(b);
+  }
+  for (const id of ['cor', 'corLivre', 'modo', 'fundo', 'formato', 'posicao', 'tamanho', 'margem', 'velocidade', 'opacidade']) {
+    document.getElementById(id).addEventListener('input', ev => {
+      S[id] = typeof PADRAO[id] === 'number' ? +ev.target.value : ev.target.value; mudou();
+    });
+  }
+  document.getElementById('play').onclick = tocar;
+  document.getElementById('preset-assinatura').onclick = () => { Object.assign(S, PRESETS.assinatura); mudou(); };
+  document.getElementById('preset-marca').onclick = () => { Object.assign(S, PRESETS.marca); mudou(); };
+  mudou();
+} else {
+  montar(); desenhar(0);
+}
+</script>
+</body>
+</html>
