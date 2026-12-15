@@ -27,8 +27,12 @@ X, Z = Vector((1, 0, 0)), Vector((0, 0, 1))
 WN = 2 * math.pi * 2.0; ZETA = 0.35
 K_VERT, K_LAT, K_GIRO, K_EQUIL = 4.0, 4.0, 12.0, 1.0
 LIM_P, LIM_Y = math.radians(25), math.radians(18)
+# reforço por ação (pedido do Caio em 15/12: cauda mais forte no pulo): ganho vertical, limite e chicote da ponta
+FORTE = {'Pular': dict(vert=2.4, lim=math.radians(45), ponta=0.8)}
 ATRASO = 0.25            # quadros por osso: a ponta chega ~6 quadros depois da raiz
-BASE = range(0, 8)       # ossos que recebem o ângulo (os primeiros, onde a cauda sai do corpo)
+# como o ângulo se divide nos primeiros ossos (soma 1): concentrado na raiz, para a cauda girar inteira a partir
+# do corpo. Os 8 primeiros ossos somam 71 cm; dividido por igual, a base só entortava e a ponta mexia 1/3.
+PESO_BASE = [0.30, 0.25, 0.18, 0.12, 0.08, 0.04, 0.02, 0.01]
 PONTA = range(17, 26)    # ossos que ganham um chicote extra no fim
 REP = {}
 
@@ -66,7 +70,7 @@ for nome in ACOES:
     loop = nome in LOOP
     def ler(f):
         sc.frame_set(f); M = rig.matrix_world @ pb['hips'].matrix
-        return M.translation.copy(), M.to_3x3(), [pb[n].rotation_quaternion.copy() for n in CAUDA]
+        return M.translation.copy(), M.to_3x3(), [pb[n].rotation_quaternion.copy() for n in CAUDA], [pb[n].matrix.to_3x3().normalized() for n in CAUDA]
     L = {f: ler(f) for f in range(f0, f1 + 1)}
     if loop:   # 3 ciclos seguidos; o avanço da raiz a cada ciclo é somado, para não virar um salto na emenda
         anda = L[f1][0] - L[f0][0]
@@ -74,14 +78,15 @@ for nome in ACOES:
         pos = np.array([(L[f][0] + anda * c)[:] for f, c in seq]); rot = [L[f][1] for f, _ in seq]
     else:
         pos = np.array([L[f][0][:] for f in range(f0, f1 + 1)]); rot = [L[f][1] for f in range(f0, f1 + 1)]
-    Qc = {f: L[f][2] for f in L}
+    Qc = {f: L[f][2] for f in L}; Rc = {f: L[f][3] for f in L}
     vel = np.gradient(pos, dt, axis=0); ac_ = np.gradient(vel, dt, axis=0)
     # o osso hips aponta para cima (eixo Y do osso) e tem o X para a esquerda do Kumo
     rumo = np.unwrap([math.atan2(m.col[0].y, m.col[0].x) for m in rot]); giro = np.gradient(rumo, dt)   # giro em torno de z
     incl = np.array([math.atan2(m.col[1].x, m.col[1].z) for m in rot])        # o eixo para cima pende para +x
-    Fp = BAIXO * (K_VERT * ac_[:, 2])                                          # sobe -> cauda desce
-    Fy = ESQ * (-K_LAT * ac_[:, 0] + K_GIRO * giro - K_EQUIL * WN * WN * incl)
-    th_p = LIM_P * np.tanh(mola(Fp) / LIM_P); th_y = LIM_Y * np.tanh(mola(Fy) / LIM_Y)   # limite suave, sem patamar
+    fo = FORTE.get(nome, {}); lim_p = fo.get('lim', LIM_P); chic = fo.get('ponta', 0.35)
+    Fp = K_VERT * fo.get('vert', 1.0) * ac_[:, 2]                     # positivo = cauda desce (o corpo sobe e ela fica)
+    Fy = -K_LAT * ac_[:, 0] + K_GIRO * giro - K_EQUIL * WN * WN * incl   # positivo = cauda vai para +x (esquerda do Kumo)
+    th_p = lim_p * np.tanh(mola(Fp) / lim_p); th_y = LIM_Y * np.tanh(mola(Fy) / LIM_Y)   # limite suave, sem patamar
     k0 = 2 * T if loop else 0          # último ciclo
     # regrava as chaves da cauda
     for cb in [cb for l in ac.layers for st in l.strips for cb in st.channelbags]:
@@ -91,9 +96,14 @@ for nome in ACOES:
         f = f0 + j; k = k0 + j
         for i, n in enumerate(CAUDA):
             t = k - ATRASO * i
-            p = atrasado(th_p, t); y = atrasado(th_y, t)
-            peso = (1.0 / len(BASE)) if i in BASE else (0.35 / len(PONTA) if i in PONTA else 0.0)
-            q = Qc[f][i] @ Quaternion(X, p * peso) @ Quaternion(Z, y * peso)
+            fim = 1.0 if loop else min(1.0, (T - j) / 4.0)   # sem loop: assenta nos 4 últimos quadros e termina na pose da ação
+            fim = 0.5 - 0.5 * math.cos(math.pi * fim)
+            p = atrasado(th_p, t) * fim; y = atrasado(th_y, t) * fim
+            peso = PESO_BASE[i] if i < len(PESO_BASE) else (chic / len(PONTA) if i in PONTA else 0.0)
+            # giros em torno dos eixos do MUNDO (x = cima/baixo da cauda que sai para trás, z = lados), levados para
+            # o espaço do osso na pose do quadro: o eixo local X do osso torce ao longo da espiral e não serve
+            Ri = Rc[f][i].inverted()
+            q = Qc[f][i] @ Quaternion(Ri @ X, -p * peso) @ Quaternion(Ri @ Z, -y * peso)
             pb[n].rotation_quaternion = q; pb[n].keyframe_insert('rotation_quaternion', frame=f, group=n)
         maxp = max(maxp, abs(th_p[k])); maxy = max(maxy, abs(th_y[k]))
     for cb in [cb for l in ac.layers for st in l.strips for cb in st.channelbags]:

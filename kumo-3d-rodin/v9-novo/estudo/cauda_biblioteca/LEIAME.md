@@ -27,13 +27,18 @@ mistura essas formas osso a osso e soma ondas (Z local = para os lados, X local 
 Os sinais dos eixos são medidos no próprio rig quando o script roda.
 
 Conferências (`relatorio_biblioteca.json`, `relatorio_secundaria.json`): cauda sempre acima do chão
-(mínimo 4,7 cm, na Balanço), loops fecham (≤ 5 mm de diferença na ponta).
+(mínimo 3,8 cm, no pouso do Pular), loops fecham (≤ 5 mm de diferença na ponta).
 
 ## Movimento secundário (`src/cauda_secundaria.py`)
 Aplicado em Caminhar, Correr, Pular, Comemorar, Cair, Acenar, Apontar e Parado (na cópia
-`../animacoes_rapidas/kumo_v9_animacoes.blend`; o oficial não muda). No pulo a cauda fica para trás
-na subida e chicoteia no pouso (até 25°, com limite suave). Ganhos no topo do script (`K_VERT`, `K_LAT`,
-`K_GIRO`, `K_EQUIL`). Comparação: `pular_antes_depois.gif`, `antes_depois_*.png`.
+`../animacoes_rapidas/kumo_v9_animacoes.blend`; o oficial não muda). Os giros são feitos nos eixos do mundo
+(o eixo local dos ossos torce ao longo da espiral) e concentrados na raiz (`PESO_BASE`), para a cauda girar
+inteira a partir do corpo.
+
+Pulo reforçado (15/12, `FORTE` no script): até 40°, a ponta desce 18 cm na subida, sobe 11 cm acima do
+repouso no ar, cai de novo no pouso e assenta nos 4 últimos quadros (termina na pose do Pular). Cauda no
+mínimo a 3,8 cm do chão. Comparação: `pular_antes_depois.gif` (sem, fraco, forte), `pular_forte_q10_q20.png`.
+Ganhos gerais no topo do script (`K_VERT`, `K_LAT`, `K_GIRO`, `K_EQUIL`).
 
 ## No Roblox
 `../../roblox/anim/Kumo_Cauda_*.fbx` têm chaves só nos 26 ossos da cauda (o exportador tira as curvas

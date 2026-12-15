@@ -7,8 +7,8 @@
   "loop": true,
   "pico_cima_baixo_graus": 3.6,
   "pico_lados_graus": 3.5,
-  "cauda_z_min_m": 0.224,
-  "loop_ponta_mm": 0.8
+  "cauda_z_min_m": 0.223,
+  "loop_ponta_mm": 1.6
  },
  "Correr": {
   "quadros": [
@@ -18,8 +18,8 @@
   "loop": true,
   "pico_cima_baixo_graus": 7.5,
   "pico_lados_graus": 7.6,
-  "cauda_z_min_m": 0.127,
-  "loop_ponta_mm": 4.9
+  "cauda_z_min_m": 0.137,
+  "loop_ponta_mm": 9.5
  },
  "Pular": {
   "quadros": [
@@ -27,9 +27,9 @@
    36
   ],
   "loop": false,
-  "pico_cima_baixo_graus": 19.7,
+  "pico_cima_baixo_graus": 40.1,
   "pico_lados_graus": 0.0,
-  "cauda_z_min_m": 0.15,
+  "cauda_z_min_m": 0.038,
   "loop_ponta_mm": null
  },
  "Comemorar": {
@@ -40,7 +40,7 @@
   "loop": false,
   "pico_cima_baixo_graus": 17.0,
   "pico_lados_graus": 0.0,
-  "cauda_z_min_m": 0.166,
+  "cauda_z_min_m": 0.147,
   "loop_ponta_mm": null
  },
  "Cair": {
@@ -73,7 +73,7 @@
   "loop": false,
   "pico_cima_baixo_graus": 0.7,
   "pico_lados_graus": 0.7,
-  "cauda_z_min_m": 0.268,
+  "cauda_z_min_m": 0.267,
   "loop_ponta_mm": null
  },
  "Parado": {
