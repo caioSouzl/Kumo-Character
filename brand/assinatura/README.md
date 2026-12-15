@@ -1,7 +1,7 @@
 # Assinatura animada do Kumo
 
 Brand mark animado: o ícone surge, pisca, inclina a cabeça e fica parado,
-pronto para virar marca d'água. Status: **protótipo, aguardando aprovação**.
+pronto para virar marca d'água. Status: **aprovado** (ícone 6).
 
 ## Arquivos
 
@@ -12,7 +12,12 @@ pronto para virar marca d'água. Status: **protótipo, aguardando aprovação**.
 | `icones/kumo-icone-NN.svg` | Os 10 ícones em SVG, cor única, fundo transparente. |
 | `ferramentas/vetorizar.py` | Refaz os SVGs a partir da prancha de referência. |
 | `ferramentas/render.cjs` | Exporta a animação em sequência PNG. |
-| `prototipo/` | Prévia MP4, WebM com transparência, storyboard e PNG estático. |
+| `final/webm/` | Animações com fundo transparente (WebM VP9 com alpha). |
+| `final/mov/` | As mesmas em MOV ProRes 4444 com alpha. Fora do Git (pesado); cópia no Drive. |
+| `final/svg/`, `final/png/` | Ícone estático em preto, branco, verde e sólido (PNG 1024 px). |
+| `final/marca-dagua/` | Quadro final da marca d'água 9:16 e 16:9, para esticar no editor. |
+| `ferramentas/exportar.sh` | Refaz todas as versões de `final/` de uma vez. |
+| `prototipo/` | Prévia e storyboard aprovados. |
 
 ## Controles (painel ou URL)
 
@@ -27,6 +32,14 @@ pronto para virar marca d'água. Status: **protótipo, aguardando aprovação**.
 - `tamanho`, `margem` (% do lado menor), `velocidade` (0.5 a 2), `opacidade` (final)
 
 A linha do tempo fica no objeto `TEMPO` dentro de `assinatura.html`.
+
+## Versões
+
+- **Assinatura 1:1**: preto, branco, verde (1 cor) e sólido (olhos preenchidos e contorno claro).
+- **Assinatura 9:16 e 16:9**: sólido, centralizado.
+- **Marca d'água 9:16 e 16:9**: sólido, canto superior esquerdo, 11% do lado menor, 85% de opacidade.
+  A animação só acontece na entrada; depois use o PNG estático pelo resto do vídeo.
+- A versão branca de 1 cor inverte os olhos (o vazado vira escuro). Em fundo escuro, prefira a sólida.
 
 ## Exportar
 
