@@ -20,6 +20,7 @@ from mathutils.kdtree import KDTree
 A = sys.argv[sys.argv.index('--') + 1:]; OUT = A[0]
 ACOES = A[1].split(',') if len(A) > 1 else ['Parado', 'Acenar', 'Comemorar', 'Apontar', 'Cair', 'Caminhar', 'Correr', 'Pular', 'Piscar', 'Boca_Abrir']
 ACOES += [a.name for a in bpy.data.actions if a.name.startswith('Cauda_') and a.name not in ACOES and len(A) <= 1 and a.get('loop') is not None]   # biblioteca da cauda (só ossos da cauda)
+ACOES += [a.name for a in bpy.data.actions if a.name.startswith('KQ_') and a.name not in ACOES and len(A) <= 1]   # biblioteca KinemIQ (CC0) passada para o Kumo
 os.makedirs(os.path.join(OUT, 'anim'), exist_ok=True)
 sc = bpy.context.scene; rig = bpy.data.objects['Kumo_Rig']; kumo = bpy.data.objects['Kumo']
 REP = {'acoes': {}}

@@ -67,7 +67,7 @@ for nome in ACOES:
     ac = bpy.data.actions[nome]; f0, f1 = (int(round(x)) for x in ac.frame_range); T = f1 - f0
     zerar(); rig.animation_data.action = ac
     if ac.slots: rig.animation_data.action_slot = ac.slots[0]
-    loop = nome in LOOP
+    loop = nome in LOOP or bool(ac.get('loop'))
     def ler(f):
         sc.frame_set(f); M = rig.matrix_world @ pb['hips'].matrix
         return M.translation.copy(), M.to_3x3(), [pb[n].rotation_quaternion.copy() for n in CAUDA], [pb[n].matrix.to_3x3().normalized() for n in CAUDA]
