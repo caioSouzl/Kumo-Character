@@ -214,12 +214,20 @@ for clipe, nome in CLIPES:
             q_pedido = pb[kb].rotation_quaternion; q_real = (pb[kb].parent.matrix.to_3x3() @ (R3(pb[kb].parent.name).inverted() @ R3(kb))).inverted() @ pb[kb].matrix.to_3x3()
             corte = max(corte, math.degrees(q_pedido.rotation_difference(q_real.to_quaternion()).angle))
     zmin = min(p.z for k in 'LR' for p in pes[k])
+    # o clipe fica no lugar (o avanço médio foi tirado): no jogo o personagem anda, então o pé apoiado deve
+    # recuar exatamente esse avanço por quadro. Deslize de verdade = o que sobra depois de somar o avanço de volta.
+    av = (pel[-1] - pel[0]) * ESC / T if loop else Vector((0, 0, 0)); av.z = 0
     desl = 0.0
     for k in 'LR':
         for p0, p1 in zip(pes[k], pes[k][1:]):
-            if max(p0.z, p1.z) < zmin + 0.01: desl = max(desl, ((p1 - p0) * Vector((1, 1, 0))).length)
+            if max(p0.z, p1.z) < zmin + 0.01: desl = max(desl, ((p1 - p0 + av) * Vector((1, 1, 0))).length)
+    # deslize de verdade: no apoio (tornozelo a menos de 4 cm do ponto mais baixo) o pé deve recuar numa velocidade
+    # constante (a "esteira" de um clipe no lugar). Mede-se o desvio em relação à velocidade média do apoio.
+    ap = [(p1 - p0) * Vector((1, 1, 0)) for k in 'LR' for p0, p1 in zip(pes[k], pes[k][1:]) if max(p0.z, p1.z) < zmin + 0.04]
+    esteira = sum(ap, Vector((0, 0, 0))) / len(ap) if ap else Vector((0, 0, 0))
+    desvio = max(((v - esteira).length for v in ap), default=0.0)
     REP[nome] = dict(origem=clipe, quadros=T, loop=loop, tornozelo_z_min_m=round(zmin, 3),
-                     pe_apoiado_desliza_mm_por_quadro=round(desl * 1000, 1), limite_cortou_ate_graus=round(corte, 1),
+                     pe_apoiado_desliza_mm_por_quadro=round(desl * 1000, 1), esteira_mm_por_quadro=round(esteira.length * 1000, 1), desvio_da_esteira_mm=round(desvio * 1000, 1), limite_cortou_ate_graus=round(corte, 1),
                      loop_quadril_mm=round(((QS[-1]['pelvis'][0] - QS[0]['pelvis'][0]) * Vector((0, 0, 1))).length * ESC * 1000, 1) if loop else None)
     print('CLIPE', nome, REP[nome])
 

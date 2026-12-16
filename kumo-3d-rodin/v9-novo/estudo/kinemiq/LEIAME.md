@@ -71,3 +71,16 @@ Para outro clipe do pacote: `Nome_do_clipe:KQ_Nome` na lista. Clipes com Idle, W
 - **Mixamo** (Adobe): precisa de login na conta Adobe, então o download é com o Caio. O script serve para o esqueleto do Mixamo trocando os nomes dos ossos na tabela do início.
 - **Blender Studio** (personagens e animações dos filmes): bom para estudar peso e movimento secundário; conferir a licença de cada arquivo (a maioria é CC-BY, que pede crédito).
 - **Cascadeur:** programa para animar com física; versão gratuita para uso não comercial.
+
+## Teste de outras bibliotecas (16/12)
+
+Procura de bibliotecas gratuitas para as oito ações pedidas (Andar, Correr, Agachar, Acenar, Dúvida, Pensando, Apontar, Mostrar):
+
+| Biblioteca | Licença | Serve? |
+|---|---|---|
+| Quaternius Universal Animation Library 1 (Standard, 46 clipes) | CC0 | Sim: Walk_Loop (Andar), Jog_Fwd_Loop (Correr), Crouch_Idle_Loop e Crouch_Fwd_Loop (Agachar). Não tem Acenar, Dúvida, Pensando, Apontar nem Mostrar. |
+| Quaternius Universal Animation Library 2 (Standard, 43 clipes) | CC0 | Só Idle_No_Loop (negar com a cabeça), que serve de Dúvida só em parte. |
+| KayKit Character Animations 1.2 | CC0 | Tem Wave (Acenar), mas o esqueleto tem 6 ossos (sem coluna e sem pernas): não dá para converter. |
+| Mixamo (Adobe) | grátis com conta | Tem os gestos que faltam, mas exige login na Adobe: o download é com o Caio. |
+
+Testados no Kumo com `src/retarget_kinemiq.py` (agora aceita um GLB com vários clipes): `teste_quaternius/` (imagem e relatório). Resultado: Andar, Correr e Agachar convertem bem; pés no chão (tornozelo a 9 cm em Andar e Agachar, 10 cm em Correr, que apoia na ponta do pé). Os clipes ficam no lugar, então o pé apoiado recua na velocidade da "esteira" (16 mm por quadro em Andar, 103 mm em Correr); o desvio em torno dessa velocidade chega a 30 mm em Correr. Os clipes testados não estão na biblioteca `KQ_*` nem no Roblox ainda.

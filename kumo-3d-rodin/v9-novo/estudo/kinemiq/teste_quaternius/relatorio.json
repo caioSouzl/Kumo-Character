@@ -1,0 +1,36 @@
+{
+ "escala_quadril": 0.513,
+ "UAL_Andar": {
+  "origem": "Walk_Loop",
+  "quadros": 32,
+  "loop": true,
+  "tornozelo_z_min_m": 0.09,
+  "pe_apoiado_desliza_mm_por_quadro": 22.5,
+  "esteira_mm_por_quadro": 16.6,
+  "desvio_da_esteira_mm": 28.2,
+  "limite_cortou_ate_graus": 0.0,
+  "loop_quadril_mm": 0.0
+ },
+ "UAL_Correr": {
+  "origem": "Jog_Fwd_Loop",
+  "quadros": 22,
+  "loop": true,
+  "tornozelo_z_min_m": 0.104,
+  "pe_apoiado_desliza_mm_por_quadro": 112.3,
+  "esteira_mm_por_quadro": 103.5,
+  "desvio_da_esteira_mm": 30.4,
+  "limite_cortou_ate_graus": 10.7,
+  "loop_quadril_mm": 11.8
+ },
+ "UAL_Agachar": {
+  "origem": "Crouch_Idle_Loop",
+  "quadros": 70,
+  "loop": true,
+  "tornozelo_z_min_m": 0.09,
+  "pe_apoiado_desliza_mm_por_quadro": 0.2,
+  "esteira_mm_por_quadro": 0.0,
+  "desvio_da_esteira_mm": 0.2,
+  "limite_cortou_ate_graus": 4.7,
+  "loop_quadril_mm": 0.0
+ }
+}
