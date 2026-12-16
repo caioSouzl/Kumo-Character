@@ -27,12 +27,24 @@ import numpy as np
 from mathutils import Vector, Matrix, Quaternion
 
 A = sys.argv[sys.argv.index('--') + 1:]; PASTA, SAIDA, REL = A[0], A[1], A[2]
+# PASTA pode ser uma pasta com um GLB por clipe (KinemIQ) ou um único GLB com vários clipes (Universal Animation
+# Library, Quaternius, CC0). Nesse caso os nós do esqueleto têm outros nomes: KQ traduz para os nomes do KinemIQ.
+SINGLE = os.path.isfile(PASTA)
+KQ = {'pelvis': 'DEF-hips', 'spine_02': 'DEF-spine.002', 'spine_03': 'DEF-spine.003', 'neck_01': 'DEF-neck',
+      'Head': 'DEF-head', 'root': 'root'}
+for _s, _k in (('l', 'L'), ('r', 'R')):
+    KQ.update({f'clavicle_{_s}': f'DEF-shoulder.{_k}', f'upperarm_{_s}': f'DEF-upper_arm.{_k}',
+               f'lowerarm_{_s}': f'DEF-forearm.{_k}', f'hand_{_s}': f'DEF-hand.{_k}', f'middle_01_{_s}': f'DEF-f_middle.01.{_k}',
+               f'thigh_{_s}': f'DEF-thigh.{_k}', f'calf_{_s}': f'DEF-shin.{_k}', f'foot_{_s}': f'DEF-foot.{_k}',
+               f'ball_{_s}': f'DEF-toe.{_k}'})
+INV = {v: k for k, v in KQ.items()} if SINGLE else {}
+REF_CLIPE = 'Idle_Loop' if SINGLE else 'Idle_relaxed'
 PADRAO = ('Idle_relaxed:KQ_Parado,Idle_talking:KQ_Conversar,Action_dance:KQ_Dancar,Action_interact:KQ_Mexer,'
           'Hit_to_the_head:KQ_Levar_Golpe,Walk_forwards:KQ_Andar,Run_jog_forwards:KQ_Trotar,'
           'Jump_in_the_air:KQ_No_Ar,Jump_landing:KQ_Pousar,Action_sit_down:KQ_Sentar,Idle_sitting:KQ_Sentado,'
           'Action_stand_up_from_sitting:KQ_Levantar')
 CLIPES = [c.split(':') for c in (A[3] if len(A) > 3 else PADRAO).split(',')]
-LOOP = ('Idle', 'Walk', 'Run', 'dance')
+LOOP = ('Idle', 'Walk', 'Run', 'dance', 'Jog', 'Loop')
 sc = bpy.context.scene; sc.render.fps = 24
 rig = bpy.data.objects['Kumo_Rig']; pb = rig.pose.bones; B = rig.data.bones; rig.animation_data_create()
 REP = {}
@@ -55,7 +67,18 @@ def R3(n): return B[n].matrix_local.to_3x3()
 def H(n): return B[n].head_local.copy()
 
 # ------------------------------------------------------------ leitura de um clipe
+_GLB = {}
 def importar(nome):
+    if SINGLE:   # um GLB com todos os clipes: importa uma vez e troca a ação do esqueleto
+        if not _GLB:
+            antes = set(bpy.data.objects)
+            bpy.ops.import_scene.gltf(filepath=PASTA)
+            novos = [o for o in bpy.data.objects if o not in antes]
+            _GLB.update(novos=novos, arm=[o for o in novos if o.type == 'ARMATURE'][0])
+        arm = _GLB['arm']; ac = bpy.data.actions[nome]
+        arm.animation_data_create(); arm.animation_data.action = ac
+        por = {INV[b.name]: (arm, b.name) for b in arm.pose.bones if b.name in INV}
+        return [], [], por, int(round(ac.frame_range[0])), int(round(ac.frame_range[1]))
     antes = set(bpy.data.objects); antes_a = set(bpy.data.actions)
     bpy.ops.import_scene.gltf(filepath=os.path.join(PASTA, nome + '.glb'))
     novos = [o for o in bpy.data.objects if o not in antes]
@@ -70,13 +93,17 @@ def importar(nome):
     return novos, [a for a in bpy.data.actions if a not in antes_a], por, int(round(f0)), int(round(f1))
 def ler(por, f):
     sc.frame_set(f); bpy.context.view_layer.update()
-    return {n: (o.matrix_world.translation.copy(), o.matrix_world.to_3x3().normalized()) for n, o in por.items()}
+    out = {}
+    for n, o in por.items():
+        M = o.matrix_world if not isinstance(o, tuple) else o[0].matrix_world @ o[0].pose.bones[o[1]].matrix
+        out[n] = (M.translation.copy(), M.to_3x3().normalized())
+    return out
 def apagar(novos, acoes):
     for o in novos: bpy.data.objects.remove(o, do_unlink=True)
     for a in acoes: bpy.data.actions.remove(a)
 
 # referência: 1º quadro de Idle_relaxed = repouso do Kumo
-novos, acoes, por, f0, _ = importar('Idle_relaxed'); REF = ler(por, f0); apagar(novos, acoes)
+novos, acoes, por, f0, _ = importar(REF_CLIPE); REF = ler(por, f0); apagar(novos, acoes)
 CENTRO_X = (H('foot.L').x + H('foot.R').x) / 2
 ESC = (H('hips').z) / REF['pelvis'][0].z                     # altura do quadril Kumo / humano
 REP['escala_quadril'] = round(ESC, 3)
@@ -156,7 +183,7 @@ for clipe, nome in CLIPES:
     falta = sorted(NOS - set(por))
     if falta: REP[nome] = dict(erro='faltam nós: ' + ', '.join(falta)); apagar(novos, acoes); continue
     QS = [ler(por, f) for f in range(f0, f1 + 1)]
-    apagar(novos, acoes)
+    apagar(novos, acoes)  # no modo de um GLB, não apaga o esqueleto (novos vazio)
     a = bpy.data.actions.get(nome)
     if a: bpy.data.actions.remove(a)
     a = bpy.data.actions.new(nome); a.use_fake_user = True; rig.animation_data.action = a
@@ -197,6 +224,8 @@ for clipe, nome in CLIPES:
     print('CLIPE', nome, REP[nome])
 
 rig.animation_data.action = None; zerar(); rig['cabeca_estavel'] = 0.5
+for o in _GLB.get('novos', []):   # o GLB de vários clipes traz o manequim de apoio: sai da cena
+    bpy.data.objects.remove(o, do_unlink=True)
 bpy.ops.wm.save_as_mainfile(filepath=SAIDA)
 json.dump(REP, open(REL, 'w'), indent=1, ensure_ascii=False)
 print('RETARGET_OK')
