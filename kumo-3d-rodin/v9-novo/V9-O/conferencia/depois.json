@@ -75,14 +75,14 @@
    "loop": false,
    "mao_do_gesto": "R",
    "braco_max_graus": {
-    "L": 39.3,
-    "R": 47.9
+    "L": 36.8,
+    "R": 48.5
    },
    "mao_na_cabeca_mm": 0.0,
    "mao_no_tronco_mm": 0.0,
    "quadro_pior_cabeca": 0,
    "quadro_pior_tronco": 0,
-   "pe_escorrega_mm": 7.5,
+   "pe_escorrega_mm": 9.5,
    "olhos_antes": 3,
    "piscadas": [
     [
@@ -139,8 +139,8 @@
    "loop": false,
    "mao_do_gesto": "L",
    "braco_max_graus": {
-    "L": 62.9,
-    "R": 50.6
+    "L": 63.3,
+    "R": 51.8
    },
    "mao_na_cabeca_mm": 0.0,
    "mao_no_tronco_mm": 0.0,

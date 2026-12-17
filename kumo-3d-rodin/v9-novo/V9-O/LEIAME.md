@@ -21,9 +21,9 @@ Feitas por `src/animacoes_v9o.py`, com as regras de `estudos-animacao/03-GESTOS.
 |---|---|---|
 | O_Andar | 24, loop | Passo de 12 quadros, sempre um pé no chão, joelho macio, braços opostos às pernas |
 | O_Correr | 16, loop | Passo de 8 quadros, com quadros no ar, tronco inclinado |
-| O_Agachar | 48 | Prepara, desce passando do ponto, assenta, segura e sobe |
+| O_Agachar | 48 | Prepara, desce passando do ponto, assenta, segura e sobe (profundidade tirada do Idle_crouching do KinemIQ: quadril desce 0,22 m, tronco inclina 35°) |
 | O_Acenar | 48, loop | Braço direito para fora, ao lado da cabeça, três acenos com a mão atrasada |
-| O_Duvida | 48 | Ombros sobem (um atrasado), palmas para cima, cabeça inclinada |
+| O_Duvida | 48 | Ombros sobem bem (28° e 21°, um atrasado), palmas para cima, cabeça inclinada |
 | O_Pensando | 60 | Olha para cima, mão no queixo, dedo bate na bochecha, olhar de lado |
 | O_Apontar | 36 | Prepara, aponta passando do ponto e assenta; olhos e cabeça vão junto |
 | O_Mostrar | 44 | Mão esquerda aberta apresenta ao lado; olha para a mão e volta para a câmera |
@@ -35,3 +35,14 @@ Todas: olhos 2 quadros antes da cabeça, piscada igual à ação Piscar, os dois
 Refazer: `blender -b <V9-O sem as ações O_> --python src/animacoes_v9o.py -- V9-O/kumo_v9_O.blend`. Vídeos em `V9-O/videos/`.
 
 Conferir: `blender -b V9-O/kumo_v9_O.blend --python src/conferir_animacao.py -- saida.json [Acao1,Acao2]`.
+
+## Clipes novos do KinemIQ testados no V9-O (17/12)
+Passados com `src/retarget_kinemiq.py` numa cópia e julgados pelo conferidor (`conferencia/kinemiq_novos.json`). Não entraram no V9-O:
+
+| Clipe | Resultado |
+|---|---|
+| Idle_crouching | Mão afunda 95 mm na barriga (braço curto). Serviu de medida para o O_Agachar |
+| Walk_crouched_forwards | Mão na barriga, braços em espelho, pé escorrega |
+| Run_sprint | Mão no tronco e cotovelo passando 32° do limite |
+| Walk_formal | Só emenda do loop e pé escorregando (os mesmos do KQ_Andar) |
+| Idle_arms_folded_waiting | Braços curtos não cruzam: mão 85 mm dentro do tronco, cotovelo 46° além do limite |

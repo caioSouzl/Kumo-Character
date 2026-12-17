@@ -252,22 +252,23 @@ def rumo(s, P, k, bojo=0.06):
 
 # ================================================================== O_Agachar (48): prepara, desce, passa, assenta, segura, sobe
 T = 48; nova_acao('O_Agachar', 0, T)
-DESCE = [(0, 0.0), (4, 0.008), (13, -0.19), (17, -0.17), (31, -0.172), (40, 0.008), (44, -0.004), (48, 0.0)]
-INCL = [(0, 0.0), (4, -3.0), (13, 28.0), (18, 24.0), (31, 24.0), (40, -3.0), (44, 1.0), (48, 0.0)]
+# profundidade medida no Idle_crouching do KinemIQ passado para o Kumo: quadril a 0,225 m do chão (desce 0,225)
+DESCE = [(0, 0.0), (4, 0.010), (14, -0.228), (19, -0.213), (31, -0.215), (40, 0.010), (44, -0.004), (48, 0.0)]
+INCL = [(0, 0.0), (4, -4.0), (13, 40.0), (18, 34.0), (31, 35.0), (40, -4.0), (44, 1.0), (48, 0.0)]
 for f in range(0, T + 1):
-    dz = chaves(f, DESCE); inc = chaves(f, INCL); k = max(0.0, -dz / 0.17)
+    dz = chaves(f, DESCE); inc = chaves(f, INCL); k = max(0.0, -dz / 0.215)
     resp = 0.004 * math.sin(2 * math.pi * f / 16) * (1 if 17 <= f <= 31 else 0)
     cab_inc = chaves(f - 2, INCL)                                   # cabeça chega 2 quadros depois do tronco
     rot = {'spine': local('spine', M_([(X, inc * 0.45)])), 'chest': local('chest', M_([(X, inc * 0.45), (Y, 2 * k)]))}
-    k2 = max(0.0, -chaves(f - 2, DESCE) / 0.17)
+    k2 = max(0.0, -chaves(f - 2, DESCE) / 0.215)
     rot.update(cabeca([(X, -cab_inc * 0.8 + 8 * k2), (Y, 4 * k2)], neck=0.3))
     for s, sg, q in (('L', 1, 2), ('R', -1, 3)):                    # braços à frente para equilibrar, um atrás do outro
-        lag = max(0.0, -chaves(f - q, DESCE) / 0.17)
+        lag = max(0.0, -chaves(f - q, DESCE) / 0.215)
         alvo = rumo(s, (sg * 0.34 - 0.07, -0.40, 0.70), lag)
         rot.update(braco_alvo(s, alvo, (sg * 0.7, 0.5, -0.5), torcao=-sg * 25 * lag, pulso=12 * lag))
         rot.update(dedos(s, 15 + 25 * lag))
     rot.update(cauda(f, 48, 4, 0, ergue=-4 * k, curva=14 * k))
-    olh = -0.5 * chaves(f, INCL) / 24                              # olhos com o tronco: 2 quadros antes da cabeça
+    olh = -0.5 * chaves(f, INCL) / 34                              # olhos com o tronco: 2 quadros antes da cabeça
     chave(f, rot, {'hips': (0, 0.04 * k, dz + resp)}, estavel=0.8, apertar=0.08 * k, olhar=(0.0, olh),
           piscar=piscada(f, 38))
 
@@ -300,13 +301,13 @@ for f in range(0, T + 1):
     kR = chaves(f, K); kL = chaves(f - 2, K); kc = chaves(f - 2, K)    # esquerdo e cabeça 2 quadros depois
     resp = 0.012 * math.sin(2 * math.pi * (f - 17) / 17) if 17 <= f <= 34 else 0.0
     rot = {'spine': local('spine', M_([(Y, -4 * kR)])), 'chest': local('chest', M_([(Y, -6 * kR), (Z, 5 * kR), (X, -3 * kR)]))}
-    for s, sg, k_, sobe, P in (('R', -1, kR, 18, (-0.56, -0.15, 0.86)), ('L', 1, kL, 12, (0.40, -0.15, 0.80))):
+    for s, sg, k_, sobe, P in (('R', -1, kR, 28, (-0.56, -0.15, 0.88)), ('L', 1, kL, 21, (0.40, -0.15, 0.82))):
         Mo = M_([(Y, -sg * sobe * k_)])
         rot[f'shoulder.{s}'] = local(f'shoulder.{s}', Mo)
         alvo = rumo(s, P, k_) + Vector((0, 0, 0.3 * resp))
         rot.update(braco_alvo(s, alvo, (sg * 0.6, 0.6, -0.5), torcao=-60 * k_, pulso=-20 * k_, M_ombro=Mo))
         rot.update(dedos(s, 8, polegar=-15 * k_, abre=10 * k_))
-    rot.update(cabeca([(Y, 13 * kc), (Z, 6 * kc), (X, -5 * kc)]))
+    rot.update(cabeca([(Y, 17 * kc), (Z, 7 * kc), (X, -6 * kc)]))
     rot.update(cauda(f, 48, 5, 0, curva=-8 * kR))
     olh = 0.45 * kR                                                  # olhos com o corpo: 2 quadros antes da cabeça
     chave(f, rot, {'hips': (-0.012 * kR, 0, -0.006 * kR)}, estavel=0.85, apertar=0.15 * kR, boca=0.12 * kR,
