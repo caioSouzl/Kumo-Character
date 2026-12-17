@@ -2,6 +2,11 @@
 
 Cópia experimental. Os arquivos oficiais do v8 não foram alterados.
 
+## Duas versões (17/12)
+- **`V9-R/`** (Roblox): segue os limites do jogo (4 ossos por vértice, 10.742 triângulos, só ossos e chaves). Exporta para `roblox/`.
+- **`V9-O/`** (Oficial, mídia social): sem os limites do Roblox, para animações com mais qualidade visual. Não vai para o jogo.
+- O `kumo_v9.blend` continua sendo a base e não foi alterado. As duas versões saem de `estudo/animacoes_rapidas/kumo_v9_animacoes.blend` por `src/separar_versoes.py`.
+
 Para refazer tudo do zero: `sh src/refazer.sh <pasta_tmp>`, rodado de dentro desta pasta.
 Ordem: base → rig → pesos → cauda do próprio corpo (`src/cauda_corpo.py`).
 

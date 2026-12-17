@@ -23,6 +23,8 @@ ACOES += [a.name for a in bpy.data.actions if a.name.startswith('Cauda_') and a.
 ACOES += [a.name for a in bpy.data.actions if a.name.startswith('KQ_') and a.name not in ACOES and len(A) <= 1]   # biblioteca KinemIQ (CC0) passada para o Kumo
 os.makedirs(os.path.join(OUT, 'anim'), exist_ok=True)
 sc = bpy.context.scene; rig = bpy.data.objects['Kumo_Rig']; kumo = bpy.data.objects['Kumo']
+if sc.get('versao') == 'V9-O':   # a versão oficial (mídia social) não segue os limites do jogo
+    raise SystemExit('exportar_roblox: este arquivo é o V9-O; exporte a partir de V9-R/kumo_v9_R.blend')
 REP = {'acoes': {}}
 
 # ---------------------------------------------------------------- limites do personagem
