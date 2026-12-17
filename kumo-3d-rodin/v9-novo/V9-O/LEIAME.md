@@ -72,3 +72,16 @@ Passados com `src/retarget_kinemiq.py` numa cópia e julgados pelo conferidor (`
 | Run_sprint | Mão no tronco e cotovelo passando 32° do limite |
 | Walk_formal | Só emenda do loop e pé escorregando (os mesmos do KQ_Andar) |
 | Idle_arms_folded_waiting | Braços curtos não cruzam: mão 85 mm dentro do tronco, cotovelo 46° além do limite |
+
+## Teste com clipes Quaternius UAL (17/12)
+
+Pacote grátis Universal Animation Library [Standard] (Quaternius, CC0 1.0, `License.txt` guardado em `teste_quaternius/`). Tem 43 clipes; **não tem Acenar**.
+Clipes testados no V9-O: Walk_Loop → UAL_Andar, Jog_Fwd_Loop → UAL_Correr, Crouch_Idle_Loop → UAL_Agachar, Dance_Loop → UAL_Dancar, Idle_Talking_Loop → UAL_Conversar.
+
+- Passo a passo: `retarget_kinemiq.py` → `chao_pes.py` → `cauda_secundaria.py` (nesta ordem; a mola da cauda lê o quadril).
+- Problema achado: o pé do Kumo é ~2,4 vezes mais comprido que o humano na mesma escala. Quando o humano apoia só a ponta (pé a 85 graus) a ponta do Kumo entrava 5 a 10 cm no chão e entortava a perna.
+- Correção 1 (`limitar_inclinacao` no retarget): a inclinação do pé fica limitada a 12 graus do repouso (`LIM_PE`, variável de ambiente). Os outros giros do pé continuam copiados do clipe.
+- Correção 2 (`chao_pes.py`): sobra de poucos mm no chão sobe o alvo do pé; coxa, joelho e tronco no chão sobem o quadril (Agachar é quase ajoelhado).
+- Resultado (ponto mais baixo da malha, sem a cauda): Andar 0,0 mm, Correr 0,0 mm, Agachar −3,3 mm (canela), Dançar 0,3 mm, Conversar 0,0 mm.
+- Cauda: nada do rig da cauda foi mexido; a mola aprovada foi aplicada por cima.
+- O `kumo_v9_O.blend` e o oficial não foram alterados. Arquivo de teste: `teste_quaternius/kumo_v9_O_UAL.blend`. Vídeos em `teste_quaternius/videos/`.

@@ -12,7 +12,8 @@ Como funciona (o Kumo tem outra proporção: cabeça grande, pernas e braços cu
   - Braços e pernas: o Kumo copia a DIREÇÃO de cada osso, medida no espaço do osso pai e corrigida pela
     diferença de direção na referência (assim os braços do Kumo, que ficam um pouco abertos em repouso,
     continuam abertos quando os do humano estão colados no corpo).
-  - Pés: copiam o giro do pé humano no espaço do mundo (ficam retos no chão quando o humano está apoiado).
+  - Pés: copiam o giro do pé humano no espaço do mundo (ficam retos no chão quando o humano está apoiado), com a
+    inclinação limitada a 28 graus do repouso (ver limitar_inclinacao: o pé do Kumo é comprido).
   - Quadril: o deslocamento é escalado pela razão de altura do quadril (Kumo 0,45 m / humano). Nos ciclos
     (andar, correr) tira-se o avanço médio: a animação fica no lugar, como o Roblox espera.
   - Pés: o rig do Kumo usa IK. O tornozelo segue o tornozelo humano em relação ao quadril, escalado como o
@@ -37,7 +38,7 @@ for _s, _k in (('l', 'L'), ('r', 'R')):
                f'lowerarm_{_s}': f'DEF-forearm.{_k}', f'hand_{_s}': f'DEF-hand.{_k}', f'middle_01_{_s}': f'DEF-f_middle.01.{_k}',
                f'thigh_{_s}': f'DEF-thigh.{_k}', f'calf_{_s}': f'DEF-shin.{_k}', f'foot_{_s}': f'DEF-foot.{_k}',
                f'ball_{_s}': f'DEF-toe.{_k}'})
-INV = {v: k for k, v in KQ.items()} if SINGLE else {}
+INV = ({v: k for k, v in KQ.items()} | {k: k for k in KQ}) if SINGLE else {}   # GLB da Quaternius: nomes simples (pelvis, thigh_l) ou DEF- da KinemIQ
 REF_CLIPE = 'Idle_Loop' if SINGLE else 'Idle_relaxed'
 PADRAO = ('Idle_relaxed:KQ_Parado,Idle_talking:KQ_Conversar,Action_dance:KQ_Dancar,Action_interact:KQ_Mexer,'
           'Hit_to_the_head:KQ_Levar_Golpe,Walk_forwards:KQ_Andar,Run_jog_forwards:KQ_Trotar,'
@@ -116,6 +117,20 @@ for kb, (a, b) in MEMBROS.items():
     v_k = R3(kp).inverted() @ (B[kb].tail_local - B[kb].head_local).normalized()
     COR[kb] = v_s.rotation_difference(v_k)
 
+LIM_PE = math.radians(float(__import__("os").environ.get("LIM_PE","12")))      # quanto o pé pode inclinar (ponta para baixo ou para cima) em relação ao repouso
+def limitar_inclinacao(D):
+    """O pé do Kumo é uns 2,4 vezes mais comprido que o humano na mesma escala: quando o humano apoia só a ponta
+    (pé quase vertical, 85 graus) a ponta do Kumo passa 5 a 10 cm do chão e a perna entorta. Limita só o giro em
+    torno do eixo lateral (x); os outros giros do pé continuam copiados do clipe."""
+    q = D.to_quaternion(); tw = Quaternion((q.w, q.x, 0.0, 0.0))
+    if tw.magnitude < 1e-9: return D
+    tw.normalize(); ang = 2 * math.atan2(tw.x, tw.w)
+    if ang > math.pi: ang -= 2 * math.pi
+    if ang < -math.pi: ang += 2 * math.pi
+    novo = max(-LIM_PE, min(LIM_PE, ang))
+    if abs(novo - ang) < 1e-9: return D
+    sw = q @ tw.inverted(); return (sw @ Quaternion((1, 0, 0), novo)).to_matrix()
+
 def pose_kumo(Q):
     """Matrizes 3x3 posadas (espaço do rig) e posições das cabeças, osso a osso, do tronco para as pontas."""
     M, P, base = {}, {}, {}
@@ -125,7 +140,9 @@ def pose_kumo(Q):
         Mp = M[kp] if kp in M else M[B[kp].parent.name] @ (R3(B[kp].parent.name).inverted() @ R3(kp))
         Mid = Mp @ (R3(kp).inverted() @ R3(kb))
         if kb in TRONCO or kb.startswith('foot.'):
-            s = TRONCO.get(kb) or MEMBROS[kb][0]; D = Q[s][1] @ REF[s][1].inverted(); alvo = D @ R3(kb)
+            s = TRONCO.get(kb) or MEMBROS[kb][0]; D = Q[s][1] @ REF[s][1].inverted()
+            if kb.startswith('foot.'): D = limitar_inclinacao(D)
+            alvo = D @ R3(kb)
         else:
             a, b = MEMBROS[kb]; p = pai_src(a)
             v = Q[p][1].inverted() @ dir_src(Q, a, b)                 # direção humana no espaço do pai humano
