@@ -251,7 +251,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     <p class="sub">Escolha a versão do Kumo para trabalhar. Todas as abas (pose, mãos, rosto, animação, componentes…) passam a usar o modelo escolhido. Para trocar depois, use o botão “Trocar modelo” no alto do palco.</p>
     <div class="modelos" id="modelos">
       <button class="modelo" data-modelo="v9"><span class="tag">Novo</span><b>Kumo v9</b><span>Modelo novo, numa malha só.</span>
-        <ul><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>10 animações (piscar, cauda, caminhar…)</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
+        <ul><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos (mão esquerda com 3 dedos)</li><li>Animações O_ (andar, correr, agachar, acenar, dúvida, pensando, apontar, mostrar), cauda e piscar</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
       <button class="modelo" data-modelo="v8"><span class="tag">Anterior</span><b>Kumo v8 · em movimento</b><span>O Kumo que a Central sempre usou.</span>
         <ul><li>Olhos em calota (olhar com losangos)</li><li>Boca e língua em peças</li><li>Corretivas das mãos e contorno de jogo</li><li>6 animações</li></ul><span class="abrir">Trabalhar no v8</span></button>
     </div>
@@ -798,7 +798,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   // o modelo: publicado como kumo.wasm; no computador, o GLB da pasta dos olhos novos (ou o do Estúdio, com os olhos antigos)
   const MODELOS = {
     v8: { nome: 'v8 · em movimento', fontes: ['kumo.wasm', '../movimento/central/kumo_central.glb', '../olhos-novos/calota/central/kumo_central.glb', '../kumo-studio/kumo.glb'] },
-    v9: { nome: 'v9 · novo', fontes: ['kumo_v9.wasm', '../../v9-novo/central/kumo_v9.glb'] } };
+    v9: { nome: 'v9 · novo', fontes: ['kumo_v9_O.wasm', '../../v9-novo/central/kumo_v9_O.glb'] } };
   let MODELO = null, FONTES = [];
   let fonteUsada = 0;
   function carregar(i) {

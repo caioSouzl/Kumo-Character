@@ -134,7 +134,7 @@ Navegador automático, em tela de computador e de celular:
   - os olhos em calota usam a profundidade normal, e vistos de baixo não aparecem mais.
 
 ## Aba Kumo v9 e marcação da boca (13/12)
-- **Aba Kumo v9:** com ela aberta, o palco mostra o modelo novo (`kumo_v9.wasm` = `../../v9-novo/central/kumo_v9.glb`, exportado por `v9-novo/central/exportar_central.py`). Nas outras abas volta o Kumo antigo, sem mudança.
+- **Aba Kumo v9:** com ela aberta, o palco mostra o modelo novo (`kumo_v9_O.wasm` = `../../v9-novo/central/kumo_v9_O.glb`, o V9-O exportado de `v9-novo/V9-O/kumo_v9_O.blend` por `v9-novo/central/exportar_central.py`; o `kumo_v9.glb` anterior fica como cópia). Nas outras abas volta o Kumo antigo, sem mudança.
   - réguas de abrir a boca e piscar (tiradas das ações `Boca_Abrir` e `Piscar` do arquivo);
   - as 10 ações do v9 (piscar, boca, língua, cauda, caminhar, correr, pular, apresentação);
   - "Ver o rosto" e "Ver o corpo".
