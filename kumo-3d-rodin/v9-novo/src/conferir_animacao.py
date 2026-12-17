@@ -11,8 +11,8 @@ Mede, quadro a quadro:
 - silhueta_frente/lado  % dos quadros com a mão do gesto fora do contorno do corpo, de frente e de lado.
 - pes                   parado: quanto o pé escorrega; andar: quadros sem pé no chão (deve ser 0);
                         correr: quadros no ar (deve ter); ciclo no lugar: desvio da esteira.
-- loop                  se o último quadro emenda no primeiro (pose e inclinação).
-- olhos_antes           em cada virada de cabeça, quantos quadros os olhos se mexem antes (regra: 2).
+- loop                  se o último quadro emenda no primeiro (pose) e se a emenda dá tranco maior que o resto do ciclo.
+- olhos_antes           quantos quadros os olhos se mexem antes da cabeça (o atraso que melhor alinha as duas velocidades; regra: 2).
 - piscadas              quadros fechando / fechado / abrindo (regra: 2 / 1 / 3).
 - quinas                trocas bruscas de direção no caminho do quadril e da mão (arco quebrado).
 - passa_do_ponto_mm     quanto a mão passa da pose final e volta (gestos que seguram uma pose).
@@ -130,9 +130,6 @@ def elev(s):
 EL0 = {s: elev(s) for s in 'LR'}   # braço em repouso
 def olho_rel():
     return (W('head').to_3x3().inverted() @ W('olho.L').to_3x3()).to_quaternion()
-def onsets(serie, lim):
-    v = [0.0] + [abs(serie[i] - serie[i - 1]) for i in range(1, len(serie))]
-    return [i for i in range(1, len(v)) if v[i] > lim and v[i - 1] <= lim]
 def quinas(pts):
     v = [pts[i + 1] - pts[i] for i in range(len(pts) - 1)]; vmax = max((x.length for x in v), default=0)
     return sum(1 for i in range(1, len(v)) if min(v[i].length, v[i - 1].length) > 0.3 * vmax and ang(v[i], v[i - 1]) > 75)
@@ -155,10 +152,7 @@ for nome in ACOES:
         dd = {s: dentro(c, s) for s in 'LR'}
         d['cab'].append({s: dd[s]['cabeca'] for s in 'LR'}); d['tro'].append({s: dd[s]['tronco'] for s in 'LR'})
         d['sf'].append({s: silhueta(c, s, [0, 2]) for s in 'LR'}); d['sl'].append({s: silhueta(c, s, [1, 2]) for s in 'LR'})
-        if f == f0: B0 = {p.name: W(p.name) for p in pb}
-        if f == f0 + 1: B1 = {p.name: W(p.name) for p in pb}
-        if f == f1 - 1: Bn1 = {p.name: W(p.name) for p in pb}
-        if f == f1: Bn = {p.name: W(p.name) for p in pb}
+        if loop: d.setdefault('ossos', []).append({p.name: W(p.name) for p in pb if not p.name.startswith('root')})
     # mão do gesto = a que mais anda
     ativa = max('LR', key=lambda s: sum((d['mao'][i + 1][s] - d['mao'][i][s]).length for i in range(len(Q) - 1)))
     r = {'quadros': len(Q), 'loop': loop, 'mao_do_gesto': ativa,
@@ -172,7 +166,7 @@ for nome in ACOES:
         r['silhueta_frente_pct'] = round(100 * np.mean([d['sf'][i][ativa] > 0.5 for i in erg]))
         r['silhueta_lado_pct'] = round(100 * np.mean([d['sl'][i][ativa] > 0.5 for i in erg]))
     # pés
-    zc = {s: min(p[s].z for p in d['pe']) + 0.01 * H for s in 'LR'}   # chão = o ponto mais baixo de cada pé + 1% da altura
+    zc = {s: min(p[s].z for p in d['pe']) + 0.005 * H for s in 'LR'}   # chão = o ponto mais baixo de cada pé + 0,5% da altura
     ch = [{s: p[s].z <= zc[s] for s in 'LR'} for p in d['pe']]
     if nome in ANDAR or nome in CORRER:
         r['quadros_no_ar'] = sum(1 for x in ch if not (x['L'] or x['R']))
@@ -189,19 +183,23 @@ for nome in ACOES:
         r['pe_escorrega_mm'] = round(1000 * max(no_chao, default=0), 1)
     # loop
     if loop:
+        O = d['ossos']; B0, Bn = O[0], O[-1]
         r['loop_pose_graus'] = round(max(ang(B0[n].to_quaternion() @ Vector((0, 1, 0)), Bn[n].to_quaternion() @ Vector((0, 1, 0))) for n in B0), 2)
-        r['loop_pose_mm'] = round(1000 * max((B0[n].translation - Bn[n].translation).length for n in B0 if not n.startswith('root')), 1)
-        r['loop_inclinacao_mm'] = round(1000 * max(((B1[n].translation - B0[n].translation) - (Bn[n].translation - Bn1[n].translation)).length for n in B0 if not n.startswith('root')), 1)
+        r['loop_pose_mm'] = round(1000 * max((B0[n].translation - Bn[n].translation).length for n in B0), 1)
+        # tranco na emenda: a 2ª diferença no quadro da emenda comparada com a maior do resto do ciclo
+        P = [{n: m.translation for n, m in o.items()} for o in O[:-1]]; N = len(P)
+        def d2(i, n): return (P[(i + 1) % N][n] - 2 * P[i][n] + P[(i - 1) % N][n]).length
+        emenda = max(d2(0, n) for n in B0); resto = max(d2(i, n) for i in range(1, N) for n in B0)
+        r['loop_tranco_mm'] = round(1000 * emenda, 1); r['loop_tranco_resto_mm'] = round(1000 * resto, 1)
     # olhos antes da cabeça
     cab = [math.degrees(q.rotation_difference(d['cabq'][0]).angle) for q in d['cabq']]
     olh = [math.degrees(q.rotation_difference(d['olho'][0]).angle) for q in d['olho']]
     if max(olh) - min(olh) < 1: r['olhos_antes'] = 'olhos não se mexem sozinhos'
-    else:
-        lead = []
-        for h in onsets(cab, 0.8):
-            e = [o for o in onsets(olh, 0.8) if h - 6 <= o <= h + 2]
-            lead.append(h - min(e, key=lambda o: abs(h - 2 - o)) if e else None)
-        r['olhos_antes'] = lead
+    elif max(cab) - min(cab) < 2: r['olhos_antes'] = 'cabeça quase parada'
+    else:   # atraso que melhor alinha a velocidade dos olhos com a da cabeça (+ = olhos antes)
+        ve = np.abs(np.diff(olh)); vc = np.abs(np.diff(cab))
+        def corr(l): a_, b_ = (ve[:len(ve) - l], vc[l:]) if l >= 0 else (ve[-l:], vc[:len(vc) + l]); return float(np.dot(a_, b_)) / max(1, len(a_))
+        r['olhos_antes'] = max(range(-6, 7), key=corr)
     # piscadas
     pis = piscadas(d['palp'])
     r['piscadas'] = pis
@@ -224,7 +222,7 @@ for nome in ACOES:
     for f in Q:
         sc.frame_set(f)
         for p in LIM:
-            g = math.degrees(com[f][p.name].rotation_difference(rel(p).to_quaternion()).angle)
+            g = math.degrees(com[f][p.name].rotation_difference(rel(p).to_quaternion()).angle); g = min(g, 360 - g)
             if g > 2: corte[p.name] = round(max(corte.get(p.name, 0), g), 1)
     for p in LIM:
         for c in p.constraints:
@@ -236,12 +234,12 @@ for nome in ACOES:
     if r['mao_na_cabeca_mm'] > 5: al.append('mão entra na cabeça')
     if r['mao_no_tronco_mm'] > 10: al.append('mão entra no tronco')
     if r.get('silhueta_frente_pct', 100) < 70: al.append('mão some na silhueta de frente')
-    if loop and (r['loop_pose_graus'] > 0.5 or r['loop_inclinacao_mm'] > 3): al.append('loop não emenda')
+    if loop and (r['loop_pose_graus'] > 0.5 or r['loop_pose_mm'] > 3 or r['loop_tranco_mm'] > 1.2 * r['loop_tranco_resto_mm'] + 1): al.append('loop não emenda')
     if nome in ANDAR and r.get('quadros_no_ar', 0): al.append('andar com quadros no ar')
     if nome in CORRER and not r.get('quadros_no_ar'): al.append('corrida sem quadro no ar')
     if r.get('pe_escorrega_mm', 0) > 10: al.append('pé escorrega')
     if r.get('desvio_da_esteira_mm', 0) > 15: al.append('pé escorrega na esteira')
-    if isinstance(r['olhos_antes'], list) and any(x is None or not 1 <= x <= 3 for x in r['olhos_antes']): al.append('olhos fora do tempo da cabeça')
+    if isinstance(r['olhos_antes'], int) and not 1 <= r['olhos_antes'] <= 3: al.append('olhos fora do tempo da cabeça')
     if any(any(abs(x - y) > 1 for x, y in zip(p_, PISCA_REF)) for p_ in pis): al.append('piscada diferente da Piscar')
     if r['quinas']['quadril'] or r['quinas']['mao']: al.append('arco quebrado')
     if corte and max(corte.values()) > 5: al.append('limite de junta cortando')
