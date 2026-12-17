@@ -15,3 +15,14 @@ Limites desta etapa:
 - O pé não tem osso de dedo no Kumo; o osso `toe` do Rigify existe só por exigência do Rigify e não tem peso.
 - As ações O_ e UAL ainda são do rig antigo: não rodam neste rig sem retarget.
 - Os ossos do Rigify usam os nomes `DEF-upper_arm.L`, `DEF-thigh.L`, `DEF-shin.L`... (os que o retarget KinemIQ e muitas ferramentas esperam).
+
+## Rig completo no Rigify (`V9-O/kumo_v9_O_rigify.blend`)
+
+Cópia do V9-O com o corpo no Rigify (controles FK/IK, ossos DEF-) e, por cima, os ossos do Kumo: cauda, olhos, língua, mandíbula, pálpebras, dedos e corretivos. O `kumo_v9_O.blend` não foi alterado.
+
+- Ordem dos scripts: `src/rigify_gerar.py` → `rigify_integrar.py` → `rigify_animacoes.py` → `rigify_finalizar.py`.
+- 29 animações refeitas no rig novo (O_*, UAL_*, Cauda_*, Parado, Piscar, Lingua_Lancar, Boca_Abrir, Pose_Apresentacao).
+- Diferença da malha, rig antigo × novo (`relatorio_bake.json`): média de 0,0 a 0,33 mm; pior ponto 20 mm (UAL_Correr, cabeça). Cauda, Piscar, Pose_Apresentacao, Boca_Abrir e Lingua_Lancar: 0,0 mm.
+- Boca conferida: o quadro do aceno com a boca aberta é igual no rig antigo (a animação já abre a boca).
+- Perdas: o estabilizador de cabeça virou chave assada; dedos rígidos se não houver chave; animações antigas (Acenar, Apontar, Cair, Caminhar, Comemorar, Correr, KQ_*, Pular) não foram refeitas.
+- Vídeos: `videos/R_*.mp4`.

@@ -96,3 +96,7 @@ Clipes testados no V9-O: Walk_Loop → UAL_Andar, Jog_Fwd_Loop → UAL_Correr, C
 - Conferido: as 21 articulações humanoides existem e a hierarquia é Hips → coxa → perna → pé e Chest → ombro → braço → antebraço → mão; IK, restrições, drivers e grupos de vértices acompanharam os nomes; a malha avaliada em 3 quadros de cada uma das 48 ações ficou idêntica (diferença 0,0 mm). Os 27 hashes oficiais continuam OK.
 - Os scripts `retarget_kinemiq.py`, `cauda_secundaria.py` e `chao_pes.py` ainda usam os nomes antigos: rodam no `kumo_v9_O.blend`. Para rodar neles na cópia humanoide, é preciso trocar os nomes lá.
 - Ainda não testado: se a ferramenta da Cinevva realmente aceita este arquivo (ela roda no navegador).
+
+## Rig Rigify
+
+`kumo_v9_O_rigify.blend`: corpo no Rigify + ossos do Kumo (cauda, olhos, língua, mandíbula, pálpebras, dedos, corretivos). Detalhes e números em `../estudo_rigify/LEIAME.md`.

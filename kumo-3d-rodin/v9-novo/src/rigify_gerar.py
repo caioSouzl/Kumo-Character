@@ -56,6 +56,12 @@ for pai, filho in CADEIAS:
 print('RIGIFY cadeia ok', [(pai, round((E[pai].tail - E[filho].head).length, 4)) for pai, filho in CADEIAS][:3])
 bpy.ops.object.mode_set(mode='OBJECT')
 bpy.context.view_layer.objects.active = M
+for n in ('spine', 'spine.001', 'spine.002', 'spine.003'):   # coluna do Kumo: 3 ossos, um controle FK por osso (sem a interpolação hips/chest do Rigify)
+    M.pose.bones[n].rigify_type = 'basic.super_copy'
+M.pose.bones['spine.004'].rigify_parameters.connect_chain = False
+for s in 'LR':   # membros curtos: 1 segmento por osso, sem B-bones, para deformar como o rig antigo (sem torção distribuída)
+    for n in (f'upper_arm.{s}', f'thigh.{s}'):
+        pr = M.pose.bones[n].rigify_parameters; pr.segments = 1; pr.bbones = 1
 B = M.data.bones
 print('RIGIFY dist', [(a, round((B[a].tail_local - B[b].head_local).length, 7), B[b].use_connect, B[b].parent.name if B[b].parent else None) for a, b in CADEIAS[:6]])
 print('RIGIFY tipos', [(pb.name, pb.rigify_type) for pb in M.pose.bones if pb.rigify_type])

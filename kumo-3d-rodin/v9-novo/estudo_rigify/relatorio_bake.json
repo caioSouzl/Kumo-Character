@@ -1,0 +1,294 @@
+{
+ "Boca_Abrir": {
+  "quadros": 26,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 1,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Alegre": {
+  "quadros": 25,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 0,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Balanco": {
+  "quadros": 49,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 0,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Contracao": {
+  "quadros": 13,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 0,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Curiosa": {
+  "quadros": 49,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 0,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Curva": {
+  "quadros": 64,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 1,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Esticar": {
+  "quadros": 36,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 1,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Extensao": {
+  "quadros": 25,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 0,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Irritada": {
+  "quadros": 25,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 0,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Medo": {
+  "quadros": 37,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 0,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Onda": {
+  "quadros": 48,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 1,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Cauda_Repouso": {
+  "quadros": 49,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 0,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Lingua_Lancar": {
+  "quadros": 28,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 1,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "O_Acenar": {
+  "quadros": 49,
+  "media_mm": 0.117,
+  "p99_mm": 2.89,
+  "max_mm": 6.7,
+  "pior_quadro": 8,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "O_Agachar": {
+  "quadros": 49,
+  "media_mm": 0.192,
+  "p99_mm": 6.76,
+  "max_mm": 19.06,
+  "pior_quadro": 14,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "O_Andar": {
+  "quadros": 25,
+  "media_mm": 0.044,
+  "p99_mm": 1.22,
+  "max_mm": 2.27,
+  "pior_quadro": 11,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "O_Apontar": {
+  "quadros": 37,
+  "media_mm": 0.073,
+  "p99_mm": 2.0,
+  "max_mm": 5.65,
+  "pior_quadro": 14,
+  "pior_grupo": "DEF-spine.005",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "O_Correr": {
+  "quadros": 17,
+  "media_mm": 0.134,
+  "p99_mm": 3.92,
+  "max_mm": 6.91,
+  "pior_quadro": 7,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "O_Duvida": {
+  "quadros": 49,
+  "media_mm": 0.101,
+  "p99_mm": 2.99,
+  "max_mm": 10.03,
+  "pior_quadro": 15,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "O_Mostrar": {
+  "quadros": 45,
+  "media_mm": 0.118,
+  "p99_mm": 3.02,
+  "max_mm": 6.96,
+  "pior_quadro": 12,
+  "pior_grupo": "DEF-spine.005",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "O_Pensando": {
+  "quadros": 61,
+  "media_mm": 0.143,
+  "p99_mm": 3.7,
+  "max_mm": 7.44,
+  "pior_quadro": 18,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Parado": {
+  "quadros": 49,
+  "media_mm": 0.008,
+  "p99_mm": 0.23,
+  "max_mm": 0.57,
+  "pior_quadro": 11,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Piscar": {
+  "quadros": 7,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 1,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "Pose_Apresentacao": {
+  "quadros": 1,
+  "media_mm": 0.0,
+  "p99_mm": 0.0,
+  "max_mm": 0.0,
+  "pior_quadro": 1,
+  "pior_grupo": "DEF-foot.L",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "UAL_Agachar": {
+  "quadros": 71,
+  "media_mm": 0.334,
+  "p99_mm": 9.72,
+  "max_mm": 17.1,
+  "pior_quadro": 0,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "UAL_Andar": {
+  "quadros": 33,
+  "media_mm": 0.179,
+  "p99_mm": 4.31,
+  "max_mm": 8.11,
+  "pior_quadro": 2,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "UAL_Conversar": {
+  "quadros": 71,
+  "media_mm": 0.025,
+  "p99_mm": 0.74,
+  "max_mm": 2.74,
+  "pior_quadro": 44,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ },
+ "UAL_Correr": {
+  "quadros": 23,
+  "media_mm": 0.324,
+  "p99_mm": 8.65,
+  "max_mm": 20.11,
+  "pior_quadro": 0,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [
+   "DEF-spine.006"
+  ],
+  "vertices_acima_20mm": 1
+ },
+ "UAL_Dancar": {
+  "quadros": 25,
+  "media_mm": 0.2,
+  "p99_mm": 5.1,
+  "max_mm": 14.04,
+  "pior_quadro": 12,
+  "pior_grupo": "DEF-spine.006",
+  "regioes_acima_20mm": [],
+  "vertices_acima_20mm": 0
+ }
+}
