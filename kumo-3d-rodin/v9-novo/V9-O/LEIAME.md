@@ -85,3 +85,14 @@ Clipes testados no V9-O: Walk_Loop → UAL_Andar, Jog_Fwd_Loop → UAL_Correr, C
 - Resultado (ponto mais baixo da malha, sem a cauda): Andar 0,0 mm, Correr 0,0 mm, Agachar −3,3 mm (canela), Dançar 0,3 mm, Conversar 0,0 mm.
 - Cauda: nada do rig da cauda foi mexido; a mola aprovada foi aplicada por cima.
 - O `kumo_v9_O.blend` e o oficial não foram alterados. Arquivo de teste: `teste_quaternius/kumo_v9_O_UAL.blend`. Vídeos em `teste_quaternius/videos/`.
+
+## Nomes humanoides padrão (17/12)
+
+`V9-O/kumo_v9_O_humanoide.blend` é uma **cópia** do V9-O (com as ações O_, as antigas e as 5 UAL) com os ossos humanoides renomeados no estilo Mixamo, sem prefixo, para bibliotecas de animação que reconhecem o esqueleto pelo nome (Cinevva, Mixamo, Ready Player Me).
+
+- Script: `src/renomear_humanoide.py`. Mapa completo: `V9-O/conferencia/nomes_humanoides.json`.
+- Troca: hips→Hips, spine→Spine, chest→Chest, neck→Neck, head→Head, shoulder→LeftShoulder/RightShoulder, upper_arm→LeftArm, forearm→LeftForeArm, hand→LeftHand, thigh→LeftUpLeg, shin→LeftLeg, foot→LeftFoot (e o lado R). Dedos: polegar→HandThumb, dedo1/2/3→HandIndex/Middle/Ring (3 dedos + polegar; dedos são opcionais, e a ordem Index/Middle/Ring é só convenção).
+- Não mudaram de nome: cauda, olhos, língua, pálpebras, mandíbula, correções (`corr_*`) e controles (`pe_ik`, `joelho`, `MCH_*`).
+- Conferido: as 21 articulações humanoides existem e a hierarquia é Hips → coxa → perna → pé e Chest → ombro → braço → antebraço → mão; IK, restrições, drivers e grupos de vértices acompanharam os nomes; a malha avaliada em 3 quadros de cada uma das 48 ações ficou idêntica (diferença 0,0 mm). Os 27 hashes oficiais continuam OK.
+- Os scripts `retarget_kinemiq.py`, `cauda_secundaria.py` e `chao_pes.py` ainda usam os nomes antigos: rodam no `kumo_v9_O.blend`. Para rodar neles na cópia humanoide, é preciso trocar os nomes lá.
+- Ainda não testado: se a ferramenta da Cinevva realmente aceita este arquivo (ela roda no navegador).
