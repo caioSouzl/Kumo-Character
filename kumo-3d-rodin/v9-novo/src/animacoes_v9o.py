@@ -135,13 +135,28 @@ def dedos(s, fecha=0.0, indicador=None, polegar=None, abre=0.0):
         out[n] = q
     return out
 
-def cauda(f, periodo, lado, cima, fase=0.0, ergue=0.0, curva=0.0):
-    out = {}
-    for i, n in enumerate(CAUDA):
-        a = 2 * math.pi * (f / periodo) - i * 0.35 + fase; k = 0.4 + 0.6 * i / len(CAUDA)
-        out[n] = Quaternion((0, 0, 1), math.radians(lado * k * math.sin(a))) @ \
-                 Quaternion((1, 0, 0), math.radians(cima * math.sin(2 * a) + ergue * (1 - i / 26) + curva * i / 26))
-    return out
+# cauda: a aprovada, sem mudança nenhuma (pedido do Caio em 17/12: "Não mecha na cauda"). As chaves de cauda
+# de cada O_ são lidas quadro a quadro da ação aprovada correspondente (onda base + mola de cauda_secundaria.py).
+# Ação mais longa que a fonte: a fonte é um ciclo e continua dando voltas; a fonte não-ciclo (Apontar) é esticada.
+CAUDA_FONTE = {'O_Andar': 'Caminhar', 'O_Correr': 'Correr', 'O_Acenar': 'Acenar', 'O_Apontar': 'Apontar',
+               'O_Agachar': 'Parado', 'O_Duvida': 'Parado', 'O_Pensando': 'Parado', 'O_Mostrar': 'Parado'}
+_CAUDA = {}
+def cauda_aprovada(nome, f, T):
+    fonte = CAUDA_FONTE[nome]; ac = bpy.data.actions[fonte]
+    if fonte not in _CAUDA:
+        a0, a1 = (int(round(x)) for x in ac.frame_range)
+        ad = rig.animation_data; atual, slot = ad.action, ad.action_slot      # a ação O_ sendo gravada volta depois
+        ad.action = ac; ad.action_slot = ac.slots[0]
+        tab = {}
+        for g in range(a0, a1 + 1):
+            sc.frame_set(g); tab[g] = {n: pb[n].rotation_quaternion.copy() for n in CAUDA}
+        ad.action = atual
+        if atual is not None and slot is not None: ad.action_slot = slot
+        _CAUDA[fonte] = (a0, a1, tab)
+    a0, a1, tab = _CAUDA[fonte]; L = a1 - a0
+    if fonte == 'Apontar': g = a0 + round(f * L / T)
+    else: g = a0 + (f % L if L else 0)
+    return {n: q.copy() for n, q in tab[min(max(g, a0), a1)].items()}
 
 def cabeca(giros, neck=0.5):
     """vira a cabeça pelo MCH_cabeca_mundo (a cabeça estável segue ele) e o pescoço acompanha um pouco."""
@@ -199,7 +214,8 @@ def passo(f, T, apoio, passo_m, altura, fase):
         u = t / ap; return (-passo_m / 2 + passo_m * u, 0.0, 0.0, True)
     u = (t - ap) / (1 - ap); e = ease(u)
     y = passo_m / 2 - passo_m * e; z = altura * math.sin(math.pi * u) ** 1.2
-    giro = 18 * math.sin(math.pi * min(1, u * 1.6)) * (1 - u) - 8 * math.sin(math.pi * max(0, u - 0.6) / 0.4)
+    # antes de pousar a ponta sobe (o calcanhar chega primeiro); com o sinal trocado a ponta descia 9 mm no chão
+    giro = 18 * math.sin(math.pi * min(1, u * 1.6)) * (1 - u) + 8 * math.sin(math.pi * max(0, u - 0.6) / 0.4)
     return (y, z, giro, False)
 
 def locomocao(nome, T, apoio, passo_m, altura, desce, sobe, incl, bracos, cot, cauda_l, estavel, voo=False):
@@ -233,7 +249,7 @@ def locomocao(nome, T, apoio, passo_m, altura, desce, sobe, incl, bracos, cot, c
             rot[f'forearm.{s}'] = local(f'forearm.{s}', Mf, M0)
             rot[f'hand.{s}'] = local(f'hand.{s}', M_([(X, -bracos * math.sin(2 * math.pi * ((f - 4) / T)) * (1 if s == 'R' else -1) - cot)]) , Mf)
             rot.update(dedos(s, 18))
-        rot.update(cauda(f, T, cauda_l, 2, fase=math.pi))
+        rot.update(cauda_aprovada(nome, f, T))
         chave(f, rot, loc, estavel=estavel, piscar=piscada(f, 14) if not voo else 0, olhar=(0.0, 0.05))
     ciclo(bpy.data.actions[nome])
 
@@ -253,21 +269,25 @@ def rumo(s, P, k, bojo=0.06):
 # ================================================================== O_Agachar (48): prepara, desce, passa, assenta, segura, sobe
 T = 48; nova_acao('O_Agachar', 0, T)
 # profundidade medida no Idle_crouching do KinemIQ passado para o Kumo: quadril a 0,225 m do chão (desce 0,225)
-DESCE = [(0, 0.0), (4, 0.010), (14, -0.228), (19, -0.213), (31, -0.215), (40, 0.010), (44, -0.004), (48, 0.0)]
+# quanto o quadril desce no fundo. Era 0,215; com a cauda aprovada (que não se mexe para o agachar) a base da
+# cauda entrava 27 mm no chão. Com 0,185 ela fica rente ao chão, e o resto do corpo também (medido).
+FUNDO = 0.185
+DESCE = [(f_, v_ * FUNDO / 0.215) for f_, v_ in
+         [(0, 0.0), (4, 0.010), (14, -0.228), (19, -0.213), (31, -0.215), (40, 0.010), (44, -0.004), (48, 0.0)]]
 INCL = [(0, 0.0), (4, -4.0), (13, 40.0), (18, 34.0), (31, 35.0), (40, -4.0), (44, 1.0), (48, 0.0)]
 for f in range(0, T + 1):
-    dz = chaves(f, DESCE); inc = chaves(f, INCL); k = max(0.0, -dz / 0.215)
+    dz = chaves(f, DESCE); inc = chaves(f, INCL); k = max(0.0, -dz / FUNDO)
     resp = 0.004 * math.sin(2 * math.pi * f / 16) * (1 if 17 <= f <= 31 else 0)
     cab_inc = chaves(f - 2, INCL)                                   # cabeça chega 2 quadros depois do tronco
     rot = {'spine': local('spine', M_([(X, inc * 0.45)])), 'chest': local('chest', M_([(X, inc * 0.45), (Y, 2 * k)]))}
-    k2 = max(0.0, -chaves(f - 2, DESCE) / 0.215)
+    k2 = max(0.0, -chaves(f - 2, DESCE) / FUNDO)
     rot.update(cabeca([(X, -cab_inc * 0.8 + 8 * k2), (Y, 4 * k2)], neck=0.3))
     for s, sg, q in (('L', 1, 2), ('R', -1, 3)):                    # braços à frente para equilibrar, um atrás do outro
-        lag = max(0.0, -chaves(f - q, DESCE) / 0.215)
+        lag = max(0.0, -chaves(f - q, DESCE) / FUNDO)
         alvo = rumo(s, (sg * 0.34 - 0.07, -0.40, 0.70), lag)
         rot.update(braco_alvo(s, alvo, (sg * 0.7, 0.5, -0.5), torcao=-sg * 25 * lag, pulso=12 * lag))
         rot.update(dedos(s, 15 + 25 * lag))
-    rot.update(cauda(f, 48, 4, 0, ergue=-4 * k, curva=14 * k))
+    rot.update(cauda_aprovada('O_Agachar', f, T))
     olh = -0.5 * chaves(f, INCL) / 34                              # olhos com o tronco: 2 quadros antes da cabeça
     chave(f, rot, {'hips': (0, 0.04 * k, dz + resp)}, estavel=0.8, apertar=0.08 * k, olhar=(0.0, olh),
           piscar=piscada(f, 38))
@@ -288,7 +308,7 @@ for f in list(range(-T, 0)) + list(range(0, T + 1)):                # um ciclo d
     rot.update(braco_alvo('L', rumo('L', (0.40, -0.08, 0.64), 1), (0.6, 0.8, -0.3), torcao=10))
     rot.update(dedos('L', 22))
     rot.update(cabeca([(Y, -8 + 2 * math.sin(2 * math.pi * (u - 2 / T))), (Z, -7), (X, -4)]))
-    rot.update(cauda(f, T, 12, 2))
+    rot.update(cauda_aprovada('O_Acenar', f, T))
     if f < 0: continue
     chave(f, rot, {'hips': (0.012, 0, -0.008)}, estavel=0.85, apertar=0.18, boca=0.3, piscar=piscada(f, 30),
           olhar=(-0.15, 0.1 + 0.05 * math.sin(2 * math.pi * u)))
@@ -308,7 +328,7 @@ for f in range(0, T + 1):
         rot.update(braco_alvo(s, alvo, (sg * 0.6, 0.6, -0.5), torcao=-60 * k_, pulso=-20 * k_, M_ombro=Mo))
         rot.update(dedos(s, 8, polegar=-15 * k_, abre=10 * k_))
     rot.update(cabeca([(Y, 17 * kc), (Z, 7 * kc), (X, -6 * kc)]))
-    rot.update(cauda(f, 48, 5, 0, curva=-8 * kR))
+    rot.update(cauda_aprovada('O_Duvida', f, T))
     olh = 0.45 * kR                                                  # olhos com o corpo: 2 quadros antes da cabeça
     chave(f, rot, {'hips': (-0.012 * kR, 0, -0.006 * kR)}, estavel=0.85, apertar=0.15 * kR, boca=0.12 * kR,
           piscar=piscada(f, 20), olhar=(0.25 * olh, olh))
@@ -327,7 +347,7 @@ for f in range(0, T + 1):
     rot.update(braco_alvo('L', rumo('L', (0.30, -0.16, 0.68), kL), (0.7, 0.5, -0.5), torcao=15 * kL, pulso=-8 * kL))
     rot.update(dedos('L', 30 * kL))
     rot.update(cabeca([(Y, -8 * kc), (X, 6 * kc + 2 * math.sin(2 * math.pi * f / 30) * (1 if f > 20 else 0)), (Z, 8 * kc)]))
-    rot.update(cauda(f, 30, 6, 0, curva=12 * k))
+    rot.update(cauda_aprovada('O_Pensando', f, T))
     chave(f, rot, {'hips': (0.008 * k, 0, -0.004 * k)}, estavel=0.85, apertar=0.22 * k, boca=0.0,
           piscar=piscada(f, 24), olhar=(-0.35 * k + lado, 0.7 * k))
 
@@ -342,7 +362,7 @@ for f in range(0, T + 1):
     rot.update(braco_alvo('L', rumo('L', (0.37, -0.03, 0.64), kL), (0.6, 0.8, -0.3), torcao=10 * kL))
     rot.update(dedos('L', 25))
     rot.update(cabeca([(Z, -16 * kc), (X, 3 * kc), (Y, -4 * kc)]))
-    rot.update(cauda(f, 36, 5, 0))
+    rot.update(cauda_aprovada('O_Apontar', f, T))
     chave(f, rot, {'hips': (0.012 * k, 0, -0.008 * k)}, estavel=0.85, apertar=0.12 * k, boca=0.15 * k,
           piscar=piscada(f, 22), olhar=(-0.55 * k, 0.05))
 
@@ -360,10 +380,35 @@ for f in range(0, T + 1):
     rot.update(braco_alvo('R', rumo('R', (-0.52, 0.06, 0.65), kL), (-0.6, 0.8, -0.3), torcao=-10 * kL))
     rot.update(dedos('R', 22))
     rot.update(cabeca([(Z, 18 * cab_mao + 4 * k), (Y, 6 * k), (X, -3 * k)]))
-    rot.update(cauda(f, 44, 6, 0, curva=6 * k))
+    rot.update(cauda_aprovada('O_Mostrar', f, T))
     chave(f, rot, {'hips': (-0.012 * k, 0, -0.006 * k)}, estavel=0.85, apertar=0.15 * k, boca=0.35 * k,
           piscar=piscada(f, 30), olhar=(0.6 * olhar_mao, 0.0))
 
 rig.animation_data.action = None; zera(); rig['cabeca_estavel'] = 0.8; sc.frame_set(0)
+# ================================================================== limites das juntas do braço
+# O esqueleto do V9-O foi refeito (cotovelo e punho no meio do braço, src/esqueleto_v9o.py): os mesmos gestos
+# dão outros ângulos locais e os limites antigos cortavam até 68 graus. Cada faixa é alargada só o que os gestos
+# O_ usam, mais 5 graus (regra da skill animacao-blender: alargar para caber, nunca estreitar).
+LIMB = {p.name: [c for c in p.constraints if c.type == 'LIMIT_ROTATION'][0] for p in pb
+        if p.name.startswith(('upper_arm', 'forearm', 'hand.')) and any(c.type == 'LIMIT_ROTATION' for c in p.constraints)}
+for c in LIMB.values(): c.mute = True
+uso = {n: {k: [0.0, 0.0] for k in 'xyz'} for n in LIMB}
+for a_ in [x for x in bpy.data.actions if x.name.startswith('O_')]:
+    rig.animation_data.action = a_; rig.animation_data.action_slot = a_.slots[0]
+    for f in range(int(a_.frame_range[0]), int(a_.frame_range[1]) + 1):
+        sc.frame_set(f)
+        for n, c in LIMB.items():
+            e = pb[n].matrix_basis.to_euler(c.euler_order if c.euler_order != 'AUTO' else 'XYZ')
+            for k, v in zip('xyz', e): uso[n][k][0] = min(uso[n][k][0], v); uso[n][k][1] = max(uso[n][k][1], v)
+rig.animation_data.action = None
+LIMITES = {}
+for n, c in LIMB.items():
+    c.mute = False; LIMITES[n] = {}
+    for k in 'xyz':
+        lo, hi = getattr(c, 'min_' + k), getattr(c, 'max_' + k)
+        lo2, hi2 = min(lo, uso[n][k][0] - math.radians(5)), max(hi, uso[n][k][1] + math.radians(5))
+        setattr(c, 'min_' + k, lo2); setattr(c, 'max_' + k, hi2)
+        if (lo2, hi2) != (lo, hi): LIMITES[n][k] = [round(math.degrees(lo)), round(math.degrees(hi)), round(math.degrees(lo2)), round(math.degrees(hi2))]
+print('LIMITES_ALARGADOS', LIMITES)
 bpy.ops.wm.save_as_mainfile(filepath=SAIDA)
 print('V9O_OK')

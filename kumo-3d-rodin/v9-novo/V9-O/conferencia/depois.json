@@ -1,30 +1,570 @@
 {
- "altura_m": 1.96,
+ "altura_m": 1.951,
  "piscar_referencia": [
   1,
   2,
   3
  ],
  "acoes": {
-  "O_Andar": {
-   "quadros": 25,
+  "Acenar": {
+   "quadros": 49,
    "loop": true,
-   "mao_do_gesto": "L",
+   "mao_do_gesto": "R",
    "braco_max_graus": {
-    "L": 39.5,
-    "R": 54.9
+    "L": 18.2,
+    "R": 104.6
    },
    "mao_na_cabeca_mm": 0.0,
    "mao_no_tronco_mm": 0.0,
    "quadro_pior_cabeca": 0,
    "quadro_pior_tronco": 0,
-   "quadros_no_ar": 0,
-   "esteira_mm_por_quadro": 11.3,
-   "desvio_da_esteira_mm": 0.6,
+   "pe_escorrega_mm": 0.0,
    "loop_pose_graus": 0.0,
    "loop_pose_mm": 0.0,
-   "loop_tranco_mm": 25.3,
-   "loop_tranco_resto_mm": 45.9,
+   "loop_tranco_mm": 2.8,
+   "loop_tranco_resto_mm": 5.1,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {
+    "forearm.R": 37.3
+   },
+   "alertas": [
+    "limite de junta cortando"
+   ]
+  },
+  "Apontar": {
+   "quadros": 31,
+   "loop": false,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 8.7,
+    "R": 81.3
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 0,
+   "pe_escorrega_mm": 0.0,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "passa_do_ponto_mm": 35.4,
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": []
+  },
+  "Cair": {
+   "quadros": 25,
+   "loop": true,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 112.3,
+    "R": 122.6
+   },
+   "mao_na_cabeca_mm": 32.1,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 3,
+   "quadro_pior_tronco": 0,
+   "silhueta_frente_pct": 100,
+   "silhueta_lado_pct": 14,
+   "pe_escorrega_mm": 0,
+   "loop_pose_graus": 0.0,
+   "loop_pose_mm": 0.0,
+   "loop_tranco_mm": 14.4,
+   "loop_tranco_resto_mm": 31.0,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 1
+   },
+   "gemeos_pct": 12,
+   "limites_corte_graus": {
+    "forearm.R": 23.1,
+    "forearm.L": 3.4
+   },
+   "alertas": [
+    "braço acima de 120°",
+    "mão entra na cabeça",
+    "arco quebrado",
+    "limite de junta cortando"
+   ]
+  },
+  "Caminhar": {
+   "quadros": 25,
+   "loop": true,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 20.8,
+    "R": 39.0
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 0,
+   "quadros_no_ar": 15,
+   "esteira_mm_por_quadro": 14.7,
+   "desvio_da_esteira_mm": 3.6,
+   "loop_pose_graus": 0.3,
+   "loop_pose_mm": 2.4,
+   "loop_tranco_mm": 22.2,
+   "loop_tranco_resto_mm": 25.0,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "andar com quadros no ar"
+   ]
+  },
+  "Comemorar": {
+   "quadros": 37,
+   "loop": false,
+   "mao_do_gesto": "L",
+   "braco_max_graus": {
+    "L": 101.2,
+    "R": 120.0
+   },
+   "mao_na_cabeca_mm": 18.8,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 15,
+   "quadro_pior_tronco": 0,
+   "silhueta_frente_pct": 94,
+   "silhueta_lado_pct": 25,
+   "pe_escorrega_mm": 0.0,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {
+    "forearm.R": 14.4
+   },
+   "alertas": [
+    "mão entra na cabeça",
+    "limite de junta cortando"
+   ]
+  },
+  "Correr": {
+   "quadros": 17,
+   "loop": true,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 30.9,
+    "R": 47.3
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 11.4,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 0,
+   "quadros_no_ar": 11,
+   "esteira_mm_por_quadro": 31.8,
+   "desvio_da_esteira_mm": 9.2,
+   "loop_pose_graus": 1.54,
+   "loop_pose_mm": 14.1,
+   "loop_tranco_mm": 54.6,
+   "loop_tranco_resto_mm": 54.6,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "mão entra no tronco",
+    "loop não emenda"
+   ]
+  },
+  "KQ_Andar": {
+   "quadros": 32,
+   "loop": true,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 20.5,
+    "R": 32.7
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 53.1,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 1,
+   "quadros_no_ar": 23,
+   "esteira_mm_por_quadro": 18.3,
+   "desvio_da_esteira_mm": 15.5,
+   "loop_pose_graus": 4.01,
+   "loop_pose_mm": 22.8,
+   "loop_tranco_mm": 63.3,
+   "loop_tranco_resto_mm": 158.5,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "mão entra no tronco",
+    "loop não emenda",
+    "andar com quadros no ar",
+    "pé escorrega na esteira"
+   ]
+  },
+  "KQ_Conversar": {
+   "quadros": 71,
+   "loop": true,
+   "mao_do_gesto": "L",
+   "braco_max_graus": {
+    "L": 41.7,
+    "R": 24.5
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 132.8,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 48,
+   "pe_escorrega_mm": 0.1,
+   "loop_pose_graus": 0.39,
+   "loop_pose_mm": 2.1,
+   "loop_tranco_mm": 11.9,
+   "loop_tranco_resto_mm": 52.4,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {
+    "forearm.L": 16.5
+   },
+   "alertas": [
+    "mão entra no tronco",
+    "limite de junta cortando"
+   ]
+  },
+  "KQ_Dancar": {
+   "quadros": 25,
+   "loop": true,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 31.7,
+    "R": 31.3
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 64.1,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 2,
+   "pe_escorrega_mm": 0,
+   "loop_pose_graus": 18.7,
+   "loop_pose_mm": 56.8,
+   "loop_tranco_mm": 68.6,
+   "loop_tranco_resto_mm": 80.4,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 1,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "mão entra no tronco",
+    "loop não emenda",
+    "arco quebrado"
+   ]
+  },
+  "KQ_Levantar": {
+   "quadros": 26,
+   "loop": false,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 70.6,
+    "R": 65.1
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 131.9,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 13,
+   "pe_escorrega_mm": 6.2,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 1
+   },
+   "passa_do_ponto_mm": 0,
+   "gemeos_pct": 0,
+   "limites_corte_graus": {
+    "forearm.L": 10.8,
+    "forearm.R": 4.6,
+    "hand.L": 22.6
+   },
+   "alertas": [
+    "mão entra no tronco",
+    "arco quebrado",
+    "limite de junta cortando"
+   ]
+  },
+  "KQ_Levar_Golpe": {
+   "quadros": 11,
+   "loop": false,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 15.3,
+    "R": 30.5
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 0,
+   "pe_escorrega_mm": 2.1,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": []
+  },
+  "KQ_Mexer": {
+   "quadros": 49,
+   "loop": false,
+   "mao_do_gesto": "L",
+   "braco_max_graus": {
+    "L": 84.4,
+    "R": 30.6
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 175.3,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 14,
+   "silhueta_frente_pct": 0,
+   "silhueta_lado_pct": 6,
+   "pe_escorrega_mm": 0.1,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "mão entra no tronco",
+    "mão some na silhueta de frente"
+   ]
+  },
+  "KQ_No_Ar": {
+   "quadros": 61,
+   "loop": false,
+   "mao_do_gesto": "L",
+   "braco_max_graus": {
+    "L": 45.7,
+    "R": 33.3
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 135.7,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 48,
+   "pe_escorrega_mm": 0.1,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "mão entra no tronco"
+   ]
+  },
+  "KQ_Parado": {
+   "quadros": 61,
+   "loop": true,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 9.9,
+    "R": 30.6
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 0,
+   "pe_escorrega_mm": 0.1,
+   "loop_pose_graus": 0.38,
+   "loop_pose_mm": 8.7,
+   "loop_tranco_mm": 5.4,
+   "loop_tranco_resto_mm": 11.3,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "loop não emenda"
+   ]
+  },
+  "KQ_Pousar": {
+   "quadros": 31,
+   "loop": false,
+   "mao_do_gesto": "L",
+   "braco_max_graus": {
+    "L": 115.6,
+    "R": 69.3
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 134.7,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 19,
+   "silhueta_frente_pct": 0,
+   "silhueta_lado_pct": 0,
+   "pe_escorrega_mm": 0,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "passa_do_ponto_mm": 0,
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "mão entra no tronco",
+    "mão some na silhueta de frente"
+   ]
+  },
+  "KQ_Sentado": {
+   "quadros": 41,
+   "loop": true,
+   "mao_do_gesto": "L",
+   "braco_max_graus": {
+    "L": 10.6,
+    "R": 26.8
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 91.9,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 23,
+   "pe_escorrega_mm": 0.0,
+   "loop_pose_graus": 0.0,
+   "loop_pose_mm": 0.0,
+   "loop_tranco_mm": 2.0,
+   "loop_tranco_resto_mm": 3.8,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "mão entra no tronco"
+   ]
+  },
+  "KQ_Sentar": {
+   "quadros": 32,
+   "loop": false,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 41.4,
+    "R": 48.5
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 138.5,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 20,
+   "pe_escorrega_mm": 64.8,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "passa_do_ponto_mm": 92.3,
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "mão entra no tronco",
+    "pé escorrega"
+   ]
+  },
+  "KQ_Trotar": {
+   "quadros": 22,
+   "loop": true,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 51.9,
+    "R": 35.7
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 154.7,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 15,
+   "quadros_no_ar": 20,
+   "loop_pose_graus": 4.4,
+   "loop_pose_mm": 16.6,
+   "loop_tranco_mm": 147.0,
+   "loop_tranco_resto_mm": 288.9,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {
+    "chest": 2.0
+   },
+   "alertas": [
+    "mão entra no tronco",
+    "loop não emenda"
+   ]
+  },
+  "O_Acenar": {
+   "quadros": 49,
+   "loop": true,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 32.6,
+    "R": 108.9
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 0,
+   "pe_escorrega_mm": 0.0,
+   "loop_pose_graus": 0.0,
+   "loop_pose_mm": 0.0,
+   "loop_tranco_mm": 6.2,
+   "loop_tranco_resto_mm": 15.4,
    "olhos_antes": "olhos não se mexem sozinhos",
    "piscadas": [
     [
@@ -41,48 +581,19 @@
    "limites_corte_graus": {},
    "alertas": []
   },
-  "O_Correr": {
-   "quadros": 17,
-   "loop": true,
-   "mao_do_gesto": "L",
-   "braco_max_graus": {
-    "L": 46.7,
-    "R": 71.9
-   },
-   "mao_na_cabeca_mm": 0.0,
-   "mao_no_tronco_mm": 0.0,
-   "quadro_pior_cabeca": 0,
-   "quadro_pior_tronco": 0,
-   "quadros_no_ar": 8,
-   "esteira_mm_por_quadro": 49.9,
-   "desvio_da_esteira_mm": 2.9,
-   "loop_pose_graus": 0.0,
-   "loop_pose_mm": 0.0,
-   "loop_tranco_mm": 84.2,
-   "loop_tranco_resto_mm": 73.6,
-   "olhos_antes": "olhos não se mexem sozinhos",
-   "piscadas": [],
-   "quinas": {
-    "quadril": 0,
-    "mao": 0
-   },
-   "gemeos_pct": 0,
-   "limites_corte_graus": {},
-   "alertas": []
-  },
   "O_Agachar": {
    "quadros": 49,
    "loop": false,
    "mao_do_gesto": "R",
    "braco_max_graus": {
-    "L": 36.8,
-    "R": 48.5
+    "L": 35.4,
+    "R": 45.3
    },
    "mao_na_cabeca_mm": 0.0,
    "mao_no_tronco_mm": 0.0,
    "quadro_pior_cabeca": 0,
    "quadro_pior_tronco": 0,
-   "pe_escorrega_mm": 9.5,
+   "pe_escorrega_mm": 5.9,
    "olhos_antes": 3,
    "piscadas": [
     [
@@ -99,25 +610,25 @@
    "limites_corte_graus": {},
    "alertas": []
   },
-  "O_Acenar": {
-   "quadros": 49,
+  "O_Andar": {
+   "quadros": 25,
    "loop": true,
-   "mao_do_gesto": "R",
+   "mao_do_gesto": "L",
    "braco_max_graus": {
-    "L": 32.5,
-    "R": 108.7
+    "L": 20.7,
+    "R": 42.3
    },
    "mao_na_cabeca_mm": 0.0,
    "mao_no_tronco_mm": 0.0,
    "quadro_pior_cabeca": 0,
    "quadro_pior_tronco": 0,
-   "silhueta_frente_pct": 100,
-   "silhueta_lado_pct": 0,
-   "pe_escorrega_mm": 0.0,
+   "quadros_no_ar": 0,
+   "esteira_mm_por_quadro": 11.3,
+   "desvio_da_esteira_mm": 0.0,
    "loop_pose_graus": 0.0,
    "loop_pose_mm": 0.0,
-   "loop_tranco_mm": 6.7,
-   "loop_tranco_resto_mm": 14.0,
+   "loop_tranco_mm": 22.0,
+   "loop_tranco_resto_mm": 34.6,
    "olhos_antes": "olhos não se mexem sozinhos",
    "piscadas": [
     [
@@ -134,51 +645,18 @@
    "limites_corte_graus": {},
    "alertas": []
   },
-  "O_Duvida": {
-   "quadros": 49,
-   "loop": false,
-   "mao_do_gesto": "L",
-   "braco_max_graus": {
-    "L": 63.3,
-    "R": 51.8
-   },
-   "mao_na_cabeca_mm": 0.0,
-   "mao_no_tronco_mm": 0.0,
-   "quadro_pior_cabeca": 0,
-   "quadro_pior_tronco": 0,
-   "silhueta_frente_pct": 100,
-   "silhueta_lado_pct": 0,
-   "pe_escorrega_mm": 0.7,
-   "olhos_antes": 2,
-   "piscadas": [
-    [
-     1,
-     2,
-     3
-    ]
-   ],
-   "quinas": {
-    "quadril": 0,
-    "mao": 0
-   },
-   "gemeos_pct": 0,
-   "limites_corte_graus": {},
-   "alertas": []
-  },
-  "O_Pensando": {
-   "quadros": 61,
+  "O_Apontar": {
+   "quadros": 37,
    "loop": false,
    "mao_do_gesto": "R",
    "braco_max_graus": {
-    "L": 34.0,
-    "R": 89.4
+    "L": 39.6,
+    "R": 95.6
    },
    "mao_na_cabeca_mm": 0.0,
    "mao_no_tronco_mm": 0.0,
    "quadro_pior_cabeca": 0,
    "quadro_pior_tronco": 0,
-   "silhueta_frente_pct": 94,
-   "silhueta_lado_pct": 100,
    "pe_escorrega_mm": 0.0,
    "olhos_antes": 2,
    "piscadas": [
@@ -192,28 +670,53 @@
     "quadril": 0,
     "mao": 0
    },
-   "passa_do_ponto_mm": 16.0,
+   "passa_do_ponto_mm": 21.6,
    "gemeos_pct": 0,
-   "limites_corte_graus": {
-    "forearm.R": 3.6
-   },
+   "limites_corte_graus": {},
    "alertas": []
   },
-  "O_Apontar": {
-   "quadros": 37,
+  "O_Correr": {
+   "quadros": 17,
+   "loop": true,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 37.8,
+    "R": 57.8
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 0,
+   "quadros_no_ar": 7,
+   "esteira_mm_por_quadro": 49.8,
+   "desvio_da_esteira_mm": 3.7,
+   "loop_pose_graus": 0.0,
+   "loop_pose_mm": 0.0,
+   "loop_tranco_mm": 62.4,
+   "loop_tranco_resto_mm": 88.5,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": []
+  },
+  "O_Duvida": {
+   "quadros": 49,
    "loop": false,
    "mao_do_gesto": "R",
    "braco_max_graus": {
-    "L": 40.1,
-    "R": 95.4
+    "L": 63.5,
+    "R": 52.6
    },
    "mao_na_cabeca_mm": 0.0,
-   "mao_no_tronco_mm": 3.2,
+   "mao_no_tronco_mm": 0.0,
    "quadro_pior_cabeca": 0,
-   "quadro_pior_tronco": 10,
-   "silhueta_frente_pct": 100,
-   "silhueta_lado_pct": 96,
-   "pe_escorrega_mm": 0.8,
+   "quadro_pior_tronco": 0,
+   "pe_escorrega_mm": 0.0,
    "olhos_antes": 2,
    "piscadas": [
     [
@@ -226,11 +729,8 @@
     "quadril": 0,
     "mao": 0
    },
-   "passa_do_ponto_mm": 15.5,
    "gemeos_pct": 0,
-   "limites_corte_graus": {
-    "forearm.L": 4.0
-   },
+   "limites_corte_graus": {},
    "alertas": []
   },
   "O_Mostrar": {
@@ -238,16 +738,16 @@
    "loop": false,
    "mao_do_gesto": "L",
    "braco_max_graus": {
-    "L": 80.5,
-    "R": 41.0
+    "L": 80.4,
+    "R": 44.2
    },
    "mao_na_cabeca_mm": 0.0,
    "mao_no_tronco_mm": 0.0,
    "quadro_pior_cabeca": 0,
    "quadro_pior_tronco": 0,
    "silhueta_frente_pct": 100,
-   "silhueta_lado_pct": 100,
-   "pe_escorrega_mm": 0.7,
+   "silhueta_lado_pct": 94,
+   "pe_escorrega_mm": 0.0,
    "olhos_antes": 2,
    "piscadas": [
     [
@@ -260,10 +760,98 @@
     "quadril": 0,
     "mao": 0
    },
-   "passa_do_ponto_mm": 33.4,
+   "passa_do_ponto_mm": 34.9,
    "gemeos_pct": 0,
    "limites_corte_graus": {},
    "alertas": []
+  },
+  "O_Pensando": {
+   "quadros": 61,
+   "loop": false,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 31.6,
+    "R": 89.8
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 0,
+   "pe_escorrega_mm": 0.0,
+   "olhos_antes": 2,
+   "piscadas": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "passa_do_ponto_mm": 17.8,
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": []
+  },
+  "Parado": {
+   "quadros": 49,
+   "loop": true,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 16.4,
+    "R": 39.2
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 0,
+   "pe_escorrega_mm": 0.0,
+   "loop_pose_graus": 0.0,
+   "loop_pose_mm": 0.0,
+   "loop_tranco_mm": 1.9,
+   "loop_tranco_resto_mm": 2.3,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": []
+  },
+  "Pular": {
+   "quadros": 37,
+   "loop": false,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 81.2,
+    "R": 96.8
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 18.0,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 6,
+   "pe_escorrega_mm": 5.8,
+   "olhos_antes": "olhos não se mexem sozinhos",
+   "piscadas": [],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 0,
+   "limites_corte_graus": {},
+   "alertas": [
+    "mão entra no tronco"
+   ]
   }
  }
 }

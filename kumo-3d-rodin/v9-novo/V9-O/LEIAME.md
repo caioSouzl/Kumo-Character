@@ -4,7 +4,7 @@ Versão do Kumo v9 para imagens e vídeos (Instagram, TikTok, posts). Arquivo: `
 
 ## Regras
 - **Sem os limites do Roblox**: pode usar restrições e drivers ao vivo (IK, cabeça estável, Spline IK da cauda), shape keys, ossos de controle extras, mais de 4 ossos por vértice e render em Cycles.
-- **A aparência do Kumo parado não muda** (mesma regra de sempre): a malha em repouso é idêntica à do `kumo_v9.blend` (conferido em 17/12: diferença de 0 mm). Mudanças de visual, como suavizar a malha, só com a aprovação do Caio.
+- **A aparência do Kumo parado não muda** (mesma regra de sempre). Única mudança de malha, aprovada pelo Caio em 17/12: a mão esquerda tinha 4 dedos + polegar e passou a ter 3 + polegar, como a direita (ver abaixo). Outras mudanças de visual, como suavizar a malha, só com a aprovação do Caio.
 - Nunca vai para o Roblox: `src/exportar_roblox.py` recusa este arquivo.
 - Animações são julgadas pelas regras do repositório (skill `animacao-blender`, `estudos-animacao/02-TEMPO.md`) antes de irem para o Caio.
 
@@ -21,7 +21,7 @@ Feitas por `src/animacoes_v9o.py`, com as regras de `estudos-animacao/03-GESTOS.
 |---|---|---|
 | O_Andar | 24, loop | Passo de 12 quadros, sempre um pé no chão, joelho macio, braços opostos às pernas |
 | O_Correr | 16, loop | Passo de 8 quadros, com quadros no ar, tronco inclinado |
-| O_Agachar | 48 | Prepara, desce passando do ponto, assenta, segura e sobe (profundidade tirada do Idle_crouching do KinemIQ: quadril desce 0,22 m, tronco inclina 35°) |
+| O_Agachar | 48 | Prepara, desce passando do ponto, assenta, segura e sobe (quadril desce 0,185 m, tronco inclina 35°; ver o esqueleto novo abaixo) |
 | O_Acenar | 48, loop | Braço direito para fora, ao lado da cabeça, três acenos com a mão atrasada |
 | O_Duvida | 48 | Ombros sobem bem (28° e 21°, um atrasado), palmas para cima, cabeça inclinada |
 | O_Pensando | 60 | Olha para cima, mão no queixo, dedo bate na bochecha, olhar de lado |
@@ -30,9 +30,35 @@ Feitas por `src/animacoes_v9o.py`, com as regras de `estudos-animacao/03-GESTOS.
 
 Todas: olhos 2 quadros antes da cabeça, piscada igual à ação Piscar, os dois lados nunca iguais ao mesmo tempo.
 
-**Conferidor** (`src/conferir_animacao.py`): nenhum alerta nas 8 (`conferencia/depois.json`). O antebraço chega a 3,6° (Pensando) e 4,0° (Apontar) do limite da junta, abaixo do alerta de 5°. A malha parada continua idêntica à oficial (0 mm) e os 27 arquivos oficiais estão intactos.
+**Conferidor** (`src/conferir_animacao.py`): nenhum alerta nas 8 (`conferencia/depois.json`). Os 27 arquivos oficiais estão intactos.
 
-Refazer: `blender -b <V9-O sem as ações O_> --python src/animacoes_v9o.py -- V9-O/kumo_v9_O.blend`. Vídeos em `V9-O/videos/`.
+Refazer tudo (mão, esqueleto e animações), a partir do V9-O separado do V9:
+```
+blender -b <V9-O> --python src/mao_esquerda_v9o.py -- m.blend V9-O/conferencia/mao_esquerda.json
+blender -b m.blend --python src/esqueleto_v9o.py -- e.blend V9-O/conferencia/esqueleto.json
+blender -b e.blend --python src/animacoes_v9o.py -- V9-O/kumo_v9_O.blend
+```
+Vídeos em `V9-O/videos/`.
+
+## Esqueleto refeito (17/12)
+Pedido do Caio: "O calcanhar falha. O braço parece grudado ao corpo em algumas. [...] somente o esqueleto, braços, pernas, pés, dedos das mãos. Assim como fizemos no V8. Não mexa na cauda."
+
+**Mão esquerda** (`src/mao_esquerda_v9o.py`): o modelo do Rodin veio com 4 dedos + polegar nessa mão. O Kumo tem 3 + polegar; o Caio escolheu juntar os dois do meio. Os dois andam inteiros (sem amassar) para o meio do vão e viram um dedo só. 54 vértices da mão mudam (até 20 mm); nada fora da mão se move (0 mm). Nenhum vértice é apagado: UV e textura continuam.
+
+**Esqueleto e pesos** (`src/esqueleto_v9o.py`), do jeito do V8 (peso pela posição ao longo do membro, juntas com largura pela espessura, suavização pelas arestas, até 4 ossos por vértice):
+| Problema no V9 | Causa | Agora |
+|---|---|---|
+| Calcanhar afundava até 16 mm no andar e na corrida | Peso da canela no calcanhar (pesos automáticos) | Tudo abaixo do tornozelo e o peito do pé são do pé. Andar e correr: 0 mm abaixo do chão |
+| Braço grudado no corpo | Pesos automáticos ligavam o lado de dentro do braço ao tronco | Cada vértice fica com o osso que ele enxerga; a mão encostada no quadril não puxa mais o quadril |
+| Dedos quase não fechavam | Ossos dos dedos fora dos dedos da malha | Ossos no meio de cada dedo (pontas achadas na malha), 2 por dedo, peso pela distância na superfície |
+| Juntas fora do centro (cotovelo até 89 mm, joelho até 41 mm) | Esqueleto do V8 encaixado por semelhança | Cotovelo, punho, joelho e tornozelo no meio do membro; joelho 2 cm à frente da linha quadril-tornozelo, para dobrar para a frente |
+
+- **Cauda**: ossos, pesos e chaves não mudam. As 8 ações O_ agora usam a cauda aprovada, copiada quadro a quadro (O_Andar ← Caminhar, O_Correr ← Correr, O_Acenar ← Acenar, O_Apontar ← Apontar, as outras ← Parado). Diferença medida: 0,0°.
+- **Agachar**: com a cauda aprovada, que não acompanha o agachar, a base dela entrava 27 mm no chão com o quadril descendo 0,215 m. Desce agora 0,185 m e fica rente ao chão.
+- **Andar**: antes de pousar, a ponta do pé descia (sinal trocado no giro do pé) e entrava 9 mm no chão; agora sobe.
+- **Limites dos braços**: com as juntas novas, os mesmos gestos dão outros ângulos locais. As faixas de ombro e cotovelo foram alargadas só o que os gestos O_ usam, mais 5°.
+- **Parado**: igual à malha modelada (0,08 mm). Comparado com o `kumo_v9.blend` oficial há até 6,5 mm, porque o esqueleto antigo já entortava um pouco a perna e o braço no repouso.
+- As ações antigas (Caminhar, KQ_ e outras) também rodam no esqueleto novo dentro do V9-O: o conferidor mostra menos cortes de limite nelas, e a mão entra 18 mm no tronco em um quadro do Pular.
 
 Conferir: `blender -b V9-O/kumo_v9_O.blend --python src/conferir_animacao.py -- saida.json [Acao1,Acao2]`.
 
