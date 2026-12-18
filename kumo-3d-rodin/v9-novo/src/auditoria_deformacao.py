@@ -1,6 +1,7 @@
 """Auditoria de esqueleto, pesos, topologia e deformação do Kumo (só leitura: o .blend nunca é salvo).
 blender -b V9-O/kumo_v9_O.blend --python src/auditoria_deformacao.py -- <pasta_saida>
 Saída: auditoria.json + imagens (pesos_*.png, teste_*.png)."""
+import collections
 import bpy, sys, os, json, math, colorsys
 import numpy as np
 from mathutils import Vector, Matrix
@@ -209,6 +210,11 @@ def cruzamentos(co):
     t = BVHTree.FromPolygons([Vector(c) for c in co], fc); par = t.overlap(t)
     return sum(1 for a, b in par if a < b and not (vf[a] & vf[b]))
 CRZ0 = cruzamentos(REST)
+FREG = [collections.Counter(REG[list(f)]).most_common(1)[0][0] for f in fc]
+def cruz_regioes(co):
+    t = BVHTree.FromPolygons([Vector(c) for c in co], fc)
+    return collections.Counter('+'.join(sorted((str(FREG[a]), str(FREG[b])))) for a, b in t.overlap(t) if a < b and not (vf[a] & vf[b]))
+CRZ0R = cruz_regioes(REST)
 
 def descendentes(n):
     b = rig.data.bones[n]; return {n} | {c.name for c in b.children_recursive}
@@ -223,7 +229,8 @@ def medir(nome, ossos, junta, esperado):
     for rg in np.unique(REG[mov]):
         if not any(rg.startswith(e) for e in esperado):
             mm = mov & (REG == rg); fora[str(rg)] = {'vertices': int(mm.sum()), 'mov_max_mm': round(float(dsp[mm].max() * 1000), 1)}
-    return {'cruzamentos_novos': cruzamentos(co) - CRZ0, 'encolhe_junta_p5': round(float(np.percentile(razao, 5)), 2) if perto.any() else None,
+    cr = cruz_regioes(co); crn = {k: v - CRZ0R.get(k, 0) for k, v in cr.items() if v - CRZ0R.get(k, 0)}
+    return {'cruzamentos_novos': cruzamentos(co) - CRZ0, 'cruzamentos_por_regiao': dict(sorted(crn.items(), key=lambda x: -x[1])), 'encolhe_junta_p5': round(float(np.percentile(razao, 5)), 2) if perto.any() else None,
             'encolhe_junta_min': round(float(razao.min()), 2) if perto.any() else None, 'mexeu_fora_do_esperado': fora}
 
 T = {}

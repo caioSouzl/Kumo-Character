@@ -1,0 +1,15 @@
+{
+ "vertices": [
+  5394,
+  5394
+ ],
+ "posicoes_iguais": true,
+ "faces_iguais": true,
+ "uv_iguais": true,
+ "material_igual": true,
+ "normais_dif_max_graus": 0.046014560798015254,
+ "repouso_dif_max_mm": 0.00014901161193847656,
+ "pesos_cauda_iguais_ao_original": true,
+ "vertices_thighL_base_cauda": 76,
+ "thighL_base_cauda_iguais": true
+}

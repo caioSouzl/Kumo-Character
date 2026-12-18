@@ -287,8 +287,7 @@
    "1": 2044,
    "2": 676,
    "3": 1161,
-   "4": 1507,
-   "5": 6
+   "4": 1513
   },
   "soma_min": 1.0,
   "soma_max": 1.001,
@@ -722,6 +721,7 @@
   "joelho.L": {
    "45": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.94,
     "encolhe_junta_min": 0.93,
     "mexeu_fora_do_esperado": {
@@ -733,6 +733,10 @@
    },
    "90": {
     "cruzamentos_novos": 27,
+    "cruzamentos_por_regiao": {
+     "perna.L+perna.L": 26,
+     "pe.L+perna.L": 1
+    },
     "encolhe_junta_p5": 0.78,
     "encolhe_junta_min": 0.72,
     "mexeu_fora_do_esperado": {
@@ -744,6 +748,11 @@
    },
    "120": {
     "cruzamentos_novos": 77,
+    "cruzamentos_por_regiao": {
+     "pe.L+quadril": 38,
+     "perna.L+perna.L": 24,
+     "pe.L+perna.L": 15
+    },
     "encolhe_junta_p5": 0.63,
     "encolhe_junta_min": 0.52,
     "mexeu_fora_do_esperado": {
@@ -757,6 +766,7 @@
   "quadril.L": {
    "45": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.93,
     "encolhe_junta_min": 0.92,
     "mexeu_fora_do_esperado": {
@@ -776,6 +786,11 @@
    },
    "90": {
     "cruzamentos_novos": 37,
+    "cruzamentos_por_regiao": {
+     "perna.L+quadril": 21,
+     "quadril+quadril": 9,
+     "perna.L+perna.L": 7
+    },
     "encolhe_junta_p5": 0.73,
     "encolhe_junta_min": 0.71,
     "mexeu_fora_do_esperado": {
@@ -795,6 +810,15 @@
    },
    "120": {
     "cruzamentos_novos": 192,
+    "cruzamentos_por_regiao": {
+     "perna.L+quadril": 58,
+     "mao.L+perna.L": 34,
+     "quadril+quadril": 31,
+     "braco.L+perna.L": 23,
+     "pe.L+tronco": 19,
+     "braco.L+pe.L": 17,
+     "perna.L+perna.L": 10
+    },
     "encolhe_junta_p5": 0.54,
     "encolhe_junta_min": 0.51,
     "mexeu_fora_do_esperado": {
@@ -816,18 +840,23 @@
   "cotovelo.L": {
    "45": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.93,
     "encolhe_junta_min": 0.92,
     "mexeu_fora_do_esperado": {}
    },
    "90": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.73,
     "encolhe_junta_min": 0.71,
     "mexeu_fora_do_esperado": {}
    },
    "120": {
     "cruzamentos_novos": 46,
+    "cruzamentos_por_regiao": {
+     "braco.L+braco.L": 46
+    },
     "encolhe_junta_p5": 0.55,
     "encolhe_junta_min": 0.5,
     "mexeu_fora_do_esperado": {}
@@ -836,18 +865,26 @@
   "ombro.L": {
    "45": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.95,
     "encolhe_junta_min": 0.93,
     "mexeu_fora_do_esperado": {}
    },
    "90": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.8,
     "encolhe_junta_min": 0.71,
     "mexeu_fora_do_esperado": {}
    },
    "120": {
     "cruzamentos_novos": 97,
+    "cruzamentos_por_regiao": {
+     "cabeca+mao.L": 53,
+     "braco.L+cabeca": 40,
+     "braco.L+ombro.L": 3,
+     "braco.L+braco.L": 1
+    },
     "encolhe_junta_p5": 0.68,
     "encolhe_junta_min": 0.51,
     "mexeu_fora_do_esperado": {}
@@ -856,18 +893,32 @@
   "joelho.R": {
    "45": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.94,
     "encolhe_junta_min": 0.93,
     "mexeu_fora_do_esperado": {}
    },
    "90": {
     "cruzamentos_novos": 57,
+    "cruzamentos_por_regiao": {
+     "perna.R+perna.R": 42,
+     "pe.R+perna.R": 12,
+     "pe.R+quadril": 2,
+     "perna.R+quadril": 1
+    },
     "encolhe_junta_p5": 0.78,
     "encolhe_junta_min": 0.72,
     "mexeu_fora_do_esperado": {}
    },
    "120": {
     "cruzamentos_novos": 125,
+    "cruzamentos_por_regiao": {
+     "pe.R+quadril": 47,
+     "perna.R+perna.R": 42,
+     "pe.R+perna.R": 21,
+     "pe.R+tronco": 13,
+     "perna.R+quadril": 2
+    },
     "encolhe_junta_p5": 0.65,
     "encolhe_junta_min": 0.53,
     "mexeu_fora_do_esperado": {}
@@ -876,6 +927,7 @@
   "quadril.R": {
    "45": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.93,
     "encolhe_junta_min": 0.93,
     "mexeu_fora_do_esperado": {
@@ -891,6 +943,11 @@
    },
    "90": {
     "cruzamentos_novos": 27,
+    "cruzamentos_por_regiao": {
+     "perna.R+quadril": 19,
+     "perna.R+tronco": 5,
+     "perna.R+perna.R": 3
+    },
     "encolhe_junta_p5": 0.75,
     "encolhe_junta_min": 0.71,
     "mexeu_fora_do_esperado": {
@@ -906,6 +963,13 @@
    },
    "120": {
     "cruzamentos_novos": 112,
+    "cruzamentos_por_regiao": {
+     "perna.R+tronco": 45,
+     "perna.R+quadril": 31,
+     "pe.R+tronco": 31,
+     "tronco+tronco": 4,
+     "perna.R+perna.R": 1
+    },
     "encolhe_junta_p5": 0.58,
     "encolhe_junta_min": 0.51,
     "mexeu_fora_do_esperado": {
@@ -923,6 +987,7 @@
   "cotovelo.R": {
    "45": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.93,
     "encolhe_junta_min": 0.93,
     "mexeu_fora_do_esperado": {
@@ -934,6 +999,13 @@
    },
    "90": {
     "cruzamentos_novos": 35,
+    "cruzamentos_por_regiao": {
+     "braco.R+tronco": 10,
+     "braco.R+ombro.R": 8,
+     "braco.R+braco.R": 7,
+     "mao.R+tronco": 6,
+     "mao.R+ombro.R": 4
+    },
     "encolhe_junta_p5": 0.73,
     "encolhe_junta_min": 0.71,
     "mexeu_fora_do_esperado": {
@@ -945,6 +1017,13 @@
    },
    "120": {
     "cruzamentos_novos": 190,
+    "cruzamentos_por_regiao": {
+     "braco.R+braco.R": 70,
+     "mao.R+ombro.R": 56,
+     "mao.R+tronco": 32,
+     "braco.R+mao.R": 16,
+     "braco.R+tronco": 16
+    },
     "encolhe_junta_p5": 0.54,
     "encolhe_junta_min": 0.51,
     "mexeu_fora_do_esperado": {
@@ -958,6 +1037,7 @@
   "ombro.R": {
    "45": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.93,
     "encolhe_junta_min": 0.92,
     "mexeu_fora_do_esperado": {
@@ -969,6 +1049,10 @@
    },
    "90": {
     "cruzamentos_novos": 3,
+    "cruzamentos_por_regiao": {
+     "braco.R+braco.R": 2,
+     "braco.R+ombro.R": 1
+    },
     "encolhe_junta_p5": 0.75,
     "encolhe_junta_min": 0.71,
     "mexeu_fora_do_esperado": {
@@ -980,6 +1064,13 @@
    },
    "120": {
     "cruzamentos_novos": 183,
+    "cruzamentos_por_regiao": {
+     "braco.R+cabeca": 70,
+     "cabeca+mao.R": 68,
+     "braco.R+ombro.R": 23,
+     "braco.R+braco.R": 14,
+     "ombro.R+ombro.R": 8
+    },
     "encolhe_junta_p5": 0.59,
     "encolhe_junta_min": 0.5,
     "mexeu_fora_do_esperado": {
@@ -993,6 +1084,7 @@
   "agachar": {
    "45": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.96,
     "encolhe_junta_min": 0.96,
     "mexeu_fora_do_esperado": {
@@ -1008,6 +1100,12 @@
    },
    "90": {
     "cruzamentos_novos": 91,
+    "cruzamentos_por_regiao": {
+     "perna.R+perna.R": 42,
+     "perna.L+perna.L": 30,
+     "pe.R+perna.R": 18,
+     "pe.L+perna.L": 1
+    },
     "encolhe_junta_p5": 0.85,
     "encolhe_junta_min": 0.85,
     "mexeu_fora_do_esperado": {
@@ -1023,6 +1121,19 @@
    },
    "120": {
     "cruzamentos_novos": 269,
+    "cruzamentos_por_regiao": {
+     "pe.R+quadril": 53,
+     "perna.R+perna.R": 51,
+     "pe.R+perna.R": 48,
+     "pe.L+perna.L": 32,
+     "perna.L+perna.L": 27,
+     "perna.R+quadril": 25,
+     "perna.L+quadril": 13,
+     "quadril+quadril": 8,
+     "perna.R+tronco": 8,
+     "pe.L+quadril": 2,
+     "pe.R+tronco": 2
+    },
     "encolhe_junta_p5": 0.74,
     "encolhe_junta_min": 0.74,
     "mexeu_fora_do_esperado": {
@@ -1040,6 +1151,9 @@
   "tronco_torcao": {
    "45": {
     "cruzamentos_novos": -3,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": -3
+    },
     "encolhe_junta_p5": null,
     "encolhe_junta_min": null,
     "mexeu_fora_do_esperado": {
@@ -1063,6 +1177,9 @@
    },
    "90": {
     "cruzamentos_novos": 2,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 2
+    },
     "encolhe_junta_p5": null,
     "encolhe_junta_min": null,
     "mexeu_fora_do_esperado": {
@@ -1086,6 +1203,12 @@
    },
    "120": {
     "cruzamentos_novos": 34,
+    "cruzamentos_por_regiao": {
+     "cauda+mao.L": 33,
+     "perna.R+perna.R": 4,
+     "braco.R+tronco": 1,
+     "cabeca+cabeca": -4
+    },
     "encolhe_junta_p5": null,
     "encolhe_junta_min": null,
     "mexeu_fora_do_esperado": {
@@ -1111,6 +1234,9 @@
   "tronco_frente": {
    "45": {
     "cruzamentos_novos": 6,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 6
+    },
     "encolhe_junta_p5": null,
     "encolhe_junta_min": null,
     "mexeu_fora_do_esperado": {
@@ -1134,6 +1260,9 @@
    },
    "90": {
     "cruzamentos_novos": 14,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 14
+    },
     "encolhe_junta_p5": null,
     "encolhe_junta_min": null,
     "mexeu_fora_do_esperado": {
@@ -1157,6 +1286,9 @@
    },
    "120": {
     "cruzamentos_novos": 15,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 15
+    },
     "encolhe_junta_p5": null,
     "encolhe_junta_min": null,
     "mexeu_fora_do_esperado": {
@@ -1182,6 +1314,9 @@
   "pescoco": {
    "45": {
     "cruzamentos_novos": 4,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 4
+    },
     "encolhe_junta_p5": 0.99,
     "encolhe_junta_min": 0.99,
     "mexeu_fora_do_esperado": {
@@ -1197,6 +1332,9 @@
    },
    "90": {
     "cruzamentos_novos": 9,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 9
+    },
     "encolhe_junta_p5": 0.97,
     "encolhe_junta_min": 0.96,
     "mexeu_fora_do_esperado": {
@@ -1212,6 +1350,10 @@
    },
    "120": {
     "cruzamentos_novos": 21,
+    "cruzamentos_por_regiao": {
+     "pescoco+tronco": 11,
+     "cabeca+cabeca": 10
+    },
     "encolhe_junta_p5": 0.95,
     "encolhe_junta_min": 0.93,
     "mexeu_fora_do_esperado": {
@@ -1233,6 +1375,7 @@
   "cauda": {
    "45": {
     "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
     "encolhe_junta_p5": 0.97,
     "encolhe_junta_min": 0.97,
     "mexeu_fora_do_esperado": {
@@ -1248,6 +1391,9 @@
    },
    "90": {
     "cruzamentos_novos": 122,
+    "cruzamentos_por_regiao": {
+     "cauda+cauda": 122
+    },
     "encolhe_junta_p5": 0.95,
     "encolhe_junta_min": 0.95,
     "mexeu_fora_do_esperado": {
@@ -1263,6 +1409,9 @@
    },
    "120": {
     "cruzamentos_novos": 138,
+    "cruzamentos_por_regiao": {
+     "cauda+cauda": 138
+    },
     "encolhe_junta_p5": 0.93,
     "encolhe_junta_min": 0.93,
     "mexeu_fora_do_esperado": {
