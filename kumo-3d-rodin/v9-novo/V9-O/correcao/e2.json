@@ -1,0 +1,30 @@
+{
+ "L": {
+  "vertices_refeitos": 286,
+  "nucleo_braco": 259,
+  "livres": 121,
+  "antes": {
+   "upper_arm_no_tronco": 0
+  },
+  "depois": {
+   "upper_arm_no_tronco": 0
+  }
+ },
+ "R": {
+  "vertices_refeitos": 325,
+  "nucleo_braco": 227,
+  "livres": 144,
+  "antes": {
+   "upper_arm_no_tronco": 10
+  },
+  "depois": {
+   "upper_arm_no_tronco": 8
+  }
+ },
+ "soma_min_max": [
+  0.9999,
+  1.0007
+ ],
+ "cauda_igual": true,
+ "max_ossos": 5
+}

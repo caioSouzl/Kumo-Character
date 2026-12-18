@@ -1,0 +1,158 @@
+{
+ "antes": {
+  "L": {
+   "desvio_braco_mm": 20.1,
+   "pivo": [
+    0.15,
+    -0.045,
+    0.97
+   ],
+   "cotovelo": [
+    0.145,
+    -0.073,
+    0.784
+   ]
+  },
+  "R": {
+   "desvio_braco_mm": 46.5,
+   "pivo": [
+    -0.3,
+    0.049,
+    0.97
+   ],
+   "cotovelo": [
+    -0.41,
+    0.05,
+    0.784
+   ]
+  }
+ },
+ "depois": {
+  "L": {
+   "desvio_braco_mm": 3.3,
+   "pivo": [
+    0.122,
+    -0.043,
+    0.97
+   ],
+   "cotovelo": [
+    0.175,
+    -0.085,
+    0.785
+   ]
+  },
+  "R": {
+   "desvio_braco_mm": 6.5,
+   "pivo": [
+    -0.322,
+    0.106,
+    0.97
+   ],
+   "cotovelo": [
+    -0.411,
+    0.09,
+    0.785
+   ]
+  },
+  "eixo_dobra_LR_graus": {
+   "shoulder": 23.0,
+   "upper_arm": 7.3,
+   "forearm": 15.7,
+   "hand": 37.4
+  }
+ },
+ "limites_alargados": {
+  "upper_arm": {
+   "antes": [
+    -92,
+    170,
+    -90,
+    119,
+    -72,
+    150
+   ],
+   "depois": [
+    -102,
+    170,
+    -126,
+    119,
+    -98,
+    150
+   ]
+  },
+  "forearm": {
+   "antes": [
+    -33,
+    145,
+    -80,
+    80,
+    -54,
+    52
+   ],
+   "depois": [
+    -33,
+    145,
+    -80,
+    80,
+    -54,
+    88
+   ]
+  },
+  "hand": {
+   "antes": [
+    -70,
+    70,
+    -60,
+    60,
+    -40,
+    40
+   ],
+   "depois": [
+    -70,
+    70,
+    -60,
+    60,
+    -40,
+    54
+   ]
+  }
+ },
+ "reassar_pior_graus": [
+  0.0,
+  null
+ ],
+ "acoes_reassadas": [
+  "Acenar",
+  "Apontar",
+  "Cair",
+  "Caminhar",
+  "Comemorar",
+  "Correr",
+  "KQ_Andar",
+  "KQ_Conversar",
+  "KQ_Dancar",
+  "KQ_Levantar",
+  "KQ_Levar_Golpe",
+  "KQ_Mexer",
+  "KQ_No_Ar",
+  "KQ_Parado",
+  "KQ_Pousar",
+  "KQ_Sentado",
+  "KQ_Sentar",
+  "KQ_Trotar",
+  "O_Acenar",
+  "O_Agachar",
+  "O_Andar",
+  "O_Apontar",
+  "O_Correr",
+  "O_Duvida",
+  "O_Mostrar",
+  "O_Pensando",
+  "Parado",
+  "Pose_Apresentacao",
+  "Pular"
+ ],
+ "repouso_dif_max_mm": 0.0003,
+ "geometria_dif_max": 0.0,
+ "pesos_iguais": true
+}
