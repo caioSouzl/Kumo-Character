@@ -1,0 +1,14 @@
+{
+ "posicoes_iguais_ao_original": true,
+ "faces_iguais": true,
+ "uv_iguais": true,
+ "normais_dif_max_graus": 0.046,
+ "repouso_dif_max_mm": 0.00015,
+ "pesos_cauda_iguais_ao_original": true,
+ "cauda_mais_thighL_iguais": true,
+ "vertices_mudados_na_etapa_4a": 190,
+ "so_upper_arm_R_e_forearm_R_mudaram": true,
+ "pesos_da_mao_R_iguais": true,
+ "vertices_com_peso_de_mao_mudados": 152,
+ "max_ossos": 4
+}

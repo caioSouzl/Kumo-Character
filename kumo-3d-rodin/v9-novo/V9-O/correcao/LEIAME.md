@@ -1,6 +1,6 @@
-# Correção do V9-O, etapas 1 a 3c (cópia experimental)
+# Correção do V9-O, etapas 1 a 4a (cópia experimental)
 
-O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia corrigida é `kumo_v9_O_corrigido_e1e3c.blend`.
+O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_v9_O_corrigido_e1e3c.blend` (etapas 1 a 3c). A etapa 4a, em avaliação, está em `kumo_v9_O_corrigido_e1e4a.blend`.
 
 Regras seguidas: geometria idêntica, aparência em repouso idêntica, pesos da cauda idênticos, soma dos pesos = 1, no máximo 4 ossos por vértice. As 29 animações só foram reajustadas na etapa 1, e cada pose continua igual (erro 0,0°).
 
@@ -84,9 +84,60 @@ A torção tem 24 a 27 dobras já no original e no corrigido: são da própria c
 - `ombro_R_e3_vs_e3b.jpg`: a barbatana antes e depois.
 - `cmp_ombro.R.jpg`, `cmp_ombro.L.jpg`, `cmp_pescoco.jpg`: etapas 1 a 3.
 
+## Etapa 4a: cotovelo direito (`kumo_v9_O_corrigido_e1e4a.blend`)
+Parte de `kumo_v9_O_corrigido_e1e3c.blend` (etapas 1, 2, 3b e 3c aprovadas). Script: `src/correcao_e4_cotovelo_R.py`, com largura 3,2 e deslocamento 0,25 (em raios do braço).
+
+### O que mudou
+- Só a divisão entre `upper_arm.R` e `forearm.R` nos vértices da peça do braço direito perto do cotovelo. A soma dos dois em cada vértice continua a mesma, e nenhum outro osso mudou.
+- A transição entre braço e antebraço agora é uma faixa centrada no pivô novo, na direção da dobra. Antes ela tinha 232 mm e começava no pivô antigo; agora tem 141 mm (na métrica da auditoria, 2,58 → 1,69 raios).
+- 192 vértices na zona e 190 mudaram (`e4a_vertices.json`). Nas bordas da zona o salto de peso aumentou só 0,021.
+
+### Integridade (`integridade_e4a.json`, comparado ao V9-O original)
+- Posições, faces e UVs: iguais. Normais: no máximo 0,046°. Repouso: no máximo 0,00015 mm.
+- Cauda e os 15 vértices de `thigh.L`: iguais.
+- Pesos dos ossos da mão: iguais. No máximo 4 ossos por vértice.
+- Cotovelo E, joelhos, tornozelos e quadril: não mexidos.
+
+### Números (`investigacao_e3c.json` → `investigacao_e4a.json`)
+Formato: dobra local + dobra larga / contato; v = volume dentro da junta (1 = igual ao repouso).
+
+| Teste | 45° | 90° | 120° |
+|---|---|---|---|
+| Cotovelo D, mesmo movimento no mundo | v 0,88 → 0,91 | 0/0, v 0,58 → 0/0, v 0,65 | 2+24/65, v 0,36 → 0+10/67, v 0,45 |
+| Cotovelo D, eixo do osso | v 0,88 → 0,91 | 0/37 → 0/35, v 0,58 → 0,64 | 5+12/173 → 4+8/179, v 0,36 → 0,45 |
+| Cotovelo D, braço erguido | v 0,88 → 0,91 | 0/0, v 0,58 → 0,64 | 5+12/70 → 4+8/67, v 0,36 → 0,45 |
+| Antebraço D, torção | v 0,91 → 0,92 | 0/0, v 0,69 → 0,71 | 0/0, v 0,51 → 0,54 |
+| Cotovelo E, mesmo movimento (sem mudança) | v 0,89 | 0/0, v 0,59 | 1+19/16, v 0,38 |
+| Cotovelo E, eixo do osso (sem mudança) | v 0,88 | 0/0, v 0,58 | 6+14/26, v 0,37 |
+
+- **Dobras do cotovelo D a 120°:** 26 → 10 (mesmo movimento) e 17 → 12 (eixo do osso). O E tem 20.
+- **Perda de volume na junta:** a 120° o D perdia 64%; agora perde 55%. O E perde 62%.
+- **Contatos:** são a mão e o antebraço encostando no peito e no braço. Dependem da pose, não dos pesos, e quase não mudaram.
+- **Sem mudança:** ombro D e E, ombro automático, torção do tronco (20+5 / 19+5 / 24+2 e 33 contatos, iguais), pescoço.
+- **Auditoria completa (`auditoria_e4a.json`):** igual à `auditoria_final.json` fora do braço D. Joelhos, quadris, agachamento, tronco à frente e cauda continuam iguais.
+  - Cotovelo D na auditoria: 37 → 35 cruzamentos a 90° e 190 → 191 a 120° (quase todos contato).
+  - Pulso D: a faixa mudou de 128,7 para 127,0 mm porque o antebraço ganhou peso perto da mão. Os pesos da mão não mudaram.
+  - 8% do braço D agora segue um osso só (o antebraço inteiro, longe do cotovelo); antes era 0%. Vértices com 4 ossos: 1.538 → 1.518.
+
+### Variantes testadas
+Faixas mais estreitas (0,8 a 2,0 raios) guardavam mais volume a 90° (0,73), mas criavam 13 a 21 dobras já a 90°. A de 3,2 com deslocamento 0,25 teve menos dobras em todos os ângulos.
+
+## Pescoço a 120°: origem dos 11 cruzamentos (sem alterar)
+- São 11 pares de dobra pequena (as faces esticam 6%) entre pescoço e tronco, só a 120°. Nesse teste o pescoço inclina 42°. A 45° e 90°, igual ao original.
+- Ficam em 14 vértices na frente da base do pescoço, a garganta (`pescoco_vertices_120.json`).
+- **Causa:** a etapa 3 tirou o peso de `head` desses vértices (0,08 a 0,27) e passou para `chest`. Exemplo, vértice 958: chest 0,52 → 0,75, neck 0,22 → 0,07, head 0,08 → 0. A pele da garganta fica presa ao peito enquanto a cabeça vai para a frente, e dobra embaixo do queixo.
+- Imagem: `pescoco_origem_120.jpg` (original × depois da etapa 3).
+- Correção possível, só com aprovação: devolver parte do peso de `head` e `neck` a esses 14 vértices.
+
+## Imagens da etapa 4a
+- `e4a_cotovelo_R.jpg`: cotovelo D antes × depois, 90° e 120°, de frente e de lado.
+- `e4a_cotovelo_R_erguido_torcao.jpg`: braço erguido e torção do antebraço.
+- `e4a_R_vs_L.jpg`: cotovelo D corrigido × cotovelo E (espelhado), mesmas poses.
+- `e4a_tronco_torcao.jpg`: torção do tronco antes × depois (igual).
+- Cores: azul = contato, laranja = dobra larga, vermelho = dobra da pele.
+
 ## Pendente
-- Aprovação do Caio. A etapa 4 não começou.
-- Cotovelo D a 120° (26 dobras): pesos do cotovelo, etapa 4.
-- Pescoço a 120° (+11).
+- Aprovação do Caio para a etapa 4a. Joelhos, tornozelos e quadril não começaram.
+- Pescoço a 120° (+11): causa encontrada, sem correção.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
 - A Central continua com o V9-O original.

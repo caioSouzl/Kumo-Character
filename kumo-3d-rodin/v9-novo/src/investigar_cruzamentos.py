@@ -14,7 +14,7 @@ import bpy, sys, os, json, math, heapq, collections
 import numpy as np
 from mathutils import Vector, Matrix
 from mathutils.bvhtree import BVHTree
-args = sys.argv[sys.argv.index('--') + 1:]; OUT = args[0]; FOTOS = 'fotos' in args; os.makedirs(OUT, exist_ok=True)
+args = sys.argv[sys.argv.index('--') + 1:]; OUT = args[0]; FOTOS = 'fotos' in args; SO = next((a[3:].split(',') for a in args if a.startswith('so=')), None); os.makedirs(OUT, exist_ok=True)
 sc = bpy.context.scene; ob = bpy.data.objects['Kumo']; rig = bpy.data.objects['Kumo_Rig']; me = ob.data
 if rig.animation_data: rig.animation_data.action = None
 for pb in rig.pose.bones:
@@ -115,10 +115,31 @@ def foto(nome, fcls, alvo, vistas, escala):
         d = VIS[v].normalized(); cam.location = alvo + d * 4; cam.data.ortho_scale = escala
         cam.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler(); sc.render.filepath = f'{OUT}/_{nome}_{v}.png'; bpy.ops.render.render(write_still=True)
 R = {}
-def teste(nome, pose, alvo_osso, vistas, escala):
+# volume em volta da junta: soma dos tetraedros (junta, face) das faces até 1,3 raio da junta.
+# Uma rotação rígida em volta da junta não muda essa soma, então a razão mede só a deformação da pele.
+TRI = [(f[0], f[i], f[i + 1]) for f in fc for i in range(1, len(f) - 1)]
+TRI_F = np.array(TRI)
+def vol_local(co, J, sel):
+    a, b, c = co[TRI_F[sel, 0]] - J, co[TRI_F[sel, 1]] - J, co[TRI_F[sel, 2]] - J
+    return float(np.einsum('ij,ij->i', a, np.cross(b, c)).sum() / 6)
+def junta_info(osso, raio=0.075):
+    J0 = np.array(rig.matrix_world @ rig.data.bones[osso].head_local)
+    cen = (REST[TRI_F[:, 0]] + REST[TRI_F[:, 1]] + REST[TRI_F[:, 2]]) / 3
+    sel = np.linalg.norm(cen - J0, axis=1) < 1.3 * raio; perto = np.linalg.norm(REST - J0, axis=1) < 1.3 * raio
+    return osso, J0, sel, perto, vol_local(REST, J0, sel)
+def medir_junta(co, info):
+    osso, J0, sel, perto, V0 = info
+    J = np.array(rig.matrix_world @ rig.pose.bones[osso].head)
+    razao = np.linalg.norm(co[perto] - J, axis=1) / np.maximum(np.linalg.norm(REST[perto] - J0, axis=1), 1e-6)
+    return {'volume_local': round(vol_local(co, J, sel) / V0, 3), 'encolhe_p5': round(float(np.percentile(razao, 5)), 3), 'encolhe_min': round(float(razao.min()), 3)}
+def teste(nome, pose, alvo_osso, vistas, escala, junta=None):
+    if SO and not any(nome.startswith(x) for x in SO): return
     zerar(); alvo = rig.matrix_world @ rig.pose.bones[alvo_osso].head; R[nome] = {}
+    info = junta_info(junta) if junta else None
     for ang in (45, 90, 120):
-        zerar(); pose(ang); bpy.context.view_layer.update(); r, fcls = analisar(deform()); R[nome][ang] = r
+        zerar(); pose(ang); bpy.context.view_layer.update(); co = deform(); r, fcls = analisar(co)
+        if info: r['junta'] = medir_junta(co, info)
+        R[nome][ang] = r
         if FOTOS and ang in (90, 120): foto(f'{nome}_{ang}', fcls, alvo, vistas, escala)
     zerar()
 X, Y, Z = Vector((1, 0, 0)), Vector((0, 1, 0)), Vector((0, 0, 1))
@@ -126,11 +147,11 @@ for L in ('L', 'R'):
     sx = 1 if L == 'L' else -1; fa = f'forearm.{L}'
     zerar(); h, t = rig.matrix_world @ rig.pose.bones[fa].head, rig.matrix_world @ rig.pose.bones[fa].tail
     d = (t - h).normalized(); f = (-Y - d * d.dot(-Y)).normalized(); k = d.cross(f).normalized()
-    teste(f'cotovelo_mundo.{L}', lambda a, fa=fa, k=k: girar_mundo(fa, k, a), fa, ('frente', f'lado_{L}'), 0.7)
+    teste(f'cotovelo_mundo.{L}', lambda a, fa=fa, k=k: girar_mundo(fa, k, a), fa, ('frente', f'lado_{L}'), 0.7, fa)
     e, s = escolher(fa, -Y, ('X', 'Z'))
     zerar(); p0 = ponta(fa); girar(fa, e, 60 * s); dirx = (ponta(fa) - p0).normalized()
     R[f'cotovelo_eixo_do_osso.{L}_direcao_da_ponta'] = [round(x, 2) for x in dirx]
-    teste(f'cotovelo_eixo_do_osso.{L}', lambda a, fa=fa, e=e, s=s: girar(fa, e, s * a), fa, ('frente', f'lado_{L}'), 0.7)
+    teste(f'cotovelo_eixo_do_osso.{L}', lambda a, fa=fa, e=e, s=s: girar(fa, e, s * a), fa, ('frente', f'lado_{L}'), 0.7, fa)
     e, s = escolher(f'upper_arm.{L}', (X * sx + Z).normalized())
     teste(f'ombro.{L}', lambda a, n=f'upper_arm.{L}', e=e, s=s: girar(n, e, s * a), f'upper_arm.{L}', ('frente', 'tras'), 0.9)
 # ombro com o ombro automático do projeto (como nas animações: o ombro leva parte do giro acima de 30°)
@@ -141,5 +162,17 @@ for L in ('L', 'R'):
     sx = 1 if L == 'L' else -1; e, s = escolher(f'upper_arm.{L}', (X * sx + Z).normalized())
     teste(f'ombro_automatico.{L}', lambda a, n=f'upper_arm.{L}', e=e, s=s, L=L: (girar(n, e, s * a), bpy.context.view_layer.update(), OA.aplicar_quadro(rig, L)),
           f'upper_arm.{L}', ('frente', 'tras'), 0.9)
+# cotovelo com o braço erguido 90° (com o ombro automático): dobra pelo eixo do osso
+for L in ('L', 'R'):
+    sx = 1 if L == 'L' else -1; fa = f'forearm.{L}'; ea, sa = escolher(f'upper_arm.{L}', (X * sx + Z).normalized()); ec, scv = escolher(fa, -Y, ('X', 'Z'))
+    def pose_ergue(a, L=L, ea=ea, sa=sa, ec=ec, scv=scv, fa=fa):
+        girar(f'upper_arm.{L}', ea, sa * 90); bpy.context.view_layer.update(); OA.aplicar_quadro(rig, L); girar(fa, ec, scv * a)
+    teste(f'cotovelo_braco_erguido.{L}', pose_ergue, fa, ('frente', 'tras'), 0.9, fa)
+# antebraço girando no próprio eixo (virar a palma), a partir do cotovelo
+for L in ('L', 'R'):
+    teste(f'antebraco_torcao.{L}', lambda a, L=L: girar(f'forearm.{L}', 'Y', a * 0.75), f'forearm.{L}', ('frente', f'lado_{L}'), 0.7, f'forearm.{L}')
+# pescoço (o mesmo teste da auditoria)
+e, s_ = escolher('neck', -Y, ('X',))
+teste('pescoco', lambda a, e=e, s_=s_: girar('neck', e, s_ * a * 0.35), 'neck', ('lado_R', 'tras'), 1.2)
 teste('tronco_torcao', lambda a: (girar('spine', 'Y', 0.4 * a), girar('chest', 'Y', 0.6 * a)), 'chest', ('frente', 'cima'), 1.2)
 json.dump(R, open(f'{OUT}/investigacao.json', 'w'), indent=1); print('INV_OK')
