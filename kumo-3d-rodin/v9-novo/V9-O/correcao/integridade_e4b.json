@@ -1,0 +1,22 @@
+{
+ "posicoes_iguais_ao_original": true,
+ "faces_iguais": true,
+ "uv_iguais": true,
+ "normais_dif_max_graus": 0.0,
+ "repouso_dif_max_mm": 0.00015,
+ "repouso_igual_ao_e1e4a": true,
+ "pesos_cauda_iguais_ao_original": true,
+ "vertices_da_cauda_todos_os_pesos_iguais_ao_original": true,
+ "vertices_mudados_na_etapa_4b": 216,
+ "ossos_que_mudaram": [
+  "forearm.L",
+  "upper_arm.L"
+ ],
+ "pesos_da_mao_L_iguais": true,
+ "lado_direito_e_resto_iguais_ao_e1e4a": true,
+ "max_ossos": 4,
+ "soma_min_max": [
+  0.9999,
+  1.0007
+ ]
+}

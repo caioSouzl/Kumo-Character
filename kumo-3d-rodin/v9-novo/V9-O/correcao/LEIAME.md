@@ -1,4 +1,4 @@
-# Correção do V9-O, etapas 1 a 4a (cópia experimental)
+# Correção do V9-O, etapas 1 a 4b (cópia experimental)
 
 O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_v9_O_corrigido_e1e3c.blend` (etapas 1 a 3c). A etapa 4a, em avaliação, está em `kumo_v9_O_corrigido_e1e4a.blend`.
 
@@ -206,9 +206,64 @@ Maior encolhimento / maior esticamento de aresta na região do pescoço.
 - `garganta/garganta_simulacoes_ombro_tronco.jpg`: ombro, tronco à frente e torção (iguais).
 - `garganta/esticamento_pescoco_42.jpg`: esticamento no original, e1e4a e B.
 
+## Etapa 4b: cotovelo esquerdo (`kumo_v9_O_corrigido_e1e4b.blend`)
+Parte do e1e4a. A garganta B não entra: as duas intervenções ficam separadas. Script: `src/correcao_e4b_cotovelo_L.py`.
+
+### Análise própria do lado E (não copiada do D)
+| | Cotovelo E | Cotovelo D |
+|---|---|---|
+| Pivô movido na etapa 1 | 32 mm | 46 mm |
+| Faixa antes (auditoria) | 160 mm, 2,1 × o raio | 188 mm, 2,6 × o raio |
+| Raio do braço no cotovelo | 75 mm | 73 mm |
+| Dobra do braço em repouso | 14,5° | 6,3° |
+| Posição do cotovelo (y) | −0,085, à frente | +0,090, atrás |
+| Separação do tronco | só abaixo de z 0,915 | abaixo de z 0,912 |
+
+- No lado E, abaixo de z 0,917 a peça do braço ainda encosta no tronco. A peça usada é a que fica abaixo de z 0,915 (412 vértices), e a semente é o vértice com mais `forearm.L`.
+- O método é o mesmo do D (faixa em volta do plano bissetor do pivô novo, só a partilha `upper_arm.L` × `forearm.L` muda). Largura e deslocamento foram escolhidos pelos testes do lado E: 15 variantes, em `e4b_variantes.json`.
+- Faixas mais estreitas (1,6 a 2,4 raios) guardavam mais volume, mas criavam 9 a 32 dobras já a 90°.
+- Escolhida: largura 3,0 raios, deslocamento 0,15. Resultado: zero dobras a 90° e mais volume. A faixa ficou com 110 mm (1,47 × o raio) e 216 vértices mudaram.
+
+### Integridade (`integridade_e4b.json`)
+- Posições, faces e UVs iguais ao original. Repouso igual ao e1e4a.
+- Cauda: todos os pesos dos vértices da cauda iguais ao original, incluindo os 15 de `thigh.L`.
+- Só `upper_arm.L` e `forearm.L` mudaram. Mão E igual, lado D e todo o resto iguais ao e1e4a. No máximo 4 ossos por vértice.
+
+### Números (e1e4a → e4b)
+Formato: dobra local + dobra larga / contato; v = volume dentro da junta.
+
+| Teste E | 45° | 90° | 120° |
+|---|---|---|---|
+| Mesmo movimento no mundo | v 0,89 → 0,91 | 0/0, v 0,59 → 0,66 | 1+19/16 → 2+14/26, v 0,38 → 0,47 |
+| Eixo do osso | v 0,88 → 0,90 | 0/0, v 0,58 → 0,64 | 6+14/26 → 3+17/28, v 0,37 → 0,46 |
+| Braço erguido | v 0,88 → 0,90 | 0/0, v 0,58 → 0,64 | 6+14/26 → 3+17/28, v 0,37 → 0,46 |
+| Torção do antebraço | v 0,92 | 0/64 → 0/65, v 0,70 → 0,72 | 0/56, v 0,51 → 0,54 |
+
+- **Dobras a 120°:** 20 → 16 (mesmo movimento) e 20 → 20 (eixo do osso). As dobras locais caíram (6 → 3); as largas subiram um pouco.
+- **Volume:** a 120°, de 0,37–0,38 para 0,46–0,47. O D ficou em 0,45.
+- **Contatos:** todos entre antebraço e braço (16 → 26 a 120°). O braço agora guarda mais volume, então as duas partes se encostam mais. Nenhum contato novo com o tronco ou a mão.
+- **Sem mudança:** cotovelo D, ombros, ombro automático, pescoço, cabeça, tronco à frente, torção do tronco. A auditoria completa só muda no cotovelo E: 46 → 48 cruzamentos a 120°, todos braço com braço.
+
+### E × D depois das duas etapas
+| A 120° | E (e4b) | D (e4a) |
+|---|---|---|
+| Dobras, mesmo movimento | 16 | 10 |
+| Dobras, eixo do osso | 20 | 12 |
+| Volume na junta | 0,46–0,47 | 0,45 |
+| A 90° | 0 dobras | 0 dobras |
+
+- O volume ficou equivalente. O E ainda tem mais dobras largas a 120°, sobretudo com o braço erguido (imagem `e4b_L_vs_R.jpg`).
+- Na pose do eixo do osso, a mão D encosta no peito e a E não. A causa é a geometria do modelo, não os pesos: o cotovelo D fica 17 cm mais para trás (y +0,09) que o E (y −0,085).
+
+### Imagens
+- `e4b_cotovelo_L.jpg`: cotovelo E antes × depois, 90° e 120°.
+- `e4b_cotovelo_L_erguido_torcao.jpg`: braço erguido e torção do antebraço.
+- `e4b_L_vs_R.jpg`: E corrigido × D corrigido (espelhado).
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Esticamento na nuca e embaixo do queixo: causa encontrada (passagem neck → head estreita). Correção só com aprovação.
-- Próxima etapa: cotovelo esquerdo, com o mesmo protocolo, sem copiar os pesos do direito. Joelhos, tornozelos e quadril não começaram.
+- Etapa 4b (cotovelo E): aguarda aprovação. Joelhos, tornozelos e quadril não começaram.
+- O e1e4b não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
 - A Central continua com o V9-O original.
