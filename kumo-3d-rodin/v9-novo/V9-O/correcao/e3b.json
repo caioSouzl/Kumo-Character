@@ -1,23 +1,27 @@
 {
- "vertices_corrigidos": 14,
+ "vertices_corrigidos": 24,
  "pesos_de_braco_no_tronco_antes": {
+  "upper_arm.L": [
+   3,
+   0.041
+  ],
   "upper_arm.R": [
-   14,
-   0.92
+   21,
+   0.979
   ],
   "forearm.R": [
-   8,
+   12,
    0.144
   ]
  },
  "depois_osso_de_braco_no_tronco": 0,
  "z_dos_vertices": [
   0.82,
-  0.885
+  0.91
  ],
  "x_dos_vertices": [
   -0.306,
-  -0.135
+  0.061
  ],
  "cauda_igual": true,
  "outros_vertices_iguais": true,

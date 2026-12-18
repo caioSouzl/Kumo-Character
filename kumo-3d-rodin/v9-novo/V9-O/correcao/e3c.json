@@ -1,0 +1,12 @@
+{
+ "vertices_mudados": 43,
+ "cortados_para_4_ossos": 8,
+ "raio_m": 0.12,
+ "spine_passado_para_chest_max": 0.682,
+ "cauda_igual": true,
+ "soma_min_max": [
+  0.9999,
+  1.0007
+ ],
+ "max_ossos": 4
+}

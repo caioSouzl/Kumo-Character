@@ -1,6 +1,6 @@
 """Etapa 3b: tira os pesos de braço que vazaram para o tronco.
 
-Abaixo da axila (z < 0,89) o braço e o tronco são peças separadas da malha
+Abaixo do fundo da axila (z < 0,912) o braço e o tronco são peças separadas da malha
 (confirmado por cortes horizontais). Vértices do tronco com peso de upper_arm,
 forearm, hand ou dedos são puxados pelo braço e rasgam o lado do corpo.
 Esses vértices recebem os pesos dos vizinhos do tronco (interpolação
@@ -13,7 +13,7 @@ import numpy as np
 SAIDA, REL = sys.argv[sys.argv.index('--') + 1:][:2]
 ob = bpy.data.objects['Kumo']; me = ob.data; NV = len(me.vertices)
 gn = {g.index: g.name for g in ob.vertex_groups}; NG = len(gn)
-co = np.array([v.co for v in me.vertices]); ZAP = 0.89
+co = np.array([v.co for v in me.vertices]); ZAP = 0.912  # logo abaixo do ponto onde braço e tronco se unem (D 0,912, E 0,917)
 BRACO = ('upper_arm', 'forearm', 'hand', 'dedo', 'polegar', 'metacarpo')
 W = np.zeros((NV, NG))
 for v in me.vertices:
