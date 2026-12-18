@@ -158,43 +158,57 @@ Nas três: malha, UVs e cauda iguais. Só chest, neck e head mudam (A e B). No m
 
 Nenhuma opção traz o vazamento de volta.
 
-### Garganta com o pescoço para a frente a 42° (o teste de 120°)
-| | original | e1e4a | A | B | C |
-|---|---|---|---|---|---|
-| Cruzamentos pescoço + tronco | 0 | 11 | 0 | 0 | 0 |
-| Maior encolhimento de aresta na garganta | 37% | 63% | 60% | 52% | 52% |
-| A garganta acompanha o pescoço | 0,47 | 0,39 | 0,70 | 0,49 | 0,49 |
+### Correção das medidas
+A primeira versão de `src/medir_garganta.py` deixou ligado o estabilizador da cabeça. Esse estabilizador faz `head` copiar 80% da rotação de `MCH_cabeca_mundo`, como acontece nas animações. A investigação dos cruzamentos e a auditoria desligam todas as constraints.
+- Com isso, as medidas da primeira versão foram feitas com a cabeça quase parada no mundo.
+- No teste da cabeça sozinha, a cabeça girou só 20% do pedido.
+- A versão atual mede nos dois modos, numa região maior (477 vértices do pescoço, `garganta/regiao_pescoco.json`): **livre**, sem constraints, e **estabilizada**, como nas animações.
+- Os números da primeira versão (63/52%, 116%, 69%) foram trocados pelos de baixo.
 
-### Outros testes
-| Teste a 42° | e1e4a | A | B | C |
-|---|---|---|---|---|
-| Pescoço para trás: maior esticamento na garganta | 77% | 83% | **55%** | 77% |
-| Cabeça sozinha para a frente: maior encolhimento | 15% | 17% | 15% | 15% |
-| Cabeça sozinha para trás: maior esticamento | 15% | 17% | 15% | 15% |
+### Pescoço e cabeça a 42° (`garganta/medidas_*.json`)
+Maior encolhimento / maior esticamento de aresta na região do pescoço.
 
-- **Cruzamentos (`investigacao_*.json`):** iguais nas quatro versões para ombro automático D e E, tronco à frente, torção do tronco, giro da cabeça e cabeça sozinha. O pescoço a 120° perde os 11 em A, B e C.
-- **Pescoço e cabeça para trás:** a 90° e 120° o queixo encosta no peito e no ombro em todas as versões (19 a 53 contatos). É limite de pose, não de peso.
+| Pose a 42° | original | e1e4a | B |
+|---|---|---|---|
+| Pescoço frente, livre | 48 / 111% | 63 / 160% | 52 / 160% |
+| Pescoço frente, estabilizada | 37 / 62% | 63 / 147% | 52 / 147% |
+| Pescoço trás, livre | 77 / 50% | 62 / 81% | 62 / 67% |
+| Pescoço trás, estabilizada | 43 / 40% | 60 / 101% | 60 / 101% |
+| Cabeça sozinha frente | 70 / 118% | 68 / 135% | 68 / 135% |
+| Cabeça sozinha trás | 70 / 58% | 82 / 98% | 82 / 98% |
 
-### Leitura
-- **B** resolve a dobra, aproxima a garganta do original e também alivia o pescoço para trás. Não mexe em head.
-- **A** resolve a dobra, mas prende demais a garganta ao pescoço (0,70) e piora o pescoço para trás e a cabeça sozinha.
-- **C** dá o mesmo resultado que B só para a frente, sem mexer nos pesos. Precisa de shape key e de ligação por código no jogo.
+- B só mexe na frente da garganta. O encolhimento cai de 63% para 52% (original: 37 a 48%). Com o pescoço para trás no modo livre, o esticamento da frente cai de 81% para 67%.
+- O que B não resolve é a nuca e a junção do pescoço com a cabeça.
 
-### Outro ponto encontrado (não mexido)
-Com o pescoço a 42°, duas regiões esticam muito desde a etapa 3, nas quatro versões:
-- lado esquerdo de trás do pescoço (vértices 922 e 2662): 116%;
-- embaixo do queixo (2675 e 2749): 69%.
+## Esticamento atrás do pescoço e embaixo do queixo: causa (não mexido)
+- **Onde:** na nuca, dos dois lados, entre z 1,11 e 1,15, e embaixo do queixo, em z 1,14 a 1,15. É onde `head` começa.
+- **Causa:** a etapa 3 estreitou demais a passagem de `neck` para `head`. A altura em que `head` vai de 0,1 a 0,9 ficou assim:
 
-No original ficavam em 36% e 22%. Nenhuma das três opções muda isso.
+| Lado | original | e1e4a |
+|---|---|---|
+| Frente | z 1,075 a 1,206 (13 cm) | z 1,140 a 1,170 (3 cm) |
+| Trás | z 1,029 a 1,160 (13 cm) | z 1,138 a 1,157 (2 cm) |
+| Lado E | z 1,087 a 1,169 (8 cm) | z 1,143 a 1,155 (1 cm) |
+| Lado D | z 1,082 a 1,179 (10 cm) | z 1,136 a 1,169 (3 cm) |
+
+- Quando pescoço e cabeça giram de forma diferente (cabeça estabilizada ou cabeça sozinha), a pele estica toda numa faixa de 1 a 3 cm. No original, o mesmo giro se espalhava por 8 a 13 cm.
+- **Correção possível, só com aprovação:** alargar a passagem de `neck` para `head` (por exemplo, de z 1,08 a 1,19), sem pôr `head` abaixo de z 1,06. Isso muda os pesos da cabeça, que hoje estão preservados.
+- Imagem: `garganta/esticamento_pescoco_42.jpg` (vermelho = estica, azul = encolhe; cabeça estabilizada).
+
+## Garganta B: cópia experimental
+`experimental/kumo_v9_O_exp_garganta_B.blend`: o e1e4a com a opção B, feito por `src/simular_garganta.py B`. Não substitui o e1e4a e não está aprovado.
+- 60 vértices mudaram, só entre `chest` e `neck`. Os pesos de `head` estão iguais aos do e1e4a, e não há `head` abaixo de z 1,06.
+- Malha, UVs, repouso e cauda iguais. No máximo 4 ossos por vértice.
 
 ### Imagens
 - `garganta/garganta_mapa_pesos.jpg`: pesos (vermelho = chest, verde = neck, azul = head) no original, e1e4a, A e B.
-- `garganta/garganta_simulacoes.jpg`: pescoço e cabeça a 120° nas quatro versões.
+- `garganta/garganta_simulacoes.jpg`: pescoço e cabeça a 120° nas quatro versões (cruzamentos, constraints desligadas).
 - `garganta/garganta_simulacoes_ombro_tronco.jpg`: ombro, tronco à frente e torção (iguais).
+- `garganta/esticamento_pescoco_42.jpg`: esticamento no original, e1e4a e B.
 
 ## Pendente
-- Garganta: escolha entre A, B e C. Nada aplicado.
-- Esticamento atrás do pescoço e embaixo do queixo desde a etapa 3.
+- Garganta: B escolhida, só na cópia experimental. Não aprovada.
+- Esticamento na nuca e embaixo do queixo: causa encontrada (passagem neck → head estreita). Correção só com aprovação.
 - Próxima etapa: cotovelo esquerdo, com o mesmo protocolo, sem copiar os pesos do direito. Joelhos, tornozelos e quadril não começaram.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
 - A Central continua com o V9-O original.
