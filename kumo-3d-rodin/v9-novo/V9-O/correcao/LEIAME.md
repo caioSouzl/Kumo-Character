@@ -260,10 +260,43 @@ Formato: dobra local + dobra larga / contato; v = volume dentro da junta.
 - `e4b_cotovelo_L_erguido_torcao.jpg`: braço erguido e torção do antebraço.
 - `e4b_L_vs_R.jpg`: E corrigido × D corrigido (espelhado).
 
+## Etapa 4b aprovada
+O Caio aprovou o cotovelo esquerdo. `kumo_v9_O_corrigido_e1e4b.blend` é a referência aprovada (etapas 1 a 4b). As dobras restantes a 120° só serão mexidas se forem defeito visual.
+
+## Passagem neck → head mais larga: simulação (nada aplicado)
+Cópias de e1e4b, fora do repositório (refeitas por `src/simular_transicao_cabeca.py <Z0> 1.17`). Só os pesos de neck e head trocam entre si, dentro da coluna do pescoço. Head não desce abaixo de z 1,06, não entra onde o ombro domina, a cauda fica igual, no máximo 4 ossos por vértice. A aparência parada não muda (só pesos).
+
+Medidas: `src/medir_pescoco.py`, 8 movimentos a 16, 32 e 42°, com o estabilizador desligado (livre) e ligado. Para não depender de uma aresta só, além do máximo há o p95 (95% das arestas esticam menos que isso) e a contagem de arestas esticadas mais de 50%.
+
+| 42° (p95 nuca / garganta, volume) | Original | e1e4b | 1,13 | 1,11 | 1,09 | 1,07 |
+|---|---|---|---|---|---|---|
+| Cabeça p/ frente, livre | 39/2, 0,74 | 42/7, 0,72 | 51/6, 0,75 | 81/2, 0,86 | 112/2, 0,88 | 114/2, 0,88 |
+| Cabeça p/ trás, livre | 0/23, 1,07 | 2/27, 1,22 | 2/25, 1,19 | 4/39, 1,06 | 8/44, 1,01 | 13/49, 1,01 |
+| Cabeça girando, livre | 22/11, 0,88 | 29/23, 0,96 | 26/29, 0,96 | 55/24, 0,96 | 68/30, 0,97 | 71/25, 0,98 |
+| Cabeça p/ frente, estab. | 34/2, 0,79 | 33/4, 0,77 | 40/3, 0,80 | 65/2, 0,89 | 90/1, 0,91 | 91/1, 0,91 |
+| Pescoço p/ frente, estab. | 20/12, 0,83 | 68/20, 1,08 | 72/19, 1,05 | 65/26, 0,93 | 61/30, 0,87 | 49/25, 0,85 |
+| Pescoço p/ trás, estab. | 10/20, 0,98 | 33/42, 1,04 | 34/43, 1,07 | 49/36, 1,14 | 53/32, 1,14 | 53/29, 1,11 |
+| Pescoço p/ o lado, estab. | 18/10, 0,94 | 36/21, 1,25 | 40/21, 1,22 | 54/21, 1,16 | 45/20, 1,12 | 39/16, 1,10 |
+| Arestas > 50%, soma de tudo a 42° | 24 | 160 | 176 | 225 | 228 | 239 |
+| Tronco/ombros mexendo com a cabeça sozinha | 23 mm | 0 | 0 | 0 | 0 | 0 |
+
+Com o estabilizador desligado, o pescoço sozinho dá números iguais em todas (pescoço e cabeça giram juntos). 1,09 + garganta B só muda a garganta.
+
+Resultado:
+- Alargar melhora o volume (cabeça p/ frente: 0,72 → 0,88) e um pouco a nuca com o pescoço p/ frente estabilizado (68 → 49).
+- Mas piora a nuca quando a cabeça mexe sozinha: 42 → 112 p/ frente, 29 → 68 girando. O esticamento se concentra num ponto atrás (`transicao_cabeca_sozinha.jpg`).
+- No total, as arestas muito esticadas aumentam: 160 → 176 a 239. Nenhuma largura melhora o conjunto.
+- O original estica pouco porque a head pegava o tronco (23 mm de vazamento). Sem esse vazamento, alargar só dentro do pescoço não resolve.
+- Nenhum vazamento novo: 0 mm em todas.
+
+Recomendação: não aplicar. Caminhos possíveis, se o Caio quiser seguir: alargar a passagem neck → chest (em vez de neck → head), ou uma correção por shape key ativada pela rotação da cabeça.
+
+Arquivos em `garganta/transicao/`: `medidas_<variante>.json` e `simulacao_<variante>.json`. Imagens: `garganta/transicao_cabeca_sozinha.jpg`, `garganta/transicao_pescoco_estabilizado.jpg` (vermelho estica, azul encolhe).
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
-- Esticamento na nuca e embaixo do queixo: causa encontrada (passagem neck → head estreita). Correção só com aprovação.
-- Etapa 4b (cotovelo E): aguarda aprovação. Joelhos, tornozelos e quadril não começaram.
+- Esticamento na nuca e embaixo do queixo: alargar neck → head não resolve (simulação acima). Próximo passo aguarda o Caio.
+- Joelhos, tornozelos e quadril não começaram.
 - O e1e4b não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
 - A Central continua com o V9-O original.
