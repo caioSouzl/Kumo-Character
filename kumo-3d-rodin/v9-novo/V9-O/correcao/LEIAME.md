@@ -293,9 +293,43 @@ Recomendação: não aplicar. Caminhos possíveis, se o Caio quiser seguir: alar
 
 Arquivos em `garganta/transicao/`: `medidas_<variante>.json` e `simulacao_<variante>.json`. Imagens: `garganta/transicao_cabeca_sozinha.jpg`, `garganta/transicao_pescoco_estabilizado.jpg` (vermelho estica, azul encolhe).
 
+## Shape key corretiva da cabeça: investigação (nada aplicado)
+Cópia experimental: `experimental/kumo_v9_O_exp_corretiva_cabeca.blend` (e1e4b + 6 shape keys, intensidade 100%). O e1e4b não mudou.
+
+Como foi feita (`src/corretiva_dump.py` → `src/corretiva_arap.py` → `src/corretiva_aplicar.py`):
+- Seis shape keys `Corr_cabeca_<frente|tras|lado_E|lado_D|giro_E|giro_D>`, uma por direção da cabeça em relação ao pescoço.
+- Cada uma é calculada com a cabeça a 40°: a pele do pescoço volta o mais perto possível da forma de repouso, só girando (ARAP), presa por uma mola à pose atual. Só se movem 247 vértices: coluna do pescoço e base da casca da cabeça, de z 1,06 a 1,21 e até 24 cm do eixo. O tronco (z < 1,06) nunca se move.
+- Cada uma é acionada por driver na rotação de `head` em relação a `neck`: 0 parado, sobe em linha reta até 1 a 40° (limite 1,25). Funciona com o estabilizador ligado e desligado. No Blender 5.2 o espaço que lê a rotação com o estabilizador é `LOCAL_SPACE` (`TRANSFORM_SPACE` lê 0).
+- Pesos, geometria, faces, UVs, materiais e rig: iguais ao e1e4b (hash). Cauda e os 15 de `thigh.L` iguais. Em repouso o desvio é 0,0002 mm.
+- Grupos dos vértices corrigidos: neck, head, chest, ombros, 9 de upper_arm.R e 1 com pouco jaw (embaixo do queixo). Nenhum da pálpebra.
+
+Tamanho da correção a 100%: até 17,6 mm (frente), 15,9 (trás), 13,7 / 10,7 (lados), 23 / 24 (giros). Para fora ou para dentro da superfície: p95 de 5 a 9 mm; o resto é a pele deslizando no lugar.
+
+| 42° (p95 estica nuca / garganta / base da cabeça / tórax / região toda) | e1e4b | 50% | 75% | 100% |
+|---|---|---|---|---|
+| Cabeça p/ frente, livre | 42/7/30/0/23 | 39/5/25/1/20 | 39/4/23/1/21 | 38/3/22/2/20 |
+| Cabeça p/ trás, livre | 2/27/16/0/10 | 3/22/11/0/8 | 4/20/9/0/8 | 4/21/9/0/9 |
+| Cabeça girando, livre | 29/23/38/0/26 | 28/19/31/1/22 | 25/16/27/1/21 | 24/15/22/1/20 |
+| Pescoço p/ frente, estab. | 68/20/7/41/36 | 67/18/4/41/32 | 67/16/4/41/28 | 68/14/3/41/27 |
+| Pescoço girando, estab. | 60/22/26/18/39 | 50/19/21/18/32 | 45/18/18/18/28 | 40/17/15/18/26 |
+| Arestas > 50%, soma dos 16 testes a 42° | 334 | 255 | 226 | 202 |
+| Arestas > 50%, soma a 32° | 169 | 126 | 115 | 109 |
+| Maior aresta, cabeça p/ frente livre | 135% | 107% | 94% | 83% |
+| Tronco mexendo com a cabeça sozinha | 0 | 0 | 0 | 0 |
+
+- A shape key desligada dá exatamente os números do e1e4b.
+- Nenhuma região piora: base da cabeça e garganta melhoram junto com a nuca; o tórax sobe no máximo 2 pontos (arestas que cruzam z 1,06).
+- O volume quase não muda (cabeça p/ frente 0,72 → 0,73).
+- Na nuca com a cabeça p/ frente, o p95 cai pouco (42 → 38). A pele precisa ficar mais comprida ali; a correção só reparte. O que cai bem são os picos (135% → 83%) e a quantidade de arestas muito esticadas.
+- Movimentos só do pescoço sem estabilizador não mudam: a shape key não é acionada. O maior esticamento que sobra é na passagem pescoço → tronco (nuca 83, tórax 41 no pescoço p/ frente), que é outro problema.
+- Cruzamentos (`corretiva/cruzamentos.json`): nenhum novo. Cabeça p/ trás a 90°: 104 → 81; a 120°: 144 → 131. Os outros testes ficam iguais.
+- No jogo (Godot) os drivers não vão junto: o peso da shape key teria de ser calculado no script a partir da rotação da cabeça.
+
+Arquivos em `garganta/corretiva/`: `medidas_<e1e4b|desligada|0.5|0.75|1.0>.json`, `cruzamentos.json` e `shape_keys.json`. Imagens: `garganta/corretiva_frente_tras.jpg` e `garganta/corretiva_giro.jpg` (vermelho estica, azul encolhe).
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
-- Esticamento na nuca e embaixo do queixo: alargar neck → head não resolve (simulação acima). Próximo passo aguarda o Caio.
+- Esticamento na nuca e embaixo do queixo: alargar neck → head não resolve. Shape key corretiva da cabeça: investigada, só na cópia experimental, aguarda decisão.
 - Joelhos, tornozelos e quadril não começaram.
 - O e1e4b não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.

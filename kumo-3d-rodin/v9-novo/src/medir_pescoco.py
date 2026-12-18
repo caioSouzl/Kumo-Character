@@ -6,7 +6,9 @@ Poses a 16, 32 e 42°: pescoço para a frente, para trás, para o lado e girando
 para a frente, para trás, para o lado e girando.
 Para cada pose:
   nuca / garganta   maior esticamento e maior encolhimento de aresta (região: regiao.json; nuca = metade de trás
-                    da coluna do pescoço, garganta = metade da frente)
+                    da coluna do pescoço, garganta = metade da frente); também base_cabeca (casca de baixo da cabeça e
+                    queixo), torax (z < 1,06) e toda (a região inteira), para ver se o esticamento só mudou de lugar.
+                    p95 = 95% das arestas esticam menos que isso; arestas_>50% = quantas esticam mais de 50%
   volume            volume em volta da base da cabeça (raio 10 cm), posado / repouso
   vazamento_mm      quanto se movem os vértices do tronco e dos ombros (z < 1,06) quando só a cabeça gira
 blender -b <arquivo.blend> --python src/medir_pescoco.py -- <saida.json> <regiao.json>"""
@@ -36,7 +38,10 @@ EG = np.array([e.vertices[:] for e in me.edges if e.vertices[0] in G and e.verti
 L0 = np.linalg.norm(REST[EG[:, 0]] - REST[EG[:, 1]], axis=1)
 mid = (REST[EG[:, 0]] + REST[EG[:, 1]]) / 2; dy = mid[:, 1] - eixo[1]; rr = np.linalg.norm(mid[:, :2] - eixo, axis=1)
 col = (rr < 0.16) & (mid[:, 2] > 1.04) & (mid[:, 2] < 1.20)
-REGIAO = {'nuca': col & (dy > 0.0), 'garganta': col & (dy < -0.02)}
+REGIAO = {'nuca': col & (dy > 0.0), 'garganta': col & (dy < -0.02),
+          'base_cabeca': (rr >= 0.14) & (mid[:, 2] >= 1.14),          # casca de baixo da cabeça, em volta do pescoço (inclui o queixo)
+          'torax': mid[:, 2] < 1.06,                                  # topo do tronco e dos ombros
+          'toda': np.ones(len(EG), bool)}                             # a região inteira
 baixo = np.where(REST[:, 2] < 1.06)[0]
 # volume em volta da base da cabeça
 J0 = np.array(rig.matrix_world @ rig.data.bones['head'].head_local)
