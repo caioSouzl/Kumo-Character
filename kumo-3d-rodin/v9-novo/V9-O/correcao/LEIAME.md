@@ -136,8 +136,65 @@ Faixas mais estreitas (0,8 a 2,0 raios) guardavam mais volume a 90° (0,73), mas
 - `e4a_tronco_torcao.jpg`: torção do tronco antes × depois (igual).
 - Cores: azul = contato, laranja = dobra larga, vermelho = dobra da pele.
 
+## Etapa 4a aprovada
+O Caio aprovou a etapa 4a. `kumo_v9_O_corrigido_e1e4a.blend` é a nova referência.
+
+## Garganta: três simulações (nada aplicado)
+Pasta `garganta/`. Scripts: `src/simular_garganta.py` (gera as cópias de teste) e `src/medir_garganta.py`. As cópias simuladas ficaram fora do repositório; o script as refaz a partir do e1e4a.
+
+### As três opções
+- **A, gradual entre chest, neck e head:** na frente do pescoço, chest vai a zero entre z 1,03 e 1,10, head sobe entre 1,12 e 1,19 e neck fica com o resto. 161 vértices.
+- **B, parcial:** chest volta à proporção do V9-O original. O que sai do chest vai todo para neck e head fica como está. 60 vértices.
+- **C, corretivo:** os pesos não mudam. Uma shape key `corr_garganta`, ligada ao giro do pescoço para a frente (1 = 42°), leva a garganta para onde B a levaria. Ela mexe em 190 vértices, no máximo 12,4 mm. Em repouso vale 0 e não muda nada (conferido: diferença 0,0 mm). No jogo, a shape key precisa ser ligada ao osso por código.
+
+Nas três: malha, UVs e cauda iguais. Só chest, neck e head mudam (A e B). No máximo 4 ossos por vértice.
+
+### Vazamento da cabeça
+| | original | e1e4a | A | B | C |
+|---|---|---|---|---|---|
+| Vértices com head abaixo do pescoço (z < 1,06) | 28 | 0 | 0 | 0 | 0 |
+| Head nos 14 pontos da garganta (média) | 0,15 | 0 | 0 | 0 | 0 |
+| A garganta segue a cabeça sozinha (0 = não segue) | 0,15 | 0 | 0 | 0 | 0 |
+
+Nenhuma opção traz o vazamento de volta.
+
+### Garganta com o pescoço para a frente a 42° (o teste de 120°)
+| | original | e1e4a | A | B | C |
+|---|---|---|---|---|---|
+| Cruzamentos pescoço + tronco | 0 | 11 | 0 | 0 | 0 |
+| Maior encolhimento de aresta na garganta | 37% | 63% | 60% | 52% | 52% |
+| A garganta acompanha o pescoço | 0,47 | 0,39 | 0,70 | 0,49 | 0,49 |
+
+### Outros testes
+| Teste a 42° | e1e4a | A | B | C |
+|---|---|---|---|---|
+| Pescoço para trás: maior esticamento na garganta | 77% | 83% | **55%** | 77% |
+| Cabeça sozinha para a frente: maior encolhimento | 15% | 17% | 15% | 15% |
+| Cabeça sozinha para trás: maior esticamento | 15% | 17% | 15% | 15% |
+
+- **Cruzamentos (`investigacao_*.json`):** iguais nas quatro versões para ombro automático D e E, tronco à frente, torção do tronco, giro da cabeça e cabeça sozinha. O pescoço a 120° perde os 11 em A, B e C.
+- **Pescoço e cabeça para trás:** a 90° e 120° o queixo encosta no peito e no ombro em todas as versões (19 a 53 contatos). É limite de pose, não de peso.
+
+### Leitura
+- **B** resolve a dobra, aproxima a garganta do original e também alivia o pescoço para trás. Não mexe em head.
+- **A** resolve a dobra, mas prende demais a garganta ao pescoço (0,70) e piora o pescoço para trás e a cabeça sozinha.
+- **C** dá o mesmo resultado que B só para a frente, sem mexer nos pesos. Precisa de shape key e de ligação por código no jogo.
+
+### Outro ponto encontrado (não mexido)
+Com o pescoço a 42°, duas regiões esticam muito desde a etapa 3, nas quatro versões:
+- lado esquerdo de trás do pescoço (vértices 922 e 2662): 116%;
+- embaixo do queixo (2675 e 2749): 69%.
+
+No original ficavam em 36% e 22%. Nenhuma das três opções muda isso.
+
+### Imagens
+- `garganta/garganta_mapa_pesos.jpg`: pesos (vermelho = chest, verde = neck, azul = head) no original, e1e4a, A e B.
+- `garganta/garganta_simulacoes.jpg`: pescoço e cabeça a 120° nas quatro versões.
+- `garganta/garganta_simulacoes_ombro_tronco.jpg`: ombro, tronco à frente e torção (iguais).
+
 ## Pendente
-- Aprovação do Caio para a etapa 4a. Joelhos, tornozelos e quadril não começaram.
-- Pescoço a 120° (+11): causa encontrada, sem correção.
+- Garganta: escolha entre A, B e C. Nada aplicado.
+- Esticamento atrás do pescoço e embaixo do queixo desde a etapa 3.
+- Próxima etapa: cotovelo esquerdo, com o mesmo protocolo, sem copiar os pesos do direito. Joelhos, tornozelos e quadril não começaram.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
 - A Central continua com o V9-O original.

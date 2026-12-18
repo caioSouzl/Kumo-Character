@@ -174,5 +174,13 @@ for L in ('L', 'R'):
 # pescoço (o mesmo teste da auditoria)
 e, s_ = escolher('neck', -Y, ('X',))
 teste('pescoco', lambda a, e=e, s_=s_: girar('neck', e, s_ * a * 0.35), 'neck', ('lado_R', 'tras'), 1.2)
+# pescoço para trás e cabeça sozinha (o pescoço parado): separa o que segue o pescoço do que segue a cabeça
+teste('pescoco_tras', lambda a, e=e, s_=s_: girar('neck', e, -s_ * a * 0.35), 'neck', ('lado_R', 'frente'), 1.2)
+eh, sh = escolher('head', -Y, ('X',))
+teste('cabeca_frente', lambda a, eh=eh, sh=sh: girar('head', eh, sh * a * 0.35), 'neck', ('lado_R', 'frente'), 1.2)
+teste('cabeca_tras', lambda a, eh=eh, sh=sh: girar('head', eh, -sh * a * 0.35), 'neck', ('lado_R', 'frente'), 1.2)
+teste('cabeca_giro', lambda a: girar('head', 'Y', a * 0.5), 'neck', ('frente', 'lado_R'), 1.2)
+ec_, sc_ = escolher('chest', -Y, ('X',))
+teste('tronco_frente', lambda a, ec_=ec_, sc_=sc_: (girar('spine', ec_, sc_ * a * 0.2), girar('chest', ec_, sc_ * a * 0.2)), 'chest', ('lado_R', 'frente'), 1.4)
 teste('tronco_torcao', lambda a: (girar('spine', 'Y', 0.4 * a), girar('chest', 'Y', 0.6 * a)), 'chest', ('frente', 'cima'), 1.2)
 json.dump(R, open(f'{OUT}/investigacao.json', 'w'), indent=1); print('INV_OK')

@@ -1,0 +1,70 @@
+{
+ "pescoco_frente": {
+  "16": {
+   "encolhe_max_%": 29.0,
+   "estica_max_%": 39.9,
+   "garganta_segue_cabeca": 0.4
+  },
+  "32": {
+   "encolhe_max_%": 48.1,
+   "estica_max_%": 86.6,
+   "garganta_segue_cabeca": 0.39
+  },
+  "42": {
+   "encolhe_max_%": 63.2,
+   "estica_max_%": 116.1,
+   "garganta_segue_cabeca": 0.39
+  }
+ },
+ "pescoco_tras": {
+  "16": {
+   "encolhe_max_%": 20.2,
+   "estica_max_%": 31.5,
+   "garganta_segue_cabeca": 0.42
+  },
+  "32": {
+   "encolhe_max_%": 40.1,
+   "estica_max_%": 62.4,
+   "garganta_segue_cabeca": 0.43
+  },
+  "42": {
+   "encolhe_max_%": 49.4,
+   "estica_max_%": 77.1,
+   "garganta_segue_cabeca": 0.43
+  }
+ },
+ "cabeca_frente": {
+  "16": {
+   "encolhe_max_%": 5.7,
+   "estica_max_%": 2.4,
+   "garganta_segue_cabeca": 0.0
+  },
+  "32": {
+   "encolhe_max_%": 11.5,
+   "estica_max_%": 4.9,
+   "garganta_segue_cabeca": 0.0
+  },
+  "42": {
+   "encolhe_max_%": 15.1,
+   "estica_max_%": 6.5,
+   "garganta_segue_cabeca": 0.0
+  }
+ },
+ "cabeca_tras": {
+  "16": {
+   "encolhe_max_%": 2.4,
+   "estica_max_%": 5.7,
+   "garganta_segue_cabeca": 0.0
+  },
+  "32": {
+   "encolhe_max_%": 4.7,
+   "estica_max_%": 11.3,
+   "garganta_segue_cabeca": 0.0
+  },
+  "42": {
+   "encolhe_max_%": 6.2,
+   "estica_max_%": 14.8,
+   "garganta_segue_cabeca": 0.0
+  }
+ }
+}
