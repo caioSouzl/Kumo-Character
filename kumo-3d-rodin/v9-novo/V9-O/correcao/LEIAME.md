@@ -393,10 +393,13 @@ Ressalvas registradas:
 - **Godot ainda não testado.** A fórmula foi validada no Blender e nos dados glTF, mas não rodou dentro do Godot.
 - **Exportador.** `central/exportar_central.py` ainda usa `export_morph=False`. Nada foi mudado nele nesta etapa.
 
+**Regra:** o e1e5 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `9541e8ea5656e540a45e4884a37c1bb0` é conferido antes de cada commit.
+
 Guia de integração: `godot/LEIAME_corretiva_cabeca.md`, `godot/corretiva_cabeca.gd` e `godot/referencia_corretiva_cabeca.json`. Auditoria: `garganta/cand75/`. Imagens: `garganta/cand75_*`.
 
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
+- Próxima etapa sugerida (antes de neck → chest): validar a exportação no Godot, com uma cópia do exportador usando `export_morph=True`.
 - Godot: testar a corretiva da cabeça dentro do motor (`godot/LEIAME_corretiva_cabeca.md`, passos 1 a 3).
 - Exportador: trocar `export_morph=False` por `True` em `central/exportar_central.py`, numa etapa separada e auditada.
 - Se aparecer tranco em animação real: conferir os pontos de 0° e 50° da corretiva da cabeça.
