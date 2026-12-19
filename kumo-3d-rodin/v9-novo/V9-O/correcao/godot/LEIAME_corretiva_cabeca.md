@@ -4,6 +4,14 @@ Vale para a cópia candidata `V9-O/correcao/experimental/kumo_v9_O_cand_corretiv
 
 No Blender, 6 drivers ligam as shape keys `Corr_cabeca_frente`, `_tras`, `_lado_E`, `_lado_D`, `_giro_E` e `_giro_D` à rotação da cabeça. O Godot não importa drivers. Há duas maneiras de reproduzir o efeito no jogo, e as duas foram conferidas contra o Blender.
 
+## Regras obrigatórias para integrar no jogo (etapa 6)
+
+1. **Calcule os valores com `corretiva_cabeca.gd`**, em tempo real, ligado ao `skeleton_updated`, como está no script.
+2. **Não confie só nos valores gravados nas animações.** Eles acertam com uma animação tocando sozinha. Erram até 0,07 em misturas e trocas suaves, e não acompanham LookAt, IK nem rotação por código. Se as animações trouxerem esses valores, o script os sobrescreve no mesmo quadro.
+3. **Importação do glb:** `animation/fps=24` e o otimizador de animação do AnimationPlayer desligado (`validacao/resultado/importacao_godot.txt`). Vale para o Kumo inteiro, não só para a correção.
+4. **LookAtModifier3D no Godot 4.4:** primeiro `skeleton.add_child(lookat)`, depois `bone_name = "head"`. Na ordem inversa, ele não acha o osso e não faz nada, sem erro.
+5. **Limite de ângulo no LookAt** (`use_angle_limitation` e o limite do eixo principal e do secundário). Sem limite, por cima do trote a cabeça chegou a 89° e saltou 15,8° entre dois quadros. A correção para de crescer em 50°.
+
 ## 1. Pesos gravados nas animações (sem código)
 
 O exportador glTF do Blender calcula os drivers quadro a quadro e grava os pesos das 6 shape keys em cada animação. Conferido nas 43 ações exportadas: os pesos são iguais aos do Blender (erro 0).
@@ -16,7 +24,7 @@ bpy.ops.export_scene.gltf(..., export_animations=True, export_animation_mode='AC
     export_morph=True, export_morph_animation=True)
 ```
 
-Atenção: `central/exportar_central.py` usa hoje `export_morph=False`. Com essa opção, as shape keys não vão para o arquivo.
+Desde a etapa 6, `central/exportar_central.py` usa `export_morph=True`, e as shape keys vão para o arquivo. Antes usava `export_morph=False`.
 
 Limites:
 - Só vale para animações feitas no Blender, tocadas sozinhas.

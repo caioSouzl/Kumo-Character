@@ -413,11 +413,21 @@ Feita no Godot 4.4.1 (download oficial, conferido pelo SHA-512), sobre uma cópi
   - nas misturas, os valores gravados nas animações erram até 0,07: no jogo, usar o script.
   - Detalhes em `godot/LEIAME_corretiva_cabeca.md`.
 
+## Etapa 6: shape keys no exportador oficial
+Aprovada pelo Caio, separada da etapa 5. Relatório completo em `etapa6/RELATORIO.md`.
+- `central/exportar_central.py`: a única mudança é `export_morph=False` → `True`. A versão anterior está em `central/historico/exportar_central_antes_etapa6.py`; para voltar, basta copiá-la de volta.
+- Exportação nova do e1e5: `etapa6/kumo_v9_O_e1e5.glb`, SHA-256 `75f434b5…`. É idêntica, byte a byte, ao glb validado no Godot.
+- Contra a exportação anterior:
+  - entram as 6 shape keys e 43 trilhas de valores, iguais ao Blender (erro 0,0000001);
+  - malha, UVs, pesos, esqueleto, materiais e os 14.319 canais de ossos ficaram idênticos.
+- `kumo_v9.blend` e `kumo_v9_O.blend` não têm shape keys: a exportação deles sai idêntica com os dois exportadores, e igual aos glb atuais da Central.
+- O e1e5, os glb da Central e os arquivos oficiais não mudaram.
+- Regras obrigatórias para o jogo: `godot/LEIAME_corretiva_cabeca.md` (seção "Regras obrigatórias").
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
-- Validação da exportação no Godot (base e ampliada): feita. Decidir se `export_morph=True` entra no exportador oficial.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
-- Exportador oficial: continua com `export_morph=False`. A troca aguarda a decisão do Caio depois desta validação.
+- Central: os glb atuais continuam sem shape keys. Para levar o e1e5 à Central, é preciso decidir à parte.
 - Se aparecer tranco em animação real: conferir os pontos de 0° e 50° da corretiva da cabeça.
 - Passagem neck → chest: não começou (aguarda fechar a cabeça).
 - Joelhos, tornozelos e quadril não começaram.
