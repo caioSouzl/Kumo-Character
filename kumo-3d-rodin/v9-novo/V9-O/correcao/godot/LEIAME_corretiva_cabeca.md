@@ -75,3 +75,28 @@ Se os passos 1 e 3 baterem, o jogo reproduz o Blender, inclusive com o estabiliz
 
 - Mantenha as blend shapes na importação (o padrão do Godot já faz isso).
 - Os nomes dos ossos (`neck`, `head`) e das blend shapes precisam ficar como no Blender.
+
+## Validação no Godot 4.4.1 (feita em 19/12, sobre o e1e5)
+
+Pasta `validacao/`. O glb foi exportado de uma cópia do e1e5 com `exportar_validacao.py` (cópia do exportador central com `export_morph=True`). O exportador central não mudou.
+
+Resultado:
+- As 6 shape keys chegam com os nomes e a ordem certos, e as 43 animações trazem a trilha delas. head continua filho de neck. No repouso, todos os valores são 0.
+- Fórmula do script contra a tabela do Blender: 62 casos, erro máximo 0,00005.
+- Todas as 43 animações, quadro a quadro (1.546 quadros), com o estabilizador ligado e com ele desligado:
+  - valores gravados nas animações (opção 1): erro máximo 0,00002;
+  - valores do script (opção 2): erro máximo 0,0001.
+- O sinal `skeleton_updated` aciona o script sozinho, sem chamada manual. Teste em 36 quadros, erro 0,00000003.
+- Malha inteira: 5.394 vértices em 203 poses (108 com o estabilizador ligado, 95 com ele desligado). Pele e shape keys foram calculadas pelo próprio Godot. A maior distância até o Blender é de 0,06 mm.
+- Imagens: `validacao/resultado/godot_x_blender_*.jpg` (Blender, Godot com a correção ligada, desligada e a diferença).
+
+**Duas configurações de importação são obrigatórias** (`validacao/resultado/importacao_godot.txt`):
+1. `animation/fps=24`, a mesma taxa do Blender. O padrão do Godot é 30, e ele reamostra a animação.
+2. O otimizador de animação do AnimationPlayer desligado. Ligado (o padrão), ele apaga chaves de rotação: a cabeça de O_Mostrar ficou com 22 das 45 chaves.
+
+Sem elas, a cabeça no Godot se afasta até cerca de 0,5° da do Blender em alguns quadros. O erro do script sobe para 0,014 a 0,03 e o dos valores gravados para 0,002. Isso muda a animação inteira, não só a correção.
+
+O `validar_godot.gd` grava a malha deformada com `bake_mesh_from_current_skeleton_pose`. Para isso:
+- o Godot precisa de renderizador, com tela ou Xvfb e `--rendering-driver opengl3`;
+- a pele só é atualizada um quadro depois do `seek`;
+- essa função ignora as shape keys. O script primeiro mistura as shape keys (`bake_mesh_from_current_blend_shape_mix`) e só então aplica a pele.

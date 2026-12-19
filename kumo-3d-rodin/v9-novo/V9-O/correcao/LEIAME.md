@@ -397,11 +397,21 @@ Ressalvas registradas:
 
 Guia de integração: `godot/LEIAME_corretiva_cabeca.md`, `godot/corretiva_cabeca.gd` e `godot/referencia_corretiva_cabeca.json`. Auditoria: `garganta/cand75/`. Imagens: `garganta/cand75_*`.
 
+## Validação da exportação no Godot (cópia do exportador)
+Feita no Godot 4.4.1 (download oficial, conferido pelo SHA-512), sobre uma cópia do e1e5, que não mudou (md5 `9541e8ea…`). O exportador central também não mudou.
+- `godot/exportar_validacao.py`: cópia do exportador central, com `export_morph=True`.
+- glb de teste: `godot/validacao/resultado/kumo_e1e5_com_shape_keys.glb`.
+- As 6 shape keys chegam ao Godot.
+- Nas 43 animações, com o estabilizador ligado e desligado, os valores no Godot batem com o Blender: erro de até 0,0001, tanto nos valores gravados nas animações quanto no script `corretiva_cabeca.gd`.
+- A malha inteira bate em 203 poses: no máximo 0,06 mm.
+- **Exige no Godot:** importar a 24 fps e desligar o otimizador de animação. Detalhes em `godot/LEIAME_corretiva_cabeca.md`.
+- Imagens: `godot/validacao/resultado/godot_x_blender_{lado,tres_quartos,costas}.jpg`.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
-- Próxima etapa sugerida (antes de neck → chest): validar a exportação no Godot, com uma cópia do exportador usando `export_morph=True`.
-- Godot: testar a corretiva da cabeça dentro do motor (`godot/LEIAME_corretiva_cabeca.md`, passos 1 a 3).
-- Exportador: trocar `export_morph=False` por `True` em `central/exportar_central.py`, numa etapa separada e auditada.
+- Validação da exportação no Godot: feita. Falta a aprovação do Caio.
+- Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
+- Exportador: trocar `export_morph=False` por `True` em `central/exportar_central.py` (a validação acima mostra que funciona). Aguarda a aprovação do Caio.
 - Se aparecer tranco em animação real: conferir os pontos de 0° e 50° da corretiva da cabeça.
 - Passagem neck → chest: não começou (aguarda fechar a cabeça).
 - Joelhos, tornozelos e quadril não começaram.

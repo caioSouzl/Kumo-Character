@@ -1,0 +1,96 @@
+{
+ "on": {
+  "blend": [
+   "Corr_cabeca_frente",
+   "Corr_cabeca_tras",
+   "Corr_cabeca_lado_E",
+   "Corr_cabeca_lado_D",
+   "Corr_cabeca_giro_E",
+   "Corr_cabeca_giro_D"
+  ],
+  "idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "pai": true,
+  "formula": [
+   62,
+   4.62505829346149e-05
+  ],
+  "repouso": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "quadros": 1546,
+  "acoes": 43,
+  "valor_max_blender": 1.0184,
+  "erro_assado": [
+   0.0,
+   "O_Agachar"
+  ],
+  "erro_script": [
+   0.0001,
+   "Parado"
+  ],
+  "sinal": [
+   36,
+   2.97944409144435e-08
+  ],
+  "sem_trilha": []
+ },
+ "off": {
+  "blend": [
+   "Corr_cabeca_frente",
+   "Corr_cabeca_tras",
+   "Corr_cabeca_lado_E",
+   "Corr_cabeca_lado_D",
+   "Corr_cabeca_giro_E",
+   "Corr_cabeca_giro_D"
+  ],
+  "idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "pai": true,
+  "formula": [
+   62,
+   4.62505829346149e-05
+  ],
+  "repouso": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "quadros": 1546,
+  "acoes": 43,
+  "valor_max_blender": 0.8132,
+  "erro_assado": [
+   0.0,
+   "KQ_Trotar"
+  ],
+  "erro_script": [
+   9e-05,
+   "KQ_Sentar"
+  ],
+  "sinal": [
+   36,
+   2.84126911997973e-08
+  ],
+  "sem_trilha": []
+ }
+}
