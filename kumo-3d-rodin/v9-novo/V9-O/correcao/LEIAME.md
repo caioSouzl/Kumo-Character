@@ -375,11 +375,33 @@ Godot (`godot/LEIAME_corretiva_cabeca.md`, `godot/corretiva_cabeca.gd`, `godot/r
 
 Relatórios: `garganta/cand75/` (`resumo.json`, `auditoria_corretiva.json`, `medidas.json`, `investigacao.json`, `auditoria_deformacao.json`). Imagens: `garganta/cand75_*.jpg` e `.png`.
 
+## Etapa 5 aprovada: nova referência `kumo_v9_O_corrigido_e1e5.blend`
+O Caio aprovou a incorporação da shape key corretiva da cabeça a 75%. A referência aprovada agora é a das etapas 1 a 5.
+
+| | Arquivo | md5 |
+|---|---|---|
+| Referência atual | `kumo_v9_O_corrigido_e1e5.blend` | `9541e8ea5656e540a45e4884a37c1bb0` |
+| Referência anterior (mantida para voltar) | `kumo_v9_O_corrigido_e1e4b.blend` | `18406293c5dfbe265bbd1e5e96956987` |
+
+- O e1e5 é cópia byte a byte da candidata auditada (`experimental/kumo_v9_O_cand_corretiva_75.blend`, mesmo md5). Toda a auditoria da seção anterior vale para ele. sha256: `8d53c623a7d034bd15d75bd3f074716dd52834e1f8c078172d37e9f3cafa5660`.
+- e1e5 = e1e4b + 6 shape keys `Corr_cabeca_*` a 75%, acionadas por driver pela rotação de head em relação a neck.
+- Pesos, geometria, UVs, materiais, rig, cauda e os 15 de `thigh.L`: iguais ao e1e4b.
+- O e1e4b não foi alterado nem apagado.
+
+Ressalvas registradas:
+- **Mudanças de velocidade.** A correção muda de velocidade em 0° (troca de lado) e em ±50° (o valor para em 1,25). Não são saltos. Se aparecer tranco em animação real, investigar estes dois pontos primeiro.
+- **Godot ainda não testado.** A fórmula foi validada no Blender e nos dados glTF, mas não rodou dentro do Godot.
+- **Exportador.** `central/exportar_central.py` ainda usa `export_morph=False`. Nada foi mudado nele nesta etapa.
+
+Guia de integração: `godot/LEIAME_corretiva_cabeca.md`, `godot/corretiva_cabeca.gd` e `godot/referencia_corretiva_cabeca.json`. Auditoria: `garganta/cand75/`. Imagens: `garganta/cand75_*`.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
-- Shape key corretiva da cabeça a 75%: aprovada tecnicamente, candidata auditada; incorporação ao e1e4b aguarda o Caio.
+- Godot: testar a corretiva da cabeça dentro do motor (`godot/LEIAME_corretiva_cabeca.md`, passos 1 a 3).
+- Exportador: trocar `export_morph=False` por `True` em `central/exportar_central.py`, numa etapa separada e auditada.
+- Se aparecer tranco em animação real: conferir os pontos de 0° e 50° da corretiva da cabeça.
 - Passagem neck → chest: não começou (aguarda fechar a cabeça).
 - Joelhos, tornozelos e quadril não começaram.
-- O e1e4b não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
+- O e1e5 não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
 - A Central continua com o V9-O original.
