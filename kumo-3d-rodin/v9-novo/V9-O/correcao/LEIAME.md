@@ -406,12 +406,18 @@ Feita no Godot 4.4.1 (download oficial, conferido pelo SHA-512), sobre uma cópi
 - A malha inteira bate em 203 poses: no máximo 0,06 mm.
 - **Exige no Godot:** importar a 24 fps e desligar o otimizador de animação. Detalhes em `godot/LEIAME_corretiva_cabeca.md`.
 - Imagens: `godot/validacao/resultado/godot_x_blender_{lado,tres_quartos,costas}.jpg`.
+- Validação ampliada, aprovada pelo Caio para rodar em cópias:
+  - o glb com shape keys é idêntico ao oficial, a não ser pelas shape keys;
+  - misturas, trocas suaves, cabeça girada por código e LookAt: 1.024 amostras;
+  - o script bate com o Blender (≤ 0,00008), a malha também (≤ 0,035 mm), sem saltos nem oscilações;
+  - nas misturas, os valores gravados nas animações erram até 0,07: no jogo, usar o script.
+  - Detalhes em `godot/LEIAME_corretiva_cabeca.md`.
 
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
-- Validação da exportação no Godot: feita. Falta a aprovação do Caio.
+- Validação da exportação no Godot (base e ampliada): feita. Decidir se `export_morph=True` entra no exportador oficial.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
-- Exportador: trocar `export_morph=False` por `True` em `central/exportar_central.py` (a validação acima mostra que funciona). Aguarda a aprovação do Caio.
+- Exportador oficial: continua com `export_morph=False`. A troca aguarda a decisão do Caio depois desta validação.
 - Se aparecer tranco em animação real: conferir os pontos de 0° e 50° da corretiva da cabeça.
 - Passagem neck → chest: não começou (aguarda fechar a cabeça).
 - Joelhos, tornozelos e quadril não começaram.

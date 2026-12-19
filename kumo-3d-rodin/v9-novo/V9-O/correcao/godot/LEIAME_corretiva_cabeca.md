@@ -20,7 +20,7 @@ Atenção: `central/exportar_central.py` usa hoje `export_morph=False`. Com essa
 
 Limites:
 - Só vale para animações feitas no Blender, tocadas sozinhas.
-- Quando o Godot mistura duas animações (AnimationTree, crossfade), ele mistura os pesos em linha reta. O resultado fica perto do certo, mas não igual.
+- Quando o Godot mistura duas animações (AnimationTree, crossfade), ele mistura os pesos em linha reta. O resultado fica perto do certo, mas não igual. Medido na validação ampliada: erro de até 0,07 nas misturas e 0,04 na troca suave.
 - Movimentos feitos no jogo não recebem nenhum peso: cabeça olhando para um alvo, estabilizador calculado no Godot, IK.
 
 ## 2. Cálculo no jogo (recomendado)
@@ -100,3 +100,40 @@ O `validar_godot.gd` grava a malha deformada com `bake_mesh_from_current_skeleto
 - o Godot precisa de renderizador, com tela ou Xvfb e `--rendering-driver opengl3`;
 - a pele só é atualizada um quadro depois do `seek`;
 - essa função ignora as shape keys. O script primeiro mistura as shape keys (`bake_mesh_from_current_blend_shape_mix`) e só então aplica a pele.
+
+## Validação ampliada (19/12): misturas e movimentos feitos no jogo
+
+Testes:
+- **Exportação:** feita com a cópia do exportador, sobre uma cópia do e1e5, e comparada com a exportação oficial (`resultado/glb_com_x_sem_shape_keys.txt`). Só entram as 6 shape keys e 43 trilhas de valores. Ficaram idênticos:
+  - os nós e as transformações de repouso;
+  - as matrizes de ligação;
+  - posições, normais, UVs, ossos e pesos de cada vértice, e os triângulos;
+  - os 14.319 canais de animação dos ossos.
+- **Referência:** as 62 poses da tabela (erro 0,00005) e as 7 animações do `referencia_corretiva_cabeca.json` (erro de até 0,0001, que é o arredondamento da tabela).
+- **`validar_ampliado.gd`** (Godot) e **`referencia_ampliada_blender.py`** (verdade do Blender). Cada amostra grava a pose final de todos os 111 ossos. O Blender recebe essa pose com as constraints desligadas e calcula os drivers e a malha. Foram 1.024 amostras:
+  - mistura de duas animações (AnimationTree, Blend2 a 25, 50 e 75%), 3 pares, com o estabilizador ligado e desligado: 432 amostras;
+  - troca suave no AnimationPlayer (0,5 s), 3 pares, com o estabilizador ligado e desligado: 96 amostras;
+  - cabeça girada por código a partir do repouso: de −60° a +60° em cada eixo, de 1 em 1 grau, mais um cone de 45° com giro: 400 amostras;
+  - LookAtModifier3D com a cabeça seguindo um alvo, sozinho e por cima de KQ_Trotar: 96 amostras.
+
+| Teste | Script contra Blender | Só valores gravados | Malha (mm) |
+|---|---|---|---|
+| Mistura | ≤ 0,00001 | até **0,071** | ≤ 0,021 |
+| Troca suave | ≤ 0,00008 | até **0,044** | ≤ 0,021 |
+| Cabeça por código | ≤ 0,00001 | não se aplica | ≤ 0,020 |
+| LookAt | ≤ 0,00001 | não se aplica | ≤ 0,017 |
+| LookAt sobre animação | ≤ 0,00001 | até **1,25** (ignora o LookAt) | ≤ 0,035 |
+
+Saltos e oscilações:
+- De um passo para o outro, o Godot muda exatamente o mesmo que o Blender (diferença ≤ 0,00008).
+- Girando a cabeça de grau em grau, cada valor muda no máximo 0,025 por grau, e nenhum vai e volta.
+- No LookAt sobre a animação, os passos maiores (até 0,44) acompanham saltos da própria cabeça, de até 15,8° entre quadros, causados pelo alvo fixo enquanto o corpo trota. O Blender faz o mesmo. Num jogo, o LookAt precisa de limite de ângulo.
+
+Conclusões:
+1. **Use o script (`corretiva_cabeca.gd`).** Os valores gravados nas animações só acertam com uma animação tocando sozinha.
+2. O script lê a pose final, já com modificadores como LookAt e IK. O `skeleton_updated` é emitido depois dos modificadores e antes de a pele ser atualizada (código do Godot 4.4.1). Não há atraso de um quadro.
+3. No Godot 4.4, o LookAtModifier3D precisa estar no esqueleto **antes** de receber `bone_name`; senão ele não acha o osso e não faz nada.
+
+Achado à parte: o osso `labio_costura` fica com escala 0 em 10 animações (por exemplo O_Duvida). Isso vem das animações originais, e o Blender faz o mesmo; não tem relação com a correção.
+
+Imagens: `resultado/ampliado_godot_x_blender_{tres_quartos,lado}.jpg` e `resultado/ampliado_valores_no_tempo.png`.

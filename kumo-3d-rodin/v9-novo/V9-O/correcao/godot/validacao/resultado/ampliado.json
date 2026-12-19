@@ -1,0 +1,119 @@
+{
+ "estabilizador_ligado": {
+  "mistura": {
+   "amostras": 216,
+   "valor_max": 0.628,
+   "erro_script_max": 0.0,
+   "pior": "KQ_Trotar+O_Agachar@0.50 t4",
+   "erro_so_animacao_max": 0.0714,
+   "pior_so_animacao": "KQ_Trotar+O_Agachar@0.50 t8",
+   "malhas": 36,
+   "malha_erro_max_mm": 0.0206,
+   "maior_passo": 0.1797,
+   "passo_godot_menos_blender_max": 0.0
+  },
+  "crossfade": {
+   "amostras": 48,
+   "valor_max": 1.018,
+   "erro_script_max": 0.0,
+   "pior": "KQ_Trotar>O_Agachar t12",
+   "erro_so_animacao_max": 0.0444,
+   "pior_so_animacao": "KQ_Trotar>O_Agachar t7",
+   "malhas": 9,
+   "malha_erro_max_mm": 0.0213,
+   "maior_passo": 0.18,
+   "passo_godot_menos_blender_max": 0.0
+  },
+  "codigo_X": {
+   "amostras": 121,
+   "valor_max": 1.25,
+   "erro_script_max": 0.0,
+   "pior": "47",
+   "malhas": 3,
+   "malha_erro_max_mm": 0.007,
+   "maior_passo": 0.025,
+   "passo_godot_menos_blender_max": 0.0,
+   "inversoes_de_sentido": 0
+  },
+  "codigo_Y": {
+   "amostras": 121,
+   "valor_max": 1.25,
+   "erro_script_max": 0.0,
+   "pior": "-43",
+   "malhas": 3,
+   "malha_erro_max_mm": 0.0186,
+   "maior_passo": 0.025,
+   "passo_godot_menos_blender_max": 0.0,
+   "inversoes_de_sentido": 0
+  },
+  "codigo_Z": {
+   "amostras": 121,
+   "valor_max": 1.25,
+   "erro_script_max": 0.0,
+   "pior": "-46",
+   "malhas": 3,
+   "malha_erro_max_mm": 0.0195,
+   "maior_passo": 0.025,
+   "passo_godot_menos_blender_max": 0.0,
+   "inversoes_de_sentido": 0
+  },
+  "codigo_cone": {
+   "amostras": 37,
+   "valor_max": 1.125,
+   "erro_script_max": 0.0,
+   "pior": "180",
+   "malhas": 6,
+   "malha_erro_max_mm": 0.0191,
+   "maior_passo": 0.1905,
+   "passo_godot_menos_blender_max": 0.0
+  },
+  "lookat": {
+   "amostras": 48,
+   "valor_max": 1.051,
+   "erro_script_max": 0.0,
+   "pior": "9",
+   "malhas": 6,
+   "malha_erro_max_mm": 0.0172,
+   "maior_passo": 0.1759,
+   "passo_godot_menos_blender_max": 0.0
+  },
+  "lookat_sobre_anim": {
+   "amostras": 48,
+   "valor_max": 1.25,
+   "erro_script_max": 0.0,
+   "pior": "9",
+   "erro_so_animacao_max": 1.25,
+   "pior_so_animacao": "11",
+   "malhas": 6,
+   "malha_erro_max_mm": 0.0347,
+   "maior_passo": 0.4379,
+   "passo_godot_menos_blender_max": 0.0
+  }
+ },
+ "estabilizador_desligado": {
+  "mistura": {
+   "amostras": 216,
+   "valor_max": 0.608,
+   "erro_script_max": 0.0,
+   "pior": "KQ_Trotar+O_Agachar@0.25 t17",
+   "erro_so_animacao_max": 0.0239,
+   "pior_so_animacao": "KQ_Trotar+O_Agachar@0.50 t8",
+   "malhas": 36,
+   "malha_erro_max_mm": 0.0206,
+   "maior_passo": 0.1798,
+   "passo_godot_menos_blender_max": 0.0
+  },
+  "crossfade": {
+   "amostras": 48,
+   "valor_max": 0.412,
+   "erro_script_max": 8e-05,
+   "pior": "KQ_Levar_Golpe>O_Pensando t10",
+   "erro_so_animacao_max": 0.0152,
+   "pior_so_animacao": "KQ_Dancar>O_Duvida t5",
+   "malhas": 9,
+   "malha_erro_max_mm": 0.0213,
+   "maior_passo": 0.1761,
+   "passo_godot_menos_blender_max": 8e-05
+  }
+ }
+}
