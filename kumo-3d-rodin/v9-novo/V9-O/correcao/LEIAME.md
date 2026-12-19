@@ -327,9 +327,58 @@ Tamanho da correção a 100%: até 17,6 mm (frente), 15,9 (trás), 13,7 / 10,7 (
 
 Arquivos em `garganta/corretiva/`: `medidas_<e1e4b|desligada|0.5|0.75|1.0>.json`, `cruzamentos.json` e `shape_keys.json`. Imagens: `garganta/corretiva_frente_tras.jpg` e `garganta/corretiva_giro.jpg` (vermelho estica, azul encolhe).
 
+## Candidata a 75%: auditoria (não incorporada)
+O Caio aprovou tecnicamente a correção a 75%. A incorporação definitiva ainda não foi aprovada.
+
+Arquivo candidato: `experimental/kumo_v9_O_cand_corretiva_75.blend`. É o e1e4b mais as 6 shape keys a 75%, gerado por `src/corretiva_aplicar.py ... 0.75`. O e1e4b não mudou (md5 `18406293c5dfbe265bbd1e5e96956987`). Auditoria: `src/auditar_corretiva.py`, rodada igual no e1e4b e na candidata.
+
+Preservação (hash, candidata = e1e4b):
+- Posições, faces, UVs, materiais, grupos e rig: iguais.
+- Todos os pesos: iguais. Isso inclui os 26 grupos da cauda e os 15 vértices de `thigh.L`.
+
+Repouso:
+- Deslocamento 0 mm.
+- As 6 shape keys valem 0.
+- Render de frente, lado e costas: 0 pixels diferentes (`garganta/cand75_repouso.jpg`).
+
+As 6 shape keys:
+- Drivers válidos, 247 vértices cada.
+- Deslocamento máximo: frente 13,2 mm, trás 11,9, lado E 10,3, lado D 8,1, giro E 17,5, giro D 18,1.
+- Cada uma chega a 1 só na sua direção.
+
+Transições (cabeça de −60 a 60° em cada eixo, de 1 em 1°, com e sem estabilizador; pescoço com estabilizador e com todas as constraints):
+- Valores sobem em linha reta: no máximo 0,025 por grau, ou 1/40.
+- Sem saltos: a pele anda no máximo 0,45 mm por grau de cabeça.
+- Duas quinas, onde a velocidade muda (não a posição):
+  - em 0°, onde troca o lado da correção;
+  - em ±50°, onde o valor para em 1,25.
+  - Aceleração da correção: até 0,43 mm por grau²; no resto da faixa, 0,01.
+- Gráfico: `garganta/cand75_ativacao.png`. Quadros de 0 a 50°: `garganta/cand75_transicao.jpg`.
+
+Animações (as 43, quadro a quadro, com todas as constraints):
+- Nenhum valor muda sem a cabeça girar: no máximo 0,031 por grau de cabeça.
+- As inversões de sentido acompanham as da cabeça.
+- Maiores valores: O_Agachar trás 1,02; KQ_Trotar giro D 0,81.
+- Correção máxima por quadro: 4,4 mm, em KQ_Trotar, com a cabeça girando 10° naquele quadro.
+
+Conferência dos resultados:
+- `medir_pescoco.py`: igual à investigação a 75%.
+- Cruzamentos, 19 testes: 17 iguais ao e1e4b; cabeça p/ trás 90° 104 → 89, 120° 144 → 140.
+- `auditoria_deformacao.py`: idêntica ao e1e4b.
+
+Godot (`godot/LEIAME_corretiva_cabeca.md`, `godot/corretiva_cabeca.gd`, `godot/referencia_corretiva_cabeca.json`):
+- Exportado em glTF com `export_morph=True` e `export_morph_animation=True`, o Blender grava os 6 pesos em todas as 43 animações, iguais aos do Blender.
+- `central/exportar_central.py` hoje usa `export_morph=False`; com isso as shape keys não vão.
+- Para misturas de animação e movimentos feitos no jogo, o script calcula os valores pela rotação de head em relação a neck, depois do estabilizador.
+- Fórmula conferida: erro 0,0001 contra o driver (450 poses aleatórias) e contra as rotações do `.glb` exportado.
+- O script não foi rodado no Godot: o ambiente não tem o Godot.
+
+Relatórios: `garganta/cand75/` (`resumo.json`, `auditoria_corretiva.json`, `medidas.json`, `investigacao.json`, `auditoria_deformacao.json`). Imagens: `garganta/cand75_*.jpg` e `.png`.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
-- Esticamento na nuca e embaixo do queixo: alargar neck → head não resolve. Shape key corretiva da cabeça: investigada, só na cópia experimental, aguarda decisão.
+- Shape key corretiva da cabeça a 75%: aprovada tecnicamente, candidata auditada; incorporação ao e1e4b aguarda o Caio.
+- Passagem neck → chest: não começou (aguarda fechar a cabeça).
 - Joelhos, tornozelos e quadril não começaram.
 - O e1e4b não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
