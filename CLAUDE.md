@@ -14,4 +14,4 @@ Antes de dizer que algo falhou ou não dá, esgote os outros caminhos (ler a sa�
 
 Links de post do Instagram: use `ferramentas/igslides.sh <url> <pasta>` (baixa todos os slides, imagem ou vídeo, sem login).
 
-Ao gerar ou editar vídeo vertical (Reels, TikTok, Shorts), leia antes `conteudo/video.md` (posição de olhos, legenda e zona segura) e confira com `conteudo/templates/zona-segura-video.png`.
+Ao gerar ou editar vídeo vertical (Reels, TikTok, Shorts), leia antes `conteudo/video.md` (posição de olhos, legenda e zona segura) e confira com `conteudo/templates/zona-segura-video.png`. Estilos de vídeo de referência: `conteudo/estilo-video.md`.
