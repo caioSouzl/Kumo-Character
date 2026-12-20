@@ -89,3 +89,63 @@ Fotos em argila, sem textura, um pouco de baixo, porque a cabeça cobre o pesco�
 - `src/integridade_exp_pescoco.py`: conferência da cópia contra o e1e5.
 - `src/fotos_pescoco_hc.py`: poses, fotos, mapas e medidas.
 - `src/compor_fotos_pescoco_hc.py`: monta as folhas de imagens.
+
+## Inspeção da inclinação lateral de 24° (pasta `inclinacao/`)
+
+Só inspeção: nenhum peso foi alterado. A pose é a mesma da medida anterior: o pescoço inclina 24° e a cabeça fica estabilizada. A cabeça vai para a esquerda do Kumo, então o lado esquerdo é o que fecha. A inclinação para a direita foi medida também.
+
+### Imagens
+
+| Folha | O que mostra |
+|---|---|
+| `1_frente_tras.jpg` | Frente e trás, repouso e inclinado, e1e5 e hc |
+| `2_lados.jpg` | Lados direito e esquerdo |
+| `3_close_z109.jpg` | Close dos dois lados; a faixa vermelha marca o corte em z 1,09 |
+| `4_sem_cabeca_frente_tras.jpg`, `5_sem_cabeca_lados.jpg` | Os mesmos ângulos com a cabeça transparente (acima de z 1,15), só na foto, porque a cabeça cobre o pescoço |
+| `6_close_mapa.jpg` | Esticamento no close (vermelho estica, azul encolhe) |
+| `7_cortes.jpg` | Cortes horizontais vistos de cima: repouso, e1e5 e hc |
+
+### Resultado
+
+**1. Onde fica o estreitamento.** Os cortes confirmam: em z 1,09, do lado que fecha, o contorno do hc fica até cerca de 2 cm mais para dentro que o do e1e5. O contorno continua liso, sem dente nem quina.
+
+**2. De onde ele vem.** O pescoço do Kumo afina para cima: do lado esquerdo, o raio vai de 14,6 cm em z 1,09 para 8,6 cm em z 1,12. No hc, a pele do lado que fecha acompanha mais a inclinação e desce 10 mm em z 1,09, contra 2 mm no e1e5. Quem chega a z 1,09 é pele que estava mais acima, onde o pescoço já é mais fino. O corte em altura fixa mede essa outra fatia, não uma pele afundada.
+
+**3. Espessura seguindo a própria pele** (`src/espessura_inclinacao_pescoco.py`, `*_espessura.json`). É a distância de cada ponto ao eixo do pescoço, comparada com o repouso.
+
+Lado que fecha, inclinação para a esquerda:
+
+| Altura de repouso | e1e5 | hc | Quanto desce (e1e5 → hc) |
+|---|---|---|---|
+| z 1,07 | −5,1% | −4,7% | 0,7 → 4,9 mm |
+| z 1,09 | −11,4% | −9,7% | 1,7 → 10,2 mm |
+| z 1,11 | −17,4% | −13,5% | 9,2 → 16,0 mm |
+| z 1,13 | −14,1% | −13,6% | 17,8 → 19,3 mm |
+
+Lado que fecha, inclinação para a direita:
+
+| Altura de repouso | e1e5 | hc |
+|---|---|---|
+| z 1,09 | −19,1% | −17,1% |
+| z 1,11 | −17,8% | −17,1% |
+| z 1,13 | −9,8% | −12,5% |
+
+O lado que abre, a frente e as costas ficam praticamente iguais nas duas versões (diferença ≤ 1,5 ponto).
+
+Seguindo a própria pele, o hc comprime **menos** o lado que fecha. A única exceção é z 1,13 na inclinação para a direita, com 2,7 pontos a mais. Ele não afunda: a pele desce junto com o pescoço, em vez de ser espremida contra o peito.
+
+**4. Esticamento e compressão das arestas** (`*_inclinacao.json`, região da passagem):
+
+| Inclinação 24° | Arestas > 30% (e1e5 → hc) | Maior esticamento | Maior encolhimento | Arestas encolhendo > 30% |
+|---|---|---|---|---|
+| Para a esquerda | 17 → 3 | 93% → 40% | −90% → −36% | 9 → 2 |
+| Para a direita | 13 → 1 | 99% → 34% | −73% → −38% | 10 → 3 |
+
+O e1e5 tem uma dobra forte no lado que fecha (−90%). No hc ela cai para −36%.
+
+**5. Nas fotos.** Sem a cabeça, o lado esquerdo inclinado mostra a mesma forma arredondada nas duas versões. O hc desce um pouco mais junto com a cabeça, sem degrau nem marca. A comparação final é visual, do Caio.
+
+Scripts:
+- `src/inclinacao_pescoco_hc.py`: fotos, cortes e perímetros;
+- `src/espessura_inclinacao_pescoco.py`: espessura seguindo a pele;
+- `src/compor_inclinacao_pescoco_hc.py`: monta as folhas.
