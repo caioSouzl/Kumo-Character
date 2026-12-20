@@ -424,12 +424,32 @@ Aprovada pelo Caio, separada da etapa 5. Relatório completo em `etapa6/RELATORI
 - O e1e5, os glb da Central e os arquivos oficiais não mudaram.
 - Regras obrigatórias para o jogo: `godot/LEIAME_corretiva_cabeca.md` (seção "Regras obrigatórias").
 
+## Passagem pescoço → peito: diagnóstico (nada aplicado)
+Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do e1e5, que não mudou.
+
+**Causa principal: os pesos.**
+- No e1e5, a troca entre o que gira com o pescoço (neck e head) e o que fica (chest e ombros) acontece numa faixa de 3 a 10 cm, perto do alto do pescoço. No original, a faixa tinha de 6 a 14 cm.
+- A etapa 3 tirou o vazamento de `head` que alongava essa faixa, e ela ficou em degraus.
+- Os pontos que mais esticam ficam atrás e dos lados, em z 1,09 a 1,13, nos grupos chest, neck e shoulder.R.
+
+**Pivô e malha pesam pouco.**
+- Mover o pivô para trás passa o esticamento para a garganta. Subir 3 cm ajuda pouco e mudaria todas as animações.
+- A malha só tem triângulos, com arestas de 3,5 cm em média. Isso limita quanto a faixa pode ficar lisa, mas não é a causa.
+
+**Pesos: o melhor teste foi o "hc".**
+- **Variantes descartadas:** descer a passagem para as costas piora. Pôr os ombros na troca muda todas as animações.
+- **O teste hc:** suaviza só a troca chest ↔ neck dentro do pescoço (124 vértices). A garganta, a cabeça, os braços e os ombros ficam iguais.
+- **Pescoço sozinho:** a 16°, as arestas que esticam mais de 30% vão de 38 para 5 (original: 7). A 24° estabilizado, de 68 para 22.
+- **Nas animações:** o ganho é pequeno; no trote, a parte que vem do pescoço cai de 550 para 489. O pior ponto do trote está preso ao ombro D, que sobe pelo pescoço com o dobro do peso do E; isso já vinha do original.
+
+**Outro achado:** em gestos com o braço E (O_Duvida, O_Mostrar, KQ_Pousar), a base do pescoço estica de 80 a 108% (original: 25 a 39%). A causa é o `upper_arm.L` que a etapa 2 pôs no alto do ombro E, não o pescoço.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
 - Central: os glb atuais continuam sem shape keys. Para levar o e1e5 à Central, é preciso decidir à parte.
 - Se aparecer tranco em animação real: conferir os pontos de 0° e 50° da corretiva da cabeça.
-- Passagem neck → chest: não começou (aguarda fechar a cabeça).
+- Passagem neck → chest: diagnóstico feito, nada aplicado. Decidir entre: cópia experimental com o teste hc; estudo do `shoulder.R` no pescoço; estudo do `upper_arm.L` no alto do ombro E; ou corretiva do giro do pescoço.
 - Joelhos, tornozelos e quadril não começaram.
 - O e1e5 não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
