@@ -22,6 +22,13 @@ Tema do vídeo: como tirar a "cara de IA" das edições feitas com Claude.
 - Anima o caminho da ideia (quanto entrou, pra onde foi, quanto sobrou), nunca a palavra solta (moeda girando para "dinheiro").
 - Efeito sonoro só em mudança importante. Pausa antes do resultado cria expectativa.
 
+**Receita medida (rea-video, `referencias/osantosslucas/`)**
+- 12 planos em 96,7 s (média de ~8 s; o mais curto tem 1,5 s, o mais longo 18 s). Cortes secos com transições de 0,1 a 1,2 s (wipe, zoom e slide, vários em máscara circular).
+- 61 rótulos de texto e 11 linhas de legenda. A legenda fica no meio da tela, branca, com altura de linha ~5% do quadro (~64 px em 1280), entrada seca ou fade, e a palavra-chave muda de cor ao ser falada.
+- 59 efeitos sonoros (~1 a cada 1,6 s): a maioria marca entrada de rótulo (9), legenda (5) ou corte (4). Ou seja, não é em toda palavra: é em mudança de elemento.
+- Música ~112 BPM, fim cortado seco. Voz clonada do autor.
+- Plano de refazer: ~6 planos 3D (render) + 1 projeto em código (Remotion ou HyperFrames).
+
 **Não copiar**
 - CTA de venda ("comenta EDIÇÃO" para vender a skill dele). Nosso CTA é só de interação.
 - Música com direitos autorais. Usar áudio livre.
