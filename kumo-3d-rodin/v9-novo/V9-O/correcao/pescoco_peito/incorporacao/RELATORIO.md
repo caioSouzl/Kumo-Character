@@ -1,9 +1,9 @@
-# Candidato a incorporar o teste hc (pescoço → peito)
+# Etapa 6: teste hc incorporado (pescoço → peito), referência e1e6
 
-**Arquivo:** `V9-O/correcao/kumo_v9_O_corrigido_e1e6_candidato.blend`
+**Arquivo:** `V9-O/correcao/kumo_v9_O_corrigido_e1e6.blend`. Foi auditado como candidato, aprovado por Caio e registrado: veja `REGISTRO_E1E6.md`.
 
 - É uma cópia nova do e1e5, com o teste hc aplicado (`src/simular_pescoco_peito.py -- pesos 1.03 0.20 hc`).
-- **Ainda não é referência:** o e1e5 continua sendo o arquivo oficial e não foi tocado.
+- **Aprovado como nova referência.** O e1e5 fica guardado, sem nenhuma mudança.
 - O arquivo é idêntico, byte a byte, à cópia experimental que você aprovou (mesmo md5 `9ab48cd4…`).
 - O dump completo das duas é igual: pesos, malha, shape keys, ossos e ações.
 
@@ -180,4 +180,4 @@ Os números entre parênteses repetem o que é medido acima.
   - A frente-direita em z 1,13 encolhe até 3 pontos a mais na inclinação de 24°.
 - **Fica para depois, à parte:** `shoulder.R` no pescoço e `upper_arm.L` no alto do ombro E.
 
-**Para incorporar, depois da sua aprovação:** renomear o candidato para `kumo_v9_O_corrigido_e1e6.blend` e registrá-lo como referência. O e1e5 fica guardado como está.
+**Incorporado:** o candidato foi renomeado para `kumo_v9_O_corrigido_e1e6.blend`, sem nenhuma outra mudança. O e1e5 fica guardado como está.

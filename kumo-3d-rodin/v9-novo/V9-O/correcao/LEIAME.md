@@ -1,4 +1,6 @@
-# Correção do V9-O, etapas 1 a 4b (cópia experimental)
+# Correção do V9-O, etapas 1 a 6 (cópia experimental)
+
+**Referência atual: `kumo_v9_O_corrigido_e1e6.blend`** (etapa 6, pescoço → peito). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
 
 O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_v9_O_corrigido_e1e3c.blend` (etapas 1 a 3c). A etapa 4a, em avaliação, está em `kumo_v9_O_corrigido_e1e4a.blend`.
 
@@ -444,12 +446,22 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 
 **Outro achado:** em gestos com o braço E (O_Duvida, O_Mostrar, KQ_Pousar), a base do pescoço estica de 80 a 108% (original: 25 a 39%). A causa é o `upper_arm.L` que a etapa 2 pôs no alto do ombro E, não o pescoço.
 
+## Etapa 6: passagem pescoço → peito (e1e6, referência atual)
+- **Nova referência aprovada:** `kumo_v9_O_corrigido_e1e6.blend`. É o e1e5 com o teste hc: só os pesos de `chest` e `neck` mudam, em 124 vértices.
+- **O e1e5 fica guardado** sem mudança.
+- Hashes e conferências: `pescoco_peito/incorporacao/REGISTRO_E1E6.md`.
+- Relatório completo: `pescoco_peito/incorporacao/RELATORIO.md`.
+- A correção do pescoço → peito está encerrada.
+- O nome "etapa 6" também foi usado para a mudança do exportador (acima). As duas foram aprovadas.
+
+**Regra:** o e1e6 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `9ab48cd424d56030b1ed147b5b597e55` é conferido antes de cada commit. O e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continua conferido.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
 - Central: os glb atuais continuam sem shape keys. Para levar o e1e5 à Central, é preciso decidir à parte.
 - Se aparecer tranco em animação real: conferir os pontos de 0° e 50° da corretiva da cabeça.
-- Passagem neck → chest: o teste hc foi aprovado como experimento. O candidato `kumo_v9_O_corrigido_e1e6_candidato.blend` (cópia do e1e5 com o hc) já está auditado em `pescoco_peito/incorporacao/RELATORIO.md`. Aguarda aprovação para virar a referência; até lá, o e1e5 continua oficial. Depois, separadamente: `shoulder.R` no pescoço e `upper_arm.L` no alto do ombro E.
+- Depois, separadamente e em cópias experimentais: `shoulder.R` no pescoço, `upper_arm.L` no alto do ombro E e acompanhar O_Agachar (+5% no pescoço com o e1e6).
 - Joelhos, tornozelos e quadril não começaram.
 - O e1e5 não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
