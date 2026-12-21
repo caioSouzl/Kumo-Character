@@ -4,11 +4,14 @@ blender -b <arquivo.blend> --python src/fotos_ombros.py -- <pasta_saida> <rotulo
   rig como está no arquivo (estabilizador, drivers e corretivas ligados);
   vistas (a câmera acompanha o peito): frente (com a cabeça), tras, axila_D e axila_E (de lado, um pouco de baixo e da frente),
   essas três com a cabeça transparente (só na foto); closes junta_D (atrás da axila D) e junta_E (frente da axila E),
-  onde a malha do braço se une ao corpo; e o mapa de esticamento nas axilas, atrás e nos closes."""
+  onde a malha do braço se une ao corpo; alto_D (de cima, alto do ombro D) e frente_D (frente da axila D);
+  e o mapa de esticamento nas axilas, atrás e nos closes.
+  Opcional: vis=junta_D,alto_D,... limita as vistas (as fotos e os mapas)."""
 import bpy, sys, os
 import numpy as np
 from mathutils import Matrix, Vector
-a = sys.argv[sys.argv.index('--') + 1:]; PASTA, ROT, POSES = a[0], a[1], a[2:]; os.makedirs(PASTA, exist_ok=True)
+a = sys.argv[sys.argv.index('--') + 1:]; SO = next((x[4:].split(',') for x in a if x.startswith('vis=')), None)
+a = [x for x in a if not x.startswith('vis=')]; PASTA, ROT, POSES = a[0], a[1], a[2:]; os.makedirs(PASTA, exist_ok=True)
 ob = bpy.data.objects['Kumo']; rig = bpy.data.objects['Kumo_Rig']; me = ob.data; NV = len(me.vertices); sc = bpy.context.scene
 rig.animation_data_create()
 
@@ -75,9 +78,11 @@ def material(m):
 T = Vector((-0.07, -0.01, 0.95))
 VIS = {'frente': (Vector((0, -1, -0.20)), 0.95), 'tras': (Vector((0, 1, 0.05)), 0.80),
        'axila_D': (Vector((-1, -0.35, -0.30)), 0.62), 'axila_E': (Vector((1, -0.35, -0.30)), 0.62),
-       'junta_D': (Vector((-0.8, 1, -0.15)), 0.30), 'junta_E': (Vector((0.8, -1, -0.15)), 0.30)}   # close onde braço e corpo se unem
+       'junta_D': (Vector((-0.8, 1, -0.15)), 0.30), 'junta_E': (Vector((0.8, -1, -0.15)), 0.30),   # close onde braço e corpo se unem
+       'alto_D': (Vector((-0.6, -0.5, 1.0)), 0.45), 'frente_D': (Vector((-0.6, -1, -0.1)), 0.42)}
 ALVO = {'frente': T, 'tras': T, 'axila_D': Vector((-0.26, 0.0, 0.93)), 'axila_E': Vector((0.10, -0.03, 0.93)),
-        'junta_D': Vector((-0.28, 0.07, 0.91)), 'junta_E': Vector((0.055, -0.03, 0.925))}
+        'junta_D': Vector((-0.28, 0.07, 0.91)), 'junta_E': Vector((0.055, -0.03, 0.925)),
+        'alto_D': Vector((-0.28, -0.045, 1.01)), 'frente_D': Vector((-0.29, 0.0, 0.958))}
 CH0 = (rig.matrix_world @ rig.data.bones['chest'].matrix_local)
 
 
@@ -92,7 +97,7 @@ def foto(arq, vis):   # a câmera acompanha o peito
 
 for p in POSES:
     pose(p); nome = p.replace(':', '_'); C = deform()
-    for vis in VIS: material(ARG if vis == 'frente' else ARG_S); foto(f'{PASTA}/{ROT}_{nome}_{vis}.png', vis)
+    for vis in (v_ for v_ in VIS if not SO or v_ in SO): material(ARG if vis == 'frente' else ARG_S); foto(f'{PASTA}/{ROT}_{nome}_{vis}.png', vis)
     L = np.where(OK, np.linalg.norm(C[E[:, 0]] - C[E[:, 1]], axis=1) / np.maximum(L0, 1e-9) - 1, 0)
     v = np.zeros(NV); np.maximum.at(v, E[:, 0], L); np.maximum.at(v, E[:, 1], L)
     vn = np.zeros(NV); np.minimum.at(vn, E[:, 0], L); np.minimum.at(vn, E[:, 1], L)
@@ -100,5 +105,5 @@ for p in POSES:
     col = np.ones((NV, 4)); col[:, :3] = 0.85; q = t > 0.05; col[q, 0] = 0.85 + 0.15 * t[q]; col[q, 1] = 0.85 * (1 - t[q]); col[q, 2] = 0.85 * (1 - t[q])
     n = t < -0.05; col[n, 0] = 0.85 * (1 + t[n]); col[n, 1] = 0.85 * (1 + t[n]) * 0.9; col[n, 2] = 0.85 - 0.15 * t[n]
     ca.data.foreach_set('color', col.ravel()); me.update(); material(MAP_S)
-    for vis in ('axila_D', 'axila_E', 'tras', 'junta_D', 'junta_E'): foto(f'{PASTA}/{ROT}_{nome}_{vis}_mapa.png', vis)
+    for vis in (v_ for v_ in ('axila_D', 'axila_E', 'tras', 'junta_D', 'junta_E', 'alto_D', 'frente_D') if not SO or v_ in SO): foto(f'{PASTA}/{ROT}_{nome}_{vis}_mapa.png', vis)
 zerar(); print('FOTOS_OMBROS_OK', len(POSES))

@@ -461,6 +461,14 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - **Achado principal:** nas junções braço–corpo das axilas e no alto do ombro D, as etapas 2 e 3b deixaram vizinhos com ossos diferentes, sem passagem entre eles. São 17 arestas que esticam mais de 100% em mais da metade dos quadros; no original, nenhuma.
 - Proposta de correção em cópia experimental, aguardando aprovação.
 
+## Etapa 7, item 1: junções A, B, C e D (cópia experimental, não incorporada)
+- Relatório, números e imagens: `ombros_bracos/juncoes_AD/RELATORIO.md`.
+- Cópia: `experimental/kumo_v9_O_exp_juncoes_ABCD.blend` (sha256 `12bb9f47…2c80`). É o e1e6 com 85 vértices de peso refeitos. O e1e6 não mudou.
+- Arestas crônicas: 17 → 2. Quadros com aresta >100%: 39 381 → 14 738. Maior esticamento: 979% → 446%.
+- Sem barbatana, sem piorar a torção 3c e com menos cruzamentos nas 43 animações.
+- Ponto a conferir: no O_Agachar, a frente do ombro D passa de bico esticado a dobra escura.
+- Aguardando avaliação do Caio. Os focos E, F e G não foram mexidos.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
