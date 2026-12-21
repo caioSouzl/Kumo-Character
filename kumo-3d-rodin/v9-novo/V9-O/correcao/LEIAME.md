@@ -479,6 +479,14 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Nova cópia: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20.blend` (sha256 `a5fab2c7…940e`). É a ABCD com 29 vértices de C refeitos. A ABCD não mudou.
 - Visualmente iguais; C_r20 melhor nos números e sem piorar nenhuma animação. Recomendada como candidata preferida.
 - A boca da axila é igual nas duas (vem de A e D) e não foi fechada. Só o close do O_Agachar q15 parece defeito.
+- Caio aprovou a C_r20 como candidata experimental preferida, ainda não como referência definitiva.
+
+## Etapa 7, item 2: foco F, `shoulder.R` no pescoço (nada alterado)
+- Relatório e imagens: `ombros_bracos/foco_F/RELATORIO.md`.
+- 9 variantes, só na base do pescoço direita, partindo da C_r20. Nenhuma melhorou: tirar `shoulder.R` do pescoço aumenta o esticamento na base do pescoço e no alto do ombro.
+- O pico do trote que motivou F já caiu com C (alto do ombro D no KQ_Trotar, >100%: 93 → 23).
+- Recomendação: manter a C_r20 como está. Torção do tronco em 59 em todas.
+- Pendente para depois: a borda dura da boca da axila no O_Agachar q15 e as faces achatadas (21 → 235).
 
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
