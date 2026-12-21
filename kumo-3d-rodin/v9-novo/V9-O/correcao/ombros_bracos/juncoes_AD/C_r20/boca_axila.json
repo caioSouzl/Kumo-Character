@@ -1,0 +1,252 @@
+{
+ "faces": 39,
+ "raio_cm": 6,
+ "casos": {
+  "e1e6": {
+   "43_animacoes": {
+    "vinco90": 4098,
+    "quadros_vinco90": 1447,
+    "vinco120": 1880,
+    "quadros_vinco120": 969,
+    "esmagada": 21,
+    "quadros_esmagada": 14,
+    "esticada": 3865,
+    "quadros_esticada": 1532
+   },
+   "quadros": {
+    "Comemorar q14": {
+     "vinco90": 5,
+     "vinco120": 4,
+     "esmagada": 0,
+     "esticada": 8
+    },
+    "KQ_No_Ar q0": {
+     "vinco90": 0,
+     "vinco120": 0,
+     "esmagada": 0,
+     "esticada": 4
+    },
+    "O_Agachar q15": {
+     "vinco90": 5,
+     "vinco120": 2,
+     "esmagada": 0,
+     "esticada": 8
+    },
+    "O_Duvida q46": {
+     "vinco90": 5,
+     "vinco120": 3,
+     "esmagada": 0,
+     "esticada": 2
+    },
+    "O_Mostrar q22": {
+     "vinco90": 4,
+     "vinco120": 2,
+     "esmagada": 0,
+     "esticada": 2
+    },
+    "Parado q0": {
+     "vinco90": 3,
+     "vinco120": 1,
+     "esmagada": 0,
+     "esticada": 1
+    },
+    "Pular q14": {
+     "vinco90": 6,
+     "vinco120": 5,
+     "esmagada": 0,
+     "esticada": 5
+    }
+   },
+   "por_animacao": {
+    "Acenar|vinco90": 245,
+    "Apontar|vinco90": 134,
+    "Boca_Abrir|vinco90": 130,
+    "Cair|vinco90": 118,
+    "Caminhar|vinco90": 60,
+    "Cauda_Alegre|vinco90": 50,
+    "Cauda_Balanco|vinco90": 98,
+    "Cauda_Contracao|vinco90": 26,
+    "Cauda_Curiosa|vinco90": 98,
+    "Cauda_Curva|vinco90": 128,
+    "Cauda_Esticar|vinco90": 72,
+    "Cauda_Extensao|vinco90": 50,
+    "Cauda_Irritada|vinco90": 50,
+    "Cauda_Medo|vinco90": 74,
+    "Cauda_Onda|vinco90": 96,
+    "Cauda_Repouso|vinco90": 98,
+    "Comemorar|vinco90": 151,
+    "Correr|vinco90": 46,
+    "KQ_Andar|vinco90": 111,
+    "KQ_Conversar|vinco90": 176,
+    "KQ_Dancar|vinco90": 64,
+    "KQ_Levantar|esmagada": 5,
+    "KQ_Levantar|vinco90": 46,
+    "KQ_Levar_Golpe|vinco90": 22,
+    "KQ_Mexer|vinco90": 98,
+    "KQ_Parado|vinco90": 122,
+    "KQ_Pousar|esmagada": 9,
+    "KQ_Pousar|vinco90": 68,
+    "KQ_Sentado|vinco90": 82,
+    "KQ_Sentar|vinco90": 64,
+    "KQ_Trotar|esmagada": 3,
+    "KQ_Trotar|vinco90": 37,
+    "Lingua_Lancar|vinco90": 56,
+    "O_Acenar|vinco90": 245,
+    "O_Agachar|esmagada": 1,
+    "O_Agachar|vinco90": 201,
+    "O_Andar|vinco90": 73,
+    "O_Apontar|esmagada": 1,
+    "O_Apontar|vinco90": 192,
+    "O_Correr|vinco90": 49,
+    "O_Duvida|esmagada": 2,
+    "O_Duvida|vinco90": 53,
+    "O_Mostrar|vinco90": 169,
+    "O_Pensando|vinco90": 172,
+    "Parado|vinco90": 130,
+    "Piscar|vinco90": 21,
+    "Pose_Apresentacao|vinco90": 2,
+    "Pular|vinco90": 121
+   }
+  },
+  "ABCD": {
+   "43_animacoes": {
+    "vinco90": 128,
+    "quadros_vinco90": 68,
+    "vinco120": 44,
+    "quadros_vinco120": 38,
+    "esmagada": 258,
+    "quadros_esmagada": 152,
+    "esticada": 2009,
+    "quadros_esticada": 1306
+   },
+   "quadros": {
+    "Comemorar q14": {
+     "vinco90": 0,
+     "vinco120": 0,
+     "esmagada": 0,
+     "esticada": 3
+    },
+    "KQ_No_Ar q0": {
+     "vinco90": 0,
+     "vinco120": 0,
+     "esmagada": 1,
+     "esticada": 0
+    },
+    "O_Agachar q15": {
+     "vinco90": 2,
+     "vinco120": 1,
+     "esmagada": 1,
+     "esticada": 3
+    },
+    "O_Duvida q46": {
+     "vinco90": 1,
+     "vinco120": 0,
+     "esmagada": 4,
+     "esticada": 0
+    },
+    "O_Mostrar q22": {
+     "vinco90": 3,
+     "vinco120": 1,
+     "esmagada": 5,
+     "esticada": 0
+    },
+    "Parado q0": {
+     "vinco90": 0,
+     "vinco120": 0,
+     "esmagada": 0,
+     "esticada": 1
+    },
+    "Pular q14": {
+     "vinco90": 0,
+     "vinco120": 0,
+     "esmagada": 0,
+     "esticada": 2
+    }
+   },
+   "por_animacao": {
+    "KQ_Levantar|esmagada": 6,
+    "KQ_Levantar|vinco90": 9,
+    "KQ_No_Ar|esmagada": 61,
+    "KQ_Pousar|esmagada": 1,
+    "KQ_Trotar|esmagada": 7,
+    "KQ_Trotar|vinco90": 5,
+    "O_Agachar|esmagada": 29,
+    "O_Agachar|vinco90": 34,
+    "O_Duvida|esmagada": 36,
+    "O_Duvida|vinco90": 6,
+    "O_Mostrar|esmagada": 118,
+    "O_Mostrar|vinco90": 74
+   }
+  },
+  "C_r20": {
+   "43_animacoes": {
+    "vinco90": 127,
+    "quadros_vinco90": 67,
+    "vinco120": 44,
+    "quadros_vinco120": 38,
+    "esmagada": 235,
+    "quadros_esmagada": 152,
+    "esticada": 2224,
+    "quadros_esticada": 1319
+   },
+   "quadros": {
+    "Comemorar q14": {
+     "vinco90": 0,
+     "vinco120": 0,
+     "esmagada": 0,
+     "esticada": 3
+    },
+    "KQ_No_Ar q0": {
+     "vinco90": 0,
+     "vinco120": 0,
+     "esmagada": 1,
+     "esticada": 0
+    },
+    "O_Agachar q15": {
+     "vinco90": 2,
+     "vinco120": 1,
+     "esmagada": 1,
+     "esticada": 3
+    },
+    "O_Duvida q46": {
+     "vinco90": 1,
+     "vinco120": 0,
+     "esmagada": 4,
+     "esticada": 0
+    },
+    "O_Mostrar q22": {
+     "vinco90": 3,
+     "vinco120": 1,
+     "esmagada": 4,
+     "esticada": 0
+    },
+    "Parado q0": {
+     "vinco90": 0,
+     "vinco120": 0,
+     "esmagada": 0,
+     "esticada": 1
+    },
+    "Pular q14": {
+     "vinco90": 0,
+     "vinco120": 0,
+     "esmagada": 0,
+     "esticada": 2
+    }
+   },
+   "por_animacao": {
+    "KQ_Levantar|esmagada": 6,
+    "KQ_Levantar|vinco90": 9,
+    "KQ_No_Ar|esmagada": 61,
+    "KQ_Pousar|esmagada": 1,
+    "KQ_Trotar|esmagada": 7,
+    "KQ_Trotar|vinco90": 5,
+    "O_Agachar|esmagada": 29,
+    "O_Agachar|vinco90": 34,
+    "O_Duvida|esmagada": 36,
+    "O_Duvida|vinco90": 6,
+    "O_Mostrar|esmagada": 95,
+    "O_Mostrar|vinco90": 73
+   }
+  }
+ }
+}

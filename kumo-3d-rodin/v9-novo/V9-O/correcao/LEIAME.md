@@ -474,6 +474,12 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - A "boca" na frente da axila direita vem de A e D, não de C. Nenhuma variante só de C a remove.
 - A ABCD fica como está. C_r15 e C_r20 só melhoram números, sem mudança visível. Nada incorporado ao e1e6.
 
+### ABCD × C_r20
+- Relatório e imagens: `ombros_bracos/juncoes_AD/C_r20/RELATORIO.md`.
+- Nova cópia: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20.blend` (sha256 `a5fab2c7…940e`). É a ABCD com 29 vértices de C refeitos. A ABCD não mudou.
+- Visualmente iguais; C_r20 melhor nos números e sem piorar nenhuma animação. Recomendada como candidata preferida.
+- A boca da axila é igual nas duas (vem de A e D) e não foi fechada. Só o close do O_Agachar q15 parece defeito.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
