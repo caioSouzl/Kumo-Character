@@ -449,7 +449,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
 - Central: os glb atuais continuam sem shape keys. Para levar o e1e5 à Central, é preciso decidir à parte.
 - Se aparecer tranco em animação real: conferir os pontos de 0° e 50° da corretiva da cabeça.
-- Passagem neck → chest: cópia experimental com o teste hc pronta para avaliação visual (`experimental/kumo_v9_O_exp_pescoco_hc.blend`, `pescoco_peito/teste_hc/RELATORIO.md`); não incorporada ao e1e5. Depois, separadamente: `shoulder.R` no pescoço e `upper_arm.L` no alto do ombro E.
+- Passagem neck → chest: o teste hc foi aprovado como experimento. O candidato `kumo_v9_O_corrigido_e1e6_candidato.blend` (cópia do e1e5 com o hc) já está auditado em `pescoco_peito/incorporacao/RELATORIO.md`. Aguarda aprovação para virar a referência; até lá, o e1e5 continua oficial. Depois, separadamente: `shoulder.R` no pescoço e `upper_arm.L` no alto do ombro E.
 - Joelhos, tornozelos e quadril não começaram.
 - O e1e5 não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
