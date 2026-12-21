@@ -488,12 +488,19 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Recomendação: manter a C_r20 como está. Torção do tronco em 59 em todas.
 - Pendente para depois: a borda dura da boca da axila no O_Agachar q15 e as faces achatadas (21 → 235).
 
+## Etapa 7, item 3: foco G, `upper_arm.L` no alto do ombro esquerdo (cópia experimental, não incorporada)
+- Relatório e imagens: `ombros_bracos/foco_G/RELATORIO.md`.
+- G25: 25% de `upper_arm.L` passa para `shoulder.L`, só nos vértices 646, 660, 2589 e 2590. Cópia: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend` (sha256 `4e21d159…8991`).
+- Ganho pequeno e consistente: nenhuma animação piora acima de 100%, e as dobras em volta dos 4 vértices caem de 1 276 para 720. Em 54 quadros dobra mais, dentro do vinco da axila.
+- 50% ou mais piora. Repouso e poses da cabeça iguais à C_r20.
+- Aguardando a escolha do Caio: G25 ou C_r20 sem G.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
 - Central: os glb atuais continuam sem shape keys. Para levar o e1e5 à Central, é preciso decidir à parte.
 - Se aparecer tranco em animação real: conferir os pontos de 0° e 50° da corretiva da cabeça.
-- Depois, separadamente e em cópias experimentais: `shoulder.R` no pescoço, `upper_arm.L` no alto do ombro E e acompanhar O_Agachar (+5% no pescoço com o e1e6).
+- Depois, separadamente e em cópias experimentais: acompanhar O_Agachar (+5% no pescoço com o e1e6).
 - Joelhos, tornozelos e quadril não começaram.
 - O e1e5 não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.

@@ -1,13 +1,16 @@
 """Matrizes de deformação em poses de cabeça e ombro (só leitura; não salva o .blend).
-blender -b <arquivo.blend> --python src/juntas_ombro/matrizes_cabeca.py -- <saida.npz>
+blender -b <arquivo.blend> --python src/juntas_ombro/matrizes_cabeca.py -- <saida.npz> [E]
   Mesmo formato de matrizes.py (lbs.LBS lê os dois). Rig como está (estabilizador da cabeça, limites e corretivas ligados).
   Poses (pedidas; os limites do rig e o estabilizador reduzem o que chega): giro da cabeça ±60°, inclinação lateral ±35°,
   frente e trás 35° (neck e head, metade cada); shoulder.R 30° (local Z); e shoulder.R com giro e com inclinação.
+  Com E: as mesmas poses da cabeça e, no lugar das do ombro D, o braço esquerdo girado no mundo em volta da cabeça do
+  osso (como conferir_pescoco_peito.py, com os limites de upper_arm.L e shoulder.L desligados só nessas poses):
+  braço de lado 90° e 150°, à frente 90°, ombro E para cima 15°, e braço de lado 90° com a cabeça inclinada e girada.
   Os nomes das poses vão em fac (uma pose por 'animação')."""
 import bpy, sys, math
 import numpy as np
-from mathutils import Quaternion, Vector
-OUT = sys.argv[sys.argv.index('--') + 1:][0]
+from mathutils import Matrix, Quaternion, Vector
+A = sys.argv[sys.argv.index('--') + 1:]; OUT = A[0]; ESQ = len(A) > 1 and A[1] == 'E'
 ob = bpy.data.objects['Kumo']; rig = bpy.data.objects['Kumo_Rig']; me = ob.data; sc = bpy.context.scene
 if rig.animation_data: rig.animation_data.action = None
 nomes = [g.name for g in ob.vertex_groups if g.name in rig.pose.bones]
@@ -33,16 +36,35 @@ POSES = [('repouso', []), ('giro_E60', [('c', (0, 1, 0), 60)]), ('giro_D60', [('
          ('ombroD_30_giro_D60', [('shoulder.R', (0, 0, 1), -30), ('c', (0, 1, 0), -60)]),
          ('ombroD_30_lado_D35', [('shoulder.R', (0, 0, 1), -30), ('c', (0, 0, 1), 35)]),
          ('ombroD_30_lado_E35', [('shoulder.R', (0, 0, 1), -30), ('c', (0, 0, 1), -35)])]
+def mundo(osso, ex, g):
+    pb = rig.pose.bones[osso]; bpy.context.view_layer.update(); h = pb.head.copy()
+    pb.matrix = Matrix.Translation(h) @ Matrix.Rotation(math.radians(g), 4, Vector(ex)) @ Matrix.Translation(-h) @ pb.matrix
+
+
+if ESQ:
+    POSES = POSES[:7] + [('bracoE_lado90', [('m', 'upper_arm.L', (0, 1, 0), -90)]), ('bracoE_lado150', [('m', 'upper_arm.L', (0, 1, 0), -150)]),
+                         ('bracoE_frente90', [('m', 'upper_arm.L', (1, 0, 0), -90)]), ('ombroE_cima15', [('m', 'shoulder.L', (0, 1, 0), -15)]),
+                         ('bracoE_lado90_lado_E35', [('m', 'upper_arm.L', (0, 1, 0), -90), ('c', (0, 0, 1), -35)]),
+                         ('bracoE_lado90_lado_D35', [('m', 'upper_arm.L', (0, 1, 0), -90), ('c', (0, 0, 1), 35)]),
+                         ('bracoE_lado90_giro_E60', [('m', 'upper_arm.L', (0, 1, 0), -90), ('c', (0, 1, 0), 60)])]
+LIM = [c for n in ('upper_arm.L', 'shoulder.L') for c in rig.pose.bones[n].constraints]
 MS, FA, SKV, CAB = [], [], [], []
 for nome, ops in POSES:
     zerar()
-    for o, e, g in ops:
-        if o == 'c': cabeca(e, g)
-        else: rot(o, e, g)
+    for c in LIM: c.mute = False
+    for op in ops:
+        if op[0] == 'm':
+            for c in LIM: c.mute = True
+    for op in (o for o in ops if o[0] == 'c'): cabeca(op[1], op[2])
+    bpy.context.view_layer.update()
+    for op in ops:
+        if op[0] == 'm': mundo(op[1], op[2], op[3])
+        elif op[0] != 'c': rot(*op)
     bpy.context.view_layer.update(); sc.frame_set(sc.frame_current)
     MS.append(np.array([np.array(rig.pose.bones[n].matrix @ inv[n]) for n in nomes], np.float32)); FA.append(nome)
     SKV.append(np.array([kb.value for kb in me.shape_keys.key_blocks], np.float32))
     h = rig.pose.bones['head']; CAB.append(np.array(h.tail - h.head))
+    if ESQ: print('BRACO', nome, [round(x, 3) for x in rig.pose.bones['upper_arm.L'].tail])
 KB = me.shape_keys.key_blocks
 np.savez_compressed(OUT, nomes=np.array(nomes), M=np.stack(MS), fac=np.array(FA), skv=np.stack(SKV),
                     sk=np.array([[k.co[:] for k in kb.data] for kb in KB], np.float32), cab=np.stack(CAB),

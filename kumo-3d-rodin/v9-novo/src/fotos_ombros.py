@@ -5,7 +5,7 @@ blender -b <arquivo.blend> --python src/fotos_ombros.py -- <pasta_saida> <rotulo
   vistas (a câmera acompanha o peito): frente (com a cabeça), tras, axila_D e axila_E (de lado, um pouco de baixo e da frente),
   essas três com a cabeça transparente (só na foto); closes junta_D (atrás da axila D) e junta_E (frente da axila E),
   onde a malha do braço se une ao corpo; alto_D (de cima, alto do ombro D) e frente_D (frente da axila D);
-  pescoco_D e pescoco_D_tras (base do pescoço D, pela frente e por trás);
+  pescoco_D e pescoco_D_tras (base do pescoço D, pela frente e por trás); alto_E, pescoco_E e pescoco_E_tras (o mesmo do lado E); costas_E (atrás do ombro E, onde a malha do braço dobra);
   e o mapa de esticamento nas axilas, atrás e nos closes.
   Opcional: vis=junta_D,alto_D,... limita as vistas (as fotos e os mapas)."""
 import bpy, sys, os
@@ -81,11 +81,15 @@ VIS = {'frente': (Vector((0, -1, -0.20)), 0.95), 'tras': (Vector((0, 1, 0.05)), 
        'axila_D': (Vector((-1, -0.35, -0.30)), 0.62), 'axila_E': (Vector((1, -0.35, -0.30)), 0.62),
        'junta_D': (Vector((-0.8, 1, -0.15)), 0.30), 'junta_E': (Vector((0.8, -1, -0.15)), 0.30),   # close onde braço e corpo se unem
        'alto_D': (Vector((-0.6, -0.5, 1.0)), 0.45), 'frente_D': (Vector((-0.6, -1, -0.1)), 0.42),
-       'pescoco_D': (Vector((-0.6, -0.9, 0.45)), 0.40), 'pescoco_D_tras': (Vector((-0.6, 0.9, 0.45)), 0.40)}   # base do pescoço D
+       'pescoco_D': (Vector((-0.6, -0.9, 0.45)), 0.40), 'pescoco_D_tras': (Vector((-0.6, 0.9, 0.45)), 0.40),   # base do pescoço D
+       'alto_E': (Vector((0.6, -0.5, 1.0)), 0.40), 'pescoco_E': (Vector((0.6, -0.9, 0.45)), 0.40),
+       'pescoco_E_tras': (Vector((0.6, 0.9, 0.45)), 0.40), 'costas_E': (Vector((0.8, 0.9, 0.25)), 0.30)}   # alto do ombro E e base do pescoço E (foco G)
 ALVO = {'frente': T, 'tras': T, 'axila_D': Vector((-0.26, 0.0, 0.93)), 'axila_E': Vector((0.10, -0.03, 0.93)),
         'junta_D': Vector((-0.28, 0.07, 0.91)), 'junta_E': Vector((0.055, -0.03, 0.925)),
         'alto_D': Vector((-0.28, -0.045, 1.01)), 'frente_D': Vector((-0.29, 0.0, 0.958)),
-        'pescoco_D': Vector((-0.17, 0.0, 1.08)), 'pescoco_D_tras': Vector((-0.17, 0.04, 1.08))}
+        'pescoco_D': Vector((-0.17, 0.0, 1.08)), 'pescoco_D_tras': Vector((-0.17, 0.04, 1.08)),
+        'alto_E': Vector((0.08, -0.04, 1.02)), 'pescoco_E': Vector((0.03, 0.0, 1.08)), 'pescoco_E_tras': Vector((0.03, 0.04, 1.08)),
+        'costas_E': Vector((0.09, 0.02, 1.0))}
 CH0 = (rig.matrix_world @ rig.data.bones['chest'].matrix_local)
 
 
@@ -108,5 +112,5 @@ for p in POSES:
     col = np.ones((NV, 4)); col[:, :3] = 0.85; q = t > 0.05; col[q, 0] = 0.85 + 0.15 * t[q]; col[q, 1] = 0.85 * (1 - t[q]); col[q, 2] = 0.85 * (1 - t[q])
     n = t < -0.05; col[n, 0] = 0.85 * (1 + t[n]); col[n, 1] = 0.85 * (1 + t[n]) * 0.9; col[n, 2] = 0.85 - 0.15 * t[n]
     ca.data.foreach_set('color', col.ravel()); me.update(); material(MAP_S)
-    for vis in (v_ for v_ in ('axila_D', 'axila_E', 'tras', 'junta_D', 'junta_E', 'alto_D', 'frente_D', 'pescoco_D', 'pescoco_D_tras') if not SO or v_ in SO): foto(f'{PASTA}/{ROT}_{nome}_{vis}_mapa.png', vis)
+    for vis in (v_ for v_ in ('axila_D', 'axila_E', 'tras', 'junta_D', 'junta_E', 'alto_D', 'frente_D', 'pescoco_D', 'pescoco_D_tras', 'alto_E', 'pescoco_E', 'pescoco_E_tras', 'costas_E') if not SO or v_ in SO): foto(f'{PASTA}/{ROT}_{nome}_{vis}_mapa.png', vis)
 zerar(); print('FOTOS_OMBROS_OK', len(POSES))
