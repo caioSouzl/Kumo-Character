@@ -1,0 +1,1304 @@
+{
+ "ABCD": {
+  "Acenar": {
+   "acima_100": 980,
+   "entre_30_100": 3163,
+   "max_pct": 244
+  },
+  "Apontar": {
+   "acima_100": 398,
+   "entre_30_100": 2332,
+   "max_pct": 232
+  },
+  "Boca_Abrir": {
+   "acima_100": 442,
+   "entre_30_100": 2106,
+   "max_pct": 226
+  },
+  "Cair": {
+   "acima_100": 1236,
+   "entre_30_100": 2655,
+   "max_pct": 446
+  },
+  "Caminhar": {
+   "acima_100": 69,
+   "entre_30_100": 1342,
+   "max_pct": 145
+  },
+  "Cauda_Alegre": {
+   "acima_100": 50,
+   "entre_30_100": 1325,
+   "max_pct": 139
+  },
+  "Cauda_Balanco": {
+   "acima_100": 98,
+   "entre_30_100": 2597,
+   "max_pct": 139
+  },
+  "Cauda_Contracao": {
+   "acima_100": 26,
+   "entre_30_100": 689,
+   "max_pct": 139
+  },
+  "Cauda_Curiosa": {
+   "acima_100": 98,
+   "entre_30_100": 2597,
+   "max_pct": 139
+  },
+  "Cauda_Curva": {
+   "acima_100": 128,
+   "entre_30_100": 3392,
+   "max_pct": 139
+  },
+  "Cauda_Esticar": {
+   "acima_100": 72,
+   "entre_30_100": 1908,
+   "max_pct": 139
+  },
+  "Cauda_Extensao": {
+   "acima_100": 50,
+   "entre_30_100": 1325,
+   "max_pct": 139
+  },
+  "Cauda_Irritada": {
+   "acima_100": 50,
+   "entre_30_100": 1325,
+   "max_pct": 139
+  },
+  "Cauda_Medo": {
+   "acima_100": 74,
+   "entre_30_100": 1961,
+   "max_pct": 139
+  },
+  "Cauda_Onda": {
+   "acima_100": 96,
+   "entre_30_100": 2544,
+   "max_pct": 139
+  },
+  "Cauda_Repouso": {
+   "acima_100": 98,
+   "entre_30_100": 2597,
+   "max_pct": 139
+  },
+  "Comemorar": {
+   "acima_100": 861,
+   "entre_30_100": 2987,
+   "max_pct": 412
+  },
+  "Correr": {
+   "acima_100": 105,
+   "entre_30_100": 1032,
+   "max_pct": 235
+  },
+  "KQ_Andar": {
+   "acima_100": 62,
+   "entre_30_100": 2215,
+   "max_pct": 150
+  },
+  "KQ_Conversar": {
+   "acima_100": 403,
+   "entre_30_100": 5342,
+   "max_pct": 169
+  },
+  "KQ_Dancar": {
+   "acima_100": 77,
+   "entre_30_100": 1692,
+   "max_pct": 144
+  },
+  "KQ_Levantar": {
+   "acima_100": 126,
+   "entre_30_100": 1746,
+   "max_pct": 213
+  },
+  "KQ_Levar_Golpe": {
+   "acima_100": 4,
+   "entre_30_100": 575,
+   "max_pct": 107
+  },
+  "KQ_Mexer": {
+   "acima_100": 133,
+   "entre_30_100": 3074,
+   "max_pct": 156
+  },
+  "KQ_No_Ar": {
+   "acima_100": 1153,
+   "entre_30_100": 6691,
+   "max_pct": 292
+  },
+  "KQ_Parado": {
+   "acima_100": 0,
+   "entre_30_100": 2888,
+   "max_pct": 93
+  },
+  "KQ_Pousar": {
+   "acima_100": 222,
+   "entre_30_100": 3071,
+   "max_pct": 287
+  },
+  "KQ_Sentado": {
+   "acima_100": 82,
+   "entre_30_100": 2187,
+   "max_pct": 131
+  },
+  "KQ_Sentar": {
+   "acima_100": 79,
+   "entre_30_100": 1822,
+   "max_pct": 144
+  },
+  "KQ_Trotar": {
+   "acima_100": 258,
+   "entre_30_100": 2354,
+   "max_pct": 248
+  },
+  "Lingua_Lancar": {
+   "acima_100": 504,
+   "entre_30_100": 4508,
+   "max_pct": 248
+  },
+  "O_Acenar": {
+   "acima_100": 2200,
+   "entre_30_100": 4504,
+   "max_pct": 327
+  },
+  "O_Agachar": {
+   "acima_100": 1214,
+   "entre_30_100": 4794,
+   "max_pct": 402
+  },
+  "O_Andar": {
+   "acima_100": 14,
+   "entre_30_100": 1191,
+   "max_pct": 105
+  },
+  "O_Apontar": {
+   "acima_100": 846,
+   "entre_30_100": 3774,
+   "max_pct": 358
+  },
+  "O_Correr": {
+   "acima_100": 41,
+   "entre_30_100": 1065,
+   "max_pct": 145
+  },
+  "O_Duvida": {
+   "acima_100": 737,
+   "entre_30_100": 3635,
+   "max_pct": 380
+  },
+  "O_Mostrar": {
+   "acima_100": 888,
+   "entre_30_100": 4325,
+   "max_pct": 416
+  },
+  "O_Pensando": {
+   "acima_100": 299,
+   "entre_30_100": 5172,
+   "max_pct": 317
+  },
+  "Parado": {
+   "acima_100": 49,
+   "entre_30_100": 2326,
+   "max_pct": 106
+  },
+  "Piscar": {
+   "acima_100": 7,
+   "entre_30_100": 329,
+   "max_pct": 106
+  },
+  "Pose_Apresentacao": {
+   "acima_100": 9,
+   "entre_30_100": 71,
+   "max_pct": 166
+  },
+  "Pular": {
+   "acima_100": 400,
+   "entre_30_100": 2771,
+   "max_pct": 431
+  }
+ },
+ "C_volta": {
+  "Acenar": {
+   "acima_100": 980,
+   "entre_30_100": 3310,
+   "max_pct": 244
+  },
+  "Apontar": {
+   "acima_100": 675,
+   "entre_30_100": 2172,
+   "max_pct": 359
+  },
+  "Boca_Abrir": {
+   "acima_100": 728,
+   "entre_30_100": 1872,
+   "max_pct": 348
+  },
+  "Cair": {
+   "acima_100": 1236,
+   "entre_30_100": 2659,
+   "max_pct": 446
+  },
+  "Caminhar": {
+   "acima_100": 133,
+   "entre_30_100": 1507,
+   "max_pct": 203
+  },
+  "Cauda_Alegre": {
+   "acima_100": 125,
+   "entre_30_100": 1500,
+   "max_pct": 153
+  },
+  "Cauda_Balanco": {
+   "acima_100": 245,
+   "entre_30_100": 2940,
+   "max_pct": 153
+  },
+  "Cauda_Contracao": {
+   "acima_100": 65,
+   "entre_30_100": 780,
+   "max_pct": 153
+  },
+  "Cauda_Curiosa": {
+   "acima_100": 245,
+   "entre_30_100": 2940,
+   "max_pct": 153
+  },
+  "Cauda_Curva": {
+   "acima_100": 320,
+   "entre_30_100": 3840,
+   "max_pct": 153
+  },
+  "Cauda_Esticar": {
+   "acima_100": 180,
+   "entre_30_100": 2160,
+   "max_pct": 153
+  },
+  "Cauda_Extensao": {
+   "acima_100": 125,
+   "entre_30_100": 1500,
+   "max_pct": 153
+  },
+  "Cauda_Irritada": {
+   "acima_100": 125,
+   "entre_30_100": 1500,
+   "max_pct": 153
+  },
+  "Cauda_Medo": {
+   "acima_100": 185,
+   "entre_30_100": 2220,
+   "max_pct": 153
+  },
+  "Cauda_Onda": {
+   "acima_100": 240,
+   "entre_30_100": 2880,
+   "max_pct": 153
+  },
+  "Cauda_Repouso": {
+   "acima_100": 245,
+   "entre_30_100": 2940,
+   "max_pct": 153
+  },
+  "Comemorar": {
+   "acima_100": 903,
+   "entre_30_100": 3108,
+   "max_pct": 412
+  },
+  "Correr": {
+   "acima_100": 166,
+   "entre_30_100": 1119,
+   "max_pct": 247
+  },
+  "KQ_Andar": {
+   "acima_100": 224,
+   "entre_30_100": 2279,
+   "max_pct": 262
+  },
+  "KQ_Conversar": {
+   "acima_100": 969,
+   "entre_30_100": 5002,
+   "max_pct": 292
+  },
+  "KQ_Dancar": {
+   "acima_100": 201,
+   "entre_30_100": 1733,
+   "max_pct": 255
+  },
+  "KQ_Levantar": {
+   "acima_100": 307,
+   "entre_30_100": 1700,
+   "max_pct": 282
+  },
+  "KQ_Levar_Golpe": {
+   "acima_100": 29,
+   "entre_30_100": 642,
+   "max_pct": 203
+  },
+  "KQ_Mexer": {
+   "acima_100": 231,
+   "entre_30_100": 3466,
+   "max_pct": 168
+  },
+  "KQ_No_Ar": {
+   "acima_100": 1504,
+   "entre_30_100": 6763,
+   "max_pct": 292
+  },
+  "KQ_Parado": {
+   "acima_100": 122,
+   "entre_30_100": 3307,
+   "max_pct": 178
+  },
+  "KQ_Pousar": {
+   "acima_100": 399,
+   "entre_30_100": 3065,
+   "max_pct": 287
+  },
+  "KQ_Sentado": {
+   "acima_100": 328,
+   "entre_30_100": 2228,
+   "max_pct": 239
+  },
+  "KQ_Sentar": {
+   "acima_100": 290,
+   "entre_30_100": 1806,
+   "max_pct": 250
+  },
+  "KQ_Trotar": {
+   "acima_100": 355,
+   "entre_30_100": 2430,
+   "max_pct": 248
+  },
+  "Lingua_Lancar": {
+   "acima_100": 672,
+   "entre_30_100": 4508,
+   "max_pct": 248
+  },
+  "O_Acenar": {
+   "acima_100": 2456,
+   "entre_30_100": 4616,
+   "max_pct": 327
+  },
+  "O_Agachar": {
+   "acima_100": 1623,
+   "entre_30_100": 4531,
+   "max_pct": 500
+  },
+  "O_Andar": {
+   "acima_100": 56,
+   "entre_30_100": 1388,
+   "max_pct": 182
+  },
+  "O_Apontar": {
+   "acima_100": 1079,
+   "entre_30_100": 3704,
+   "max_pct": 358
+  },
+  "O_Correr": {
+   "acima_100": 92,
+   "entre_30_100": 1168,
+   "max_pct": 230
+  },
+  "O_Duvida": {
+   "acima_100": 852,
+   "entre_30_100": 4008,
+   "max_pct": 380
+  },
+  "O_Mostrar": {
+   "acima_100": 1132,
+   "entre_30_100": 4478,
+   "max_pct": 416
+  },
+  "O_Pensando": {
+   "acima_100": 561,
+   "entre_30_100": 5266,
+   "max_pct": 317
+  },
+  "Parado": {
+   "acima_100": 147,
+   "entre_30_100": 2765,
+   "max_pct": 165
+  },
+  "Piscar": {
+   "acima_100": 21,
+   "entre_30_100": 399,
+   "max_pct": 163
+  },
+  "Pose_Apresentacao": {
+   "acima_100": 14,
+   "entre_30_100": 70,
+   "max_pct": 242
+  },
+  "Pular": {
+   "acima_100": 540,
+   "entre_30_100": 2878,
+   "max_pct": 431
+  }
+ },
+ "C_t50": {
+  "Acenar": {
+   "acima_100": 980,
+   "entre_30_100": 3114,
+   "max_pct": 244
+  },
+  "Apontar": {
+   "acima_100": 523,
+   "entre_30_100": 2241,
+   "max_pct": 232
+  },
+  "Boca_Abrir": {
+   "acima_100": 572,
+   "entre_30_100": 1976,
+   "max_pct": 226
+  },
+  "Cair": {
+   "acima_100": 1236,
+   "entre_30_100": 2648,
+   "max_pct": 446
+  },
+  "Caminhar": {
+   "acima_100": 80,
+   "entre_30_100": 1415,
+   "max_pct": 145
+  },
+  "Cauda_Alegre": {
+   "acima_100": 50,
+   "entre_30_100": 1425,
+   "max_pct": 139
+  },
+  "Cauda_Balanco": {
+   "acima_100": 98,
+   "entre_30_100": 2793,
+   "max_pct": 139
+  },
+  "Cauda_Contracao": {
+   "acima_100": 26,
+   "entre_30_100": 741,
+   "max_pct": 139
+  },
+  "Cauda_Curiosa": {
+   "acima_100": 98,
+   "entre_30_100": 2793,
+   "max_pct": 139
+  },
+  "Cauda_Curva": {
+   "acima_100": 128,
+   "entre_30_100": 3648,
+   "max_pct": 139
+  },
+  "Cauda_Esticar": {
+   "acima_100": 72,
+   "entre_30_100": 2052,
+   "max_pct": 139
+  },
+  "Cauda_Extensao": {
+   "acima_100": 50,
+   "entre_30_100": 1425,
+   "max_pct": 139
+  },
+  "Cauda_Irritada": {
+   "acima_100": 50,
+   "entre_30_100": 1425,
+   "max_pct": 139
+  },
+  "Cauda_Medo": {
+   "acima_100": 74,
+   "entre_30_100": 2109,
+   "max_pct": 139
+  },
+  "Cauda_Onda": {
+   "acima_100": 96,
+   "entre_30_100": 2736,
+   "max_pct": 139
+  },
+  "Cauda_Repouso": {
+   "acima_100": 98,
+   "entre_30_100": 2793,
+   "max_pct": 139
+  },
+  "Comemorar": {
+   "acima_100": 868,
+   "entre_30_100": 3028,
+   "max_pct": 412
+  },
+  "Correr": {
+   "acima_100": 114,
+   "entre_30_100": 1089,
+   "max_pct": 235
+  },
+  "KQ_Andar": {
+   "acima_100": 112,
+   "entre_30_100": 2237,
+   "max_pct": 154
+  },
+  "KQ_Conversar": {
+   "acima_100": 749,
+   "entre_30_100": 5147,
+   "max_pct": 170
+  },
+  "KQ_Dancar": {
+   "acima_100": 103,
+   "entre_30_100": 1721,
+   "max_pct": 150
+  },
+  "KQ_Levantar": {
+   "acima_100": 190,
+   "entre_30_100": 1717,
+   "max_pct": 213
+  },
+  "KQ_Levar_Golpe": {
+   "acima_100": 13,
+   "entre_30_100": 603,
+   "max_pct": 119
+  },
+  "KQ_Mexer": {
+   "acima_100": 133,
+   "entre_30_100": 3221,
+   "max_pct": 156
+  },
+  "KQ_No_Ar": {
+   "acima_100": 1336,
+   "entre_30_100": 6800,
+   "max_pct": 292
+  },
+  "KQ_Parado": {
+   "acima_100": 34,
+   "entre_30_100": 3051,
+   "max_pct": 104
+  },
+  "KQ_Pousar": {
+   "acima_100": 310,
+   "entre_30_100": 3066,
+   "max_pct": 287
+  },
+  "KQ_Sentado": {
+   "acima_100": 99,
+   "entre_30_100": 2211,
+   "max_pct": 140
+  },
+  "KQ_Sentar": {
+   "acima_100": 115,
+   "entre_30_100": 1845,
+   "max_pct": 146
+  },
+  "KQ_Trotar": {
+   "acima_100": 276,
+   "entre_30_100": 2438,
+   "max_pct": 248
+  },
+  "Lingua_Lancar": {
+   "acima_100": 560,
+   "entre_30_100": 4536,
+   "max_pct": 248
+  },
+  "O_Acenar": {
+   "acima_100": 2326,
+   "entre_30_100": 4626,
+   "max_pct": 327
+  },
+  "O_Agachar": {
+   "acima_100": 1466,
+   "entre_30_100": 4571,
+   "max_pct": 402
+  },
+  "O_Andar": {
+   "acima_100": 21,
+   "entre_30_100": 1277,
+   "max_pct": 106
+  },
+  "O_Apontar": {
+   "acima_100": 958,
+   "entre_30_100": 3693,
+   "max_pct": 358
+  },
+  "O_Correr": {
+   "acima_100": 49,
+   "entre_30_100": 1127,
+   "max_pct": 145
+  },
+  "O_Duvida": {
+   "acima_100": 753,
+   "entre_30_100": 3848,
+   "max_pct": 380
+  },
+  "O_Mostrar": {
+   "acima_100": 952,
+   "entre_30_100": 4543,
+   "max_pct": 416
+  },
+  "O_Pensando": {
+   "acima_100": 399,
+   "entre_30_100": 5209,
+   "max_pct": 317
+  },
+  "Parado": {
+   "acima_100": 49,
+   "entre_30_100": 2537,
+   "max_pct": 106
+  },
+  "Piscar": {
+   "acima_100": 7,
+   "entre_30_100": 357,
+   "max_pct": 106
+  },
+  "Pose_Apresentacao": {
+   "acima_100": 11,
+   "entre_30_100": 73,
+   "max_pct": 166
+  },
+  "Pular": {
+   "acima_100": 448,
+   "entre_30_100": 2830,
+   "max_pct": 431
+  }
+ },
+ "C_r15": {
+  "Acenar": {
+   "acima_100": 980,
+   "entre_30_100": 3114,
+   "max_pct": 244
+  },
+  "Apontar": {
+   "acima_100": 398,
+   "entre_30_100": 2092,
+   "max_pct": 232
+  },
+  "Boca_Abrir": {
+   "acima_100": 442,
+   "entre_30_100": 1872,
+   "max_pct": 226
+  },
+  "Cair": {
+   "acima_100": 1236,
+   "entre_30_100": 2640,
+   "max_pct": 446
+  },
+  "Caminhar": {
+   "acima_100": 69,
+   "entre_30_100": 1238,
+   "max_pct": 145
+  },
+  "Cauda_Alegre": {
+   "acima_100": 50,
+   "entre_30_100": 1225,
+   "max_pct": 139
+  },
+  "Cauda_Balanco": {
+   "acima_100": 98,
+   "entre_30_100": 2401,
+   "max_pct": 139
+  },
+  "Cauda_Contracao": {
+   "acima_100": 26,
+   "entre_30_100": 637,
+   "max_pct": 139
+  },
+  "Cauda_Curiosa": {
+   "acima_100": 98,
+   "entre_30_100": 2401,
+   "max_pct": 139
+  },
+  "Cauda_Curva": {
+   "acima_100": 128,
+   "entre_30_100": 3136,
+   "max_pct": 139
+  },
+  "Cauda_Esticar": {
+   "acima_100": 72,
+   "entre_30_100": 1764,
+   "max_pct": 139
+  },
+  "Cauda_Extensao": {
+   "acima_100": 50,
+   "entre_30_100": 1225,
+   "max_pct": 139
+  },
+  "Cauda_Irritada": {
+   "acima_100": 50,
+   "entre_30_100": 1225,
+   "max_pct": 139
+  },
+  "Cauda_Medo": {
+   "acima_100": 74,
+   "entre_30_100": 1813,
+   "max_pct": 139
+  },
+  "Cauda_Onda": {
+   "acima_100": 96,
+   "entre_30_100": 2352,
+   "max_pct": 139
+  },
+  "Cauda_Repouso": {
+   "acima_100": 98,
+   "entre_30_100": 2401,
+   "max_pct": 139
+  },
+  "Comemorar": {
+   "acima_100": 861,
+   "entre_30_100": 2924,
+   "max_pct": 412
+  },
+  "Correr": {
+   "acima_100": 103,
+   "entre_30_100": 964,
+   "max_pct": 235
+  },
+  "KQ_Andar": {
+   "acima_100": 57,
+   "entre_30_100": 2050,
+   "max_pct": 150
+  },
+  "KQ_Conversar": {
+   "acima_100": 323,
+   "entre_30_100": 5025,
+   "max_pct": 169
+  },
+  "KQ_Dancar": {
+   "acima_100": 71,
+   "entre_30_100": 1574,
+   "max_pct": 144
+  },
+  "KQ_Levantar": {
+   "acima_100": 92,
+   "entre_30_100": 1611,
+   "max_pct": 213
+  },
+  "KQ_Levar_Golpe": {
+   "acima_100": 4,
+   "entre_30_100": 517,
+   "max_pct": 107
+  },
+  "KQ_Mexer": {
+   "acima_100": 133,
+   "entre_30_100": 2836,
+   "max_pct": 156
+  },
+  "KQ_No_Ar": {
+   "acima_100": 1153,
+   "entre_30_100": 6222,
+   "max_pct": 292
+  },
+  "KQ_Parado": {
+   "acima_100": 0,
+   "entre_30_100": 2618,
+   "max_pct": 93
+  },
+  "KQ_Pousar": {
+   "acima_100": 191,
+   "entre_30_100": 2899,
+   "max_pct": 287
+  },
+  "KQ_Sentado": {
+   "acima_100": 41,
+   "entre_30_100": 1985,
+   "max_pct": 131
+  },
+  "KQ_Sentar": {
+   "acima_100": 57,
+   "entre_30_100": 1684,
+   "max_pct": 144
+  },
+  "KQ_Trotar": {
+   "acima_100": 252,
+   "entre_30_100": 2249,
+   "max_pct": 248
+  },
+  "Lingua_Lancar": {
+   "acima_100": 476,
+   "entre_30_100": 4396,
+   "max_pct": 248
+  },
+  "O_Acenar": {
+   "acima_100": 2200,
+   "entre_30_100": 4165,
+   "max_pct": 327
+  },
+  "O_Agachar": {
+   "acima_100": 1081,
+   "entre_30_100": 4608,
+   "max_pct": 402
+  },
+  "O_Andar": {
+   "acima_100": 14,
+   "entre_30_100": 1146,
+   "max_pct": 105
+  },
+  "O_Apontar": {
+   "acima_100": 846,
+   "entre_30_100": 3433,
+   "max_pct": 358
+  },
+  "O_Correr": {
+   "acima_100": 38,
+   "entre_30_100": 1004,
+   "max_pct": 145
+  },
+  "O_Duvida": {
+   "acima_100": 737,
+   "entre_30_100": 3579,
+   "max_pct": 380
+  },
+  "O_Mostrar": {
+   "acima_100": 888,
+   "entre_30_100": 3999,
+   "max_pct": 416
+  },
+  "O_Pensando": {
+   "acima_100": 299,
+   "entre_30_100": 4711,
+   "max_pct": 317
+  },
+  "Parado": {
+   "acima_100": 49,
+   "entre_30_100": 2317,
+   "max_pct": 106
+  },
+  "Piscar": {
+   "acima_100": 7,
+   "entre_30_100": 329,
+   "max_pct": 106
+  },
+  "Pose_Apresentacao": {
+   "acima_100": 9,
+   "entre_30_100": 62,
+   "max_pct": 166
+  },
+  "Pular": {
+   "acima_100": 399,
+   "entre_30_100": 2557,
+   "max_pct": 431
+  }
+ },
+ "C_r20": {
+  "Acenar": {
+   "acima_100": 980,
+   "entre_30_100": 3114,
+   "max_pct": 244
+  },
+  "Apontar": {
+   "acima_100": 398,
+   "entre_30_100": 2032,
+   "max_pct": 232
+  },
+  "Boca_Abrir": {
+   "acima_100": 442,
+   "entre_30_100": 1820,
+   "max_pct": 226
+  },
+  "Cair": {
+   "acima_100": 1220,
+   "entre_30_100": 2663,
+   "max_pct": 446
+  },
+  "Caminhar": {
+   "acima_100": 69,
+   "entre_30_100": 1232,
+   "max_pct": 145
+  },
+  "Cauda_Alegre": {
+   "acima_100": 50,
+   "entre_30_100": 1225,
+   "max_pct": 139
+  },
+  "Cauda_Balanco": {
+   "acima_100": 98,
+   "entre_30_100": 2401,
+   "max_pct": 139
+  },
+  "Cauda_Contracao": {
+   "acima_100": 26,
+   "entre_30_100": 637,
+   "max_pct": 139
+  },
+  "Cauda_Curiosa": {
+   "acima_100": 98,
+   "entre_30_100": 2401,
+   "max_pct": 139
+  },
+  "Cauda_Curva": {
+   "acima_100": 128,
+   "entre_30_100": 3136,
+   "max_pct": 139
+  },
+  "Cauda_Esticar": {
+   "acima_100": 72,
+   "entre_30_100": 1764,
+   "max_pct": 139
+  },
+  "Cauda_Extensao": {
+   "acima_100": 50,
+   "entre_30_100": 1225,
+   "max_pct": 139
+  },
+  "Cauda_Irritada": {
+   "acima_100": 50,
+   "entre_30_100": 1225,
+   "max_pct": 139
+  },
+  "Cauda_Medo": {
+   "acima_100": 74,
+   "entre_30_100": 1813,
+   "max_pct": 139
+  },
+  "Cauda_Onda": {
+   "acima_100": 96,
+   "entre_30_100": 2352,
+   "max_pct": 139
+  },
+  "Cauda_Repouso": {
+   "acima_100": 98,
+   "entre_30_100": 2401,
+   "max_pct": 139
+  },
+  "Comemorar": {
+   "acima_100": 849,
+   "entre_30_100": 2928,
+   "max_pct": 412
+  },
+  "Correr": {
+   "acima_100": 101,
+   "entre_30_100": 957,
+   "max_pct": 235
+  },
+  "KQ_Andar": {
+   "acima_100": 55,
+   "entre_30_100": 2024,
+   "max_pct": 150
+  },
+  "KQ_Conversar": {
+   "acima_100": 323,
+   "entre_30_100": 4998,
+   "max_pct": 169
+  },
+  "KQ_Dancar": {
+   "acima_100": 67,
+   "entre_30_100": 1550,
+   "max_pct": 144
+  },
+  "KQ_Levantar": {
+   "acima_100": 90,
+   "entre_30_100": 1579,
+   "max_pct": 213
+  },
+  "KQ_Levar_Golpe": {
+   "acima_100": 4,
+   "entre_30_100": 512,
+   "max_pct": 107
+  },
+  "KQ_Mexer": {
+   "acima_100": 133,
+   "entre_30_100": 2836,
+   "max_pct": 156
+  },
+  "KQ_No_Ar": {
+   "acima_100": 1153,
+   "entre_30_100": 6126,
+   "max_pct": 292
+  },
+  "KQ_Parado": {
+   "acima_100": 0,
+   "entre_30_100": 2578,
+   "max_pct": 93
+  },
+  "KQ_Pousar": {
+   "acima_100": 187,
+   "entre_30_100": 2867,
+   "max_pct": 287
+  },
+  "KQ_Sentado": {
+   "acima_100": 41,
+   "entre_30_100": 1872,
+   "max_pct": 131
+  },
+  "KQ_Sentar": {
+   "acima_100": 53,
+   "entre_30_100": 1615,
+   "max_pct": 144
+  },
+  "KQ_Trotar": {
+   "acima_100": 252,
+   "entre_30_100": 2223,
+   "max_pct": 248
+  },
+  "Lingua_Lancar": {
+   "acima_100": 476,
+   "entre_30_100": 4368,
+   "max_pct": 248
+  },
+  "O_Acenar": {
+   "acima_100": 2200,
+   "entre_30_100": 4165,
+   "max_pct": 327
+  },
+  "O_Agachar": {
+   "acima_100": 1078,
+   "entre_30_100": 4518,
+   "max_pct": 402
+  },
+  "O_Andar": {
+   "acima_100": 14,
+   "entre_30_100": 1145,
+   "max_pct": 105
+  },
+  "O_Apontar": {
+   "acima_100": 846,
+   "entre_30_100": 3378,
+   "max_pct": 358
+  },
+  "O_Correr": {
+   "acima_100": 38,
+   "entre_30_100": 1001,
+   "max_pct": 145
+  },
+  "O_Duvida": {
+   "acima_100": 737,
+   "entre_30_100": 3577,
+   "max_pct": 380
+  },
+  "O_Mostrar": {
+   "acima_100": 888,
+   "entre_30_100": 3964,
+   "max_pct": 416
+  },
+  "O_Pensando": {
+   "acima_100": 299,
+   "entre_30_100": 4664,
+   "max_pct": 317
+  },
+  "Parado": {
+   "acima_100": 49,
+   "entre_30_100": 2326,
+   "max_pct": 106
+  },
+  "Piscar": {
+   "acima_100": 7,
+   "entre_30_100": 329,
+   "max_pct": 106
+  },
+  "Pose_Apresentacao": {
+   "acima_100": 9,
+   "entre_30_100": 61,
+   "max_pct": 166
+  },
+  "Pular": {
+   "acima_100": 399,
+   "entre_30_100": 2538,
+   "max_pct": 431
+  }
+ },
+ "C_r25": {
+  "Acenar": {
+   "acima_100": 980,
+   "entre_30_100": 3163,
+   "max_pct": 244
+  },
+  "Apontar": {
+   "acima_100": 398,
+   "entre_30_100": 1987,
+   "max_pct": 232
+  },
+  "Boca_Abrir": {
+   "acima_100": 442,
+   "entre_30_100": 1768,
+   "max_pct": 226
+  },
+  "Cair": {
+   "acima_100": 1204,
+   "entre_30_100": 2639,
+   "max_pct": 446
+  },
+  "Caminhar": {
+   "acima_100": 69,
+   "entre_30_100": 1234,
+   "max_pct": 145
+  },
+  "Cauda_Alegre": {
+   "acima_100": 50,
+   "entre_30_100": 1225,
+   "max_pct": 139
+  },
+  "Cauda_Balanco": {
+   "acima_100": 98,
+   "entre_30_100": 2401,
+   "max_pct": 139
+  },
+  "Cauda_Contracao": {
+   "acima_100": 26,
+   "entre_30_100": 637,
+   "max_pct": 139
+  },
+  "Cauda_Curiosa": {
+   "acima_100": 98,
+   "entre_30_100": 2401,
+   "max_pct": 139
+  },
+  "Cauda_Curva": {
+   "acima_100": 128,
+   "entre_30_100": 3136,
+   "max_pct": 139
+  },
+  "Cauda_Esticar": {
+   "acima_100": 72,
+   "entre_30_100": 1764,
+   "max_pct": 139
+  },
+  "Cauda_Extensao": {
+   "acima_100": 50,
+   "entre_30_100": 1225,
+   "max_pct": 139
+  },
+  "Cauda_Irritada": {
+   "acima_100": 50,
+   "entre_30_100": 1225,
+   "max_pct": 139
+  },
+  "Cauda_Medo": {
+   "acima_100": 74,
+   "entre_30_100": 1813,
+   "max_pct": 139
+  },
+  "Cauda_Onda": {
+   "acima_100": 96,
+   "entre_30_100": 2352,
+   "max_pct": 139
+  },
+  "Cauda_Repouso": {
+   "acima_100": 98,
+   "entre_30_100": 2401,
+   "max_pct": 139
+  },
+  "Comemorar": {
+   "acima_100": 849,
+   "entre_30_100": 2902,
+   "max_pct": 412
+  },
+  "Correr": {
+   "acima_100": 101,
+   "entre_30_100": 951,
+   "max_pct": 235
+  },
+  "KQ_Andar": {
+   "acima_100": 54,
+   "entre_30_100": 2010,
+   "max_pct": 150
+  },
+  "KQ_Conversar": {
+   "acima_100": 323,
+   "entre_30_100": 4797,
+   "max_pct": 169
+  },
+  "KQ_Dancar": {
+   "acima_100": 67,
+   "entre_30_100": 1534,
+   "max_pct": 144
+  },
+  "KQ_Levantar": {
+   "acima_100": 89,
+   "entre_30_100": 1554,
+   "max_pct": 213
+  },
+  "KQ_Levar_Golpe": {
+   "acima_100": 4,
+   "entre_30_100": 512,
+   "max_pct": 107
+  },
+  "KQ_Mexer": {
+   "acima_100": 133,
+   "entre_30_100": 2836,
+   "max_pct": 156
+  },
+  "KQ_No_Ar": {
+   "acima_100": 1153,
+   "entre_30_100": 6126,
+   "max_pct": 292
+  },
+  "KQ_Parado": {
+   "acima_100": 0,
+   "entre_30_100": 2572,
+   "max_pct": 93
+  },
+  "KQ_Pousar": {
+   "acima_100": 186,
+   "entre_30_100": 2842,
+   "max_pct": 287
+  },
+  "KQ_Sentado": {
+   "acima_100": 41,
+   "entre_30_100": 1874,
+   "max_pct": 131
+  },
+  "KQ_Sentar": {
+   "acima_100": 53,
+   "entre_30_100": 1571,
+   "max_pct": 144
+  },
+  "KQ_Trotar": {
+   "acima_100": 252,
+   "entre_30_100": 2207,
+   "max_pct": 248
+  },
+  "Lingua_Lancar": {
+   "acima_100": 476,
+   "entre_30_100": 4340,
+   "max_pct": 248
+  },
+  "O_Acenar": {
+   "acima_100": 2200,
+   "entre_30_100": 4174,
+   "max_pct": 327
+  },
+  "O_Agachar": {
+   "acima_100": 1064,
+   "entre_30_100": 4513,
+   "max_pct": 402
+  },
+  "O_Andar": {
+   "acima_100": 14,
+   "entre_30_100": 1145,
+   "max_pct": 105
+  },
+  "O_Apontar": {
+   "acima_100": 846,
+   "entre_30_100": 3257,
+   "max_pct": 358
+  },
+  "O_Correr": {
+   "acima_100": 38,
+   "entre_30_100": 1005,
+   "max_pct": 145
+  },
+  "O_Duvida": {
+   "acima_100": 737,
+   "entre_30_100": 3579,
+   "max_pct": 380
+  },
+  "O_Mostrar": {
+   "acima_100": 888,
+   "entre_30_100": 3960,
+   "max_pct": 416
+  },
+  "O_Pensando": {
+   "acima_100": 299,
+   "entre_30_100": 4565,
+   "max_pct": 317
+  },
+  "Parado": {
+   "acima_100": 49,
+   "entre_30_100": 2326,
+   "max_pct": 106
+  },
+  "Piscar": {
+   "acima_100": 7,
+   "entre_30_100": 329,
+   "max_pct": 106
+  },
+  "Pose_Apresentacao": {
+   "acima_100": 9,
+   "entre_30_100": 62,
+   "max_pct": 166
+  },
+  "Pular": {
+   "acima_100": 399,
+   "entre_30_100": 2495,
+   "max_pct": 431
+  }
+ }
+}

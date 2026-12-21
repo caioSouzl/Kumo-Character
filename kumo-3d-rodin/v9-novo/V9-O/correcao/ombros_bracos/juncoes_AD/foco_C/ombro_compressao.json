@@ -1,0 +1,142 @@
+{
+ "e1e6": {
+  "encolhe_40": 4633,
+  "encolhe_25": 13444,
+  "estica_30_100": 41434,
+  "estica_100": 9785,
+  "quadros": {
+   "Pular14": [
+    17,
+    13
+   ],
+   "O_Agachar15": [
+    7,
+    29
+   ],
+   "Parado0": [
+    0,
+    2
+   ]
+  }
+ },
+ "ABCD": {
+  "encolhe_40": 4439,
+  "encolhe_25": 13576,
+  "estica_30_100": 39217,
+  "estica_100": 2023,
+  "quadros": {
+   "Pular14": [
+    10,
+    0
+   ],
+   "O_Agachar15": [
+    7,
+    14
+   ],
+   "Parado0": [
+    1,
+    0
+   ]
+  }
+ },
+ "C_volta": {
+  "encolhe_40": 4116,
+  "encolhe_25": 11732,
+  "estica_30_100": 44365,
+  "estica_100": 8410,
+  "quadros": {
+   "Pular14": [
+    9,
+    8
+   ],
+   "O_Agachar15": [
+    7,
+    25
+   ],
+   "Parado0": [
+    1,
+    2
+   ]
+  }
+ },
+ "C_t50": {
+  "encolhe_40": 4148,
+  "encolhe_25": 12399,
+  "estica_30_100": 41953,
+  "estica_100": 3967,
+  "quadros": {
+   "Pular14": [
+    9,
+    3
+   ],
+   "O_Agachar15": [
+    7,
+    21
+   ],
+   "Parado0": [
+    1,
+    0
+   ]
+  }
+ },
+ "C_r15": {
+  "encolhe_40": 4385,
+  "encolhe_25": 13969,
+  "estica_30_100": 32218,
+  "estica_100": 1631,
+  "quadros": {
+   "Pular14": [
+    12,
+    0
+   ],
+   "O_Agachar15": [
+    6,
+    9
+   ],
+   "Parado0": [
+    1,
+    0
+   ]
+  }
+ },
+ "C_r20": {
+  "encolhe_40": 4220,
+  "encolhe_25": 14263,
+  "estica_30_100": 31358,
+  "estica_100": 1582,
+  "quadros": {
+   "Pular14": [
+    11,
+    0
+   ],
+   "O_Agachar15": [
+    6,
+    8
+   ],
+   "Parado0": [
+    1,
+    0
+   ]
+  }
+ },
+ "C_r25": {
+  "encolhe_40": 4459,
+  "encolhe_25": 14833,
+  "estica_30_100": 30627,
+  "estica_100": 1549,
+  "quadros": {
+   "Pular14": [
+    11,
+    0
+   ],
+   "O_Agachar15": [
+    9,
+    8
+   ],
+   "Parado0": [
+    1,
+    0
+   ]
+  }
+ }
+}

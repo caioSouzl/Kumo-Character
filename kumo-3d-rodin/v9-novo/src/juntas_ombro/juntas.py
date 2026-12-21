@@ -62,20 +62,23 @@ class Malha:
         return d
 
 
-def variante(M, W0, juntas, seeds, raios, iters=3000, lim_proib=0.02, baixo=None, piso=0.75):
+def variante(M, W0, juntas, seeds, raios, iters=3000, lim_proib=0.02, baixo=None, piso=0.75, fixos=None, z=None):
     """juntas: lista de letras; raios: {letra: metros}. Devolve (W novo, relatório).
     baixo: {letra: metros} libera também o alto da peça do braço abaixo do fundo da axila, até essa distância das
-    sementes, sem deixar a parte do braço cair abaixo de piso (a face de dentro do braço continua seguindo o braço)."""
+    sementes, sem deixar a parte do braço cair abaixo de piso (a face de dentro do braço continua seguindo o braço).
+    fixos: máscara de vértices que não podem mudar (por exemplo, os que outra junção já refez).
+    z: {letra: (zmin, zmax)} troca a faixa de altura da junção."""
     W = W0.copy(); gn = M.gn; NV = len(M.co); R = {}
     proib = np.array([any(n.startswith(p) for p in PROIBIDOS) for n in gn])
     tem_proib = W0[:, proib].sum(1) >= lim_proib
     braco_baixo = (M.co[:, 2] < ZAP) & ~M.tronco_3b
     for J in juntas:
         P = JUNTAS[J]; ib = gn.index(P['braco']); ic = [gn.index(n) for n in P['corpo']]
-        d = M.dist(seeds[J], raios[J]); z = M.co[:, 2]
+        d = M.dist(seeds[J], raios[J]); zz = M.co[:, 2]; faixa = (z or {}).get(J, P['z'])
         livre = np.zeros(NV, bool)
         for v in d: livre[v] = True
-        livre &= ~M.tronco_3b & ~braco_baixo & ~tem_proib & (z >= P['z'][0]) & (z <= P['z'][1])
+        livre &= ~M.tronco_3b & ~braco_baixo & ~tem_proib & (zz >= faixa[0]) & (zz <= faixa[1])
+        if fixos is not None: livre &= ~fixos
         lb = np.zeros(NV, bool)
         if baixo and baixo.get(J):
             for v, x in M.dist(seeds[J], baixo[J]).items(): lb[v] = True

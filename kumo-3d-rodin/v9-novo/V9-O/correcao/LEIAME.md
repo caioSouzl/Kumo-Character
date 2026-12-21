@@ -469,6 +469,11 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Ponto a conferir: no O_Agachar, a frente do ombro D passa de bico esticado a dobra escura.
 - Aguardando avaliação do Caio. Os focos E, F e G não foram mexidos.
 
+### Foco C: a dobra escura no O_Agachar
+- Relatório e imagens: `ombros_bracos/juncoes_AD/foco_C/RELATORIO.md`.
+- A "boca" na frente da axila direita vem de A e D, não de C. Nenhuma variante só de C a remove.
+- A ABCD fica como está. C_r15 e C_r20 só melhoram números, sem mudança visível. Nada incorporado ao e1e6.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
