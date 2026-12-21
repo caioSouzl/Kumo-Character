@@ -456,6 +456,11 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 
 **Regra:** o e1e6 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `9ab48cd424d56030b1ed147b5b597e55` é conferido antes de cada commit. O e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continua conferido.
 
+## Etapa 7: ombros e braços, diagnóstico (nada alterado)
+- Relatório e imagens: `ombros_bracos/diagnostico/RELATORIO.md`.
+- **Achado principal:** nas junções braço–corpo das axilas e no alto do ombro D, as etapas 2 e 3b deixaram vizinhos com ossos diferentes, sem passagem entre eles. São 17 arestas que esticam mais de 100% em mais da metade dos quadros; no original, nenhuma.
+- Proposta de correção em cópia experimental, aguardando aprovação.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.

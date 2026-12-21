@@ -1,0 +1,2152 @@
+{
+ "Acenar": {
+  "braco_D": {
+   "estica>30_soma": 1372,
+   "estica>30_pico": 28,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 637,
+   "max_%": 476,
+   "min_%": -57
+  },
+  "braco_E": {
+   "estica>30_soma": 245,
+   "estica>30_pico": 5,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 294,
+   "max_%": 210,
+   "min_%": -49
+  },
+  "ombro_D": {
+   "estica>30_soma": 1105,
+   "estica>30_pico": 23,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 392,
+   "max_%": 388,
+   "min_%": -77
+  },
+  "ombro_E": {
+   "estica>30_soma": 686,
+   "estica>30_pico": 14,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 49,
+   "max_%": 185,
+   "min_%": -59
+  },
+  "peito_D": {
+   "estica>30_soma": 441,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 569,
+   "min_%": -29
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 19,
+   "min_%": -11
+  }
+ },
+ "Apontar": {
+  "braco_D": {
+   "estica>30_soma": 837,
+   "estica>30_pico": 31,
+   "quadro_pico": 10,
+   "encolhe<-30_soma": 202,
+   "max_%": 596,
+   "min_%": -70
+  },
+  "braco_E": {
+   "estica>30_soma": 113,
+   "estica>30_pico": 6,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 224,
+   "max_%": 236,
+   "min_%": -56
+  },
+  "ombro_D": {
+   "estica>30_soma": 698,
+   "estica>30_pico": 25,
+   "quadro_pico": 9,
+   "encolhe<-30_soma": 140,
+   "max_%": 400,
+   "min_%": -76
+  },
+  "ombro_E": {
+   "estica>30_soma": 288,
+   "estica>30_pico": 14,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 60,
+   "max_%": 159,
+   "min_%": -82
+  },
+  "peito_D": {
+   "estica>30_soma": 274,
+   "estica>30_pico": 9,
+   "quadro_pico": 5,
+   "encolhe<-30_soma": 94,
+   "max_%": 715,
+   "min_%": -51
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 27,
+   "min_%": -24
+  }
+ },
+ "Boca_Abrir": {
+  "braco_D": {
+   "estica>30_soma": 754,
+   "estica>30_pico": 29,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 208,
+   "max_%": 583,
+   "min_%": -70
+  },
+  "braco_E": {
+   "estica>30_soma": 78,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 156,
+   "max_%": 149,
+   "min_%": -35
+  },
+  "ombro_D": {
+   "estica>30_soma": 624,
+   "estica>30_pico": 24,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 156,
+   "max_%": 392,
+   "min_%": -72
+  },
+  "ombro_E": {
+   "estica>30_soma": 208,
+   "estica>30_pico": 8,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 52,
+   "max_%": 101,
+   "min_%": -48
+  },
+  "peito_D": {
+   "estica>30_soma": 234,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 104,
+   "max_%": 696,
+   "min_%": -48
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 25,
+   "min_%": -22
+  }
+ },
+ "Cair": {
+  "braco_D": {
+   "estica>30_soma": 659,
+   "estica>30_pico": 27,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 466,
+   "max_%": 649,
+   "min_%": -77
+  },
+  "braco_E": {
+   "estica>30_soma": 957,
+   "estica>30_pico": 42,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 93,
+   "max_%": 674,
+   "min_%": -47
+  },
+  "ombro_D": {
+   "estica>30_soma": 632,
+   "estica>30_pico": 29,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 143,
+   "max_%": 503,
+   "min_%": -67
+  },
+  "ombro_E": {
+   "estica>30_soma": 759,
+   "estica>30_pico": 36,
+   "quadro_pico": 5,
+   "encolhe<-30_soma": 216,
+   "max_%": 945,
+   "min_%": -60
+  },
+  "peito_D": {
+   "estica>30_soma": 225,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 734,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 21,
+   "min_%": -22
+  }
+ },
+ "Caminhar": {
+  "braco_D": {
+   "estica>30_soma": 505,
+   "estica>30_pico": 22,
+   "quadro_pico": 5,
+   "encolhe<-30_soma": 25,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 141,
+   "estica>30_pico": 9,
+   "quadro_pico": 9,
+   "encolhe<-30_soma": 210,
+   "max_%": 346,
+   "min_%": -81
+  },
+  "ombro_D": {
+   "estica>30_soma": 426,
+   "estica>30_pico": 20,
+   "quadro_pico": 8,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 310,
+   "estica>30_pico": 22,
+   "quadro_pico": 11,
+   "encolhe<-30_soma": 78,
+   "max_%": 383,
+   "min_%": -85
+  },
+  "peito_D": {
+   "estica>30_soma": 201,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Alegre": {
+  "braco_D": {
+   "estica>30_soma": 500,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 75,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 75,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 200,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 425,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 100,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 125,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 225,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Balanco": {
+  "braco_D": {
+   "estica>30_soma": 980,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 147,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 147,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 392,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 833,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 196,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 245,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 441,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Contracao": {
+  "braco_D": {
+   "estica>30_soma": 260,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 39,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 39,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 104,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 221,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 52,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 65,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 117,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Curiosa": {
+  "braco_D": {
+   "estica>30_soma": 980,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 147,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 147,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 392,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 833,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 196,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 245,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 441,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Curva": {
+  "braco_D": {
+   "estica>30_soma": 1280,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 192,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 192,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 512,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 1088,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 256,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 320,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 576,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Esticar": {
+  "braco_D": {
+   "estica>30_soma": 720,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 108,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 108,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 288,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 612,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 144,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 180,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 324,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Extensao": {
+  "braco_D": {
+   "estica>30_soma": 500,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 75,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 75,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 200,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 425,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 100,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 125,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 225,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Irritada": {
+  "braco_D": {
+   "estica>30_soma": 500,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 75,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 75,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 200,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 425,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 100,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 125,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 225,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Medo": {
+  "braco_D": {
+   "estica>30_soma": 740,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 111,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 111,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 296,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 629,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 148,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 185,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 333,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Onda": {
+  "braco_D": {
+   "estica>30_soma": 960,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 144,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 144,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 384,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 816,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 192,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 240,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 432,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Cauda_Repouso": {
+  "braco_D": {
+   "estica>30_soma": 980,
+   "estica>30_pico": 20,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 147,
+   "max_%": 353,
+   "min_%": -41
+  },
+  "braco_E": {
+   "estica>30_soma": 147,
+   "estica>30_pico": 3,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 392,
+   "max_%": 161,
+   "min_%": -69
+  },
+  "ombro_D": {
+   "estica>30_soma": 833,
+   "estica>30_pico": 17,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 244,
+   "min_%": -25
+  },
+  "ombro_E": {
+   "estica>30_soma": 196,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 245,
+   "max_%": 124,
+   "min_%": -74
+  },
+  "peito_D": {
+   "estica>30_soma": 441,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 371,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "Comemorar": {
+  "braco_D": {
+   "estica>30_soma": 872,
+   "estica>30_pico": 27,
+   "quadro_pico": 25,
+   "encolhe<-30_soma": 353,
+   "max_%": 621,
+   "min_%": -76
+  },
+  "braco_E": {
+   "estica>30_soma": 878,
+   "estica>30_pico": 43,
+   "quadro_pico": 14,
+   "encolhe<-30_soma": 169,
+   "max_%": 605,
+   "min_%": -79
+  },
+  "ombro_D": {
+   "estica>30_soma": 733,
+   "estica>30_pico": 27,
+   "quadro_pico": 13,
+   "encolhe<-30_soma": 122,
+   "max_%": 489,
+   "min_%": -74
+  },
+  "ombro_E": {
+   "estica>30_soma": 783,
+   "estica>30_pico": 32,
+   "quadro_pico": 13,
+   "encolhe<-30_soma": 193,
+   "max_%": 870,
+   "min_%": -85
+  },
+  "peito_D": {
+   "estica>30_soma": 322,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 3,
+   "max_%": 713,
+   "min_%": -38
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 20,
+   "min_%": -17
+  }
+ },
+ "Correr": {
+  "braco_D": {
+   "estica>30_soma": 351,
+   "estica>30_pico": 22,
+   "quadro_pico": 6,
+   "encolhe<-30_soma": 51,
+   "max_%": 411,
+   "min_%": -66
+  },
+  "braco_E": {
+   "estica>30_soma": 124,
+   "estica>30_pico": 16,
+   "quadro_pico": 8,
+   "encolhe<-30_soma": 116,
+   "max_%": 456,
+   "min_%": -90
+  },
+  "ombro_D": {
+   "estica>30_soma": 325,
+   "estica>30_pico": 27,
+   "quadro_pico": 8,
+   "encolhe<-30_soma": 14,
+   "max_%": 297,
+   "min_%": -40
+  },
+  "ombro_E": {
+   "estica>30_soma": 246,
+   "estica>30_pico": 26,
+   "quadro_pico": 8,
+   "encolhe<-30_soma": 65,
+   "max_%": 584,
+   "min_%": -86
+  },
+  "peito_D": {
+   "estica>30_soma": 129,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 452,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "KQ_Andar": {
+  "braco_D": {
+   "estica>30_soma": 729,
+   "estica>30_pico": 26,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 60,
+   "max_%": 289,
+   "min_%": -38
+  },
+  "braco_E": {
+   "estica>30_soma": 142,
+   "estica>30_pico": 5,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 293,
+   "max_%": 231,
+   "min_%": -89
+  },
+  "ombro_D": {
+   "estica>30_soma": 915,
+   "estica>30_pico": 41,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 262,
+   "min_%": -29
+  },
+  "ombro_E": {
+   "estica>30_soma": 396,
+   "estica>30_pico": 15,
+   "quadro_pico": 18,
+   "encolhe<-30_soma": 156,
+   "max_%": 205,
+   "min_%": -80
+  },
+  "peito_D": {
+   "estica>30_soma": 259,
+   "estica>30_pico": 9,
+   "quadro_pico": 5,
+   "encolhe<-30_soma": 0,
+   "max_%": 288,
+   "min_%": -28
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 25,
+   "min_%": -18
+  }
+ },
+ "KQ_Conversar": {
+  "braco_D": {
+   "estica>30_soma": 1956,
+   "estica>30_pico": 29,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 546,
+   "max_%": 246,
+   "min_%": -55
+  },
+  "braco_E": {
+   "estica>30_soma": 336,
+   "estica>30_pico": 9,
+   "quadro_pico": 60,
+   "encolhe<-30_soma": 747,
+   "max_%": 438,
+   "min_%": -97
+  },
+  "ombro_D": {
+   "estica>30_soma": 2689,
+   "estica>30_pico": 40,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 71,
+   "max_%": 292,
+   "min_%": -34
+  },
+  "ombro_E": {
+   "estica>30_soma": 932,
+   "estica>30_pico": 25,
+   "quadro_pico": 60,
+   "encolhe<-30_soma": 599,
+   "max_%": 345,
+   "min_%": -88
+  },
+  "peito_D": {
+   "estica>30_soma": 416,
+   "estica>30_pico": 7,
+   "quadro_pico": 7,
+   "encolhe<-30_soma": 17,
+   "max_%": 177,
+   "min_%": -41
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 19,
+   "min_%": -16
+  }
+ },
+ "KQ_Dancar": {
+  "braco_D": {
+   "estica>30_soma": 554,
+   "estica>30_pico": 27,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 31,
+   "max_%": 280,
+   "min_%": -43
+  },
+  "braco_E": {
+   "estica>30_soma": 148,
+   "estica>30_pico": 8,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 197,
+   "max_%": 257,
+   "min_%": -84
+  },
+  "ombro_D": {
+   "estica>30_soma": 669,
+   "estica>30_pico": 36,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 2,
+   "max_%": 255,
+   "min_%": -31
+  },
+  "ombro_E": {
+   "estica>30_soma": 386,
+   "estica>30_pico": 17,
+   "quadro_pico": 11,
+   "encolhe<-30_soma": 105,
+   "max_%": 287,
+   "min_%": -85
+  },
+  "peito_D": {
+   "estica>30_soma": 208,
+   "estica>30_pico": 10,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 15,
+   "max_%": 269,
+   "min_%": -35
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 28,
+   "min_%": -27
+  }
+ },
+ "KQ_Levantar": {
+  "braco_D": {
+   "estica>30_soma": 655,
+   "estica>30_pico": 30,
+   "quadro_pico": 9,
+   "encolhe<-30_soma": 131,
+   "max_%": 414,
+   "min_%": -69
+  },
+  "braco_E": {
+   "estica>30_soma": 124,
+   "estica>30_pico": 8,
+   "quadro_pico": 8,
+   "encolhe<-30_soma": 257,
+   "max_%": 360,
+   "min_%": -91
+  },
+  "ombro_D": {
+   "estica>30_soma": 816,
+   "estica>30_pico": 43,
+   "quadro_pico": 8,
+   "encolhe<-30_soma": 2,
+   "max_%": 292,
+   "min_%": -31
+  },
+  "ombro_E": {
+   "estica>30_soma": 304,
+   "estica>30_pico": 19,
+   "quadro_pico": 8,
+   "encolhe<-30_soma": 156,
+   "max_%": 275,
+   "min_%": -85
+  },
+  "peito_D": {
+   "estica>30_soma": 222,
+   "estica>30_pico": 13,
+   "quadro_pico": 7,
+   "encolhe<-30_soma": 9,
+   "max_%": 377,
+   "min_%": -82
+  },
+  "peito_E": {
+   "estica>30_soma": 25,
+   "estica>30_pico": 6,
+   "quadro_pico": 9,
+   "encolhe<-30_soma": 0,
+   "max_%": 51,
+   "min_%": -28
+  }
+ },
+ "KQ_Levar_Golpe": {
+  "braco_D": {
+   "estica>30_soma": 214,
+   "estica>30_pico": 20,
+   "quadro_pico": 2,
+   "encolhe<-30_soma": 11,
+   "max_%": 281,
+   "min_%": -34
+  },
+  "braco_E": {
+   "estica>30_soma": 58,
+   "estica>30_pico": 6,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 115,
+   "max_%": 246,
+   "min_%": -73
+  },
+  "ombro_D": {
+   "estica>30_soma": 195,
+   "estica>30_pico": 20,
+   "quadro_pico": 3,
+   "encolhe<-30_soma": 0,
+   "max_%": 203,
+   "min_%": -22
+  },
+  "ombro_E": {
+   "estica>30_soma": 142,
+   "estica>30_pico": 14,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 36,
+   "max_%": 178,
+   "min_%": -86
+  },
+  "peito_D": {
+   "estica>30_soma": 88,
+   "estica>30_pico": 8,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 275,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 24,
+   "min_%": -21
+  }
+ },
+ "KQ_Mexer": {
+  "braco_D": {
+   "estica>30_soma": 931,
+   "estica>30_pico": 19,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 49,
+   "max_%": 281,
+   "min_%": -34
+  },
+  "braco_E": {
+   "estica>30_soma": 531,
+   "estica>30_pico": 23,
+   "quadro_pico": 22,
+   "encolhe<-30_soma": 376,
+   "max_%": 492,
+   "min_%": -93
+  },
+  "ombro_D": {
+   "estica>30_soma": 777,
+   "estica>30_pico": 16,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 179,
+   "min_%": -21
+  },
+  "ombro_E": {
+   "estica>30_soma": 1073,
+   "estica>30_pico": 43,
+   "quadro_pico": 17,
+   "encolhe<-30_soma": 384,
+   "max_%": 449,
+   "min_%": -90
+  },
+  "peito_D": {
+   "estica>30_soma": 392,
+   "estica>30_pico": 8,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 275,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 26,
+   "min_%": -13
+  }
+ },
+ "KQ_No_Ar": {
+  "braco_D": {
+   "estica>30_soma": 1435,
+   "estica>30_pico": 24,
+   "quadro_pico": 26,
+   "encolhe<-30_soma": 641,
+   "max_%": 375,
+   "min_%": -43
+  },
+  "braco_E": {
+   "estica>30_soma": 793,
+   "estica>30_pico": 13,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 488,
+   "max_%": 653,
+   "min_%": -70
+  },
+  "ombro_D": {
+   "estica>30_soma": 2374,
+   "estica>30_pico": 40,
+   "quadro_pico": 5,
+   "encolhe<-30_soma": 122,
+   "max_%": 247,
+   "min_%": -38
+  },
+  "ombro_E": {
+   "estica>30_soma": 2152,
+   "estica>30_pico": 36,
+   "quadro_pico": 8,
+   "encolhe<-30_soma": 677,
+   "max_%": 678,
+   "min_%": -73
+  },
+  "peito_D": {
+   "estica>30_soma": 610,
+   "estica>30_pico": 10,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 433,
+   "min_%": -26
+  },
+  "peito_E": {
+   "estica>30_soma": 122,
+   "estica>30_pico": 2,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 36,
+   "min_%": -18
+  }
+ },
+ "KQ_Parado": {
+  "braco_D": {
+   "estica>30_soma": 1159,
+   "estica>30_pico": 19,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 61,
+   "max_%": 280,
+   "min_%": -34
+  },
+  "braco_E": {
+   "estica>30_soma": 335,
+   "estica>30_pico": 6,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 649,
+   "max_%": 239,
+   "min_%": -63
+  },
+  "ombro_D": {
+   "estica>30_soma": 967,
+   "estica>30_pico": 16,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 178,
+   "min_%": -21
+  },
+  "ombro_E": {
+   "estica>30_soma": 848,
+   "estica>30_pico": 15,
+   "quadro_pico": 7,
+   "encolhe<-30_soma": 122,
+   "max_%": 165,
+   "min_%": -86
+  },
+  "peito_D": {
+   "estica>30_soma": 488,
+   "estica>30_pico": 8,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 273,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 18,
+   "min_%": -13
+  }
+ },
+ "KQ_Pousar": {
+  "braco_D": {
+   "estica>30_soma": 759,
+   "estica>30_pico": 29,
+   "quadro_pico": 9,
+   "encolhe<-30_soma": 175,
+   "max_%": 352,
+   "min_%": -71
+  },
+  "braco_E": {
+   "estica>30_soma": 245,
+   "estica>30_pico": 14,
+   "quadro_pico": 9,
+   "encolhe<-30_soma": 319,
+   "max_%": 643,
+   "min_%": -97
+  },
+  "ombro_D": {
+   "estica>30_soma": 1050,
+   "estica>30_pico": 45,
+   "quadro_pico": 8,
+   "encolhe<-30_soma": 9,
+   "max_%": 266,
+   "min_%": -34
+  },
+  "ombro_E": {
+   "estica>30_soma": 929,
+   "estica>30_pico": 53,
+   "quadro_pico": 9,
+   "encolhe<-30_soma": 275,
+   "max_%": 666,
+   "min_%": -93
+  },
+  "peito_D": {
+   "estica>30_soma": 346,
+   "estica>30_pico": 16,
+   "quadro_pico": 9,
+   "encolhe<-30_soma": 17,
+   "max_%": 404,
+   "min_%": -85
+  },
+  "peito_E": {
+   "estica>30_soma": 162,
+   "estica>30_pico": 15,
+   "quadro_pico": 11,
+   "encolhe<-30_soma": 6,
+   "max_%": 73,
+   "min_%": -33
+  }
+ },
+ "KQ_Sentado": {
+  "braco_D": {
+   "estica>30_soma": 943,
+   "estica>30_pico": 23,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 52,
+   "max_%": 227,
+   "min_%": -33
+  },
+  "braco_E": {
+   "estica>30_soma": 164,
+   "estica>30_pico": 4,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 258,
+   "max_%": 175,
+   "min_%": -56
+  },
+  "ombro_D": {
+   "estica>30_soma": 1078,
+   "estica>30_pico": 27,
+   "quadro_pico": 17,
+   "encolhe<-30_soma": 0,
+   "max_%": 239,
+   "min_%": -24
+  },
+  "ombro_E": {
+   "estica>30_soma": 296,
+   "estica>30_pico": 8,
+   "quadro_pico": 18,
+   "encolhe<-30_soma": 82,
+   "max_%": 134,
+   "min_%": -50
+  },
+  "peito_D": {
+   "estica>30_soma": 328,
+   "estica>30_pico": 8,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 215,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 17,
+   "min_%": -11
+  }
+ },
+ "KQ_Sentar": {
+  "braco_D": {
+   "estica>30_soma": 770,
+   "estica>30_pico": 27,
+   "quadro_pico": 16,
+   "encolhe<-30_soma": 97,
+   "max_%": 268,
+   "min_%": -53
+  },
+  "braco_E": {
+   "estica>30_soma": 131,
+   "estica>30_pico": 5,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 238,
+   "max_%": 236,
+   "min_%": -83
+  },
+  "ombro_D": {
+   "estica>30_soma": 893,
+   "estica>30_pico": 34,
+   "quadro_pico": 18,
+   "encolhe<-30_soma": 0,
+   "max_%": 250,
+   "min_%": -26
+  },
+  "ombro_E": {
+   "estica>30_soma": 270,
+   "estica>30_pico": 12,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 111,
+   "max_%": 196,
+   "min_%": -82
+  },
+  "peito_D": {
+   "estica>30_soma": 246,
+   "estica>30_pico": 8,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 8,
+   "max_%": 259,
+   "min_%": -44
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 18,
+   "min_%": -13
+  }
+ },
+ "KQ_Trotar": {
+  "braco_D": {
+   "estica>30_soma": 483,
+   "estica>30_pico": 29,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 63,
+   "max_%": 379,
+   "min_%": -52
+  },
+  "braco_E": {
+   "estica>30_soma": 153,
+   "estica>30_pico": 9,
+   "quadro_pico": 7,
+   "encolhe<-30_soma": 319,
+   "max_%": 422,
+   "min_%": -88
+  },
+  "ombro_D": {
+   "estica>30_soma": 875,
+   "estica>30_pico": 66,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 12,
+   "max_%": 300,
+   "min_%": -62
+  },
+  "ombro_E": {
+   "estica>30_soma": 530,
+   "estica>30_pico": 26,
+   "quadro_pico": 11,
+   "encolhe<-30_soma": 155,
+   "max_%": 359,
+   "min_%": -87
+  },
+  "peito_D": {
+   "estica>30_soma": 437,
+   "estica>30_pico": 26,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 40,
+   "max_%": 380,
+   "min_%": -46
+  },
+  "peito_E": {
+   "estica>30_soma": 119,
+   "estica>30_pico": 10,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 37,
+   "max_%": 68,
+   "min_%": -50
+  }
+ },
+ "Lingua_Lancar": {
+  "braco_D": {
+   "estica>30_soma": 812,
+   "estica>30_pico": 29,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 224,
+   "max_%": 379,
+   "min_%": -52
+  },
+  "braco_E": {
+   "estica>30_soma": 168,
+   "estica>30_pico": 6,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 392,
+   "max_%": 387,
+   "min_%": -79
+  },
+  "ombro_D": {
+   "estica>30_soma": 1848,
+   "estica>30_pico": 66,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 28,
+   "max_%": 300,
+   "min_%": -61
+  },
+  "ombro_E": {
+   "estica>30_soma": 700,
+   "estica>30_pico": 25,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 168,
+   "max_%": 346,
+   "min_%": -66
+  },
+  "peito_D": {
+   "estica>30_soma": 728,
+   "estica>30_pico": 26,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 28,
+   "max_%": 380,
+   "min_%": -33
+  },
+  "peito_E": {
+   "estica>30_soma": 280,
+   "estica>30_pico": 10,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 84,
+   "max_%": 49,
+   "min_%": -50
+  }
+ },
+ "O_Acenar": {
+  "braco_D": {
+   "estica>30_soma": 1466,
+   "estica>30_pico": 32,
+   "quadro_pico": 3,
+   "encolhe<-30_soma": 599,
+   "max_%": 575,
+   "min_%": -71
+  },
+  "braco_E": {
+   "estica>30_soma": 1225,
+   "estica>30_pico": 25,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 245,
+   "max_%": 476,
+   "min_%": -47
+  },
+  "ombro_D": {
+   "estica>30_soma": 1259,
+   "estica>30_pico": 28,
+   "quadro_pico": 4,
+   "encolhe<-30_soma": 511,
+   "max_%": 445,
+   "min_%": -89
+  },
+  "ombro_E": {
+   "estica>30_soma": 1225,
+   "estica>30_pico": 25,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 392,
+   "max_%": 755,
+   "min_%": -66
+  },
+  "peito_D": {
+   "estica>30_soma": 441,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 689,
+   "min_%": -23
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 19,
+   "min_%": -13
+  }
+ },
+ "O_Agachar": {
+  "braco_D": {
+   "estica>30_soma": 1398,
+   "estica>30_pico": 34,
+   "quadro_pico": 15,
+   "encolhe<-30_soma": 268,
+   "max_%": 732,
+   "min_%": -77
+  },
+  "braco_E": {
+   "estica>30_soma": 772,
+   "estica>30_pico": 25,
+   "quadro_pico": 38,
+   "encolhe<-30_soma": 298,
+   "max_%": 501,
+   "min_%": -92
+  },
+  "ombro_D": {
+   "estica>30_soma": 1350,
+   "estica>30_pico": 34,
+   "quadro_pico": 15,
+   "encolhe<-30_soma": 115,
+   "max_%": 553,
+   "min_%": -59
+  },
+  "ombro_E": {
+   "estica>30_soma": 1060,
+   "estica>30_pico": 31,
+   "quadro_pico": 36,
+   "encolhe<-30_soma": 141,
+   "max_%": 699,
+   "min_%": -86
+  },
+  "peito_D": {
+   "estica>30_soma": 575,
+   "estica>30_pico": 15,
+   "quadro_pico": 11,
+   "encolhe<-30_soma": 0,
+   "max_%": 801,
+   "min_%": -27
+  },
+  "peito_E": {
+   "estica>30_soma": 123,
+   "estica>30_pico": 7,
+   "quadro_pico": 12,
+   "encolhe<-30_soma": 1,
+   "max_%": 55,
+   "min_%": -30
+  }
+ },
+ "O_Andar": {
+  "braco_D": {
+   "estica>30_soma": 490,
+   "estica>30_pico": 21,
+   "quadro_pico": 5,
+   "encolhe<-30_soma": 17,
+   "max_%": 334,
+   "min_%": -39
+  },
+  "braco_E": {
+   "estica>30_soma": 130,
+   "estica>30_pico": 7,
+   "quadro_pico": 16,
+   "encolhe<-30_soma": 163,
+   "max_%": 230,
+   "min_%": -61
+  },
+  "ombro_D": {
+   "estica>30_soma": 363,
+   "estica>30_pico": 18,
+   "quadro_pico": 16,
+   "encolhe<-30_soma": 0,
+   "max_%": 212,
+   "min_%": -28
+  },
+  "ombro_E": {
+   "estica>30_soma": 277,
+   "estica>30_pico": 16,
+   "quadro_pico": 17,
+   "encolhe<-30_soma": 67,
+   "max_%": 251,
+   "min_%": -68
+  },
+  "peito_D": {
+   "estica>30_soma": 205,
+   "estica>30_pico": 9,
+   "quadro_pico": 4,
+   "encolhe<-30_soma": 0,
+   "max_%": 346,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 18,
+   "min_%": -11
+  }
+ },
+ "O_Apontar": {
+  "braco_D": {
+   "estica>30_soma": 1045,
+   "estica>30_pico": 32,
+   "quadro_pico": 12,
+   "encolhe<-30_soma": 442,
+   "max_%": 505,
+   "min_%": -75
+  },
+  "braco_E": {
+   "estica>30_soma": 734,
+   "estica>30_pico": 28,
+   "quadro_pico": 12,
+   "encolhe<-30_soma": 244,
+   "max_%": 678,
+   "min_%": -81
+  },
+  "ombro_D": {
+   "estica>30_soma": 1067,
+   "estica>30_pico": 35,
+   "quadro_pico": 12,
+   "encolhe<-30_soma": 222,
+   "max_%": 343,
+   "min_%": -82
+  },
+  "ombro_E": {
+   "estica>30_soma": 879,
+   "estica>30_pico": 42,
+   "quadro_pico": 10,
+   "encolhe<-30_soma": 172,
+   "max_%": 809,
+   "min_%": -84
+  },
+  "peito_D": {
+   "estica>30_soma": 330,
+   "estica>30_pico": 9,
+   "quadro_pico": 3,
+   "encolhe<-30_soma": 56,
+   "max_%": 579,
+   "min_%": -35
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 23,
+   "min_%": -15
+  }
+ },
+ "O_Correr": {
+  "braco_D": {
+   "estica>30_soma": 348,
+   "estica>30_pico": 22,
+   "quadro_pico": 10,
+   "encolhe<-30_soma": 40,
+   "max_%": 396,
+   "min_%": -49
+  },
+  "braco_E": {
+   "estica>30_soma": 192,
+   "estica>30_pico": 16,
+   "quadro_pico": 14,
+   "encolhe<-30_soma": 127,
+   "max_%": 274,
+   "min_%": -81
+  },
+  "ombro_D": {
+   "estica>30_soma": 294,
+   "estica>30_pico": 23,
+   "quadro_pico": 12,
+   "encolhe<-30_soma": 7,
+   "max_%": 266,
+   "min_%": -42
+  },
+  "ombro_E": {
+   "estica>30_soma": 224,
+   "estica>30_pico": 20,
+   "quadro_pico": 11,
+   "encolhe<-30_soma": 67,
+   "max_%": 384,
+   "min_%": -87
+  },
+  "peito_D": {
+   "estica>30_soma": 142,
+   "estica>30_pico": 9,
+   "quadro_pico": 1,
+   "encolhe<-30_soma": 0,
+   "max_%": 437,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 21,
+   "min_%": -11
+  }
+ },
+ "O_Duvida": {
+  "braco_D": {
+   "estica>30_soma": 952,
+   "estica>30_pico": 26,
+   "quadro_pico": 4,
+   "encolhe<-30_soma": 126,
+   "max_%": 509,
+   "min_%": -73
+  },
+  "braco_E": {
+   "estica>30_soma": 837,
+   "estica>30_pico": 27,
+   "quadro_pico": 9,
+   "encolhe<-30_soma": 218,
+   "max_%": 699,
+   "min_%": -93
+  },
+  "ombro_D": {
+   "estica>30_soma": 807,
+   "estica>30_pico": 22,
+   "quadro_pico": 2,
+   "encolhe<-30_soma": 199,
+   "max_%": 341,
+   "min_%": -46
+  },
+  "ombro_E": {
+   "estica>30_soma": 1169,
+   "estica>30_pico": 41,
+   "quadro_pico": 10,
+   "encolhe<-30_soma": 186,
+   "max_%": 850,
+   "min_%": -83
+  },
+  "peito_D": {
+   "estica>30_soma": 461,
+   "estica>30_pico": 11,
+   "quadro_pico": 12,
+   "encolhe<-30_soma": 88,
+   "max_%": 612,
+   "min_%": -71
+  },
+  "peito_E": {
+   "estica>30_soma": 36,
+   "estica>30_pico": 2,
+   "quadro_pico": 14,
+   "encolhe<-30_soma": 4,
+   "max_%": 39,
+   "min_%": -31
+  }
+ },
+ "O_Mostrar": {
+  "braco_D": {
+   "estica>30_soma": 1114,
+   "estica>30_pico": 28,
+   "quadro_pico": 22,
+   "encolhe<-30_soma": 264,
+   "max_%": 509,
+   "min_%": -78
+  },
+  "braco_E": {
+   "estica>30_soma": 1238,
+   "estica>30_pico": 32,
+   "quadro_pico": 11,
+   "encolhe<-30_soma": 223,
+   "max_%": 565,
+   "min_%": -92
+  },
+  "ombro_D": {
+   "estica>30_soma": 820,
+   "estica>30_pico": 22,
+   "quadro_pico": 8,
+   "encolhe<-30_soma": 125,
+   "max_%": 409,
+   "min_%": -64
+  },
+  "ombro_E": {
+   "estica>30_soma": 1198,
+   "estica>30_pico": 31,
+   "quadro_pico": 7,
+   "encolhe<-30_soma": 131,
+   "max_%": 880,
+   "min_%": -82
+  },
+  "peito_D": {
+   "estica>30_soma": 311,
+   "estica>30_pico": 9,
+   "quadro_pico": 6,
+   "encolhe<-30_soma": 28,
+   "max_%": 588,
+   "min_%": -59
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 19,
+   "min_%": -14
+  }
+ },
+ "O_Pensando": {
+  "braco_D": {
+   "estica>30_soma": 1614,
+   "estica>30_pico": 30,
+   "quadro_pico": 16,
+   "encolhe<-30_soma": 1080,
+   "max_%": 387,
+   "min_%": -88
+  },
+  "braco_E": {
+   "estica>30_soma": 975,
+   "estica>30_pico": 24,
+   "quadro_pico": 12,
+   "encolhe<-30_soma": 219,
+   "max_%": 585,
+   "min_%": -84
+  },
+  "ombro_D": {
+   "estica>30_soma": 1557,
+   "estica>30_pico": 33,
+   "quadro_pico": 16,
+   "encolhe<-30_soma": 333,
+   "max_%": 246,
+   "min_%": -81
+  },
+  "ombro_E": {
+   "estica>30_soma": 761,
+   "estica>30_pico": 31,
+   "quadro_pico": 12,
+   "encolhe<-30_soma": 34,
+   "max_%": 719,
+   "min_%": -82
+  },
+  "peito_D": {
+   "estica>30_soma": 532,
+   "estica>30_pico": 9,
+   "quadro_pico": 13,
+   "encolhe<-30_soma": 0,
+   "max_%": 419,
+   "min_%": -25
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 18,
+   "min_%": -11
+  }
+ },
+ "Parado": {
+  "braco_D": {
+   "estica>30_soma": 1069,
+   "estica>30_pico": 23,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 49,
+   "max_%": 314,
+   "min_%": -37
+  },
+  "braco_E": {
+   "estica>30_soma": 245,
+   "estica>30_pico": 5,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 379,
+   "max_%": 224,
+   "min_%": -48
+  },
+  "ombro_D": {
+   "estica>30_soma": 707,
+   "estica>30_pico": 15,
+   "quadro_pico": 26,
+   "encolhe<-30_soma": 0,
+   "max_%": 204,
+   "min_%": -21
+  },
+  "ombro_E": {
+   "estica>30_soma": 630,
+   "estica>30_pico": 15,
+   "quadro_pico": 31,
+   "encolhe<-30_soma": 60,
+   "max_%": 179,
+   "min_%": -69
+  },
+  "peito_D": {
+   "estica>30_soma": 392,
+   "estica>30_pico": 8,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 316,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 20,
+   "min_%": -15
+  }
+ },
+ "Piscar": {
+  "braco_D": {
+   "estica>30_soma": 161,
+   "estica>30_pico": 23,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 7,
+   "max_%": 310,
+   "min_%": -37
+  },
+  "braco_E": {
+   "estica>30_soma": 35,
+   "estica>30_pico": 5,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 49,
+   "max_%": 209,
+   "min_%": -45
+  },
+  "ombro_D": {
+   "estica>30_soma": 98,
+   "estica>30_pico": 14,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 201,
+   "min_%": -21
+  },
+  "ombro_E": {
+   "estica>30_soma": 84,
+   "estica>30_pico": 12,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 7,
+   "max_%": 172,
+   "min_%": -65
+  },
+  "peito_D": {
+   "estica>30_soma": 56,
+   "estica>30_pico": 8,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 310,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 19,
+   "min_%": -11
+  }
+ },
+ "Pose_Apresentacao": {
+  "braco_D": {
+   "estica>30_soma": 22,
+   "estica>30_pico": 22,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 4,
+   "max_%": 330,
+   "min_%": -46
+  },
+  "braco_E": {
+   "estica>30_soma": 7,
+   "estica>30_pico": 7,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 14,
+   "max_%": 412,
+   "min_%": -70
+  },
+  "ombro_D": {
+   "estica>30_soma": 24,
+   "estica>30_pico": 24,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 242,
+   "min_%": -21
+  },
+  "ombro_E": {
+   "estica>30_soma": 25,
+   "estica>30_pico": 25,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 6,
+   "max_%": 354,
+   "min_%": -57
+  },
+  "peito_D": {
+   "estica>30_soma": 9,
+   "estica>30_pico": 9,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 361,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 19,
+   "min_%": -11
+  }
+ },
+ "Pular": {
+  "braco_D": {
+   "estica>30_soma": 818,
+   "estica>30_pico": 30,
+   "quadro_pico": 12,
+   "encolhe<-30_soma": 229,
+   "max_%": 461,
+   "min_%": -87
+  },
+  "braco_E": {
+   "estica>30_soma": 475,
+   "estica>30_pico": 27,
+   "quadro_pico": 13,
+   "encolhe<-30_soma": 276,
+   "max_%": 655,
+   "min_%": -86
+  },
+  "ombro_D": {
+   "estica>30_soma": 757,
+   "estica>30_pico": 33,
+   "quadro_pico": 7,
+   "encolhe<-30_soma": 102,
+   "max_%": 323,
+   "min_%": -93
+  },
+  "ombro_E": {
+   "estica>30_soma": 757,
+   "estica>30_pico": 42,
+   "quadro_pico": 11,
+   "encolhe<-30_soma": 159,
+   "max_%": 979,
+   "min_%": -87
+  },
+  "peito_D": {
+   "estica>30_soma": 299,
+   "estica>30_pico": 9,
+   "quadro_pico": 10,
+   "encolhe<-30_soma": 0,
+   "max_%": 514,
+   "min_%": -22
+  },
+  "peito_E": {
+   "estica>30_soma": 0,
+   "estica>30_pico": 0,
+   "quadro_pico": 0,
+   "encolhe<-30_soma": 0,
+   "max_%": 21,
+   "min_%": -15
+  }
+ }
+}
