@@ -4,7 +4,7 @@
 
 **Candidata experimental preferida: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (G25, aprovada como candidata em 22/12, **não incorporada**). Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
 
-**Diagnóstico das pernas** (22/12, só leitura): `pernas/diagnostico/RELATORIO.md`. As medições das 43 animações anteriores a ele não zeravam a pose entre as ações; os números corrigidos estão em `fechamento_superior/RELATORIO.md`.
+**Diagnóstico das pernas** (22/12, só leitura): `pernas/diagnostico/RELATORIO.md`. **Etapa 1 das pernas** (joelhos das KQ, cópia experimental, não incorporada): `pernas/etapa1/RELATORIO.md`. As medições das 43 animações anteriores a ele não zeravam a pose entre as ações; os números corrigidos estão em `fechamento_superior/RELATORIO.md`.
 
 O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_v9_O_corrigido_e1e3c.blend` (etapas 1 a 3c). A etapa 4a, em avaliação, está em `kumo_v9_O_corrigido_e1e4a.blend`.
 
