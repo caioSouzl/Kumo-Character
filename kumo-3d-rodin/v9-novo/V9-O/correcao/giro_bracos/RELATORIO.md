@@ -42,8 +42,9 @@ Entre um quadro e outro, a curva pode se afastar do original: quase sempre menos
 | Arestas esticadas no tronco | 8399 | 10874 | 7436 |
 | Barbatana da axila | tem | não tem | não tem |
 
-- **Ficaram limpas:** Parado, KQ_Parado, Caminhar, O_Andar e Acenar.
-- **Quase limpas:** Correr (17 → 7 quadros), Pular (28 → 4), O_Apontar (37 → 1), O_Correr (10 → 3).
+- **Braços e mãos sem nada além de 15 mm:** Parado, KQ_Parado, Caminhar e O_Andar. Acenar já estava assim na G25 e continua.
+- Nessas ações ainda há contato em pernas ou cauda (15 a 26 mm), igual ao original. Não faz parte deste passo.
+- **Braços e mãos quase sem contato:** Correr (17 → 7 quadros), Pular (28 → 4), O_Apontar (37 → 1, mas com 45 mm nesse quadro), O_Correr (10 → 3).
 - **A sua leitura se confirma em parte:** 32% do esticamento do tronco na G25 vinha da conversão errada, não dos pesos. O resto continua existindo.
 - As correções anteriores não se perderam: a barbatana do original não voltou.
 
