@@ -2,6 +2,8 @@
 
 Investigação só em cópias da C_r20. A C_r20, a ABCD e o e1e6 não mudaram. Nada foi incorporado.
 
+> **Nota (22/12):** as contagens abaixo foram feitas sem zerar a pose entre as ações. A decisão não muda. Números corrigidos: `../../fechamento_superior/RELATORIO.md`.
+
 ## Decisão do Caio (22/12): foco encerrado
 - **A G25 é a candidata experimental preferida**, no lugar da C_r20. **Não é a versão oficial:** a referência continua sendo o e1e6, e a G25 não foi incorporada.
 - Arquivo: `V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, exatamente como foi testado.

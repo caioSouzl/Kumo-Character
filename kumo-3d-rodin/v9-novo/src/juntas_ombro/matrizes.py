@@ -1,4 +1,5 @@
-"""Matrizes de deformação dos ossos em todos os quadros das 43 animações (só leitura).
+"""SUBSTITUÍDO por ../pernas/matrizes_limpas.py: este não zera a pose entre ações e contamina ossos sem chaves.
+Matrizes de deformação dos ossos em todos os quadros das 43 animações (só leitura).
 blender -b <arquivo.blend> --python src/juntas_ombro/matrizes.py -- <saida.npz>
   Mesma ordem de quadros de conferir_pescoco_peito.py (ações na ordem do arquivo, quadro a quadro), rig como está.
   Grava, para cada grupo de vértices que é osso: pose.matrix @ matrix_local⁻¹ (o que o modificador Armature aplica),

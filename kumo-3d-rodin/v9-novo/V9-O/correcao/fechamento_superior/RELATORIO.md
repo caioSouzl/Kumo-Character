@@ -14,6 +14,33 @@
 
 A G25 é o e1e6 com os pesos de 105 vértices refeitos (z 0,888 a 1,08), só em `chest`, `spine`, `shoulder` e `upper_arm`. Malha, UVs, materiais, ossos, ações, cabeça, cauda, `thigh.L` e as seis corretivas são iguais (`integridade_G25_vs_e1e6.json`).
 
+## Correção dos números (22/12)
+Os números abaixo desta seção foram medidos sem zerar a pose entre as ações: ossos sem chaves herdavam o giro da ação anterior. **Era erro da medição; o modelo e as fotos estão certos.** Valem estes:
+
+| Tronco de cima e braços | Original | e1e6 | G25 |
+|---|---|---|---|
+| Arestas crônicas | 0 | 13 | **0** |
+| Quadros com aresta >100% | 11 557 | 30 768 | **12 484** |
+| Maior esticamento | 381% | 979% | **446%** |
+| Arestas >30% | 56 055 | 93 913 | 87 000 |
+| Cruzamentos: dobra local | 5 696 | 32 625 | 18 264 |
+| Cruzamentos: contato entre partes | 3 407 | 10 761 | 10 243 |
+
+Por região (>30% / >100% / dobras, `fechamento_limpo.json`):
+
+| Região | Original | e1e6 | G25 |
+|---|---|---|---|
+| Pescoço | 216 / 0 / 0 | 171 / 0 / 0 | 171 / 0 / 0 |
+| Peito e costas | 1 084 / 0 / 21 | 445 / 0 / 0 | 565 / 0 / 0 |
+| Ombro e axila D | 23 762 / 5 079 / 7 244 | 56 146 / 20 336 / 21 278 | 50 986 / 6 555 / 10 222 |
+| Ombro e axila E | 21 737 / 5 194 / 2 942 | 31 616 / 10 158 / 8 154 | 29 772 / 5 871 / 5 916 |
+| Cotovelo D | 7 016 / 189 / 506 | 2 493 / 0 / 72 | 2 493 / 0 / 72 |
+| Cotovelo E | 4 475 / 0 / 109 | 2 857 / 0 / 206 | 2 857 / 0 / 206 |
+
+- **As decisões não mudam.** A G25 continua melhor que o e1e6 e que a C_r20, e nenhuma das 43 animações ganha arestas >100% com ela.
+- A lista de dobras a mais da G25 (foco G) não foi refeita com a medida nova.
+- A tabela das pernas foi substituída por `../pernas/diagnostico/RELATORIO.md`.
+
 ## Resultado
 **A parte superior está estável o bastante para seguir para as pernas.** Ela não está perfeita: restam amassados pequenos nas axilas, listados em "Pendente".
 
