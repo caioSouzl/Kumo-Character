@@ -1,0 +1,1063 @@
+{
+ "poses": 312,
+ "pares": 104,
+ "orig": {
+  "poses_acima_15": 52,
+  "acima_40": 42,
+  "pior": 127
+ },
+ "G25": {
+  "poses_acima_15": 156,
+  "acima_40": 115,
+  "pior": 136
+ },
+ "g1": {
+  "poses_acima_15": 50,
+  "acima_40": 37,
+  "pior": 131
+ },
+ "salto": {
+  "Parado > Acenar": [
+   101.0,
+   101.0,
+   101.0
+  ],
+  "Parado > Apontar": [
+   12.1,
+   12.1,
+   12.1
+  ],
+  "Parado > Boca_Abrir": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cair": [
+   140.8,
+   140.8,
+   140.8
+  ],
+  "Parado > Caminhar": [
+   24.6,
+   24.6,
+   24.6
+  ],
+  "Parado > Cauda_Alegre": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cauda_Balanco": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cauda_Contracao": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cauda_Curiosa": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cauda_Curva": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cauda_Esticar": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cauda_Extensao": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cauda_Irritada": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cauda_Medo": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cauda_Onda": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Cauda_Repouso": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Comemorar": [
+   17.5,
+   17.5,
+   17.5
+  ],
+  "Parado > Correr": [
+   69.6,
+   69.6,
+   69.6
+  ],
+  "Parado > KQ_Andar": [
+   35.1,
+   35.1,
+   35.1
+  ],
+  "Parado > KQ_Conversar": [
+   82.0,
+   82.0,
+   82.0
+  ],
+  "Parado > KQ_Dancar": [
+   54.8,
+   54.8,
+   54.8
+  ],
+  "Parado > KQ_Levantar": [
+   54.0,
+   54.0,
+   54.0
+  ],
+  "Parado > KQ_Levar_Golpe": [
+   8.9,
+   8.9,
+   8.9
+  ],
+  "Parado > KQ_Mexer": [
+   25.9,
+   25.9,
+   25.9
+  ],
+  "Parado > KQ_No_Ar": [
+   53.0,
+   53.0,
+   53.0
+  ],
+  "Parado > KQ_Parado": [
+   12.1,
+   12.1,
+   12.1
+  ],
+  "Parado > KQ_Pousar": [
+   54.3,
+   54.3,
+   54.3
+  ],
+  "Parado > KQ_Sentado": [
+   55.7,
+   55.7,
+   55.7
+  ],
+  "Parado > KQ_Sentar": [
+   19.4,
+   19.4,
+   19.4
+  ],
+  "Parado > KQ_Trotar": [
+   77.6,
+   77.6,
+   77.6
+  ],
+  "Parado > Lingua_Lancar": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > O_Acenar": [
+   133.0,
+   133.0,
+   133.0
+  ],
+  "Parado > O_Agachar": [
+   12.1,
+   12.1,
+   12.1
+  ],
+  "Parado > O_Andar": [
+   15.9,
+   15.9,
+   15.9
+  ],
+  "Parado > O_Apontar": [
+   12.1,
+   12.1,
+   12.1
+  ],
+  "Parado > O_Correr": [
+   83.0,
+   83.0,
+   83.0
+  ],
+  "Parado > O_Duvida": [
+   12.1,
+   12.1,
+   12.1
+  ],
+  "Parado > O_Mostrar": [
+   12.1,
+   12.1,
+   12.1
+  ],
+  "Parado > O_Pensando": [
+   12.1,
+   12.1,
+   12.1
+  ],
+  "Parado > Piscar": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Parado > Pose_Apresentacao": [
+   26.7,
+   26.7,
+   26.7
+  ],
+  "Parado > Pular": [
+   12.1,
+   12.1,
+   12.1
+  ],
+  "Acenar > Parado": [
+   101.0,
+   101.0,
+   101.0
+  ],
+  "Apontar > Parado": [
+   82.8,
+   82.8,
+   82.8
+  ],
+  "Boca_Abrir > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cair > Parado": [
+   140.8,
+   140.8,
+   140.8
+  ],
+  "Caminhar > Parado": [
+   24.6,
+   24.6,
+   24.6
+  ],
+  "Cauda_Alegre > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cauda_Balanco > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cauda_Contracao > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cauda_Curiosa > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cauda_Curva > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cauda_Esticar > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cauda_Extensao > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cauda_Irritada > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cauda_Medo > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cauda_Onda > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Cauda_Repouso > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Comemorar > Parado": [
+   17.5,
+   17.5,
+   17.5
+  ],
+  "Correr > Parado": [
+   69.6,
+   69.6,
+   69.6
+  ],
+  "KQ_Andar > Parado": [
+   34.8,
+   34.8,
+   34.8
+  ],
+  "KQ_Conversar > Parado": [
+   82.2,
+   82.2,
+   82.2
+  ],
+  "KQ_Dancar > Parado": [
+   54.8,
+   54.8,
+   54.8
+  ],
+  "KQ_Levantar > Parado": [
+   24.8,
+   24.8,
+   24.8
+  ],
+  "KQ_Levar_Golpe > Parado": [
+   13.9,
+   13.9,
+   13.9
+  ],
+  "KQ_Mexer > Parado": [
+   25.9,
+   25.9,
+   25.9
+  ],
+  "KQ_No_Ar > Parado": [
+   53.0,
+   53.0,
+   53.0
+  ],
+  "KQ_Parado > Parado": [
+   11.8,
+   11.8,
+   11.8
+  ],
+  "KQ_Pousar > Parado": [
+   16.2,
+   16.2,
+   16.2
+  ],
+  "KQ_Sentado > Parado": [
+   55.7,
+   55.7,
+   55.7
+  ],
+  "KQ_Sentar > Parado": [
+   53.4,
+   53.4,
+   53.4
+  ],
+  "KQ_Trotar > Parado": [
+   77.6,
+   77.6,
+   77.6
+  ],
+  "Lingua_Lancar > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "O_Acenar > Parado": [
+   133.0,
+   133.0,
+   133.0
+  ],
+  "O_Agachar > Parado": [
+   10.9,
+   10.9,
+   10.9
+  ],
+  "O_Andar > Parado": [
+   15.9,
+   15.9,
+   15.9
+  ],
+  "O_Apontar > Parado": [
+   112.4,
+   112.4,
+   112.4
+  ],
+  "O_Correr > Parado": [
+   83.0,
+   83.0,
+   83.0
+  ],
+  "O_Duvida > Parado": [
+   96.1,
+   96.1,
+   96.1
+  ],
+  "O_Mostrar > Parado": [
+   113.6,
+   113.6,
+   113.6
+  ],
+  "O_Pensando > Parado": [
+   165.2,
+   165.2,
+   165.2
+  ],
+  "Piscar > Parado": [
+   12.1,
+   53.6,
+   12.1
+  ],
+  "Pose_Apresentacao > Parado": [
+   26.7,
+   26.7,
+   26.7
+  ],
+  "Pular > Parado": [
+   12.1,
+   12.1,
+   12.1
+  ],
+  "Caminhar > Correr": [
+   55.0,
+   55.0,
+   55.0
+  ],
+  "Correr > Pular": [
+   79.7,
+   79.7,
+   79.7
+  ],
+  "Pular > Caminhar": [
+   25.0,
+   25.0,
+   25.0
+  ],
+  "Caminhar > Piscar": [
+   25.0,
+   54.5,
+   25.0
+  ],
+  "KQ_Parado > KQ_Sentar": [
+   11.7,
+   11.7,
+   11.7
+  ],
+  "KQ_Sentar > KQ_Sentado": [
+   14.8,
+   14.8,
+   14.8
+  ],
+  "KQ_Sentado > KQ_Levantar": [
+   4.3,
+   4.3,
+   4.3
+  ],
+  "KQ_Levantar > KQ_Parado": [
+   19.9,
+   19.9,
+   19.9
+  ],
+  "KQ_Parado > KQ_Andar": [
+   29.0,
+   29.0,
+   29.0
+  ],
+  "KQ_Andar > KQ_Trotar": [
+   72.3,
+   72.3,
+   72.3
+  ],
+  "KQ_Trotar > KQ_No_Ar": [
+   71.1,
+   71.1,
+   71.1
+  ],
+  "KQ_No_Ar > KQ_Pousar": [
+   9.6,
+   9.6,
+   9.6
+  ],
+  "KQ_Pousar > KQ_Parado": [
+   9.1,
+   9.1,
+   9.1
+  ],
+  "KQ_Parado > KQ_Conversar": [
+   74.8,
+   74.8,
+   74.8
+  ],
+  "KQ_Parado > KQ_Mexer": [
+   16.9,
+   16.9,
+   16.9
+  ],
+  "KQ_Parado > KQ_Levar_Golpe": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "O_Andar > O_Correr": [
+   68.1,
+   68.1,
+   68.1
+  ],
+  "O_Andar > O_Acenar": [
+   142.0,
+   142.0,
+   142.0
+  ],
+  "O_Pensando > O_Duvida": [
+   172.6,
+   172.6,
+   172.6
+  ],
+  "Piscar > KQ_Parado": [
+   0.0,
+   46.9,
+   0.0
+  ]
+ },
+ "por_par_mm": {
+  "Parado > Acenar": [
+   17,
+   14,
+   11
+  ],
+  "Parado > Apontar": [
+   0,
+   49,
+   0
+  ],
+  "Parado > Boca_Abrir": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cair": [
+   57,
+   17,
+   11
+  ],
+  "Parado > Caminhar": [
+   0,
+   58,
+   0
+  ],
+  "Parado > Cauda_Alegre": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cauda_Balanco": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cauda_Contracao": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cauda_Curiosa": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cauda_Curva": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cauda_Esticar": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cauda_Extensao": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cauda_Irritada": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cauda_Medo": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cauda_Onda": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Cauda_Repouso": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Comemorar": [
+   0,
+   6,
+   0
+  ],
+  "Parado > Correr": [
+   11,
+   59,
+   12
+  ],
+  "Parado > KQ_Andar": [
+   49,
+   10,
+   34
+  ],
+  "Parado > KQ_Conversar": [
+   113,
+   126,
+   115
+  ],
+  "Parado > KQ_Dancar": [
+   56,
+   11,
+   42
+  ],
+  "Parado > KQ_Levantar": [
+   45,
+   21,
+   41
+  ],
+  "Parado > KQ_Levar_Golpe": [
+   0,
+   46,
+   0
+  ],
+  "Parado > KQ_Mexer": [
+   0,
+   46,
+   0
+  ],
+  "Parado > KQ_No_Ar": [
+   92,
+   114,
+   98
+  ],
+  "Parado > KQ_Parado": [
+   0,
+   49,
+   0
+  ],
+  "Parado > KQ_Pousar": [
+   88,
+   112,
+   93
+  ],
+  "Parado > KQ_Sentado": [
+   52,
+   36,
+   51
+  ],
+  "Parado > KQ_Sentar": [
+   0,
+   46,
+   0
+  ],
+  "Parado > KQ_Trotar": [
+   89,
+   94,
+   87
+  ],
+  "Parado > Lingua_Lancar": [
+   0,
+   5,
+   0
+  ],
+  "Parado > O_Acenar": [
+   11,
+   20,
+   15
+  ],
+  "Parado > O_Agachar": [
+   0,
+   49,
+   0
+  ],
+  "Parado > O_Andar": [
+   0,
+   19,
+   0
+  ],
+  "Parado > O_Apontar": [
+   0,
+   49,
+   0
+  ],
+  "Parado > O_Correr": [
+   0,
+   6,
+   0
+  ],
+  "Parado > O_Duvida": [
+   0,
+   49,
+   0
+  ],
+  "Parado > O_Mostrar": [
+   0,
+   49,
+   0
+  ],
+  "Parado > O_Pensando": [
+   0,
+   49,
+   0
+  ],
+  "Parado > Piscar": [
+   0,
+   5,
+   0
+  ],
+  "Parado > Pose_Apresentacao": [
+   20,
+   78,
+   21
+  ],
+  "Parado > Pular": [
+   0,
+   49,
+   0
+  ],
+  "Acenar > Parado": [
+   17,
+   14,
+   11
+  ],
+  "Apontar > Parado": [
+   11,
+   10,
+   7
+  ],
+  "Boca_Abrir > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cair > Parado": [
+   57,
+   17,
+   11
+  ],
+  "Caminhar > Parado": [
+   0,
+   58,
+   0
+  ],
+  "Cauda_Alegre > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cauda_Balanco > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cauda_Contracao > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cauda_Curiosa > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cauda_Curva > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cauda_Esticar > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cauda_Extensao > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cauda_Irritada > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cauda_Medo > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cauda_Onda > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Cauda_Repouso > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Comemorar > Parado": [
+   0,
+   6,
+   0
+  ],
+  "Correr > Parado": [
+   11,
+   59,
+   12
+  ],
+  "KQ_Andar > Parado": [
+   47,
+   10,
+   34
+  ],
+  "KQ_Conversar > Parado": [
+   115,
+   127,
+   116
+  ],
+  "KQ_Dancar > Parado": [
+   56,
+   11,
+   42
+  ],
+  "KQ_Levantar > Parado": [
+   0,
+   46,
+   0
+  ],
+  "KQ_Levar_Golpe > Parado": [
+   0,
+   50,
+   0
+  ],
+  "KQ_Mexer > Parado": [
+   0,
+   46,
+   0
+  ],
+  "KQ_No_Ar > Parado": [
+   92,
+   114,
+   98
+  ],
+  "KQ_Parado > Parado": [
+   0,
+   49,
+   0
+  ],
+  "KQ_Pousar > Parado": [
+   0,
+   46,
+   12
+  ],
+  "KQ_Sentado > Parado": [
+   52,
+   36,
+   51
+  ],
+  "KQ_Sentar > Parado": [
+   44,
+   21,
+   39
+  ],
+  "KQ_Trotar > Parado": [
+   89,
+   95,
+   87
+  ],
+  "Lingua_Lancar > Parado": [
+   0,
+   5,
+   0
+  ],
+  "O_Acenar > Parado": [
+   11,
+   20,
+   15
+  ],
+  "O_Agachar > Parado": [
+   0,
+   50,
+   0
+  ],
+  "O_Andar > Parado": [
+   0,
+   19,
+   0
+  ],
+  "O_Apontar > Parado": [
+   11,
+   15,
+   0
+  ],
+  "O_Correr > Parado": [
+   0,
+   6,
+   0
+  ],
+  "O_Duvida > Parado": [
+   0,
+   48,
+   29
+  ],
+  "O_Mostrar > Parado": [
+   16,
+   10,
+   20
+  ],
+  "O_Pensando > Parado": [
+   11,
+   5,
+   11
+  ],
+  "Piscar > Parado": [
+   0,
+   5,
+   0
+  ],
+  "Pose_Apresentacao > Parado": [
+   20,
+   78,
+   21
+  ],
+  "Pular > Parado": [
+   0,
+   49,
+   0
+  ],
+  "Caminhar > Correr": [
+   26,
+   69,
+   20
+  ],
+  "Correr > Pular": [
+   11,
+   66,
+   12
+  ],
+  "Pular > Caminhar": [
+   0,
+   62,
+   0
+  ],
+  "Caminhar > Piscar": [
+   0,
+   39,
+   0
+  ],
+  "KQ_Parado > KQ_Sentar": [
+   0,
+   53,
+   0
+  ],
+  "KQ_Sentar > KQ_Sentado": [
+   88,
+   64,
+   85
+  ],
+  "KQ_Sentado > KQ_Levantar": [
+   88,
+   65,
+   85
+  ],
+  "KQ_Levantar > KQ_Parado": [
+   0,
+   53,
+   0
+  ],
+  "KQ_Parado > KQ_Andar": [
+   51,
+   41,
+   49
+  ],
+  "KQ_Andar > KQ_Trotar": [
+   116,
+   92,
+   109
+  ],
+  "KQ_Trotar > KQ_No_Ar": [
+   125,
+   132,
+   126
+  ],
+  "KQ_No_Ar > KQ_Pousar": [
+   127,
+   136,
+   131
+  ],
+  "KQ_Pousar > KQ_Parado": [
+   0,
+   53,
+   13
+  ],
+  "KQ_Parado > KQ_Conversar": [
+   123,
+   136,
+   126
+  ],
+  "KQ_Parado > KQ_Mexer": [
+   0,
+   51,
+   0
+  ],
+  "KQ_Parado > KQ_Levar_Golpe": [
+   0,
+   52,
+   0
+  ],
+  "O_Andar > O_Correr": [
+   0,
+   19,
+   0
+  ],
+  "O_Andar > O_Acenar": [
+   11,
+   20,
+   15
+  ],
+  "O_Pensando > O_Duvida": [
+   11,
+   6,
+   12
+  ],
+  "Piscar > KQ_Parado": [
+   0,
+   37,
+   0
+  ]
+ }
+}

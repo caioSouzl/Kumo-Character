@@ -1,0 +1,1454 @@
+{
+ "total": {
+  "original": {
+   "limpos": 690,
+   "graves": 506,
+   "area_cm2": 565
+  },
+  "G25": {
+   "limpos": 458,
+   "graves": 705,
+   "area_cm2": 634
+  },
+  "corrigida": {
+   "limpos": 690,
+   "graves": 512,
+   "area_cm2": 586
+  },
+  "corrigida_sem_limites": {
+   "limpos": 690,
+   "graves": 512,
+   "area_cm2": 589
+  }
+ },
+ "por_regiao": {
+  "braço no tronco": {
+   "original": [
+    496,
+    407,
+    186
+   ],
+   "G25": [
+    666,
+    556,
+    188
+   ],
+   "corrigida": [
+    408,
+    360,
+    188
+   ],
+   "corrigida_sem_limites": [
+    408,
+    360,
+    188
+   ]
+  },
+  "mão na cabeça": {
+   "original": [
+    75,
+    30,
+    68
+   ],
+   "G25": [
+    91,
+    55,
+    64
+   ],
+   "corrigida": [
+    142,
+    97,
+    82
+   ],
+   "corrigida_sem_limites": [
+    142,
+    97,
+    82
+   ]
+  },
+  "mão na perna": {
+   "original": [
+    101,
+    81,
+    94
+   ],
+   "G25": [
+    114,
+    90,
+    86
+   ],
+   "corrigida": [
+    80,
+    52,
+    94
+   ],
+   "corrigida_sem_limites": [
+    79,
+    52,
+    94
+   ]
+  },
+  "um braço no outro": {
+   "original": [
+    61,
+    57,
+    174
+   ],
+   "G25": [
+    51,
+    51,
+    182
+   ],
+   "corrigida": [
+    33,
+    33,
+    182
+   ],
+   "corrigida_sem_limites": [
+    33,
+    33,
+    182
+   ]
+  },
+  "axila e ombro": {
+   "original": [
+    503,
+    364,
+    83
+   ],
+   "G25": [
+    771,
+    476,
+    102
+   ],
+   "corrigida": [
+    479,
+    297,
+    88
+   ],
+   "corrigida_sem_limites": [
+    479,
+    291,
+    88
+   ]
+  },
+  "cotovelo e punho": {
+   "original": [
+    483,
+    433,
+    134
+   ],
+   "G25": [
+    737,
+    578,
+    132
+   ],
+   "corrigida": [
+    520,
+    422,
+    136
+   ],
+   "corrigida_sem_limites": [
+    520,
+    422,
+    136
+   ]
+  },
+  "dedos": {
+   "original": [
+    377,
+    310,
+    172
+   ],
+   "G25": [
+    406,
+    313,
+    179
+   ],
+   "corrigida": [
+    419,
+    368,
+    184
+   ],
+   "corrigida_sem_limites": [
+    422,
+    368,
+    184
+   ]
+  },
+  "quadril e virilha": {
+   "original": [
+    285,
+    116,
+    91
+   ],
+   "G25": [
+    281,
+    111,
+    91
+   ],
+   "corrigida": [
+    272,
+    115,
+    91
+   ],
+   "corrigida_sem_limites": [
+    270,
+    115,
+    91
+   ]
+  },
+  "joelho e tornozelo": {
+   "original": [
+    302,
+    207,
+    106
+   ],
+   "G25": [
+    301,
+    207,
+    106
+   ],
+   "corrigida": [
+    299,
+    207,
+    106
+   ],
+   "corrigida_sem_limites": [
+    299,
+    207,
+    106
+   ]
+  },
+  "uma perna na outra": {
+   "original": [
+    3,
+    0,
+    29
+   ],
+   "G25": [
+    3,
+    0,
+    29
+   ],
+   "corrigida": [
+    3,
+    0,
+    29
+   ],
+   "corrigida_sem_limites": [
+    3,
+    0,
+    29
+   ]
+  },
+  "perna na cauda": {
+   "original": [
+    75,
+    70,
+    81
+   ],
+   "G25": [
+    75,
+    70,
+    81
+   ],
+   "corrigida": [
+    75,
+    70,
+    81
+   ],
+   "corrigida_sem_limites": [
+    75,
+    70,
+    81
+   ]
+  },
+  "cauda": {
+   "original": [
+    328,
+    123,
+    75
+   ],
+   "G25": [
+    328,
+    123,
+    75
+   ],
+   "corrigida": [
+    328,
+    123,
+    75
+   ],
+   "corrigida_sem_limites": [
+    328,
+    123,
+    75
+   ]
+  },
+  "pescoço": {
+   "original": [
+    32,
+    3,
+    45
+   ],
+   "G25": [
+    34,
+    26,
+    78
+   ],
+   "corrigida": [
+    88,
+    32,
+    81
+   ],
+   "corrigida_sem_limites": [
+    88,
+    32,
+    81
+   ]
+  },
+  "cabeça e boca": {
+   "original": [
+    849,
+    109,
+    66
+   ],
+   "G25": [
+    849,
+    110,
+    63
+   ],
+   "corrigida": [
+    849,
+    143,
+    64
+   ],
+   "corrigida_sem_limites": [
+    849,
+    143,
+    64
+   ]
+  }
+ },
+ "por_acao": {
+  "Acenar": {
+   "original": [
+    49,
+    49,
+    53,
+    23
+   ],
+   "G25": [
+    0,
+    49,
+    9,
+    0
+   ],
+   "corrigida": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    49,
+    0,
+    0
+   ]
+  },
+  "Apontar": {
+   "original": [
+    22,
+    31,
+    22,
+    4
+   ],
+   "G25": [
+    30,
+    31,
+    51,
+    51
+   ],
+   "corrigida": [
+    22,
+    31,
+    18,
+    4
+   ],
+   "corrigida_sem_limites": [
+    22,
+    31,
+    18,
+    4
+   ]
+  },
+  "Boca_Abrir": {
+   "original": [
+    0,
+    26,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    26,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    26,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    26,
+    0,
+    0
+   ]
+  },
+  "Cair": {
+   "original": [
+    25,
+    25,
+    63,
+    104
+   ],
+   "G25": [
+    15,
+    25,
+    64,
+    47
+   ],
+   "corrigida": [
+    19,
+    25,
+    81,
+    134
+   ],
+   "corrigida_sem_limites": [
+    19,
+    25,
+    81,
+    134
+   ]
+  },
+  "Caminhar": {
+   "original": [
+    0,
+    25,
+    10,
+    0
+   ],
+   "G25": [
+    25,
+    25,
+    63,
+    245
+   ],
+   "corrigida": [
+    0,
+    25,
+    9,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    25,
+    9,
+    0
+   ]
+  },
+  "Cauda_Alegre": {
+   "original": [
+    0,
+    25,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    25,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    25,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    25,
+    0,
+    0
+   ]
+  },
+  "Cauda_Balanco": {
+   "original": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    49,
+    0,
+    0
+   ]
+  },
+  "Cauda_Contracao": {
+   "original": [
+    0,
+    13,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    13,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    13,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    13,
+    0,
+    0
+   ]
+  },
+  "Cauda_Curiosa": {
+   "original": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    49,
+    0,
+    0
+   ]
+  },
+  "Cauda_Curva": {
+   "original": [
+    0,
+    64,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    64,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    64,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    64,
+    0,
+    0
+   ]
+  },
+  "Cauda_Esticar": {
+   "original": [
+    0,
+    36,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    36,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    36,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    36,
+    0,
+    0
+   ]
+  },
+  "Cauda_Extensao": {
+   "original": [
+    0,
+    25,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    25,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    25,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    25,
+    0,
+    0
+   ]
+  },
+  "Cauda_Irritada": {
+   "original": [
+    0,
+    25,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    25,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    25,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    25,
+    0,
+    0
+   ]
+  },
+  "Cauda_Medo": {
+   "original": [
+    0,
+    37,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    37,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    37,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    37,
+    0,
+    0
+   ]
+  },
+  "Cauda_Onda": {
+   "original": [
+    0,
+    48,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    48,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    48,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    48,
+    0,
+    0
+   ]
+  },
+  "Cauda_Repouso": {
+   "original": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    49,
+    0,
+    0
+   ]
+  },
+  "Comemorar": {
+   "original": [
+    22,
+    37,
+    63,
+    70
+   ],
+   "G25": [
+    17,
+    37,
+    86,
+    121
+   ],
+   "corrigida": [
+    17,
+    37,
+    72,
+    80
+   ],
+   "corrigida_sem_limites": [
+    17,
+    37,
+    72,
+    80
+   ]
+  },
+  "Correr": {
+   "original": [
+    5,
+    17,
+    30,
+    10
+   ],
+   "G25": [
+    17,
+    17,
+    73,
+    292
+   ],
+   "corrigida": [
+    7,
+    17,
+    33,
+    9
+   ],
+   "corrigida_sem_limites": [
+    7,
+    17,
+    33,
+    9
+   ]
+  },
+  "KQ_Andar": {
+   "original": [
+    13,
+    32,
+    72,
+    145
+   ],
+   "G25": [
+    16,
+    32,
+    65,
+    135
+   ],
+   "corrigida": [
+    13,
+    32,
+    69,
+    144
+   ],
+   "corrigida_sem_limites": [
+    13,
+    32,
+    69,
+    144
+   ]
+  },
+  "KQ_Conversar": {
+   "original": [
+    71,
+    71,
+    185,
+    3405
+   ],
+   "G25": [
+    71,
+    71,
+    186,
+    3503
+   ],
+   "corrigida": [
+    71,
+    71,
+    187,
+    3271
+   ],
+   "corrigida_sem_limites": [
+    71,
+    71,
+    187,
+    3317
+   ]
+  },
+  "KQ_Dancar": {
+   "original": [
+    22,
+    25,
+    86,
+    305
+   ],
+   "G25": [
+    24,
+    25,
+    57,
+    176
+   ],
+   "corrigida": [
+    19,
+    25,
+    83,
+    259
+   ],
+   "corrigida_sem_limites": [
+    19,
+    25,
+    83,
+    259
+   ]
+  },
+  "KQ_Levantar": {
+   "original": [
+    22,
+    26,
+    185,
+    1630
+   ],
+   "G25": [
+    26,
+    26,
+    183,
+    1932
+   ],
+   "corrigida": [
+    22,
+    26,
+    188,
+    1668
+   ],
+   "corrigida_sem_limites": [
+    22,
+    26,
+    188,
+    1674
+   ]
+  },
+  "KQ_Levar_Golpe": {
+   "original": [
+    4,
+    11,
+    36,
+    9
+   ],
+   "G25": [
+    11,
+    11,
+    71,
+    345
+   ],
+   "corrigida": [
+    6,
+    11,
+    46,
+    20
+   ],
+   "corrigida_sem_limites": [
+    6,
+    11,
+    46,
+    20
+   ]
+  },
+  "KQ_Mexer": {
+   "original": [
+    27,
+    49,
+    186,
+    497
+   ],
+   "G25": [
+    49,
+    49,
+    186,
+    894
+   ],
+   "corrigida": [
+    28,
+    49,
+    186,
+    545
+   ],
+   "corrigida_sem_limites": [
+    28,
+    49,
+    186,
+    545
+   ]
+  },
+  "KQ_No_Ar": {
+   "original": [
+    61,
+    61,
+    139,
+    2497
+   ],
+   "G25": [
+    61,
+    61,
+    152,
+    2797
+   ],
+   "corrigida": [
+    61,
+    61,
+    137,
+    2934
+   ],
+   "corrigida_sem_limites": [
+    61,
+    61,
+    137,
+    2934
+   ]
+  },
+  "KQ_Parado": {
+   "original": [
+    0,
+    61,
+    0,
+    0
+   ],
+   "G25": [
+    61,
+    61,
+    63,
+    275
+   ],
+   "corrigida": [
+    0,
+    61,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    61,
+    0,
+    0
+   ]
+  },
+  "KQ_Pousar": {
+   "original": [
+    26,
+    31,
+    183,
+    2545
+   ],
+   "G25": [
+    31,
+    31,
+    188,
+    2668
+   ],
+   "corrigida": [
+    26,
+    31,
+    186,
+    2737
+   ],
+   "corrigida_sem_limites": [
+    26,
+    31,
+    186,
+    2737
+   ]
+  },
+  "KQ_Sentado": {
+   "original": [
+    41,
+    41,
+    95,
+    928
+   ],
+   "G25": [
+    41,
+    41,
+    87,
+    801
+   ],
+   "corrigida": [
+    41,
+    41,
+    97,
+    848
+   ],
+   "corrigida_sem_limites": [
+    41,
+    41,
+    97,
+    848
+   ]
+  },
+  "KQ_Sentar": {
+   "original": [
+    28,
+    32,
+    153,
+    970
+   ],
+   "G25": [
+    32,
+    32,
+    154,
+    977
+   ],
+   "corrigida": [
+    28,
+    32,
+    154,
+    982
+   ],
+   "corrigida_sem_limites": [
+    28,
+    32,
+    154,
+    982
+   ]
+  },
+  "KQ_Trotar": {
+   "original": [
+    22,
+    22,
+    160,
+    2180
+   ],
+   "G25": [
+    22,
+    22,
+    166,
+    2393
+   ],
+   "corrigida": [
+    22,
+    22,
+    165,
+    2259
+   ],
+   "corrigida_sem_limites": [
+    22,
+    22,
+    165,
+    2265
+   ]
+  },
+  "Lingua_Lancar": {
+   "original": [
+    0,
+    28,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    28,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    28,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    28,
+    0,
+    0
+   ]
+  },
+  "O_Acenar": {
+   "original": [
+    28,
+    49,
+    68,
+    61
+   ],
+   "G25": [
+    49,
+    49,
+    60,
+    51
+   ],
+   "corrigida": [
+    49,
+    49,
+    85,
+    186
+   ],
+   "corrigida_sem_limites": [
+    49,
+    49,
+    85,
+    186
+   ]
+  },
+  "O_Agachar": {
+   "original": [
+    31,
+    49,
+    92,
+    340
+   ],
+   "G25": [
+    47,
+    49,
+    77,
+    205
+   ],
+   "corrigida": [
+    32,
+    49,
+    78,
+    161
+   ],
+   "corrigida_sem_limites": [
+    32,
+    49,
+    78,
+    198
+   ]
+  },
+  "O_Andar": {
+   "original": [
+    0,
+    25,
+    0,
+    0
+   ],
+   "G25": [
+    13,
+    25,
+    43,
+    43
+   ],
+   "corrigida": [
+    0,
+    25,
+    9,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    25,
+    9,
+    0
+   ]
+  },
+  "O_Apontar": {
+   "original": [
+    1,
+    37,
+    17,
+    0
+   ],
+   "G25": [
+    37,
+    37,
+    74,
+    97
+   ],
+   "corrigida": [
+    1,
+    37,
+    45,
+    6
+   ],
+   "corrigida_sem_limites": [
+    1,
+    37,
+    45,
+    6
+   ]
+  },
+  "O_Correr": {
+   "original": [
+    5,
+    17,
+    16,
+    3
+   ],
+   "G25": [
+    10,
+    17,
+    37,
+    48
+   ],
+   "corrigida": [
+    3,
+    17,
+    26,
+    4
+   ],
+   "corrigida_sem_limites": [
+    3,
+    17,
+    26,
+    4
+   ]
+  },
+  "O_Duvida": {
+   "original": [
+    5,
+    49,
+    21,
+    1
+   ],
+   "G25": [
+    16,
+    49,
+    75,
+    102
+   ],
+   "corrigida": [
+    10,
+    49,
+    41,
+    11
+   ],
+   "corrigida_sem_limites": [
+    10,
+    49,
+    41,
+    11
+   ]
+  },
+  "O_Mostrar": {
+   "original": [
+    25,
+    45,
+    37,
+    32
+   ],
+   "G25": [
+    8,
+    45,
+    71,
+    63
+   ],
+   "corrigida": [
+    27,
+    45,
+    23,
+    6
+   ],
+   "corrigida_sem_limites": [
+    27,
+    45,
+    23,
+    6
+   ]
+  },
+  "O_Pensando": {
+   "original": [
+    28,
+    61,
+    40,
+    13
+   ],
+   "G25": [
+    60,
+    61,
+    70,
+    113
+   ],
+   "corrigida": [
+    52,
+    61,
+    66,
+    98
+   ],
+   "corrigida_sem_limites": [
+    52,
+    61,
+    66,
+    98
+   ]
+  },
+  "Parado": {
+   "original": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "G25": [
+    17,
+    49,
+    31,
+    8
+   ],
+   "corrigida": [
+    0,
+    49,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    49,
+    0,
+    0
+   ]
+  },
+  "Piscar": {
+   "original": [
+    0,
+    7,
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    7,
+    0,
+    0
+   ],
+   "corrigida": [
+    0,
+    7,
+    0,
+    0
+   ],
+   "corrigida_sem_limites": [
+    0,
+    7,
+    0,
+    0
+   ]
+  },
+  "Pose_Apresentacao": {
+   "original": [
+    1,
+    1,
+    71,
+    808
+   ],
+   "G25": [
+    1,
+    1,
+    94,
+    1080
+   ],
+   "corrigida": [
+    1,
+    1,
+    58,
+    819
+   ],
+   "corrigida_sem_limites": [
+    1,
+    1,
+    58,
+    819
+   ]
+  },
+  "Pular": {
+   "original": [
+    4,
+    37,
+    40,
+    7
+   ],
+   "G25": [
+    28,
+    37,
+    79,
+    178
+   ],
+   "corrigida": [
+    4,
+    37,
+    40,
+    9
+   ],
+   "corrigida_sem_limites": [
+    4,
+    37,
+    40,
+    9
+   ]
+  }
+ }
+}

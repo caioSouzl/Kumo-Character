@@ -1,0 +1,521 @@
+{
+ "ossos": {
+  "shoulder.L": {
+   "G25_max": 1.79,
+   "corrigida_max": 0.0,
+   "corrigida_quadros_acima_0.1": 0,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {}
+  },
+  "upper_arm.L": {
+   "G25_max": 27.39,
+   "corrigida_max": 0.0,
+   "corrigida_quadros_acima_0.1": 0,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {}
+  },
+  "forearm.L": {
+   "G25_max": 14.36,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "hand.L": {
+   "G25_max": 0.0,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "metacarpo.L": {
+   "G25_max": 0.0,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "dedo3_1.L": {
+   "G25_max": 0.0,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "dedo3_2.L": {
+   "G25_max": 0.0,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "dedo1_1.L": {
+   "G25_max": 0.0,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "dedo1_2.L": {
+   "G25_max": 0.0,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "dedo2_1.L": {
+   "G25_max": 0.0,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "dedo2_2.L": {
+   "G25_max": 0.0,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "polegar_1.L": {
+   "G25_max": 0.0,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "polegar_2.L": {
+   "G25_max": 0.0,
+   "corrigida_max": 6.35,
+   "corrigida_quadros_acima_0.1": 68,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "KQ_Conversar": [
+     54,
+     5.7
+    ],
+    "KQ_Dancar": [
+     3,
+     1.1
+    ],
+    "KQ_Levantar": [
+     6,
+     1.2
+    ],
+    "KQ_Trotar": [
+     4,
+     4.5
+    ],
+    "O_Mostrar": [
+     1,
+     6.4
+    ]
+   }
+  },
+  "shoulder.R": {
+   "G25_max": 16.04,
+   "corrigida_max": 0.0,
+   "corrigida_quadros_acima_0.1": 0,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {}
+  },
+  "upper_arm.R": {
+   "G25_max": 27.62,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "forearm.R": {
+   "G25_max": 37.96,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "hand.R": {
+   "G25_max": 46.87,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "metacarpo.R": {
+   "G25_max": 46.87,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "dedo3_1.R": {
+   "G25_max": 46.87,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "dedo3_2.R": {
+   "G25_max": 46.87,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "dedo1_1.R": {
+   "G25_max": 46.87,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "dedo1_2.R": {
+   "G25_max": 46.87,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "dedo2_1.R": {
+   "G25_max": 46.87,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "dedo2_2.R": {
+   "G25_max": 46.87,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "polegar_1.R": {
+   "G25_max": 46.87,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  },
+  "polegar_2.R": {
+   "G25_max": 46.87,
+   "corrigida_max": 8.17,
+   "corrigida_quadros_acima_0.1": 22,
+   "corrigida_sem_limite_max": 0.0,
+   "onde": {
+    "O_Agachar": [
+     22,
+     8.2
+    ]
+   }
+  }
+ },
+ "ossos_que_mudaram": [
+  "shoulder.L",
+  "upper_arm.L",
+  "forearm.L",
+  "hand.L",
+  "metacarpo.L",
+  "dedo3_1.L",
+  "dedo3_2.L",
+  "dedo1_1.L",
+  "dedo1_2.L",
+  "dedo2_1.L",
+  "dedo2_2.L",
+  "polegar_1.L",
+  "polegar_2.L",
+  "shoulder.R",
+  "upper_arm.R",
+  "forearm.R",
+  "hand.R",
+  "metacarpo.R",
+  "dedo3_1.R",
+  "dedo3_2.R",
+  "dedo1_1.R",
+  "dedo1_2.R",
+  "dedo2_1.R",
+  "dedo2_2.R",
+  "polegar_1.R",
+  "polegar_2.R"
+ ],
+ "acoes_iguais_a_G25": [
+  "Boca_Abrir",
+  "Cauda_Alegre",
+  "Cauda_Balanco",
+  "Cauda_Contracao",
+  "Cauda_Curiosa",
+  "Cauda_Curva",
+  "Cauda_Esticar",
+  "Cauda_Extensao",
+  "Cauda_Irritada",
+  "Cauda_Medo",
+  "Cauda_Onda",
+  "Cauda_Repouso",
+  "Lingua_Lancar",
+  "Piscar"
+ ]
+}

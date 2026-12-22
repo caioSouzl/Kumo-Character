@@ -10,7 +10,7 @@ O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_
 
 Regras seguidas: geometria idêntica, aparência em repouso idêntica, pesos da cauda idênticos, soma dos pesos = 1, no máximo 4 ossos por vértice. As 29 animações só foram reajustadas na etapa 1, e cada pose continua igual (erro 0,0°).
 
-> **Correção (auditoria do corpo):** o "erro 0,0°" vale para a direção dos ossos, não para a pele. Como o repouso dos ossos dos braços mudou, a pele dos braços ficou com um giro extra constante em todas as animações, do e1e3c até a G25 (até 28° no braço, 38° no antebraço e 47° na mão). Ainda não corrigido. Ver `auditoria_corpo/RELATORIO.md`.
+> **Correção (auditoria do corpo):** o "erro 0,0°" vale para a direção dos ossos, não para a pele. Como o repouso dos ossos dos braços mudou, a pele dos braços ficou com um giro extra constante nas 29 animações com braços, do e1e3c até a G25 (até 28° no braço, 38° no antebraço e 47° na mão). Corrigido só na cópia experimental `kumo_v9_O_exp_G25_giro_bracos.blend`; o e1e6 oficial e a G25 continuam com ele. Ver `giro_bracos/RELATORIO.md`.
 
 ## Etapa 1: ossos dos braços (`src/correcao_e1_ombros.py`)
 - Ombro e braço passam pelo centro da malha do braço.
@@ -512,6 +512,11 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Relatório, números e imagens: `auditoria_corpo/RELATORIO.md`.
 - Causa maior: animação (giro extra dos braços e poses KQ). Depois, arquitetura: joelhos fora do centro da perna, sem ossos auxiliares nem corretivas.
 - Nada foi alterado nem incorporado. A G25 continua a candidata preferida e o e1e6 a versão oficial.
+
+## Passo 1 depois da auditoria: giro extra dos braços (cópia experimental, em avaliação)
+- Relatório, vídeos e imagens: `giro_bracos/RELATORIO.md`. Cópia: `experimental/kumo_v9_O_exp_G25_giro_bracos.blend`.
+- Só as chaves de rotação de 8 ossos em 29 ações. Pele dos braços igual ao original em todos os quadros, menos 90 em que um limite de rotação segura até 8,2°.
+- Limites, repetição das curvas e poses não foram mexidos. Nada incorporado.
 
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.

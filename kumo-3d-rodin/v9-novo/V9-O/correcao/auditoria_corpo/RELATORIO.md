@@ -13,7 +13,7 @@ O esqueleto não precisa ser trocado. Precisa de pivôs da perna revistos, ossos
 
 ## Um erro meu que afeta o e1e6 e a G25
 
-Na etapa 1 da correção (pivôs dos braços), ajustei as chaves para manter a direção dos **ossos**, mas o repouso dos ossos tinha mudado. A **pele** ficou com um giro extra constante em todas as animações, do e1e3c até a G25:
+Na etapa 1 da correção (pivôs dos braços), ajustei as chaves para manter a direção dos **ossos**, mas o repouso dos ossos tinha mudado. A **pele** ficou com um giro extra constante nas 29 animações que usam os braços, do e1e3c até a G25 (as outras 14, de cauda, língua, boca e piscada, não têm chave de braço):
 
 | | Braço | Antebraço | Mão |
 |---|---|---|---|
@@ -48,7 +48,7 @@ Resultado: o braço esquerdo entra no tronco em animações calmas que antes est
 - **Corpo com pouca folga:** canela de 13 cm para um pé de 40 cm, antebraços a cerca de 5 cm do tronco e cabeça larga sobre braços curtos.
 
 ### 2. Defeitos de animação (classe F)
-- O giro extra dos braços, em todas as 43 ações.
+- O giro extra dos braços, em 29 das 43 ações.
 - As ações KQ vieram de outro corpo: mãos dentro da barriga (Conversar, No_Ar, Mexer, Pousar, Levantar, Sentar, Trotar) e joelhos dobrando ao contrário.
 - Mão contra a cabeça ou o queixo em Comemorar, O_Acenar, Cair e O_Pensando.
 
@@ -118,7 +118,7 @@ O joelho **não** pode ir ao centro exato: como a perna é curva para trás, ele
 
 Cada passo numa cópia independente, aprovado por você no corpo inteiro antes do seguinte.
 
-1. **Desfazer o giro dos braços.** Só chaves, em todas as animações.
+1. **Desfazer o giro dos braços.** Só chaves, nas 29 animações com braços.
 2. **Poses:** braços fora do corpo e joelhos das KQ. Comemorar, O_Acenar, Cair e O_Pensando ajustadas uma a uma.
 3. **Pivôs da perna**, com as chaves convertidas junto e conferidas **pela pele**.
 4. **Pesos** de tornozelo, antebraço, virilha e base da cauda. Aqui entra a decisão dos 15 vértices.

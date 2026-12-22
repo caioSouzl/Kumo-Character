@@ -1,5 +1,5 @@
 """Junta a varredura em grupos legíveis, por quadro. python3 src/auditoria_corpo/resumo.py <pasta> <versao> → r_<versao>.npz (fundo e área por grupo e quadro)"""
-import sys; from corpo import *
+import sys, glob; from corpo import *
 D, v = sys.argv[1:3]; c = Corpo(f'{D}/c_G25.npz'); fam = {}
 for i, p in enumerate(PARTES): r = p.split('.')[0]; fam[i] = 'B' if r in ('braco', 'antebraco', 'mao') else 'P' if r in ('coxa', 'canela', 'pe') else {'tronco': 'T', 'cauda': 'R', 'cabeca': 'C', 'pescoco': 'N'}[r]
 lado = [p[-1] if '.' in p else '' for p in PARTES]; z = c.pontos(c.co)[:, 2]; GE = c.geodesica(.13); vf = np.array([f[0] for f in c.F]); vq = np.r_[np.arange(c.nv), vf]
@@ -17,9 +17,9 @@ def grupo(a, b, A, za):
     if s in ('RR', 'RT'): return 11
     if s == 'CC': return 13
     return 12
-n = 1546; F = np.zeros((n, len(G)), np.float32); AR = F.copy()
-for k in range(3):
-    Zz = np.load(f'{D}/f_{v}_{k}.npz'); fu, qu = Zz['fundo_mm'], Zz['face']
+PT = [np.load(a) for a in sorted(glob.glob(f'{D}/f_{v}_[0-9].npz'))]; n = sum(len(q['J']) for q in PT); F = np.zeros((n, len(G)), np.float32); AR = F.copy()
+for Zz in PT:
+    fu, qu = Zz['fundo_mm'], Zz['face']
     for r, j in enumerate(Zz['J']):
         i = np.where(fu[r] > 5)[0]
         if not len(i): continue
