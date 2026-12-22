@@ -10,6 +10,8 @@ O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_
 
 Regras seguidas: geometria idêntica, aparência em repouso idêntica, pesos da cauda idênticos, soma dos pesos = 1, no máximo 4 ossos por vértice. As 29 animações só foram reajustadas na etapa 1, e cada pose continua igual (erro 0,0°).
 
+> **Correção (auditoria do corpo):** o "erro 0,0°" vale para a direção dos ossos, não para a pele. Como o repouso dos ossos dos braços mudou, a pele dos braços ficou com um giro extra constante em todas as animações, do e1e3c até a G25 (até 28° no braço, 38° no antebraço e 47° na mão). Ainda não corrigido. Ver `auditoria_corpo/RELATORIO.md`.
+
 ## Etapa 1: ossos dos braços (`src/correcao_e1_ombros.py`)
 - Ombro e braço passam pelo centro da malha do braço.
 - Desvio até o centro da malha: E 20,1 → 3,3 mm; D 46,5 → 6,5 mm.
@@ -505,6 +507,11 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - A G25 é bem melhor que o e1e6: crônicas 17 → 2, quadros com aresta >100% de 39 381 para 14 249. Nos números ainda fica atrás do original (12 310), que tinha a barbatana.
 - O foco E, nas costas da axila esquerda, foi resolvido pela correção de B no esticamento. Sobram dobras.
 - Próxima fase proposta, não iniciada: tornozelos, joelhos e quadril. O pior ponto é a borda do pé direito.
+
+## Auditoria crítica do corpo (só leitura)
+- Relatório, números e imagens: `auditoria_corpo/RELATORIO.md`.
+- Causa maior: animação (giro extra dos braços e poses KQ). Depois, arquitetura: joelhos fora do centro da perna, sem ossos auxiliares nem corretivas.
+- Nada foi alterado nem incorporado. A G25 continua a candidata preferida e o e1e6 a versão oficial.
 
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
