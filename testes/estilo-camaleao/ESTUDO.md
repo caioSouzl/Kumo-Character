@@ -78,3 +78,20 @@ Lidas pelos resumos da busca, não pelos artigos completos. As regras de tempo (
 
 ## Refazer
 `blender -b <V9-O e1e5> --python estilo.py -- <copia.blend> <v9-novo/src/animacoes_v9o.py>`; medir com `blender -b <copia.blend> --python medir.py`.
+
+## 7. Cauda como mão (guardada para melhorar)
+
+Arquivo: `cauda_como_mao.mp4` (72 quadros, 24 qps). Ação: `T_Pensa_com_a_Cauda`.
+
+Gerar de novo, a partir de `kumo_v9_O_corrigido_e1e5.blend` (branch `ccr-effd73df-g3h6ol`, pasta `kumo-3d-rodin/v9-novo/V9-O/correcao/`) e `src/animacoes_v9o.py` (mesma pasta `v9-novo`):
+
+```
+DX=.033 AB=.30 blender -b kumo_v9_O_corrigido_e1e5.blend --python estilo.py -- teste.blend animacoes_v9o.py
+AC=T_Pensa blender -b teste.blend --python medir.py
+```
+
+Ajustes pendentes, em ordem:
+1. **Braços:** o pedido foi cruzar os braços. Hoje as mãos ficam na frente do peito, em pinça, sem cruzar.
+2. **Coçar:** a ponta da cauda chega a 7 mm da cabeça, mas não faz o vaivém de coçar. Falta o movimento de esfregar.
+3. **Contato:** a ponta da cauda deve encostar na cabeça de verdade, sem atravessar (teste atual: 7 mm, sem cruzar).
+4. **Olhos:** dependem do olhar, que o V9-O ainda não tem (ver seção 6).
