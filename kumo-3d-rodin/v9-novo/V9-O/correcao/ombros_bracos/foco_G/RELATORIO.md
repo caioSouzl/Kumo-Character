@@ -2,12 +2,30 @@
 
 Investigação só em cópias da C_r20. A C_r20, a ABCD e o e1e6 não mudaram. Nada foi incorporado.
 
+## Decisão do Caio (22/12): foco encerrado
+- **A G25 é a candidata experimental preferida**, no lugar da C_r20. **Não é a versão oficial:** a referência continua sendo o e1e6, e a G25 não foi incorporada.
+- Arquivo: `V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, exatamente como foi testado.
+  - md5 `ef2085e72428a078dbb2b30ddf81e57c`
+  - sha256 `4e21d1590edffec82cb91409c710259143ca632e8a5d1b417cd41d7f81cb8991`
+- A C_r20 fica guardada sem alterações. Não haverá novas tentativas em F e G.
+
+### Dobras a mais, registradas para avaliações futuras
+Lista completa em `dobras_a_mais_G25.json` (quadros contados do primeiro de cada ação).
+
+| Animação | Quadros | O que é |
+|---|---|---|
+| KQ_Pousar | q6 a q15 (10) | Dobras novas atrás do ombro E, dentro do vinco da axila |
+| KQ_Mexer | q10 a q13 e q26 a q31 (10) | Iguais às do KQ_Pousar |
+| O_Agachar | q14 a q35 (22) | Uma aresta nova na frente (2591–2592, até 90°). O total de dobras do quadro não aumenta, por isso não entra nos 54 |
+| O_Mostrar | q11 e q14 a q44 (32) | Uma aresta só (660–3841), em volta do limite de 60° |
+| O_Apontar | q9 e q11 (2) | Uma aresta só (3838–3841), em volta do limite (59° → 65°) |
+
 ## Conclusão
 - **A G25 traz um ganho pequeno e consistente.** Ela passa 25% do peso de `upper_arm.L` para `shoulder.L`, só nos vértices 646, 660, 2589 e 2590.
 - Nenhuma das 43 animações ganha arestas acima de 100%; seis perdem.
 - **O que se vê:** em KQ_No_Ar some um dentinho no contorno do ombro (imagem 4), e em O_Acenar o ombro fica um pouco mais liso (imagem 3). Nas outras poses, a diferença só aparece no mapa.
-- **O lado ruim:** em 54 dos 1 546 quadros a malha dobra mais que na C_r20 (em 224 dobra menos). Nas fotos dos piores quadros, isso fica dentro do vinco que a axila já tem (imagem 4).
-- **Recomendação:** usar a G25 como candidata experimental. Manter a C_r20 sem G também é aceitável, porque o ganho visual é pequeno.
+- **O lado ruim:** em 54 dos 1 546 quadros a malha dobra mais que na C_r20 (em 224 dobra menos). São O_Mostrar (32), KQ_Pousar (10), KQ_Mexer (10) e O_Apontar (2). Nas fotos dos piores quadros, isso fica dentro do vinco que a axila já tem (imagem 4).
+- **Recomendação (aceita):** usar a G25 como candidata experimental.
 - De 50% para cima piora: não usar.
 
 ## Variantes
@@ -56,7 +74,7 @@ Contagem sem corte de região: arestas em que o ângulo entre as faces cresce ma
 | G100 | 3 596 | 37 animações |
 
 - O_Mostrar: é uma aresta só (660–3841), que fica em volta de 60°. O pico dela cai de 66° para 61°.
-- Dobras novas da G25, atrás do ombro: KQ_Pousar q7–15 e KQ_Mexer q13–29. A aresta 644–645, por exemplo, vai a 101° (na C_r20, no máximo 31°).
+- Dobras novas da G25, atrás do ombro: KQ_Pousar (q6 a q15) e KQ_Mexer (q10 a q13 e q26 a q31). A aresta 644–645, por exemplo, vai a 101° (na C_r20, no máximo 31°).
 - Uma dobra nova na frente, em 22 quadros do O_Agachar, com pico no q15 (aresta 2591–2592, até 90°).
 - As que somem: O_Acenar (245 → 147), KQ_No_Ar, KQ_Conversar e outras.
 

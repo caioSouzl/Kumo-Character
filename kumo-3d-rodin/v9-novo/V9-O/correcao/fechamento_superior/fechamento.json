@@ -1,0 +1,474 @@
+{
+ "vertices_por_regiao": {
+  "pescoço": 62,
+  "ombro e axila D": 165,
+  "ombro e axila E": 161,
+  "peito e costas": 86,
+  "cotovelo D": 91,
+  "cotovelo E": 103,
+  "quadril D": 58,
+  "joelho D": 104,
+  "tornozelo e pé D": 308,
+  "quadril E": 41,
+  "joelho E": 101,
+  "tornozelo e pé E": 324,
+  "foco E (costas da axila E)": 14
+ },
+ "casos": {
+  "original": {
+   "pescoço": {
+    ">30%": 655,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 49,
+    "dobras": 0,
+    "piores_animacoes": []
+   },
+   "ombro e axila D": {
+    ">30%": 28104,
+    ">100%": 5688,
+    "cronicas": 0,
+    "max_%": 381,
+    "dobras": 8546,
+    "piores_animacoes": [
+     "O_Acenar 809",
+     "O_Pensando 704",
+     "KQ_No_Ar 626",
+     "O_Apontar 477"
+    ]
+   },
+   "ombro e axila E": {
+    ">30%": 22765,
+    ">100%": 5194,
+    "cronicas": 0,
+    "max_%": 307,
+    "dobras": 2942,
+    "piores_animacoes": [
+     "O_Mostrar 1011",
+     "O_Acenar 891",
+     "Cair 864",
+     "O_Agachar 665"
+    ]
+   },
+   "peito e costas": {
+    ">30%": 1232,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 74,
+    "dobras": 27,
+    "piores_animacoes": []
+   },
+   "cotovelo D": {
+    ">30%": 8526,
+    ">100%": 189,
+    "cronicas": 0,
+    "max_%": 129,
+    "dobras": 534,
+    "piores_animacoes": [
+     "O_Acenar 49",
+     "O_Pensando 46",
+     "O_Apontar 26",
+     "O_Agachar 25"
+    ]
+   },
+   "cotovelo E": {
+    ">30%": 4615,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 58,
+    "dobras": 109,
+    "piores_animacoes": []
+   },
+   "quadril D": {
+    ">30%": 4429,
+    ">100%": 43,
+    "cronicas": 0,
+    "max_%": 230,
+    "dobras": 1085,
+    "piores_animacoes": [
+     "O_Agachar 26",
+     "O_Correr 9",
+     "O_Andar 8"
+    ]
+   },
+   "joelho D": {
+    ">30%": 14064,
+    ">100%": 70,
+    "cronicas": 0,
+    "max_%": 120,
+    "dobras": 1507,
+    "piores_animacoes": [
+     "Lingua_Lancar 28",
+     "KQ_Trotar 19",
+     "KQ_Andar 13",
+     "KQ_Pousar 9"
+    ]
+   },
+   "tornozelo e pé D": {
+    ">30%": 85631,
+    ">100%": 24421,
+    "cronicas": 3,
+    "max_%": 772,
+    "dobras": 16507,
+    "piores_animacoes": [
+     "KQ_No_Ar 3157",
+     "O_Agachar 2140",
+     "Lingua_Lancar 1988",
+     "KQ_Sentado 1107"
+    ]
+   },
+   "quadril E": {
+    ">30%": 5015,
+    ">100%": 113,
+    "cronicas": 0,
+    "max_%": 153,
+    "dobras": 617,
+    "piores_animacoes": [
+     "KQ_No_Ar 57",
+     "O_Agachar 45",
+     "Correr 5",
+     "KQ_Trotar 3"
+    ]
+   },
+   "joelho E": {
+    ">30%": 11535,
+    ">100%": 529,
+    "cronicas": 0,
+    "max_%": 236,
+    "dobras": 2668,
+    "piores_animacoes": [
+     "KQ_Sentado 164",
+     "KQ_No_Ar 122",
+     "KQ_Sentar 77",
+     "KQ_Pousar 65"
+    ]
+   },
+   "tornozelo e pé E": {
+    ">30%": 27468,
+    ">100%": 6181,
+    "cronicas": 0,
+    "max_%": 382,
+    "dobras": 6481,
+    "piores_animacoes": [
+     "KQ_Sentado 1845",
+     "KQ_No_Ar 812",
+     "KQ_Sentar 812",
+     "KQ_Pousar 592"
+    ]
+   },
+   "foco E (costas da axila E)": {
+    ">30%": 2145,
+    ">100%": 263,
+    "cronicas": 0,
+    "max_%": 192,
+    "dobras": 129,
+    "piores_animacoes": [
+     "O_Agachar 81",
+     "O_Acenar 49",
+     "Cair 45",
+     "O_Mostrar 37"
+    ]
+   }
+  },
+  "e1e6": {
+   "pescoço": {
+    ">30%": 548,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 55,
+    "dobras": 0,
+    "piores_animacoes": []
+   },
+   "ombro e axila D": {
+    ">30%": 77831,
+    ">100%": 27779,
+    "cronicas": 14,
+    "max_%": 801,
+    "dobras": 29295,
+    "piores_animacoes": [
+     "O_Agachar 1672",
+     "KQ_Conversar 1581",
+     "O_Acenar 1462",
+     "KQ_No_Ar 1205"
+    ]
+   },
+   "ombro e axila E": {
+    ">30%": 35857,
+    ">100%": 11302,
+    "cronicas": 3,
+    "max_%": 979,
+    "dobras": 11522,
+    "piores_animacoes": [
+     "KQ_No_Ar 1386",
+     "O_Acenar 1216",
+     "O_Mostrar 1079",
+     "Cair 687"
+    ]
+   },
+   "peito e costas": {
+    ">30%": 725,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 66,
+    "dobras": 0,
+    "piores_animacoes": []
+   },
+   "cotovelo D": {
+    ">30%": 2997,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 74,
+    "dobras": 128,
+    "piores_animacoes": []
+   },
+   "cotovelo E": {
+    ">30%": 2857,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 61,
+    "dobras": 206,
+    "piores_animacoes": []
+   },
+   "quadril D": {
+    ">30%": 4429,
+    ">100%": 43,
+    "cronicas": 0,
+    "max_%": 230,
+    "dobras": 1085,
+    "piores_animacoes": [
+     "O_Agachar 26",
+     "O_Correr 9",
+     "O_Andar 8"
+    ]
+   },
+   "joelho D": {
+    ">30%": 14064,
+    ">100%": 70,
+    "cronicas": 0,
+    "max_%": 120,
+    "dobras": 1507,
+    "piores_animacoes": [
+     "Lingua_Lancar 28",
+     "KQ_Trotar 19",
+     "KQ_Andar 13",
+     "KQ_Pousar 9"
+    ]
+   },
+   "tornozelo e pé D": {
+    ">30%": 85631,
+    ">100%": 24421,
+    "cronicas": 3,
+    "max_%": 772,
+    "dobras": 16507,
+    "piores_animacoes": [
+     "KQ_No_Ar 3157",
+     "O_Agachar 2140",
+     "Lingua_Lancar 1988",
+     "KQ_Sentado 1107"
+    ]
+   },
+   "quadril E": {
+    ">30%": 5015,
+    ">100%": 113,
+    "cronicas": 0,
+    "max_%": 153,
+    "dobras": 617,
+    "piores_animacoes": [
+     "KQ_No_Ar 57",
+     "O_Agachar 45",
+     "Correr 5",
+     "KQ_Trotar 3"
+    ]
+   },
+   "joelho E": {
+    ">30%": 11535,
+    ">100%": 529,
+    "cronicas": 0,
+    "max_%": 236,
+    "dobras": 2668,
+    "piores_animacoes": [
+     "KQ_Sentado 164",
+     "KQ_No_Ar 122",
+     "KQ_Sentar 77",
+     "KQ_Pousar 65"
+    ]
+   },
+   "tornozelo e pé E": {
+    ">30%": 27468,
+    ">100%": 6181,
+    "cronicas": 0,
+    "max_%": 382,
+    "dobras": 6481,
+    "piores_animacoes": [
+     "KQ_Sentado 1845",
+     "KQ_No_Ar 812",
+     "KQ_Sentar 812",
+     "KQ_Pousar 592"
+    ]
+   },
+   "foco E (costas da axila E)": {
+    ">30%": 9160,
+    ">100%": 2929,
+    "cronicas": 1,
+    "max_%": 552,
+    "dobras": 3236,
+    "piores_animacoes": [
+     "KQ_No_Ar 305",
+     "O_Acenar 196",
+     "O_Mostrar 196",
+     "O_Agachar 188"
+    ]
+   }
+  },
+  "G25": {
+   "pescoço": {
+    ">30%": 548,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 55,
+    "dobras": 0,
+    "piores_animacoes": []
+   },
+   "ombro e axila D": {
+    ">30%": 71265,
+    ">100%": 8124,
+    "cronicas": 2,
+    "max_%": 402,
+    "dobras": 14618,
+    "piores_animacoes": [
+     "O_Acenar 1171",
+     "Acenar 980",
+     "O_Agachar 743",
+     "Cair 700"
+    ]
+   },
+   "ombro e axila E": {
+    ">30%": 35436,
+    ">100%": 6067,
+    "cronicas": 0,
+    "max_%": 446,
+    "dobras": 6707,
+    "piores_animacoes": [
+     "KQ_No_Ar 1031",
+     "O_Acenar 1029",
+     "O_Mostrar 685",
+     "O_Apontar 509"
+    ]
+   },
+   "peito e costas": {
+    ">30%": 845,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 66,
+    "dobras": 0,
+    "piores_animacoes": []
+   },
+   "cotovelo D": {
+    ">30%": 2997,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 74,
+    "dobras": 128,
+    "piores_animacoes": []
+   },
+   "cotovelo E": {
+    ">30%": 2857,
+    ">100%": 0,
+    "cronicas": 0,
+    "max_%": 61,
+    "dobras": 206,
+    "piores_animacoes": []
+   },
+   "quadril D": {
+    ">30%": 4429,
+    ">100%": 43,
+    "cronicas": 0,
+    "max_%": 230,
+    "dobras": 1085,
+    "piores_animacoes": [
+     "O_Agachar 26",
+     "O_Correr 9",
+     "O_Andar 8"
+    ]
+   },
+   "joelho D": {
+    ">30%": 14064,
+    ">100%": 70,
+    "cronicas": 0,
+    "max_%": 120,
+    "dobras": 1507,
+    "piores_animacoes": [
+     "Lingua_Lancar 28",
+     "KQ_Trotar 19",
+     "KQ_Andar 13",
+     "KQ_Pousar 9"
+    ]
+   },
+   "tornozelo e pé D": {
+    ">30%": 85631,
+    ">100%": 24421,
+    "cronicas": 3,
+    "max_%": 772,
+    "dobras": 16507,
+    "piores_animacoes": [
+     "KQ_No_Ar 3157",
+     "O_Agachar 2140",
+     "Lingua_Lancar 1988",
+     "KQ_Sentado 1107"
+    ]
+   },
+   "quadril E": {
+    ">30%": 5015,
+    ">100%": 113,
+    "cronicas": 0,
+    "max_%": 153,
+    "dobras": 617,
+    "piores_animacoes": [
+     "KQ_No_Ar 57",
+     "O_Agachar 45",
+     "Correr 5",
+     "KQ_Trotar 3"
+    ]
+   },
+   "joelho E": {
+    ">30%": 11535,
+    ">100%": 529,
+    "cronicas": 0,
+    "max_%": 236,
+    "dobras": 2668,
+    "piores_animacoes": [
+     "KQ_Sentado 164",
+     "KQ_No_Ar 122",
+     "KQ_Sentar 77",
+     "KQ_Pousar 65"
+    ]
+   },
+   "tornozelo e pé E": {
+    ">30%": 27468,
+    ">100%": 6181,
+    "cronicas": 0,
+    "max_%": 382,
+    "dobras": 6481,
+    "piores_animacoes": [
+     "KQ_Sentado 1845",
+     "KQ_No_Ar 812",
+     "KQ_Sentar 812",
+     "KQ_Pousar 592"
+    ]
+   },
+   "foco E (costas da axila E)": {
+    ">30%": 5091,
+    ">100%": 236,
+    "cronicas": 0,
+    "max_%": 162,
+    "dobras": 1565,
+    "piores_animacoes": [
+     "KQ_No_Ar 122",
+     "KQ_Mexer 25",
+     "Cair 23",
+     "O_Duvida 15"
+    ]
+   }
+  }
+ }
+}

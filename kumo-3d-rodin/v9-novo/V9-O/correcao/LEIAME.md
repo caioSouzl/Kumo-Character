@@ -2,6 +2,8 @@
 
 **Referência atual: `kumo_v9_O_corrigido_e1e6.blend`** (etapa 6, pescoço → peito). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
 
+**Candidata experimental preferida: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (G25, aprovada como candidata em 22/12, **não incorporada**). Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
+
 O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_v9_O_corrigido_e1e3c.blend` (etapas 1 a 3c). A etapa 4a, em avaliação, está em `kumo_v9_O_corrigido_e1e4a.blend`.
 
 Regras seguidas: geometria idêntica, aparência em repouso idêntica, pesos da cauda idênticos, soma dos pesos = 1, no máximo 4 ossos por vértice. As 29 animações só foram reajustadas na etapa 1, e cada pose continua igual (erro 0,0°).
@@ -491,9 +493,16 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Etapa 7, item 3: foco G, `upper_arm.L` no alto do ombro esquerdo (cópia experimental, não incorporada)
 - Relatório e imagens: `ombros_bracos/foco_G/RELATORIO.md`.
 - G25: 25% de `upper_arm.L` passa para `shoulder.L`, só nos vértices 646, 660, 2589 e 2590. Cópia: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend` (sha256 `4e21d159…8991`).
-- Ganho pequeno e consistente: nenhuma animação piora acima de 100%, e as dobras em volta dos 4 vértices caem de 1 276 para 720. Em 54 quadros dobra mais, dentro do vinco da axila.
+- Ganho pequeno e consistente: nenhuma animação piora acima de 100%, e as dobras em volta dos 4 vértices caem de 1 276 para 720. Em 54 quadros dobra mais (lista em `ombros_bracos/foco_G/dobras_a_mais_G25.json`).
 - 50% ou mais piora. Repouso e poses da cabeça iguais à C_r20.
-- Aguardando a escolha do Caio: G25 ou C_r20 sem G.
+- **Caio aprovou a G25 como candidata experimental preferida, no lugar da C_r20.** A C_r20 fica guardada sem alterações. Nada foi incorporado ao e1e6.
+- Focos F e G encerrados.
+
+## Fechamento da parte superior
+- Relatório, números e imagens: `fechamento_superior/RELATORIO.md`.
+- A G25 é bem melhor que o e1e6: crônicas 17 → 2, quadros com aresta >100% de 39 381 para 14 249. Nos números ainda fica atrás do original (12 310), que tinha a barbatana.
+- O foco E, nas costas da axila esquerda, foi resolvido pela correção de B no esticamento. Sobram dobras.
+- Próxima fase proposta, não iniciada: tornozelos, joelhos e quadril. O pior ponto é a borda do pé direito.
 
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
