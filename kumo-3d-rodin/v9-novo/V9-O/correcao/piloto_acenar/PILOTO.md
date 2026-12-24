@@ -2,6 +2,8 @@
 
 24/12. Autorizado pelo Caio só para esta ação, numa cópia nova da variante corrigida. **Aguarda a avaliação dele.** O método não foi aplicado a nenhuma outra animação.
 
+Medidas e textos corrigidos depois da revisão do Codex: `REVISAO-CODEX.md`. O modelo e as animações não mudaram.
+
 Cópia: `experimental/kumo_v9_O_exp_G25_giro_acenar.blend` (md5 `ee94259f8f93cb996a008bc9ee1b3e11`), feita a partir de `experimental/kumo_v9_O_exp_G25_giro_bracos.blend`, que continua igual.
 
 ## Resultado
@@ -10,7 +12,7 @@ O aceno voltou a mostrar a palma, como na G25, e a mão não entra mais na cabe�
 
 | Critério | Medida | Original | G25 | Corrigida | Piloto |
 |---|---|---|---|---|---|
-| Gesto | Palma para quem olha (100% = de frente) | de lado | 58% | de lado | 49% |
+| Gesto | Palma para quem olha (**estimativa**; 100% = de frente) | de lado | 42 a 58% | de lado | 33 a 49% |
 | Gesto | Vaivém de lado / sobe e desce | 14 / 10 cm | 14 / 10 cm | 13 / 8 cm | 13 / 10 cm |
 | Gesto | Altura média da mão | 124 cm | 125 cm | 124 cm | 118 cm |
 | Silhueta | Mão legível de frente | 100% | 100% | 81% | 100% |
@@ -23,10 +25,21 @@ O aceno voltou a mostrar a palma, como na G25, e a mão não entra mais na cabe�
 
 "Legível" = mais da metade da mão fora do contorno do corpo. "Dentro" = mais de 5 mm. São cortes meus, não regras aprovadas.
 
+### Como a palma foi medida
+
+O valor diz quanto a palma aponta para quem olha de frente: 100% é de frente, 0 é de lado e negativo é de costas. É a média das 97 amostras da ação. A mão é curva e não tem uma direção exata, então medi por dois métodos:
+
+| Método | Como acha a palma | Original | G25 | Corrigida | Piloto |
+|---|---|---|---|---|---|
+| Plano da mão | A direção mais fina da malha da mão | −8% | 58% | −9% | 49% |
+| Polegar × dedos | A direção perpendicular ao polegar e aos dedos | −29% | 42% | −29% | 33% |
+
+Os valores são **estimativas**. Os dois métodos concordam na ordem: a G25 mostra um pouco mais a palma que o piloto (9 pontos), e a corrigida fica de lado, puxando para as costas da mão. O valor exato não serve como meta nem como corte.
+
 ## Contato, ocultação e interpenetração
 
 - **Contato intencional:** nenhum. Acenar é um gesto no ar, então qualquer toque nesta ação é defeito.
-- **Ocultação visual:** a 40° pelo lado direito, a mão passa na frente do rosto em 60% do tempo, sem encostar e sem cobrir o olho. De perfil, também passa na frente do rosto. É o ângulo, não um defeito.
+- **Ocultação visual:** a 40° pelo lado direito, mais da metade da mão fica na frente da cabeça em 60% do tempo (100% na G25 e na corrigida), sem encostar e sem cobrir o olho. De perfil, depende do lado: pelo direito dele, a mão passa na frente da cabeça em 89% do tempo; pelo esquerdo, fica escondida atrás em 77%. É o ângulo, não um defeito.
 - **Interpenetração:** nenhuma no piloto. A menor folga até a cabeça é de 0,9 cm.
 
 ## O que mudou
@@ -39,8 +52,8 @@ Só os valores das chaves de rotação de `upper_arm.R`, `forearm.R` e `hand.R` 
 | `forearm.R` | 45°, a maior parte girando em torno do próprio antebraço (é o que vira a palma) |
 | `hand.R` | 28° |
 
-- É o mesmo giro em todas as chaves de cada osso. Por isso os tempos, o ritmo do aceno e o fechamento do ciclo continuam iguais.
-- O giro que na G25 estava em todas as animações agora existe só dentro desta ação. No Parado, a mão volta relaxada.
+- É o mesmo giro em todas as chaves de cada osso. Os tempos das chaves são idênticos, o ciclo fecha em 0 mm e a mão vira de lado nos mesmos seis instantes que na corrigida e na G25.
+- O giro que na G25 estava em todas as animações agora existe só dentro desta ação. O Parado do piloto é idêntico ao da corrigida, sem a torção de 45°.
 - O braço esquerdo não precisou mudar.
 
 ## Conferido
@@ -53,8 +66,8 @@ Só os valores das chaves de rotação de `upper_arm.R`, `forearm.R` e `hand.R` 
 
 ## O que continua em aberto
 
-1. **Mão mais baixa.** Subir mais encosta na cabeça ou leva o braço para trás: o braço do Kumo é curto e a cabeça é larga. Em duas poses mais altas (2 e 4 cm), o antebraço encostou na cabeça e a pele do ombro esticou mais.
-2. **Tranco.** Parecido nas quatro versões. A mistura do Godot começa e termina de repente. O piloto não resolve isso e não prova nada sobre outras curvas de mistura.
+1. **Mão mais baixa.** Nas duas poses mais altas que testei (2 e 4 cm), o antebraço encostou na cabeça e a pele do ombro esticou mais. Isso não prova que toda pose mais alta encosta: pode existir uma que eu não testei.
+2. **Tranco.** Parecido nas quatro versões. Os picos ficam no começo e no fim da troca de 0,25 s; fora dela, a mudança não passa de 0,5 cm. O piloto não resolve isso e não prova nada sobre outras curvas de mistura.
 3. **A ação já começa com a mão no alto.** Não há preparação antes do aceno; não mexi porque os tempos deveriam ficar iguais.
 4. **O gesto é leitura minha.** Os números dizem que a palma aparece, não que o aceno é simpático.
 

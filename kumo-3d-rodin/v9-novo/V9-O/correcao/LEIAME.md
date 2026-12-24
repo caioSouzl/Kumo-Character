@@ -528,6 +528,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Piloto de O_Acenar (cópia experimental, aguarda avaliação)
 - Relatório, imagens e vídeos: `piloto_acenar/PILOTO.md`. Cópia: `experimental/kumo_v9_O_exp_G25_giro_acenar.blend`, feita da corrigida.
 - Só 12 curvas do braço direito, só em O_Acenar. A palma volta a aparecer e a mão não entra mais na cabeça. Ela fica 7 cm mais baixa.
+- Revisado pelo Codex; medidas e textos corrigidos em `piloto_acenar/REVISAO-CODEX.md`. O modelo não mudou.
 - O tranco da troca continua. As outras 42 animações não mudaram. O método não foi aplicado a mais nenhuma.
 
 ## Pendente

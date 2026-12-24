@@ -1,0 +1,52 @@
+{
+ "uso_normal": {
+  "esperado": "grava",
+  "passou": true,
+  "mensagem": "PILOTO_OK 147",
+  "base e vizinho intactos": true,
+  "gravou arquivo novo": true
+ },
+ "saida_e_a_base": {
+  "esperado": "para",
+  "passou": true,
+  "mensagem": "PARADO: saida_e_a_base.base.blend já existe; este script nunca grava por cima",
+  "base e vizinho intactos": true,
+  "gravou arquivo novo": false
+ },
+ "saida_ja_existe": {
+  "esperado": "para",
+  "passou": true,
+  "mensagem": "PARADO: saida_ja_existe.outro.blend já existe; este script nunca grava por cima",
+  "base e vizinho intactos": true,
+  "gravou arquivo novo": false
+ },
+ "saida_e_atalho_da_base": {
+  "esperado": "para",
+  "passou": true,
+  "mensagem": "PARADO: saida_e_atalho_da_base.atalho.blend já existe; este script nunca grava por cima",
+  "base e vizinho intactos": true,
+  "gravou arquivo novo": false
+ },
+ "registro_e_um_blend": {
+  "esperado": "para",
+  "passou": true,
+  "mensagem": "PARADO: registro_e_um_blend.outro.blend precisa terminar em .json",
+  "base e vizinho intactos": true,
+  "gravou arquivo novo": false
+ },
+ "osso_extra_em_antes": {
+  "esperado": "para",
+  "passou": true,
+  "mensagem": "PARADO: osso não autorizado na pose: ['upper_arm.L']",
+  "base e vizinho intactos": true,
+  "gravou arquivo novo": false
+ },
+ "osso_extra_em_depois": {
+  "esperado": "para",
+  "passou": true,
+  "mensagem": "PARADO: osso não autorizado na pose: ['head']",
+  "base e vizinho intactos": true,
+  "gravou arquivo novo": false
+ },
+ "base de verdade intacta": true
+}

@@ -17,9 +17,11 @@ class Folha:
 foto = lambda v, n, w=W: Image.open(f'{D}/g/{AR[v]}_{n}.jpg').convert('RGB').resize((w, w), Image.LANCZOS)
 def com_mao(v, q): im = foto(v, f'{q}_0'); n = 138; m = foto(v, f'{q}_m0', n); ImageDraw.Draw(im).rectangle([0, W - n - 4, n + 3, W], fill='white'); im.paste(m, (0, W - n)); return im
 A = R['acao']; T = R['trocas']; Z = {v: dict(np.load(f'{D}/md_{v}.npz')) for v in V}; k = Z['p1']['fac'] == ACAO
+def palma(v): a, b = sorted(A[v]['palma para quem olha % (estimativa)'].values()); return f'{a:.0f} a {b:.0f}%' if a > 0 else 'de lado'
+na_frente = lambda v, a: A[v]['silhueta'][a]['mais da metade da mão na frente da cabeça % do tempo']
 # 0 resumo
 F = Folha('Piloto de O_Acenar: resumo', 'As três versões, medidas no Godot com a mesma ferramenta.'); F.cab(); F.fotos([com_mao(v, 12) for v in V]); dentro = lambda v: f"{100 * (A[v]['cabeça']['entra >15'] + A[v]['cabeça']['entra 5 a 15']) / A[v]['quadros']:.0f}% do tempo"; tr = list(T)
-F.txt('1. Intenção do gesto', 23, 1); F.linha('Palma para quem olha', lambda v: f"{abs(A[v]['palma para quem olha'][1]):.0f}%" if A[v]['palma para quem olha'][1] < 0 else 'de lado'); F.linha('Vaivém de lado', lambda v: f"{A[v]['balanço (mm, x e z)'][0] / 10:.0f} cm")
+F.txt('1. Intenção do gesto', 23, 1); F.linha('Palma para quem olha (estimativa; 100% = de frente)', palma); F.linha('Vaivém de lado', lambda v: f"{A[v]['balanço (mm, x e z)'][0] / 10:.0f} cm")
 F.txt('2. Silhueta', 23, 1); F.linha('Mão legível de frente', lambda v: f"{A[v]['silhueta']['frente']['quadros com mais da metade fora %']:.0f}% do tempo")
 F.txt('3. Distância entre os membros', 23, 1); F.linha('Mão ou antebraço dentro da cabeça', dentro)
 F.txt('4. Transições', 23, 1); F.linha('Entra na cabeça durante a troca, no pior caso', lambda v: (lambda x: f'{num(x / 10, 1)} cm' if x > 5 else 'não entra')(max(T[t][v]['mistura']['pior dentro'] for t in tr))); F.linha('Tranco da mão ao trocar', lambda v: f"{num(max(T[t][v]['tranco máx mm'] for t in tr) / 10, 1)} cm")
@@ -28,7 +30,7 @@ F.txt('Continua em aberto: o tranco (parecido nas três) e a mão 7 cm mais baix
 F = Folha('1. Intenção do gesto', 'O_Acenar no Godot, mesmo instante nas três versões. No quadrinho, a mão de perto.'); F.cab()
 for q, t in ((0, 'Começo'), (12, 'Mão para dentro'), (18, 'Mão para fora')): F.txt(f'{t} (quadro {q})', 23, 1); F.fotos([com_mao(v, q) for v in V]); F.y += 4
 F.txt('Medido nos 2 segundos da ação', 23, 1)
-for n, h in (('Palma virada para quem olha', lambda v: f"{abs(A[v]['palma para quem olha'][1]):.0f}%" if A[v]['palma para quem olha'][1] < 0 else 'não (de lado)'), ('Vaivém de lado', lambda v: f"{A[v]['balanço (mm, x e z)'][0] / 10:.0f} cm"), ('Sobe e desce', lambda v: f"{A[v]['balanço (mm, x e z)'][1] / 10:.0f} cm"), ('Altura média da mão', lambda v: f"{A[v]['altura média'] / 10:.0f} cm")): F.linha(n, h)
+for n, h in (('Palma virada para quem olha (estimativa por dois métodos; 100% = de frente)', palma), ('Vaivém de lado', lambda v: f"{A[v]['balanço (mm, x e z)'][0] / 10:.0f} cm"), ('Sobe e desce', lambda v: f"{A[v]['balanço (mm, x e z)'][1] / 10:.0f} cm"), ('Altura média da mão', lambda v: f"{A[v]['altura média'] / 10:.0f} cm")): F.linha(n, h)
 F.txt('O piloto recupera a palma aberta da G25 e quase o mesmo vaivém.\nO preço: a mão fica 7 cm mais baixa e a palma um pouco menos de frente.', 21); F.salvar('1_gesto')
 # 2 silhueta
 c = {v: Corpo(f'{D}/gd/c_{v}.npz') for v in V}; lb = {v: LBS(f'{D}/gd/m_{v}.npz', f'{D}/gd/c_{v}.npz') for v in V}; bt = {v: bits_tri(c[v]) for v in V}
@@ -37,7 +39,7 @@ def sil(v, q, ang, w=W):
 F = Folha('2. Silhueta, nos mesmos ângulos (quadro 12)', 'Vermelho: parte da mão que não se lê pelo contorno, porque está na frente ou atrás do corpo.\nÉ só ocultação visual: não quer dizer que encosta.'); F.cab()
 for g, n, a in ((0, 'De frente', 'frente'), (-40, 'Três quartos, lado direito dele', '3/4 dir'), (40, 'Três quartos, lado esquerdo dele', '3/4 esq')):
     F.txt(n, 23, 1); F.fotos([foto(v, f'12_{g}').crop((25, 0, 325, 330)).resize((W, W * 330 // 300)) for v in V] if 0 else [foto(v, f'12_{g}') for v in V]); x = [A[v]['silhueta'][a]['quadros com mais da metade fora %'] for v in V]; F.fotos([sil(v, 12, g) for v in V], [f'mão legível em {i:.0f}% do tempo' for i in x], [VM if i < 90 else VD for i in x]); F.y += 6
-F.txt('A 40° pelo lado direito, a mão ainda passa na frente do rosto em 60% do tempo.\nEla não encosta: é só o ângulo. No piloto ela nunca cobre o olho.', 21); F.salvar('2_silhueta')
+F.txt(f"No piloto, a 40° pelo lado direito, mais da metade da mão fica na frente da cabeça\nem {na_frente('p1', '3/4 dir'):.0f}% do tempo (nas outras duas, em {na_frente('G25', '3/4 dir'):.0f}%). Ela não encosta nem cobre o olho.", 21); F.salvar('2_silhueta')
 # 3 distância
 F = Folha('3. Contato, ocultação e interpenetração', 'Três coisas diferentes, medidas em separado: mão e antebraço direitos contra a cabeça.')
 F.txt('Interpenetração, ao longo dos 2 segundos', 25, 1)
@@ -49,7 +51,7 @@ for i, v in enumerate(V):
 def legenda(d, g, y): [(d.rectangle([12 + 262 * i, y + 4, 34 + 262 * i, y + 26], fill=q), d.text((42 + 262 * i, y + 3), t, font=f(18), fill=TX)) for i, (q, t) in enumerate(((CZ, 'livre'), (AM, 'encosta (< 5 mm)'), ('#f3a5a5', 'entra 5 a 15 mm'), (VM, 'entra mais de 15 mm')))]
 F.add(legenda, 40); F.cab(); F.txt('De perto, no pior momento das antigas (quadro 28)', 23, 1); F.fotos([foto(v, '28_m0') for v in V]); F.fotos([foto(v, '28_m-40') for v in V])
 F.txt('Contato intencional', 25, 1); F.txt('Nenhum. Acenar é um gesto no ar: a mão não precisa tocar em nada.\nEntão, nesta ação, todo toque é defeito.', 21)
-F.txt('Ocultação visual (não é defeito por si)', 25, 1); F.txt(f"Lado direito dele: a mão e o braço tapam {num(A['G25']['silhueta']['3/4 dir']['cabeça tapada %'])}% da cabeça na G25, {num(A['g1']['silhueta']['3/4 dir']['cabeça tapada %'])}% na corrigida e {num(A['p1']['silhueta']['3/4 dir']['cabeça tapada %'])}% no piloto.\nDe perfil, a mão do gesto passa na frente do rosto nas três.", 21); F.salvar('3_contato_ocultacao_interpenetracao')
+F.txt('Ocultação visual (não é defeito por si)', 25, 1); F.txt(f"Lado direito dele: a mão e o braço tapam {num(A['G25']['silhueta']['3/4 dir']['cabeça tapada %'])}% da cabeça na G25, {num(A['g1']['silhueta']['3/4 dir']['cabeça tapada %'])}% na corrigida e {num(A['p1']['silhueta']['3/4 dir']['cabeça tapada %'])}% no piloto.\nDe perfil, nas três: pelo lado direito dele, a mão passa na frente da cabeça na maior\nparte do tempo; pelo esquerdo, fica escondida atrás na maior parte do tempo.", 21); F.salvar('3_contato_ocultacao_interpenetracao')
 # 4 transições
 F = Folha('4. Entrada e saída no Godot', 'Troca de 0,25 s feita pelo AnimationPlayer. Tempo desde o início da troca.'); w = 212
 for a, b in (('Parado', 'O_Acenar'), ('O_Acenar', 'Parado')):

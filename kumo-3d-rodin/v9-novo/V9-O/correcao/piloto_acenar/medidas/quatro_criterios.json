@@ -23,10 +23,10 @@
     "D perna": 0.0,
     "D outro": 0.0
    },
-   "palma para quem olha": [
-    24.0,
-    8.4
-   ],
+   "palma para quem olha % (estimativa)": {
+    "plano da mão": -8.4,
+    "polegar x dedos": -28.9
+   },
    "dedos para cima": 43.2,
    "giro da mão vs G25": 44.9,
    "giro da mão vs original": 0.0,
@@ -49,7 +49,9 @@
      "olho tapado % (média, pior)": [
       0.2,
       1.8
-     ]
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     },
     "3/4 dir": {
      "mão à vista %": 100.0,
@@ -62,7 +64,9 @@
      "olho tapado % (média, pior)": [
       1.2,
       4.0
-     ]
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 100.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     },
     "3/4 esq": {
      "mão à vista %": 55.7,
@@ -73,9 +77,11 @@
      "quadros com mais da metade fora %": 66.0,
      "cabeça tapada %": 0.0,
      "olho tapado % (média, pior)": [
-      0.0,
-      0.0
-     ]
+      null,
+      null
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 34.0
     },
     "perfil esq": {
      "mão à vista %": 0.8,
@@ -86,9 +92,26 @@
      "quadros com mais da metade fora %": 0.0,
      "cabeça tapada %": 0.0,
      "olho tapado % (média, pior)": [
-      100.0,
-      100.0
-     ]
+      null,
+      null
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 100.0
+    },
+    "perfil dir": {
+     "mão à vista %": 100.0,
+     "mão fora do contorno % (média, pior)": [
+      5.4,
+      0.0
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 5.8,
+     "olho tapado % (média, pior)": [
+      1.0,
+      3.6
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 100.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     }
    }
   },
@@ -115,10 +138,10 @@
     "D perna": 0.0,
     "D outro": 0.0
    },
-   "palma para quem olha": [
-    -41.5,
-    -57.8
-   ],
+   "palma para quem olha % (estimativa)": {
+    "plano da mão": 57.8,
+    "polegar x dedos": 42.1
+   },
    "dedos para cima": 53.2,
    "giro da mão vs G25": 0.0,
    "giro da mão vs original": 44.9,
@@ -141,7 +164,9 @@
      "olho tapado % (média, pior)": [
       0.4,
       2.6
-     ]
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     },
     "3/4 dir": {
      "mão à vista %": 100.0,
@@ -154,7 +179,9 @@
      "olho tapado % (média, pior)": [
       1.6,
       4.4
-     ]
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 100.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     },
     "3/4 esq": {
      "mão à vista %": 47.7,
@@ -165,9 +192,11 @@
      "quadros com mais da metade fora %": 70.1,
      "cabeça tapada %": 0.0,
      "olho tapado % (média, pior)": [
-      0.0,
-      0.0
-     ]
+      null,
+      null
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 29.9
     },
     "perfil esq": {
      "mão à vista %": 0.0,
@@ -178,9 +207,26 @@
      "quadros com mais da metade fora %": 0.0,
      "cabeça tapada %": 0.0,
      "olho tapado % (média, pior)": [
-      100.0,
-      100.0
-     ]
+      null,
+      null
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 100.0
+    },
+    "perfil dir": {
+     "mão à vista %": 100.0,
+     "mão fora do contorno % (média, pior)": [
+      0.0,
+      0.0
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 5.4,
+     "olho tapado % (média, pior)": [
+      1.4,
+      3.7
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 100.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     }
    }
   },
@@ -207,10 +253,10 @@
     "D perna": 0.0,
     "D outro": 0.0
    },
-   "palma para quem olha": [
-    24.4,
-    8.7
-   ],
+   "palma para quem olha % (estimativa)": {
+    "plano da mão": -8.7,
+    "polegar x dedos": -29.2
+   },
    "dedos para cima": 42.9,
    "giro da mão vs G25": 45.0,
    "giro da mão vs original": 0.2,
@@ -233,7 +279,9 @@
      "olho tapado % (média, pior)": [
       0.3,
       1.8
-     ]
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 9.3,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     },
     "3/4 dir": {
      "mão à vista %": 99.9,
@@ -246,7 +294,9 @@
      "olho tapado % (média, pior)": [
       0.8,
       3.0
-     ]
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 100.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     },
     "3/4 esq": {
      "mão à vista %": 47.8,
@@ -257,9 +307,11 @@
      "quadros com mais da metade fora %": 57.7,
      "cabeça tapada %": 0.0,
      "olho tapado % (média, pior)": [
-      0.0,
-      0.0
-     ]
+      null,
+      null
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 42.3
     },
     "perfil esq": {
      "mão à vista %": 0.6,
@@ -270,9 +322,26 @@
      "quadros com mais da metade fora %": 0.0,
      "cabeça tapada %": 0.0,
      "olho tapado % (média, pior)": [
-      100.0,
-      100.0
-     ]
+      null,
+      null
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 100.0
+    },
+    "perfil dir": {
+     "mão à vista %": 100.0,
+     "mão fora do contorno % (média, pior)": [
+      4.8,
+      0.3
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 5.9,
+     "olho tapado % (média, pior)": [
+      0.7,
+      2.6
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 100.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     }
    }
   },
@@ -299,10 +368,10 @@
     "D perna": 0.0,
     "D outro": 0.0
    },
-   "palma para quem olha": [
-    -28.9,
-    -49.3
-   ],
+   "palma para quem olha % (estimativa)": {
+    "plano da mão": 49.3,
+    "polegar x dedos": 32.8
+   },
    "dedos para cima": 46.2,
    "giro da mão vs G25": 10.6,
    "giro da mão vs original": 40.0,
@@ -325,7 +394,9 @@
      "olho tapado % (média, pior)": [
       0.0,
       0.0
-     ]
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     },
     "3/4 dir": {
      "mão à vista %": 100.0,
@@ -338,7 +409,9 @@
      "olho tapado % (média, pior)": [
       0.0,
       0.0
-     ]
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 59.8,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     },
     "3/4 esq": {
      "mão à vista %": 75.8,
@@ -349,9 +422,11 @@
      "quadros com mais da metade fora %": 100.0,
      "cabeça tapada %": 0.0,
      "olho tapado % (média, pior)": [
-      0.0,
-      0.0
-     ]
+      null,
+      null
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     },
     "perfil esq": {
      "mão à vista %": 1.2,
@@ -362,9 +437,26 @@
      "quadros com mais da metade fora %": 0.0,
      "cabeça tapada %": 0.0,
      "olho tapado % (média, pior)": [
-      100.0,
-      100.0
-     ]
+      null,
+      null
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 0.0,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 77.3
+    },
+    "perfil dir": {
+     "mão à vista %": 100.0,
+     "mão fora do contorno % (média, pior)": [
+      8.9,
+      3.7
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 2.9,
+     "olho tapado % (média, pior)": [
+      0.0,
+      0.0
+     ],
+     "mais da metade da mão na frente da cabeça % do tempo": 88.7,
+     "mais da metade da mão escondida atrás da cabeça % do tempo": 0.0
     }
    }
   }
@@ -388,6 +480,7 @@
     "giro total": 108.5,
     "avanço máx mm": 64.5,
     "tranco máx mm": 57.8,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 778.3
    },
    "G25": {
@@ -407,6 +500,7 @@
     "giro total": 106.9,
     "avanço máx mm": 65.9,
     "tranco máx mm": 59.9,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 800.7
    },
    "g1": {
@@ -426,6 +520,7 @@
     "giro total": 108.4,
     "avanço máx mm": 61.4,
     "tranco máx mm": 56.4,
+    "tranco fora da troca mm": 4.2,
     "caminho mm": 764.6
    },
    "p1": {
@@ -445,6 +540,7 @@
     "giro total": 113.6,
     "avanço máx mm": 58.1,
     "tranco máx mm": 52.7,
+    "tranco fora da troca mm": 5.0,
     "caminho mm": 693.9
    }
   },
@@ -466,6 +562,7 @@
     "giro total": 108.5,
     "avanço máx mm": 60.9,
     "tranco máx mm": 54.1,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 773.4
    },
    "G25": {
@@ -485,6 +582,7 @@
     "giro total": 106.9,
     "avanço máx mm": 62.7,
     "tranco máx mm": 56.3,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 795.1
    },
    "g1": {
@@ -504,6 +602,7 @@
     "giro total": 108.4,
     "avanço máx mm": 57.9,
     "tranco máx mm": 52.8,
+    "tranco fora da troca mm": 4.2,
     "caminho mm": 760.1
    },
    "p1": {
@@ -523,6 +622,7 @@
     "giro total": 113.6,
     "avanço máx mm": 54.1,
     "tranco máx mm": 48.5,
+    "tranco fora da troca mm": 5.0,
     "caminho mm": 690.3
    }
   },
@@ -544,6 +644,7 @@
     "giro total": 110.2,
     "avanço máx mm": 58.9,
     "tranco máx mm": 57.4,
+    "tranco fora da troca mm": 3.3,
     "caminho mm": 763.1
    },
    "G25": {
@@ -563,6 +664,7 @@
     "giro total": 108.4,
     "avanço máx mm": 61.2,
     "tranco máx mm": 61.2,
+    "tranco fora da troca mm": 3.4,
     "caminho mm": 762.3
    },
    "g1": {
@@ -582,6 +684,7 @@
     "giro total": 110.1,
     "avanço máx mm": 57.5,
     "tranco máx mm": 56.5,
+    "tranco fora da troca mm": 3.2,
     "caminho mm": 740.1
    },
    "p1": {
@@ -601,6 +704,7 @@
     "giro total": 111.8,
     "avanço máx mm": 49.7,
     "tranco máx mm": 51.2,
+    "tranco fora da troca mm": 2.9,
     "caminho mm": 675.3
    }
   },
@@ -622,6 +726,7 @@
     "giro total": 132.3,
     "avanço máx mm": 58.7,
     "tranco máx mm": 53.8,
+    "tranco fora da troca mm": 3.5,
     "caminho mm": 795.4
    },
    "G25": {
@@ -641,6 +746,7 @@
     "giro total": 131.6,
     "avanço máx mm": 58.2,
     "tranco máx mm": 58.3,
+    "tranco fora da troca mm": 3.6,
     "caminho mm": 792.2
    },
    "g1": {
@@ -660,6 +766,7 @@
     "giro total": 132.2,
     "avanço máx mm": 56.6,
     "tranco máx mm": 53.1,
+    "tranco fora da troca mm": 3.3,
     "caminho mm": 773.6
    },
    "p1": {
@@ -679,6 +786,7 @@
     "giro total": 128.3,
     "avanço máx mm": 53.0,
     "tranco máx mm": 48.9,
+    "tranco fora da troca mm": 3.2,
     "caminho mm": 691.8
    }
   },
@@ -700,6 +808,7 @@
     "giro total": 111.2,
     "avanço máx mm": 71.2,
     "tranco máx mm": 64.7,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 759.9
    },
    "G25": {
@@ -719,6 +828,7 @@
     "giro total": 109.2,
     "avanço máx mm": 74.3,
     "tranco máx mm": 69.1,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 780.9
    },
    "g1": {
@@ -738,6 +848,7 @@
     "giro total": 111.1,
     "avanço máx mm": 68.6,
     "tranco máx mm": 63.9,
+    "tranco fora da troca mm": 4.7,
     "caminho mm": 742.8
    },
    "p1": {
@@ -757,6 +868,7 @@
     "giro total": 111.7,
     "avanço máx mm": 61.8,
     "tranco máx mm": 56.6,
+    "tranco fora da troca mm": 5.0,
     "caminho mm": 676.8
    }
   },
@@ -778,6 +890,7 @@
     "giro total": 119.3,
     "avanço máx mm": 60.4,
     "tranco máx mm": 54.0,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 829.5
    },
    "G25": {
@@ -797,6 +910,7 @@
     "giro total": 116.3,
     "avanço máx mm": 63.3,
     "tranco máx mm": 53.9,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 855.9
    },
    "g1": {
@@ -816,6 +930,7 @@
     "giro total": 119.2,
     "avanço máx mm": 60.4,
     "tranco máx mm": 54.2,
+    "tranco fora da troca mm": 4.2,
     "caminho mm": 816.3
    },
    "p1": {
@@ -835,6 +950,7 @@
     "giro total": 128.2,
     "avanço máx mm": 54.9,
     "tranco máx mm": 48.2,
+    "tranco fora da troca mm": 5.0,
     "caminho mm": 746.1
    }
   },
@@ -856,6 +972,7 @@
     "giro total": 118.7,
     "avanço máx mm": 54.4,
     "tranco máx mm": 59.5,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 753.3
    },
    "G25": {
@@ -875,6 +992,7 @@
     "giro total": 115.4,
     "avanço máx mm": 57.3,
     "tranco máx mm": 58.2,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 757.6
    },
    "g1": {
@@ -894,6 +1012,7 @@
     "giro total": 118.5,
     "avanço máx mm": 51.9,
     "tranco máx mm": 56.5,
+    "tranco fora da troca mm": 4.7,
     "caminho mm": 716.0
    },
    "p1": {
@@ -913,6 +1032,7 @@
     "giro total": 117.4,
     "avanço máx mm": 52.2,
     "tranco máx mm": 56.1,
+    "tranco fora da troca mm": 4.7,
     "caminho mm": 650.0
    }
   },
@@ -934,6 +1054,7 @@
     "giro total": 141.1,
     "avanço máx mm": 63.2,
     "tranco máx mm": 56.3,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 787.6
    },
    "G25": {
@@ -953,6 +1074,7 @@
     "giro total": 139.0,
     "avanço máx mm": 59.9,
     "tranco máx mm": 55.4,
+    "tranco fora da troca mm": 4.4,
     "caminho mm": 789.9
    },
    "g1": {
@@ -972,6 +1094,7 @@
     "giro total": 141.0,
     "avanço máx mm": 60.6,
     "tranco máx mm": 54.9,
+    "tranco fora da troca mm": 4.7,
     "caminho mm": 751.7
    },
    "p1": {
@@ -991,6 +1114,7 @@
     "giro total": 134.7,
     "avanço máx mm": 57.8,
     "tranco máx mm": 53.9,
+    "tranco fora da troca mm": 4.7,
     "caminho mm": 673.0
    }
   }
