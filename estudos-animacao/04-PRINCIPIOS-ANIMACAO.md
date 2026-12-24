@@ -10,8 +10,8 @@ Os princípios clássicos, traduzidos para o corpo do Kumo. As regras prontas pa
 
 ## 2. Peso e equilíbrio
 - **O que é:** o centro do peso fica sobre os pés, salvo quando o personagem está caindo ou se deslocando de propósito.
-- **No Kumo:** 75% do volume é cabeça e o centro do peso fica a 62% da altura. Cabeça que inclina pede quadril para o outro lado.
-- **Conferir:** `medidas/movimento.json` (`fora_do_apoio`, `pior_margem_mm`).
+- **No Kumo:** 69% do volume é cabeça e o centro do peso fica a 61% da altura. Cabeça que vai para trás pede quadril para a frente.
+- **Conferir:** `medidas/peso.json` e `medidas/movimento.json` (`pior_margem_mm`).
 - **Fonte:** conta feita na malha dele. A regra geral eu só li em trechos de busca, porque as aulas completas bloquearam o acesso.
 
 ## 3. Timing (tempo)
@@ -41,7 +41,7 @@ Os princípios clássicos, traduzidos para o corpo do Kumo. As regras prontas pa
 
 ## 8. Squash & stretch (achatar e esticar)
 - **O que é:** a forma cede à força e **o volume continua igual**.
-- **No Kumo:** cabeça rígida. O efeito vem da pose: quadril desce, coluna encolhe, braços sobem. Sem escalar ossos.
+- **No Kumo:** cabeça rígida (proposta). O efeito vem da pose: quadril desce, coluna encolhe, braços sobem. Sem escalar ossos.
 - **Conferir:** junta que murcha não é squash, é defeito de rig ([biblioteca 2](05-DEFORMACAO-E-RIG.md)).
 
 ## Acima de todos: a ideia

@@ -3,12 +3,12 @@
 O que o rig precisa garantir para o movimento existir sem destruir a anatomia. Medidas da [auditoria do corpo](../kumo-3d-rodin/v9-novo/V9-O/correcao/auditoria_corpo/RELATORIO.md); técnicas de rig em [princípios das referências](../kumo-3d-rodin/estudos/PRINCIPIOS-DAS-REFERENCIAS.md).
 
 ## 1. Dois volumes não ocupam o mesmo lugar
-- **Regra:** até 5 mm é contato normal; acima de 15 mm é defeito visível; acima de 40 mm é grave.
+- **Regra:** até 5 mm é contato normal; acima de 15 mm é defeito visível; acima de 40 mm é grave. Cortes escolhidos por mim (proposta); a escala completa está no [módulo 07](07-CONTATO-ENTRE-SUPERFICIES.md).
 - **No Kumo:** o maior caso é braço e mão no tronco, e a causa é **pose**.
 - **Conferir:** `src/auditoria_corpo/corpo.py`. Aresta esticada não mostra corpo dentro de corpo; já nos enganou uma vez.
 
 ## 2. A junta mantém o volume
-- **Regra:** 85% ou mais é bom; abaixo de 70% é defeito.
+- **Regra:** 85% ou mais é bom sinal; abaixo de 70% é defeito (proposta). Volume guardado não garante que a dobra fique bonita: o olho confirma.
 - **Por que murcha:** a pele segue uma média dos ossos (*linear blend skinning*), e a média encurta caminho pelo meio da dobra. Na torção, vira "papel de bala" [1].
 - **No Kumo:** joelho direito perde 30% aos 45°, o esquerdo aos 70° e os cotovelos aos 85–90°.
 
@@ -18,7 +18,7 @@ O que o rig precisa garantir para o movimento existir sem destruir a anatomia. M
 - **Cuidado:** no centro exato o joelho passaria para trás da linha quadril–tornozelo e o IK dobraria ao contrário. Precisa ficar um pouco à frente.
 
 ## 4. A transição de peso tem a largura do membro
-- **Regra:** cerca de duas vezes o raio. Estreita quebra; larga amolece e invade o vizinho.
+- **Ponto de partida (proposta):** cerca de duas vezes o raio, tirado de rigs de outros personagens. Estreita quebra; larga amolece e invade o vizinho. Quem decide a largura é o teste no Kumo.
 - **No Kumo:** tornozelo direito com 257 mm invade o pé; os antebraços quase não têm miolo firme.
 
 ## 5. Dobra funda pede ajuda

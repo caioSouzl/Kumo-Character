@@ -25,8 +25,8 @@
   "canela": 0.134,
   "quadril_tornozelo": 0.348
  },
- "gravidade_pct.Pular": 75,
- "gravidade_pct.Comemorar": 56,
+ "gravidade_pct.Pular": 69,
+ "gravidade_pct.Comemorar": 49,
  "quadros_no_ar": {
   "10": [
    7,
@@ -44,12 +44,5 @@
    15,
    17
   ]
- },
- "folga_do_peso_mm": {
-  "frente": 302,
-  "tras": 19,
-  "esquerda_dele": 49,
-  "direita_dele": 199
- },
- "cabeca_10_graus_desloca_peso_mm": 43
+ }
 }

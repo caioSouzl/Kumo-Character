@@ -1,29 +1,29 @@
 {
  "repouso": {
   "centro": [
-   -0.091,
-   0.076,
-   1.224
+   -0.094,
+   0.055,
+   1.204
   ],
-  "altura_pct": 62,
-  "margem_mm": 17,
+  "altura_pct": 61,
+  "margem_mm": 38,
   "volume_pct": {
-   "cabeca": 75.2,
-   "pescoco": 0.2,
-   "tronco": 12.6,
-   "braco.E": 0.4,
-   "braco.D": 0.5,
-   "antebraco.E": 0.5,
-   "antebraco.D": 0.5,
-   "mao.E": 0.3,
-   "mao.D": 0.3,
-   "coxa.E": 0.7,
-   "coxa.D": 0.9,
-   "canela.E": 0.6,
-   "canela.D": 0.7,
+   "cabeca": 69.2,
+   "pescoco": 1.3,
+   "tronco": 14.5,
+   "braco.E": 0.6,
+   "braco.D": 0.9,
+   "antebraco.E": 0.7,
+   "antebraco.D": 0.6,
+   "mao.E": 0.5,
+   "mao.D": 0.4,
+   "coxa.E": 1.0,
+   "coxa.D": 1.3,
+   "canela.E": 1.1,
+   "canela.D": 1.3,
    "pe.E": 1.6,
    "pe.D": 1.5,
-   "cauda": 3.4
+   "cauda": 3.6
   }
  },
  "Acenar": {
@@ -37,7 +37,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 49,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 35.6
+  "pior_margem_mm": 60.0
  },
  "Apontar": {
   "quadros": 31,
@@ -53,7 +53,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 31,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 17.2
+  "pior_margem_mm": 38.1
  },
  "Boca_Abrir": {
   "quadros": 26,
@@ -66,7 +66,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 26,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 11.1
+  "pior_margem_mm": 38.3
  },
  "Cair": {
   "quadros": 25,
@@ -95,7 +95,7 @@
   ],
   "com_apoio": 24,
   "fora_do_apoio": 18,
-  "pior_margem_mm": -193.5
+  "pior_margem_mm": -172.0
  },
  "Cauda_Alegre": {
   "quadros": 25,
@@ -108,7 +108,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 25,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 13.9
+  "pior_margem_mm": 34.4
  },
  "Cauda_Balanco": {
   "quadros": 49,
@@ -121,7 +121,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 49,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 13.3
+  "pior_margem_mm": 34.0
  },
  "Cauda_Contracao": {
   "quadros": 13,
@@ -134,7 +134,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 13,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 13.2
+  "pior_margem_mm": 33.5
  },
  "Cauda_Curiosa": {
   "quadros": 49,
@@ -147,7 +147,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 49,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 13.5
+  "pior_margem_mm": 34.1
  },
  "Cauda_Curva": {
   "quadros": 64,
@@ -160,7 +160,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 64,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 13.2
+  "pior_margem_mm": 33.5
  },
  "Cauda_Esticar": {
   "quadros": 36,
@@ -173,7 +173,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 36,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 13.1
+  "pior_margem_mm": 33.5
  },
  "Cauda_Extensao": {
   "quadros": 25,
@@ -186,7 +186,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 25,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 13.1
+  "pior_margem_mm": 33.5
  },
  "Cauda_Irritada": {
   "quadros": 25,
@@ -199,7 +199,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 25,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 13.7
+  "pior_margem_mm": 33.6
  },
  "Cauda_Medo": {
   "quadros": 37,
@@ -212,7 +212,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 37,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 17.1
+  "pior_margem_mm": 38.0
  },
  "Cauda_Onda": {
   "quadros": 48,
@@ -225,7 +225,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 48,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 12.7
+  "pior_margem_mm": 33.1
  },
  "Cauda_Repouso": {
   "quadros": 49,
@@ -238,7 +238,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 49,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 16.5
+  "pior_margem_mm": 37.5
  },
  "Comemorar": {
   "quadros": 37,
@@ -254,7 +254,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 23,
   "fora_do_apoio": 2,
-  "pior_margem_mm": -182.7
+  "pior_margem_mm": -154.6
  },
  "Correr": {
   "quadros": 17,
@@ -270,7 +270,7 @@
   ],
   "com_apoio": 15,
   "fora_do_apoio": 14,
-  "pior_margem_mm": -236.2
+  "pior_margem_mm": -214.7
  },
  "KQ_Andar": {
   "quadros": 32,
@@ -289,7 +289,7 @@
   ],
   "com_apoio": 32,
   "fora_do_apoio": 21,
-  "pior_margem_mm": -268.7
+  "pior_margem_mm": -249.2
  },
  "KQ_Conversar": {
   "quadros": 71,
@@ -304,8 +304,8 @@
   ],
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 71,
-  "fora_do_apoio": 13,
-  "pior_margem_mm": -14.5
+  "fora_do_apoio": 0,
+  "pior_margem_mm": 7.5
  },
  "KQ_Dancar": {
   "quadros": 25,
@@ -323,8 +323,8 @@
    0.92
   ],
   "com_apoio": 25,
-  "fora_do_apoio": 18,
-  "pior_margem_mm": -266.4
+  "fora_do_apoio": 14,
+  "pior_margem_mm": -254.9
  },
  "KQ_Levantar": {
   "quadros": 26,
@@ -342,8 +342,8 @@
    0.99
   ],
   "com_apoio": 26,
-  "fora_do_apoio": 18,
-  "pior_margem_mm": -118.0
+  "fora_do_apoio": 20,
+  "pior_margem_mm": -107.2
  },
  "KQ_Levar_Golpe": {
   "quadros": 11,
@@ -355,8 +355,8 @@
   "atraso_peito_cabeca": null,
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 11,
-  "fora_do_apoio": 8,
-  "pior_margem_mm": -132.4
+  "fora_do_apoio": 7,
+  "pior_margem_mm": -112.8
  },
  "KQ_Mexer": {
   "quadros": 49,
@@ -374,8 +374,8 @@
    0.99
   ],
   "com_apoio": 49,
-  "fora_do_apoio": 6,
-  "pior_margem_mm": -3.7
+  "fora_do_apoio": 0,
+  "pior_margem_mm": 17.8
  },
  "KQ_No_Ar": {
   "quadros": 61,
@@ -391,7 +391,7 @@
   ],
   "com_apoio": 61,
   "fora_do_apoio": 61,
-  "pior_margem_mm": -279.9
+  "pior_margem_mm": -267.5
  },
  "KQ_Parado": {
   "quadros": 61,
@@ -409,8 +409,8 @@
    1.0
   ],
   "com_apoio": 61,
-  "fora_do_apoio": 7,
-  "pior_margem_mm": -2.1
+  "fora_do_apoio": 0,
+  "pior_margem_mm": 19.3
  },
  "KQ_Pousar": {
   "quadros": 31,
@@ -428,8 +428,8 @@
    0.56
   ],
   "com_apoio": 31,
-  "fora_do_apoio": 24,
-  "pior_margem_mm": -181.7
+  "fora_do_apoio": 23,
+  "pior_margem_mm": -187.8
  },
  "KQ_Sentado": {
   "quadros": 41,
@@ -445,7 +445,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 41,
   "fora_do_apoio": 41,
-  "pior_margem_mm": -76.6
+  "pior_margem_mm": -64.8
  },
  "KQ_Sentar": {
   "quadros": 32,
@@ -464,7 +464,7 @@
   ],
   "com_apoio": 32,
   "fora_do_apoio": 24,
-  "pior_margem_mm": -294.7
+  "pior_margem_mm": -302.0
  },
  "KQ_Trotar": {
   "quadros": 22,
@@ -482,8 +482,8 @@
    0.26
   ],
   "com_apoio": 16,
-  "fora_do_apoio": 11,
-  "pior_margem_mm": -465.6
+  "fora_do_apoio": 12,
+  "pior_margem_mm": -483.6
  },
  "Lingua_Lancar": {
   "quadros": 28,
@@ -496,7 +496,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 28,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 11.1
+  "pior_margem_mm": 38.3
  },
  "O_Acenar": {
   "quadros": 49,
@@ -511,8 +511,8 @@
   ],
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 49,
-  "fora_do_apoio": 49,
-  "pior_margem_mm": -17.4
+  "fora_do_apoio": 0,
+  "pior_margem_mm": 8.1
  },
  "O_Agachar": {
   "quadros": 49,
@@ -527,8 +527,8 @@
   ],
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 49,
-  "fora_do_apoio": 7,
-  "pior_margem_mm": -62.2
+  "fora_do_apoio": 4,
+  "pior_margem_mm": -41.4
  },
  "O_Andar": {
   "quadros": 25,
@@ -546,8 +546,8 @@
    0.99
   ],
   "com_apoio": 25,
-  "fora_do_apoio": 14,
-  "pior_margem_mm": -114.5
+  "fora_do_apoio": 13,
+  "pior_margem_mm": -107.3
  },
  "O_Apontar": {
   "quadros": 37,
@@ -563,7 +563,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 37,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 10.5
+  "pior_margem_mm": 31.5
  },
  "O_Correr": {
   "quadros": 17,
@@ -582,7 +582,7 @@
   ],
   "com_apoio": 11,
   "fora_do_apoio": 11,
-  "pior_margem_mm": -145.0
+  "pior_margem_mm": -155.6
  },
  "O_Duvida": {
   "quadros": 49,
@@ -597,8 +597,8 @@
   ],
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 49,
-  "fora_do_apoio": 30,
-  "pior_margem_mm": -29.1
+  "fora_do_apoio": 24,
+  "pior_margem_mm": -4.6
  },
  "O_Mostrar": {
   "quadros": 45,
@@ -614,7 +614,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 45,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 9.1
+  "pior_margem_mm": 36.3
  },
  "O_Pensando": {
   "quadros": 61,
@@ -630,7 +630,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 61,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 14.1
+  "pior_margem_mm": 35.2
  },
  "Parado": {
   "quadros": 49,
@@ -642,8 +642,8 @@
   "atraso_peito_cabeca": null,
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 49,
-  "fora_do_apoio": 10,
-  "pior_margem_mm": -5.0
+  "fora_do_apoio": 0,
+  "pior_margem_mm": 16.0
  },
  "Piscar": {
   "quadros": 7,
@@ -656,7 +656,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 7,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 17.4
+  "pior_margem_mm": 38.3
  },
  "Pose_Apresentacao": {
   "quadros": 1,
@@ -669,7 +669,7 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 1,
   "fora_do_apoio": 0,
-  "pior_margem_mm": 18.3
+  "pior_margem_mm": 39.1
  },
  "Pular": {
   "quadros": 37,
@@ -685,6 +685,6 @@
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 20,
   "fora_do_apoio": 2,
-  "pior_margem_mm": -101.8
+  "pior_margem_mm": -100.4
  }
 }
