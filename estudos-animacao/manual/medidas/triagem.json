@@ -1,0 +1,488 @@
+{
+ "limites": {
+  "joelho.E": 70,
+  "tornozelo.E": 50,
+  "cotovelo.E": 85,
+  "joelho.D": 45,
+  "tornozelo.D": 40,
+  "cotovelo.D": 90,
+  "cabeça para trás": 35
+ },
+ "Acenar": {
+  "quadros": 49,
+  "pose": [],
+  "rig": {},
+  "quadros_rig": 0,
+  "causa": "limpa"
+ },
+ "Apontar": {
+  "quadros": 31,
+  "pose": [],
+  "rig": {},
+  "quadros_rig": 0,
+  "causa": "limpa"
+ },
+ "Cair": {
+  "quadros": 25,
+  "pose": [
+   "braço acima de 120°",
+   "mão entra na cabeça",
+   "arco quebrado",
+   "braços em espelho"
+  ],
+  "rig": {
+   "joelho.E": [
+    9,
+    76
+   ],
+   "joelho.D": [
+    11,
+    53
+   ]
+  },
+  "quadros_rig": 20,
+  "causa": "pose + rig"
+ },
+ "Caminhar": {
+  "quadros": 25,
+  "pose": [
+   "andar com quadros no ar"
+  ],
+  "rig": {
+   "joelho.D": [
+    8,
+    56
+   ]
+  },
+  "quadros_rig": 8,
+  "causa": "pose + rig"
+ },
+ "Comemorar": {
+  "quadros": 37,
+  "pose": [
+   "mão entra na cabeça",
+   "mão some na silhueta de frente",
+   "braços em espelho"
+  ],
+  "rig": {
+   "joelho.E": [
+    8,
+    78
+   ],
+   "joelho.D": [
+    18,
+    74
+   ]
+  },
+  "quadros_rig": 18,
+  "causa": "pose + rig"
+ },
+ "Correr": {
+  "quadros": 17,
+  "pose": [
+   "loop não emenda"
+  ],
+  "rig": {
+   "joelho.E": [
+    6,
+    80
+   ],
+   "joelho.D": [
+    11,
+    81
+   ]
+  },
+  "quadros_rig": 16,
+  "causa": "pose + rig"
+ },
+ "Parado": {
+  "quadros": 49,
+  "pose": [],
+  "rig": {},
+  "quadros_rig": 0,
+  "causa": "limpa"
+ },
+ "Pular": {
+  "quadros": 37,
+  "pose": [
+   "mão entra no tronco"
+  ],
+  "rig": {
+   "joelho.E": [
+    8,
+    85
+   ],
+   "joelho.D": [
+    19,
+    79
+   ]
+  },
+  "quadros_rig": 19,
+  "causa": "pose + rig"
+ },
+ "KQ_Andar": {
+  "quadros": 32,
+  "pose": [
+   "mão entra no tronco",
+   "loop não emenda",
+   "andar com quadros no ar",
+   "joelho ao contrário (16 quadros)"
+  ],
+  "rig": {
+   "joelho.E": [
+    4,
+    83
+   ],
+   "tornozelo.E": [
+    6,
+    104
+   ],
+   "joelho.D": [
+    14,
+    104
+   ],
+   "tornozelo.D": [
+    9,
+    77
+   ]
+  },
+  "quadros_rig": 21,
+  "causa": "pose + rig"
+ },
+ "KQ_Parado": {
+  "quadros": 61,
+  "pose": [
+   "loop não emenda"
+  ],
+  "rig": {},
+  "quadros_rig": 0,
+  "causa": "pose"
+ },
+ "KQ_Conversar": {
+  "quadros": 71,
+  "pose": [
+   "mão entra no tronco",
+   "limite de junta cortando",
+   "peso fora dos pés (até 14 mm)"
+  ],
+  "rig": {},
+  "quadros_rig": 0,
+  "causa": "pose"
+ },
+ "KQ_Dancar": {
+  "quadros": 25,
+  "pose": [
+   "mão entra no tronco",
+   "loop não emenda",
+   "arco quebrado",
+   "joelho ao contrário (12 quadros)"
+  ],
+  "rig": {
+   "tornozelo.D": [
+    9,
+    53
+   ]
+  },
+  "quadros_rig": 9,
+  "causa": "pose + rig"
+ },
+ "KQ_Levantar": {
+  "quadros": 26,
+  "pose": [
+   "mão entra no tronco",
+   "mão some na silhueta de frente",
+   "arco quebrado",
+   "joelho ao contrário (22 quadros)"
+  ],
+  "rig": {
+   "joelho.E": [
+    14,
+    100
+   ],
+   "tornozelo.E": [
+    16,
+    105
+   ],
+   "joelho.D": [
+    4,
+    57
+   ],
+   "tornozelo.D": [
+    18,
+    61
+   ]
+  },
+  "quadros_rig": 20,
+  "causa": "pose + rig"
+ },
+ "KQ_Levar_Golpe": {
+  "quadros": 11,
+  "pose": [],
+  "rig": {},
+  "quadros_rig": 0,
+  "causa": "limpa"
+ },
+ "KQ_Mexer": {
+  "quadros": 49,
+  "pose": [
+   "mão entra no tronco",
+   "mão some na silhueta de frente"
+  ],
+  "rig": {},
+  "quadros_rig": 0,
+  "causa": "pose"
+ },
+ "KQ_No_Ar": {
+  "quadros": 61,
+  "pose": [
+   "mão entra no tronco",
+   "joelho ao contrário (61 quadros)"
+  ],
+  "rig": {
+   "joelho.E": [
+    61,
+    122
+   ],
+   "tornozelo.E": [
+    61,
+    65
+   ],
+   "joelho.D": [
+    61,
+    83
+   ],
+   "tornozelo.D": [
+    61,
+    71
+   ]
+  },
+  "quadros_rig": 61,
+  "causa": "pose + rig"
+ },
+ "KQ_Pousar": {
+  "quadros": 31,
+  "pose": [
+   "mão entra no tronco",
+   "mão some na silhueta de frente",
+   "joelho ao contrário (18 quadros)"
+  ],
+  "rig": {
+   "joelho.E": [
+    15,
+    167
+   ],
+   "tornozelo.E": [
+    15,
+    148
+   ],
+   "joelho.D": [
+    16,
+    145
+   ],
+   "tornozelo.D": [
+    15,
+    112
+   ]
+  },
+  "quadros_rig": 16,
+  "causa": "pose + rig"
+ },
+ "KQ_Sentado": {
+  "quadros": 41,
+  "pose": [
+   "mão entra no tronco",
+   "joelho ao contrário (41 quadros)"
+  ],
+  "rig": {
+   "joelho.E": [
+    41,
+    100
+   ],
+   "tornozelo.E": [
+    41,
+    105
+   ],
+   "tornozelo.D": [
+    41,
+    60
+   ]
+  },
+  "quadros_rig": 41,
+  "causa": "pose + rig"
+ },
+ "KQ_Sentar": {
+  "quadros": 32,
+  "pose": [
+   "mão entra no tronco",
+   "pé escorrega",
+   "joelho ao contrário (29 quadros)"
+  ],
+  "rig": {
+   "joelho.E": [
+    20,
+    118
+   ],
+   "tornozelo.E": [
+    21,
+    112
+   ],
+   "joelho.D": [
+    4,
+    59
+   ],
+   "tornozelo.D": [
+    16,
+    67
+   ]
+  },
+  "quadros_rig": 24,
+  "causa": "pose + rig"
+ },
+ "KQ_Trotar": {
+  "quadros": 22,
+  "pose": [
+   "mão entra no tronco",
+   "loop não emenda",
+   "joelho ao contrário (18 quadros)"
+  ],
+  "rig": {
+   "joelho.E": [
+    7,
+    134
+   ],
+   "tornozelo.E": [
+    8,
+    126
+   ],
+   "joelho.D": [
+    16,
+    141
+   ],
+   "tornozelo.D": [
+    13,
+    87
+   ],
+   "cabeça para trás": [
+    16,
+    58
+   ]
+  },
+  "quadros_rig": 21,
+  "causa": "pose + rig"
+ },
+ "O_Acenar": {
+  "quadros": 49,
+  "pose": [
+   "mão entra na cabeça",
+   "peso fora dos pés (até 17 mm)"
+  ],
+  "rig": {},
+  "quadros_rig": 0,
+  "causa": "pose"
+ },
+ "O_Agachar": {
+  "quadros": 49,
+  "pose": [
+   "arco quebrado",
+   "limite de junta cortando",
+   "peso fora dos pés (até 62 mm)"
+  ],
+  "rig": {
+   "joelho.E": [
+    27,
+    120
+   ],
+   "joelho.D": [
+    29,
+    105
+   ],
+   "cabeça para trás": [
+    23,
+    48
+   ]
+  },
+  "quadros_rig": 29,
+  "causa": "pose + rig"
+ },
+ "O_Andar": {
+  "quadros": 25,
+  "pose": [],
+  "rig": {
+   "joelho.D": [
+    8,
+    62
+   ]
+  },
+  "quadros_rig": 8,
+  "causa": "rig"
+ },
+ "O_Apontar": {
+  "quadros": 37,
+  "pose": [],
+  "rig": {},
+  "quadros_rig": 0,
+  "causa": "limpa"
+ },
+ "O_Correr": {
+  "quadros": 17,
+  "pose": [],
+  "rig": {
+   "joelho.E": [
+    4,
+    94
+   ],
+   "cotovelo.E": [
+    7,
+    98
+   ],
+   "joelho.D": [
+    7,
+    93
+   ],
+   "cotovelo.D": [
+    2,
+    91
+   ]
+  },
+  "quadros_rig": 14,
+  "causa": "rig"
+ },
+ "O_Duvida": {
+  "quadros": 49,
+  "pose": [
+   "peso fora dos pés (até 29 mm)"
+  ],
+  "rig": {},
+  "quadros_rig": 0,
+  "causa": "pose"
+ },
+ "O_Mostrar": {
+  "quadros": 45,
+  "pose": [
+   "limite de junta cortando"
+  ],
+  "rig": {
+   "cotovelo.E": [
+    31,
+    86
+   ]
+  },
+  "quadros_rig": 31,
+  "causa": "pose + rig"
+ },
+ "O_Pensando": {
+  "quadros": 61,
+  "pose": [
+   "mão entra na cabeça",
+   "mão some na silhueta de frente"
+  ],
+  "rig": {
+   "cotovelo.D": [
+    4,
+    98
+   ]
+  },
+  "quadros_rig": 4,
+  "causa": "pose + rig"
+ }
+}

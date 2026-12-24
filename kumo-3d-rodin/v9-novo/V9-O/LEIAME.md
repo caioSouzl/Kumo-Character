@@ -6,7 +6,7 @@ Versão do Kumo v9 para imagens e vídeos (Instagram, TikTok, posts). Arquivo: `
 - **Sem os limites do Roblox**: pode usar restrições e drivers ao vivo (IK, cabeça estável, Spline IK da cauda), shape keys, ossos de controle extras, mais de 4 ossos por vértice e render em Cycles.
 - **A aparência do Kumo parado não muda** (mesma regra de sempre). Única mudança de malha, aprovada pelo Caio em 17/12: a mão esquerda tinha 4 dedos + polegar e passou a ter 3 + polegar, como a direita (ver abaixo). Outras mudanças de visual, como suavizar a malha, só com a aprovação do Caio.
 - Nunca vai para o Roblox: `src/exportar_roblox.py` recusa este arquivo.
-- Animações são julgadas pelas regras do repositório (skill `animacao-blender`, `estudos-animacao/02-TEMPO.md`) antes de irem para o Caio.
+- Animações são julgadas pelas regras do repositório (**[manual de animação](../../../estudos-animacao/MANUAL-KUMO.md)**, skill `animacao-blender`, `estudos-animacao/02-TEMPO.md`) antes de irem para o Caio.
 
 ## Ponto de partida (17/12)
 Mesma malha, esqueleto e animações do V9-R. A lista de trabalho do Caio para esta versão:

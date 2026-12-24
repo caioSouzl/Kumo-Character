@@ -7,6 +7,8 @@ description: Processo de criação, rig e animação 3D estilizada no Blender pa
 
 Fonte do processo: vídeo "my full animation process" de @no_the_robot (TikTok, 7 min 37 s), transcrito e estudado em 17/11. As regras do projeto ficam no fim.
 
+**Leia primeiro o padrão do projeto:** `estudos-animacao/MANUAL-KUMO.md` (peso, zona livre dos braços, limites das juntas, tempos, triagem pose × rig e lista de conferência). Os porquês estão em `estudos-animacao/04-PRINCIPIOS-ANIMACAO.md` e `05-DEFORMACAO-E-RIG.md`. Esta skill é o processo no Blender; se as duas divergirem, vale o manual.
+
 ## As etapas, nesta ordem
 
 ### 1. Blocking (poses em degraus)
