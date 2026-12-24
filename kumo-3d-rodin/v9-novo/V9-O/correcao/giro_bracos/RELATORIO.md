@@ -1,6 +1,6 @@
 # Passo 1: giro extra dos braços desfeito
 
-Cópia independente da G25: `experimental/kumo_v9_O_exp_G25_giro_bracos.blend`. Em avaliação. Nada foi incorporado, e o passo 2 não começou.
+Cópia independente da G25: `experimental/kumo_v9_O_exp_G25_giro_bracos.blend`. Em avaliação. Nada foi incorporado, e o passo 2 não começou. Depois deste relatório veio a [validação final](validacao_final/VALIDACAO_FINAL.md), com Godot.
 
 ## Resultado
 
@@ -77,7 +77,7 @@ Na G25, a mão direita saltava 54° ao entrar em Piscar, Lingua_Lancar, Boca_Abr
 
 ## Movimento intencional
 
-A orientação de braço, antebraço e mão é igual à do original quadro a quadro, então nenhum gesto se perdeu. O caminho percorrido pelas mãos fica perto do original, com diferenças de até 18% em alguns gestos por causa dos pivôs novos.
+A orientação de braço, antebraço e mão é igual à do original quadro a quadro, então nenhum gesto se perdeu. O comprimento do caminho das mãos muda até 16% por causa dos pivôs novos, menos na mão direita de O_Mostrar, que chega a 44% (corrigido na validação final; antes eu tinha escrito "até 18%").
 
 | Verificado | Ações |
 |---|---|

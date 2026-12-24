@@ -12,7 +12,15 @@ Testado no Godot 4.4.1 com uma cópia do e1e5:
 | Malha inteira em 203 poses | Diferença de até 0,06 mm |
 | Misturas, trocas suaves e LookAt (1.024 amostras) | Sem saltos nem tremor causados pela corretiva |
 
-**A cópia atual, com G25 e braços corrigidos, nunca foi exportada nem testada no Godot.**
+**A G25 e a cópia com os braços corrigidos também foram testadas** (24/12, [validação final](../kumo-3d-rodin/v9-novo/V9-O/correcao/giro_bracos/validacao_final/VALIDACAO_FINAL.md)):
+
+| Medida observada | Resultado |
+|---|---|
+| 43 animações, 1.546 quadros | Até 0,08 mm |
+| Entre dois quadros | Típico 1,3 mm; pernas até 43° em KQ_Trotar |
+| Trocas de 0,25 s | Braços até 60 mm; pernas até 206 mm |
+| Piscar, boca e cauda tocadas sozinhas | Levam os braços ao repouso: tocar por cima da ação principal |
+| Repetição | Não vem no arquivo: marcar no jogo |
 
 ## Regras que já valem
 
@@ -42,6 +50,6 @@ O projeto do jogo, nesta branch, ainda usa um Kumo provisório desenhado por có
 
 ## O que falta medir
 
-- Exportar a cópia atual e repetir a comparação.
+- Repetir a comparação dentro do jogo, quando ele usar o Kumo em 3D.
 - Desempenho no aparelho em que o jogo vai rodar.
 - As trocas entre ações, listadas no [módulo 08](08-MECANICA-DE-ANIMACAO.md).

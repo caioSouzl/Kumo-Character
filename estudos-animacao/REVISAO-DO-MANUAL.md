@@ -101,7 +101,7 @@ Depois de uma correção aprovada, estas regras ficam **suspensas** até a nova 
 | [06 Anatomia funcional](06-ANATOMIA-FUNCIONAL.md) | Alta | Juntas combinadas e quem puxa quem | Agachamento completo |
 | [07 Contato](07-CONTATO-ENTRE-SUPERFICIES.md) | Alta | Escala única e detector conferido | Acertar os cortes com o olho do Caio |
 | [08 Mecânica](08-MECANICA-DE-ANIMACAO.md) | Média | Gravidade, loop e trocas entre ações | Curvas de aceleração |
-| [09 Blender e Godot](09-BLENDER-E-GODOT.md) | Média | O que já foi provado no Godot | Testar a cópia atual |
+| [09 Blender e Godot](09-BLENDER-E-GODOT.md) | Média | O que já foi provado no Godot, inclusive com a cópia atual | Testar dentro do jogo |
 
 ## Registro de versões
 

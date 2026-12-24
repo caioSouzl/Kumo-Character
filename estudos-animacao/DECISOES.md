@@ -18,13 +18,17 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | O manual é a especificação de referência e não autoriza mudanças | 24/12 |
 | Ordem de correção: pose, pivô, peso, osso auxiliar, corretiva | 24/12 |
 
-As duas de 24/12 vieram na mensagem que o Caio enviou nesse dia.
+| O manual 1.1 segue como documentação técnica, com três coisas separadas: regras aprovadas, medidas observadas e propostas pendentes | 24/12 |
+| A cópia com os braços corrigidos (passo 1) **ainda não** é a candidata preferida: continua em avaliação, sem substituir a G25 | 24/12 |
+| Modelo oficial e passo 2 congelados | 24/12 |
+
+As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
 ## Em aberto
 
 | Pergunta | Minha recomendação |
 |---|---|
-| A cópia com os braços corrigidos (passo 1) vira a candidata preferida, no lugar da G25? | Sim, sem entrar na oficial |
+| A cópia com os braços corrigidos (passo 1) vira a candidata preferida, no lugar da G25? [Validação final](../kumo-3d-rodin/v9-novo/V9-O/correcao/giro_bracos/validacao_final/VALIDACAO_FINAL.md) entregue | Sim, sem entrar na oficial. O_Acenar, Cair e KQ_Trotar pioram em relação à G25 |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
 | Gravidade única de 70% | Testar num pulo e decidir no olho |

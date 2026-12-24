@@ -1,0 +1,14 @@
+{
+ "on": {
+  "vertices_godot": 6931,
+  "vertices_blender": 5394,
+  "casamento_rms_mm": 0.0761,
+  "cobertura": 5394,
+  "bake_inclui_shape_key_mm": 13.17,
+  "poses": 108,
+  "erro_max_mm": 0.4904,
+  "pior_pose": "Cauda_Curva q32",
+  "p99_na_pior_mm": 0.3996,
+  "mediana_dos_max_mm": 0.0142
+ }
+}

@@ -517,6 +517,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Relatório, vídeos e imagens: `giro_bracos/RELATORIO.md`. Cópia: `experimental/kumo_v9_O_exp_G25_giro_bracos.blend`.
 - Só as chaves de rotação de 8 ossos em 29 ações. Pele dos braços igual ao original em todos os quadros, menos 90 em que um limite de rotação segura até 8,2°.
 - Limites, repetição das curvas e poses não foram mexidos. Nada incorporado.
+- Validação final, com Godot: `giro_bracos/validacao_final/VALIDACAO_FINAL.md`. Aguarda a decisão do Caio.
 
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.

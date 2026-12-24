@@ -1,0 +1,1264 @@
+{
+ "Acenar": {
+  "canais": 8,
+  "chaves": 392,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.7,
+   "forearm.L": 41.5,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 16.9,
+   "forearm.R": 18.2,
+   "hand.R": 16.8
+  },
+  "mao_longe_da_G25_mm": 39,
+  "mao_longe_do_original_mm": 43,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 49,
+  "preso_no_limite": {}
+ },
+ "Apontar": {
+  "canais": 8,
+  "chaves": 248,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.5,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 37.7,
+   "forearm.R": 15.2,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 70,
+  "mao_longe_do_original_mm": 78,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    7,
+    49
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 31,
+  "preso_no_limite": {}
+ },
+ "Boca_Abrir": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 26,
+  "preso_no_limite": {}
+ },
+ "Cair": {
+  "canais": 8,
+  "chaves": 200,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 29.0,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 19.1,
+   "forearm.R": 16.7,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 47,
+  "mao_longe_do_original_mm": 44,
+  "invasao": {
+   "orig": [
+    9,
+    57
+   ],
+   "G25": [
+    10,
+    64
+   ],
+   "g1": [
+    12,
+    81
+   ]
+  },
+  "quadros": 25,
+  "preso_no_limite": {}
+ },
+ "Caminhar": {
+  "canais": 8,
+  "chaves": 200,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 28.0,
+   "forearm.L": 41.6,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.8,
+   "forearm.R": 16.6,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 54,
+  "mao_longe_do_original_mm": 21,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    18,
+    63
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 25,
+  "preso_no_limite": {}
+ },
+ "Cauda_Alegre": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 25,
+  "preso_no_limite": {}
+ },
+ "Cauda_Balanco": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 49,
+  "preso_no_limite": {}
+ },
+ "Cauda_Contracao": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 13,
+  "preso_no_limite": {}
+ },
+ "Cauda_Curiosa": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 49,
+  "preso_no_limite": {}
+ },
+ "Cauda_Curva": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 64,
+  "preso_no_limite": {}
+ },
+ "Cauda_Esticar": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 36,
+  "preso_no_limite": {}
+ },
+ "Cauda_Extensao": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 25,
+  "preso_no_limite": {}
+ },
+ "Cauda_Irritada": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 25,
+  "preso_no_limite": {}
+ },
+ "Cauda_Medo": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 37,
+  "preso_no_limite": {}
+ },
+ "Cauda_Onda": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 48,
+  "preso_no_limite": {}
+ },
+ "Cauda_Repouso": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 49,
+  "preso_no_limite": {}
+ },
+ "Comemorar": {
+  "canais": 8,
+  "chaves": 296,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 29.0,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 37.7,
+   "forearm.R": 15.5,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 58,
+  "mao_longe_do_original_mm": 44,
+  "invasao": {
+   "orig": [
+    12,
+    50
+   ],
+   "G25": [
+    15,
+    83
+   ],
+   "g1": [
+    14,
+    72
+   ]
+  },
+  "quadros": 37,
+  "preso_no_limite": {}
+ },
+ "Correr": {
+  "canais": 8,
+  "chaves": 136,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 28.4,
+   "forearm.L": 38.6,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.8,
+   "forearm.R": 35.2,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 73,
+  "mao_longe_do_original_mm": 60,
+  "invasao": {
+   "orig": [
+    5,
+    29
+   ],
+   "G25": [
+    12,
+    73
+   ],
+   "g1": [
+    5,
+    29
+   ]
+  },
+  "quadros": 17,
+  "preso_no_limite": {}
+ },
+ "KQ_Andar": {
+  "canais": 8,
+  "chaves": 256,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.4,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 38.6,
+   "forearm.R": 14.3,
+   "hand.R": 19.5
+  },
+  "mao_longe_da_G25_mm": 49,
+  "mao_longe_do_original_mm": 13,
+  "invasao": {
+   "orig": [
+    13,
+    71
+   ],
+   "G25": [
+    14,
+    65
+   ],
+   "g1": [
+    12,
+    69
+   ]
+  },
+  "quadros": 32,
+  "preso_no_limite": {}
+ },
+ "KQ_Conversar": {
+  "canais": 8,
+  "chaves": 568,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.0,
+   "forearm.L": 39.0,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 39.9,
+   "forearm.R": 36.0,
+   "hand.R": 20.8
+  },
+  "mao_longe_da_G25_mm": 61,
+  "mao_longe_do_original_mm": 38,
+  "invasao": {
+   "orig": [
+    71,
+    185
+   ],
+   "G25": [
+    71,
+    186
+   ],
+   "g1": [
+    71,
+    187
+   ]
+  },
+  "quadros": 71,
+  "preso_no_limite": {
+   "forearm.L": 54
+  }
+ },
+ "KQ_Dancar": {
+  "canais": 8,
+  "chaves": 200,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 28.0,
+   "forearm.L": 40.1,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 39.1,
+   "forearm.R": 35.2,
+   "hand.R": 22.1
+  },
+  "mao_longe_da_G25_mm": 52,
+  "mao_longe_do_original_mm": 33,
+  "invasao": {
+   "orig": [
+    22,
+    86
+   ],
+   "G25": [
+    24,
+    57
+   ],
+   "g1": [
+    17,
+    83
+   ]
+  },
+  "quadros": 25,
+  "preso_no_limite": {
+   "forearm.L": 3
+  }
+ },
+ "KQ_Levantar": {
+  "canais": 8,
+  "chaves": 208,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.4,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 42.8,
+   "forearm.R": 38.6,
+   "hand.R": 26.7
+  },
+  "mao_longe_da_G25_mm": 51,
+  "mao_longe_do_original_mm": 46,
+  "invasao": {
+   "orig": [
+    22,
+    185
+   ],
+   "G25": [
+    26,
+    183
+   ],
+   "g1": [
+    22,
+    186
+   ]
+  },
+  "quadros": 26,
+  "preso_no_limite": {
+   "forearm.L": 6
+  }
+ },
+ "KQ_Levar_Golpe": {
+  "canais": 8,
+  "chaves": 88,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.5,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.8,
+   "forearm.R": 14.5,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 50,
+  "mao_longe_do_original_mm": 8,
+  "invasao": {
+   "orig": [
+    1,
+    33
+   ],
+   "G25": [
+    11,
+    71
+   ],
+   "g1": [
+    1,
+    35
+   ]
+  },
+  "quadros": 11,
+  "preso_no_limite": {}
+ },
+ "KQ_Mexer": {
+  "canais": 8,
+  "chaves": 392,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.5,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.6,
+   "forearm.R": 14.5,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 50,
+  "mao_longe_do_original_mm": 37,
+  "invasao": {
+   "orig": [
+    26,
+    186
+   ],
+   "G25": [
+    49,
+    186
+   ],
+   "g1": [
+    27,
+    186
+   ]
+  },
+  "quadros": 49,
+  "preso_no_limite": {}
+ },
+ "KQ_No_Ar": {
+  "canais": 8,
+  "chaves": 488,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.2,
+   "forearm.L": 41.8,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 42.7,
+   "forearm.R": 13.6,
+   "hand.R": 13.9
+  },
+  "mao_longe_da_G25_mm": 74,
+  "mao_longe_do_original_mm": 58,
+  "invasao": {
+   "orig": [
+    61,
+    139
+   ],
+   "G25": [
+    61,
+    152
+   ],
+   "g1": [
+    61,
+    137
+   ]
+  },
+  "quadros": 61,
+  "preso_no_limite": {}
+ },
+ "KQ_Parado": {
+  "canais": 8,
+  "chaves": 488,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.5,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.7,
+   "forearm.R": 14.5,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 50,
+  "mao_longe_do_original_mm": 4,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    61,
+    63
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 61,
+  "preso_no_limite": {}
+ },
+ "KQ_Pousar": {
+  "canais": 8,
+  "chaves": 248,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.3,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 42.5,
+   "forearm.R": 20.3,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 72,
+  "mao_longe_do_original_mm": 55,
+  "invasao": {
+   "orig": [
+    26,
+    183
+   ],
+   "G25": [
+    31,
+    182
+   ],
+   "g1": [
+    26,
+    186
+   ]
+  },
+  "quadros": 31,
+  "preso_no_limite": {}
+ },
+ "KQ_Sentado": {
+  "canais": 8,
+  "chaves": 328,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.3,
+   "forearm.L": 39.9,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 38.2,
+   "forearm.R": 25.5,
+   "hand.R": 11.1
+  },
+  "mao_longe_da_G25_mm": 43,
+  "mao_longe_do_original_mm": 26,
+  "invasao": {
+   "orig": [
+    41,
+    95
+   ],
+   "G25": [
+    41,
+    87
+   ],
+   "g1": [
+    41,
+    97
+   ]
+  },
+  "quadros": 41,
+  "preso_no_limite": {}
+ },
+ "KQ_Sentar": {
+  "canais": 8,
+  "chaves": 256,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.4,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 40.2,
+   "forearm.R": 32.1,
+   "hand.R": 18.6
+  },
+  "mao_longe_da_G25_mm": 49,
+  "mao_longe_do_original_mm": 26,
+  "invasao": {
+   "orig": [
+    28,
+    153
+   ],
+   "G25": [
+    32,
+    152
+   ],
+   "g1": [
+    28,
+    148
+   ]
+  },
+  "quadros": 32,
+  "preso_no_limite": {}
+ },
+ "KQ_Trotar": {
+  "canais": 8,
+  "chaves": 176,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.4,
+   "forearm.L": 39.6,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 41.2,
+   "forearm.R": 42.0,
+   "hand.R": 12.6
+  },
+  "mao_longe_da_G25_mm": 66,
+  "mao_longe_do_original_mm": 58,
+  "invasao": {
+   "orig": [
+    22,
+    160
+   ],
+   "G25": [
+    22,
+    167
+   ],
+   "g1": [
+    22,
+    165
+   ]
+  },
+  "quadros": 22,
+  "preso_no_limite": {
+   "forearm.L": 4
+  }
+ },
+ "Lingua_Lancar": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 28,
+  "preso_no_limite": {}
+ },
+ "O_Acenar": {
+  "canais": 8,
+  "chaves": 392,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 26.4,
+   "forearm.L": 41.4,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 24.9,
+   "forearm.R": 30.2,
+   "hand.R": 23.7
+  },
+  "mao_longe_da_G25_mm": 55,
+  "mao_longe_do_original_mm": 36,
+  "invasao": {
+   "orig": [
+    28,
+    68
+   ],
+   "G25": [
+    25,
+    60
+   ],
+   "g1": [
+    48,
+    82
+   ]
+  },
+  "quadros": 49,
+  "preso_no_limite": {}
+ },
+ "O_Agachar": {
+  "canais": 8,
+  "chaves": 392,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.5,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 38.6,
+   "forearm.R": 17.4,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 90,
+  "mao_longe_do_original_mm": 142,
+  "invasao": {
+   "orig": [
+    29,
+    57
+   ],
+   "G25": [
+    18,
+    51
+   ],
+   "g1": [
+    6,
+    49
+   ]
+  },
+  "quadros": 49,
+  "preso_no_limite": {
+   "upper_arm.R": 22
+  }
+ },
+ "O_Andar": {
+  "canais": 8,
+  "chaves": 200,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.9,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.6,
+   "forearm.R": 22.8,
+   "hand.R": 20.7
+  },
+  "mao_longe_da_G25_mm": 53,
+  "mao_longe_do_original_mm": 26,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    11,
+    37
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 25,
+  "preso_no_limite": {}
+ },
+ "O_Apontar": {
+  "canais": 8,
+  "chaves": 296,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 28.2,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.6,
+   "forearm.R": 32.5,
+   "hand.R": 17.2
+  },
+  "mao_longe_da_G25_mm": 79,
+  "mao_longe_do_original_mm": 60,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    11,
+    65
+   ],
+   "g1": [
+    1,
+    41
+   ]
+  },
+  "quadros": 37,
+  "preso_no_limite": {}
+ },
+ "O_Correr": {
+  "canais": 8,
+  "chaves": 136,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 28.3,
+   "forearm.L": 39.3,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 37.1,
+   "forearm.R": 52.3,
+   "hand.R": 32.1
+  },
+  "mao_longe_da_G25_mm": 70,
+  "mao_longe_do_original_mm": 70,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    3,
+    31
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 17,
+  "preso_no_limite": {}
+ },
+ "O_Duvida": {
+  "canais": 8,
+  "chaves": 392,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 28.2,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 38.1,
+   "forearm.R": 23.7,
+   "hand.R": 25.8
+  },
+  "mao_longe_da_G25_mm": 98,
+  "mao_longe_do_original_mm": 84,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    15,
+    65
+   ],
+   "g1": [
+    3,
+    28
+   ]
+  },
+  "quadros": 49,
+  "preso_no_limite": {}
+ },
+ "O_Mostrar": {
+  "canais": 8,
+  "chaves": 360,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 28.9,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.6,
+   "forearm.R": 26.7,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 98,
+  "mao_longe_do_original_mm": 90,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    8,
+    63
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 45,
+  "preso_no_limite": {
+   "forearm.L": 1
+  }
+ },
+ "O_Pensando": {
+  "canais": 8,
+  "chaves": 488,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 28.2,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.6,
+   "forearm.R": 48.8,
+   "hand.R": 18.8
+  },
+  "mao_longe_da_G25_mm": 86,
+  "mao_longe_do_original_mm": 77,
+  "invasao": {
+   "orig": [
+    28,
+    40
+   ],
+   "G25": [
+    58,
+    65
+   ],
+   "g1": [
+    47,
+    59
+   ]
+  },
+  "quadros": 61,
+  "preso_no_limite": {}
+ },
+ "Parado": {
+  "canais": 8,
+  "chaves": 392,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.6,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.3,
+   "forearm.R": 16.8,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 48,
+  "mao_longe_do_original_mm": 8,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 49,
+  "preso_no_limite": {}
+ },
+ "Piscar": {
+  "canais": 0,
+  "chaves": 0,
+  "graus": {},
+  "mao_longe_da_G25_mm": 0,
+  "mao_longe_do_original_mm": 0,
+  "invasao": {
+   "orig": [
+    0,
+    0
+   ],
+   "G25": [
+    0,
+    0
+   ],
+   "g1": [
+    0,
+    0
+   ]
+  },
+  "quadros": 7,
+  "preso_no_limite": {}
+ },
+ "Pose_Apresentacao": {
+  "canais": 8,
+  "chaves": 8,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 27.4,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 39.8,
+   "forearm.R": 14.5,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 44,
+  "mao_longe_do_original_mm": 20,
+  "invasao": {
+   "orig": [
+    1,
+    67
+   ],
+   "G25": [
+    1,
+    84
+   ],
+   "g1": [
+    1,
+    58
+   ]
+  },
+  "quadros": 1,
+  "preso_no_limite": {}
+ },
+ "Pular": {
+  "canais": 8,
+  "chaves": 296,
+  "graus": {
+   "shoulder.L": 1.8,
+   "upper_arm.L": 29.1,
+   "forearm.L": 41.7,
+   "hand.L": 14.4,
+   "shoulder.R": 16.0,
+   "upper_arm.R": 36.6,
+   "forearm.R": 24.2,
+   "hand.R": 14.9
+  },
+  "mao_longe_da_G25_mm": 82,
+  "mao_longe_do_original_mm": 68,
+  "invasao": {
+   "orig": [
+    4,
+    39
+   ],
+   "G25": [
+    20,
+    74
+   ],
+   "g1": [
+    4,
+    40
+   ]
+  },
+  "quadros": 37,
+  "preso_no_limite": {}
+ }
+}
