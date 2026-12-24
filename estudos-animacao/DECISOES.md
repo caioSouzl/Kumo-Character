@@ -17,9 +17,10 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Cada correção numa cópia, julgada no corpo inteiro, antes da próxima | 22/12 |
 | O manual é a especificação de referência e não autoriza mudanças | 24/12 |
 | Ordem de correção: pose, pivô, peso, osso auxiliar, corretiva | 24/12 |
-
 | O manual 1.1 segue como documentação técnica, com três coisas separadas: regras aprovadas, medidas observadas e propostas pendentes | 24/12 |
-| A cópia com os braços corrigidos (passo 1) **ainda não** é a candidata preferida: continua em avaliação, sem substituir a G25 | 24/12 |
+| Depois da [validação final](../kumo-3d-rodin/v9-novo/V9-O/correcao/giro_bracos/validacao_final/VALIDACAO_FINAL.md), a cópia com os braços corrigidos (passo 1) **não foi aprovada** como candidata preferida. Fica preservada como variante experimental, e a G25 continua a preferida | 24/12 |
+| Critério para a próxima versão: preservar a intenção do gesto, a silhueta, a distância natural entre os membros e a consistência das transições. Não é preciso repetir a trajetória exata do original | 24/12 |
+| As regressões do passo 1 não se corrigem agora: nenhum ajuste de pose, peso, pivô, geometria, rig, Shape Key ou animação | 24/12 |
 | Modelo oficial e passo 2 congelados | 24/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
@@ -28,7 +29,6 @@ As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual c
 
 | Pergunta | Minha recomendação |
 |---|---|
-| A cópia com os braços corrigidos (passo 1) vira a candidata preferida, no lugar da G25? [Validação final](../kumo-3d-rodin/v9-novo/V9-O/correcao/giro_bracos/validacao_final/VALIDACAO_FINAL.md) entregue | Sim, sem entrar na oficial. O_Acenar, Cair e KQ_Trotar pioram em relação à G25 |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
 | Gravidade única de 70% | Testar num pulo e decidir no olho |

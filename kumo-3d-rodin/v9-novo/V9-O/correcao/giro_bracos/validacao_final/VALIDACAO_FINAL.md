@@ -2,6 +2,8 @@
 
 **Situação: em avaliação.** A cópia corrigida não foi aprovada, não substitui a G25 e não entrou no modelo oficial. O passo 2 não começou. Nenhum `.blend` foi alterado nesta validação.
 
+**Decisão do Caio (24/12): não aprovada como candidata preferida.** Veja a [conclusão técnica](#conclusão-técnica), no fim.
+
 Versões comparadas: V9-O original, G25 e corrigida (`experimental/kumo_v9_O_exp_G25_giro_bracos.blend`). "Dentro" = as superfícies se cruzam e passam de 15 mm. Total: 43 animações, 1.546 quadros.
 
 ## Resultado
@@ -172,3 +174,47 @@ Maior mudança na chave, em graus, por osso (E = esquerdo, D = direito). "Dentro
 | Parado | 1,8 | 27,6 | 41,7 | 14,4 | 16,0 | 36,3 | 16,8 | 14,9 | 392 | 48 | 8 | – | – | – |
 | Pose_Apresentacao | 1,8 | 27,4 | 41,7 | 14,4 | 16,0 | 39,8 | 14,5 | 14,9 | 8 | 44 | 20 | 1 / 67 mm | 1 / 84 mm | 1 / 58 mm |
 | Pular | 1,8 | 29,1 | 41,7 | 14,4 | 16,0 | 36,6 | 24,2 | 14,9 | 296 | 82 | 68 | 4 / 39 mm | 20 / 74 mm | 4 / 40 mm |
+
+## Conclusão técnica
+
+**A correção do giro extra é válida como experimento. A variante ainda não está aprovada como candidata preferida, porque não preserva satisfatoriamente todas as trajetórias e interações corporais.**
+
+A recomendação acima, de aprovar, era minha e fica só como registro. Vale a decisão do Caio.
+
+**O que o experimento provou**
+
+- O giro extra saiu sem tocar em pesos, pivôs, malha, Shape Keys, cauda ou estrutura do rig.
+- O braço dentro do corpo caiu de 675 para 469 quadros. O_Apontar foi de 11 para 1 e O_Duvida, de 15 para 3.
+- Todos os quadros aparecem no Godot como no Blender.
+
+**Por que não foi aprovada**
+
+| Motivo | Medida |
+|---|---|
+| O_Acenar piorou | 25 → 48 quadros com a mão direita na cabeça, até 82 mm. O original tinha 28 |
+| Trajetória em O_Agachar | Mão direita até 142 mm fora do original |
+| Trajetória em O_Mostrar | Percurso da mão direita 44% mais longo |
+| Braço direito | Perto do tronco, 202 → 234 quadros; erguido, 71 → 94 |
+| Trocas entre ações | KQ_Andar > Parado, 0 → 60 mm; as de KQ_Sentar, KQ_Sentado, KQ_Dancar e KQ_Trotar ficam 16 a 27 mm mais fundas |
+
+**Critério para a próxima versão (definido pelo Caio)**
+
+Não é preciso repetir a trajetória exata do original, porque os pivôs já tinham mudado de lugar. É preciso preservar:
+
+| Exigência | O que esta validação mediu |
+|---|---|
+| Intenção do gesto | Só em parte: ângulo do braço e caminho da mão |
+| Silhueta | Não comparada entre as versões; só entre Blender e Godot |
+| Distância natural entre os membros | Só em parte: mediu quando um entra no outro, não a folga entre eles |
+| Consistência das transições | Sim, em 104 trocas |
+
+**Situação**
+
+- G25: continua a candidata preferida.
+- Cópia corrigida: preservada como variante experimental independente.
+- Modelo oficial: congelado. Passo 2: não começou.
+- Os 15 vértices da base da cauda: intocáveis.
+- Poses, pesos, pivôs, geometria, rig, Shape Keys e animações: nenhum ajuste autorizado.
+- Arquivos, hashes, vídeos e relatórios: mantidos, sem sobrescrever nenhuma versão.
+
+Validação encerrada. Aguarda a próxima decisão do Caio.
