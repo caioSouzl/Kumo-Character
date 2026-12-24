@@ -1,0 +1,379 @@
+{
+ "Acenar": {
+  "q": 19,
+  "mao": "D",
+  "quadros": 49,
+  "anda_cm": [
+   0.7,
+   4.1
+  ],
+  "percurso_cm": [
+   0.0,
+   33.0
+  ]
+ },
+ "Apontar": {
+  "q": 19,
+  "mao": "D",
+  "quadros": 31,
+  "anda_cm": [
+   9.4,
+   55.3
+  ],
+  "percurso_cm": [
+   18.0,
+   57.0
+  ]
+ },
+ "Cair": {
+  "q": 12,
+  "mao": "D",
+  "quadros": 25,
+  "anda_cm": [
+   16.6,
+   19.2
+  ],
+  "percurso_cm": [
+   42.0,
+   46.0
+  ]
+ },
+ "Caminhar": {
+  "q": 12,
+  "mao": "D",
+  "quadros": 25,
+  "anda_cm": [
+   19.9,
+   30.0
+  ],
+  "percurso_cm": [
+   41.0,
+   56.0
+  ]
+ },
+ "Comemorar": {
+  "q": 17,
+  "mao": "D",
+  "quadros": 37,
+  "anda_cm": [
+   60.1,
+   73.2
+  ],
+  "percurso_cm": [
+   229.0,
+   229.0
+  ]
+ },
+ "Correr": {
+  "q": 8,
+  "mao": "D",
+  "quadros": 17,
+  "anda_cm": [
+   39.6,
+   52.9
+  ],
+  "percurso_cm": [
+   84.0,
+   96.0
+  ]
+ },
+ "KQ_Andar": {
+  "q": 18,
+  "mao": "D",
+  "quadros": 32,
+  "anda_cm": [
+   16.6,
+   18.1
+  ],
+  "percurso_cm": [
+   40.0,
+   49.0
+  ]
+ },
+ "KQ_Conversar": {
+  "q": 61,
+  "mao": "E",
+  "quadros": 71,
+  "anda_cm": [
+   17.7,
+   17.0
+  ],
+  "percurso_cm": [
+   70.0,
+   59.0
+  ]
+ },
+ "KQ_Dancar": {
+  "q": 12,
+  "mao": "E",
+  "quadros": 25,
+  "anda_cm": [
+   23.9,
+   18.9
+  ],
+  "percurso_cm": [
+   22.0,
+   39.0
+  ]
+ },
+ "KQ_Levantar": {
+  "q": 8,
+  "mao": "D",
+  "quadros": 26,
+  "anda_cm": [
+   36.1,
+   50.1
+  ],
+  "percurso_cm": [
+   110.0,
+   136.0
+  ]
+ },
+ "KQ_Levar_Golpe": {
+  "q": 3,
+  "mao": "D",
+  "quadros": 11,
+  "anda_cm": [
+   15.0,
+   23.4
+  ],
+  "percurso_cm": [
+   13.0,
+   18.0
+  ]
+ },
+ "KQ_Mexer": {
+  "q": 18,
+  "mao": "E",
+  "quadros": 49,
+  "anda_cm": [
+   41.2,
+   2.7
+  ],
+  "percurso_cm": [
+   109.0,
+   8.0
+  ]
+ },
+ "KQ_No_Ar": {
+  "q": 26,
+  "mao": "D",
+  "quadros": 61,
+  "anda_cm": [
+   6.9,
+   7.2
+  ],
+  "percurso_cm": [
+   15.0,
+   12.0
+  ]
+ },
+ "KQ_Parado": {
+  "q": 44,
+  "mao": "D",
+  "quadros": 61,
+  "anda_cm": [
+   5.5,
+   5.7
+  ],
+  "percurso_cm": [
+   16.0,
+   17.0
+  ]
+ },
+ "KQ_Pousar": {
+  "q": 16,
+  "mao": "D",
+  "quadros": 31,
+  "anda_cm": [
+   37.5,
+   58.6
+  ],
+  "percurso_cm": [
+   132.0,
+   128.0
+  ]
+ },
+ "KQ_Sentado": {
+  "q": 20,
+  "mao": "E",
+  "quadros": 41,
+  "anda_cm": [
+   5.7,
+   4.4
+  ],
+  "percurso_cm": [
+   8.0,
+   5.0
+  ]
+ },
+ "KQ_Sentar": {
+  "q": 20,
+  "mao": "D",
+  "quadros": 32,
+  "anda_cm": [
+   19.5,
+   44.3
+  ],
+  "percurso_cm": [
+   55.0,
+   75.0
+  ]
+ },
+ "KQ_Trotar": {
+  "q": 9,
+  "mao": "D",
+  "quadros": 22,
+  "anda_cm": [
+   27.5,
+   35.6
+  ],
+  "percurso_cm": [
+   89.0,
+   93.0
+  ]
+ },
+ "O_Acenar": {
+  "q": 19,
+  "mao": "D",
+  "quadros": 49,
+  "anda_cm": [
+   0.9,
+   8.3
+  ],
+  "percurso_cm": [
+   5.0,
+   88.0
+  ]
+ },
+ "O_Agachar": {
+  "q": 37,
+  "mao": "D",
+  "quadros": 49,
+  "anda_cm": [
+   12.8,
+   32.0
+  ],
+  "percurso_cm": [
+   93.0,
+   126.0
+  ]
+ },
+ "O_Andar": {
+  "q": 7,
+  "mao": "D",
+  "quadros": 25,
+  "anda_cm": [
+   14.1,
+   18.6
+  ],
+  "percurso_cm": [
+   46.0,
+   44.0
+  ]
+ },
+ "O_Apontar": {
+  "q": 23,
+  "mao": "D",
+  "quadros": 37,
+  "anda_cm": [
+   20.3,
+   69.9
+  ],
+  "percurso_cm": [
+   43.0,
+   74.0
+  ]
+ },
+ "O_Correr": {
+  "q": 5,
+  "mao": "D",
+  "quadros": 17,
+  "anda_cm": [
+   24.8,
+   33.4
+  ],
+  "percurso_cm": [
+   81.0,
+   81.0
+  ]
+ },
+ "O_Duvida": {
+  "q": 24,
+  "mao": "E",
+  "quadros": 49,
+  "anda_cm": [
+   48.5,
+   29.7
+  ],
+  "percurso_cm": [
+   98.0,
+   99.0
+  ]
+ },
+ "O_Mostrar": {
+  "q": 27,
+  "mao": "E",
+  "quadros": 45,
+  "anda_cm": [
+   53.1,
+   10.9
+  ],
+  "percurso_cm": [
+   64.0,
+   33.0
+  ]
+ },
+ "O_Pensando": {
+  "q": 37,
+  "mao": "D",
+  "quadros": 61,
+  "anda_cm": [
+   17.1,
+   76.1
+  ],
+  "percurso_cm": [
+   29.0,
+   85.0
+  ]
+ },
+ "Parado": {
+  "q": 12,
+  "mao": "D",
+  "quadros": 49,
+  "anda_cm": [
+   3.3,
+   4.0
+  ],
+  "percurso_cm": [
+   12.0,
+   13.0
+  ]
+ },
+ "Pose_Apresentacao": {
+  "q": 0,
+  "mao": "E",
+  "quadros": 1,
+  "anda_cm": [
+   0.0,
+   0.0
+  ],
+  "percurso_cm": [
+   0.0,
+   0.0
+  ]
+ },
+ "Pular": {
+  "q": 14,
+  "mao": "D",
+  "quadros": 37,
+  "anda_cm": [
+   49.0,
+   69.1
+  ],
+  "percurso_cm": [
+   249.0,
+   267.0
+  ]
+ }
+}

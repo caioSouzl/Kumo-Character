@@ -520,6 +520,11 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Validação final, com Godot: `giro_bracos/validacao_final/VALIDACAO_FINAL.md`.
 - Decisão do Caio (24/12): **não aprovada** como candidata preferida. Fica preservada como variante experimental; a G25 continua a candidata preferida.
 
+## Avaliação visual dos quatro critérios (só leitura)
+- Relatório, imagens e vídeos: `avaliacao_visual/AVALIACAO.md`. G25 × corrigida em gesto, silhueta, distância e transições.
+- Nenhuma das duas atende os quatro. A corrigida ganha no corpo todo; a G25 ganha perto da cabeça.
+- Nada foi alterado. Falta o Caio escolher qual problema atacar primeiro.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.

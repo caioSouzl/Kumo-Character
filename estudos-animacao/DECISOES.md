@@ -19,16 +19,29 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Ordem de correção: pose, pivô, peso, osso auxiliar, corretiva | 24/12 |
 | O manual 1.1 segue como documentação técnica, com três coisas separadas: regras aprovadas, medidas observadas e propostas pendentes | 24/12 |
 | Depois da [validação final](../kumo-3d-rodin/v9-novo/V9-O/correcao/giro_bracos/validacao_final/VALIDACAO_FINAL.md), a cópia com os braços corrigidos (passo 1) **não foi aprovada** como candidata preferida. Fica preservada como variante experimental, e a G25 continua a preferida | 24/12 |
-| Critério para a próxima versão: preservar a intenção do gesto, a silhueta, a distância natural entre os membros e a consistência das transições. Não é preciso repetir a trajetória exata do original | 24/12 |
+| Quatro critérios **obrigatórios** para qualquer nova candidata (abaixo). Não é preciso repetir a trajetória exata do original | 24/12 |
+| Antes de qualquer correção, uma avaliação visual desses quatro critérios entre a G25 e a corrigida | 24/12 |
 | As regressões do passo 1 não se corrigem agora: nenhum ajuste de pose, peso, pivô, geometria, rig, Shape Key ou animação | 24/12 |
 | Modelo oficial e passo 2 congelados | 24/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
+### Os quatro critérios obrigatórios
+
+| Critério | O que exige |
+|---|---|
+| Intenção do gesto | O movimento comunica a mesma ação e a mesma personalidade |
+| Silhueta | O Kumo continua legível em diferentes ângulos e poses |
+| Distância entre os membros | Sem um entrar no outro, e também sem afastamento artificial |
+| Transições | Entrar e sair de uma animação sem tranco, mudança brusca ou perda de postura |
+
+Reduzir interseções não basta para aprovar uma candidata.
+
 ## Em aberto
 
 | Pergunta | Minha recomendação |
 |---|---|
+| Qual problema atacar primeiro, depois da [avaliação visual](../kumo-3d-rodin/v9-novo/V9-O/correcao/avaliacao_visual/AVALIACAO.md) | Mãos perto da cabeça em O_Acenar, O_Pensando, Cair e Comemorar, numa cópia da corrigida |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
 | Gravidade única de 70% | Testar num pulo e decidir no olho |
