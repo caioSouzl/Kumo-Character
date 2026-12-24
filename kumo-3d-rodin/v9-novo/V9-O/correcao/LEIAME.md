@@ -523,7 +523,12 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Avaliação visual dos quatro critérios (só leitura)
 - Relatório, imagens e vídeos: `avaliacao_visual/AVALIACAO.md`. G25 × corrigida em gesto, silhueta, distância e transições.
 - Nenhuma das duas atende os quatro. A corrigida ganha no corpo todo; a G25 ganha perto da cabeça.
-- Nada foi alterado. Falta o Caio escolher qual problema atacar primeiro.
+- Nada foi alterado. O Caio escolheu começar por um piloto em O_Acenar (abaixo).
+
+## Piloto de O_Acenar (cópia experimental, aguarda avaliação)
+- Relatório, imagens e vídeos: `piloto_acenar/PILOTO.md`. Cópia: `experimental/kumo_v9_O_exp_G25_giro_acenar.blend`, feita da corrigida.
+- Só 12 curvas do braço direito, só em O_Acenar. A palma volta a aparecer e a mão não entra mais na cabeça. Ela fica 7 cm mais baixa.
+- O tranco da troca continua. As outras 42 animações não mudaram. O método não foi aplicado a mais nenhuma.
 
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.

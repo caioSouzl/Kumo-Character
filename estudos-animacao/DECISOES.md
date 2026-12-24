@@ -23,6 +23,10 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Antes de qualquer correção, uma avaliação visual desses quatro critérios entre a G25 e a corrigida | 24/12 |
 | As regressões do passo 1 não se corrigem agora: nenhum ajuste de pose, peso, pivô, geometria, rig, Shape Key ou animação | 24/12 |
 | Modelo oficial e passo 2 congelados | 24/12 |
+| Uma rotação que ajuda numa pose não se aplica às outras: a palma do aceno é daquela ação, não do corpo inteiro | 24/12 |
+| Silhueta se lê pela intenção: a mão parcialmente escondida (como perto do queixo em O_Pensando) não é defeito por si; atravessar a cabeça é | 24/12 |
+| [Piloto](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/PILOTO.md) só em O_Acenar, numa cópia da corrigida, mexendo só nas poses dos braços. O método só vai para outras animações depois da avaliação dele | 24/12 |
+| O tranco das trocas se investiga à parte, no Godot | 24/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -41,7 +45,7 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
-| Qual problema atacar primeiro, depois da [avaliação visual](../kumo-3d-rodin/v9-novo/V9-O/correcao/avaliacao_visual/AVALIACAO.md) | Mãos perto da cabeça em O_Acenar, O_Pensando, Cair e Comemorar, numa cópia da corrigida |
+| O [piloto de O_Acenar](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/PILOTO.md) ficou bom? | Sim, se a mão 7 cm mais baixa agradar no olho. Depois, o mesmo método em Comemorar, Cair e O_Pensando, um de cada vez |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
 | Gravidade única de 70% | Testar num pulo e decidir no olho |
