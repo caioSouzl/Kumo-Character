@@ -1,6 +1,6 @@
 # Correção do V9-O, etapas 1 a 6 (cópia experimental)
 
-**Referência atual: `kumo_v9_O_corrigido_e1e6.blend`** (etapa 6, pescoço → peito). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
+**Referência atual: `kumo_v9_O_corrigido_e1e7.blend`** (o e1e6 com o aceno novo, aprovado em 24/12: `piloto_acenar/incorporacao/REGISTRO_E1E7.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
 
 **Candidata experimental preferida: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (G25, aprovada como candidata em 22/12, **não incorporada**). Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
 
@@ -10,7 +10,7 @@ O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_
 
 Regras seguidas: geometria idêntica, aparência em repouso idêntica, pesos da cauda idênticos, soma dos pesos = 1, no máximo 4 ossos por vértice. As 29 animações só foram reajustadas na etapa 1, e cada pose continua igual (erro 0,0°).
 
-> **Correção (auditoria do corpo):** o "erro 0,0°" vale para a direção dos ossos, não para a pele. Como o repouso dos ossos dos braços mudou, a pele dos braços ficou com um giro extra constante nas 29 animações com braços, do e1e3c até a G25 (até 28° no braço, 38° no antebraço e 47° na mão). Corrigido só na cópia experimental `kumo_v9_O_exp_G25_giro_bracos.blend`; o e1e6 oficial e a G25 continuam com ele. Ver `giro_bracos/RELATORIO.md`.
+> **Correção (auditoria do corpo):** o "erro 0,0°" vale para a direção dos ossos, não para a pele. Como o repouso dos ossos dos braços mudou, a pele dos braços ficou com um giro extra constante nas 29 animações com braços, do e1e3c até a G25 (até 28° no braço, 38° no antebraço e 47° na mão). Corrigido só na cópia experimental `kumo_v9_O_exp_G25_giro_bracos.blend`; o oficial e a G25 continuam com ele, menos em `O_Acenar` do e1e7. Ver `giro_bracos/RELATORIO.md`.
 
 ## Etapa 1: ossos dos braços (`src/correcao_e1_ombros.py`)
 - Ombro e braço passam pelo centro da malha do braço.
@@ -452,7 +452,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 
 **Outro achado:** em gestos com o braço E (O_Duvida, O_Mostrar, KQ_Pousar), a base do pescoço estica de 80 a 108% (original: 25 a 39%). A causa é o `upper_arm.L` que a etapa 2 pôs no alto do ombro E, não o pescoço.
 
-## Etapa 6: passagem pescoço → peito (e1e6, referência atual)
+## Etapa 6: passagem pescoço → peito (e1e6, referência até 24/12)
 - **Nova referência aprovada:** `kumo_v9_O_corrigido_e1e6.blend`. É o e1e5 com o teste hc: só os pesos de `chest` e `neck` mudam, em 124 vértices.
 - **O e1e5 fica guardado** sem mudança.
 - Hashes e conferências: `pescoco_peito/incorporacao/REGISTRO_E1E6.md`.
@@ -460,7 +460,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - A correção do pescoço → peito está encerrada.
 - O nome "etapa 6" também foi usado para a mudança do exportador (acima). As duas foram aprovadas.
 
-**Regra:** o e1e6 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `9ab48cd424d56030b1ed147b5b597e55` é conferido antes de cada commit. O e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continua conferido.
+**Regra:** o e1e7 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `6eb22982257fb59bd491c80fd5915682` é conferido antes de cada commit. O e1e6 (md5 `9ab48cd424d56030b1ed147b5b597e55`) e o e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continuam conferidos.
 
 ## Etapa 7: ombros e braços, diagnóstico (nada alterado)
 - Relatório e imagens: `ombros_bracos/diagnostico/RELATORIO.md`.
@@ -525,7 +525,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Nenhuma das duas atende os quatro. A corrigida ganha no corpo todo; a G25 ganha perto da cabeça.
 - Nada foi alterado. O Caio escolheu começar por um piloto em O_Acenar (abaixo).
 
-## Piloto de O_Acenar (cópia experimental, aguarda avaliação)
+## Piloto de O_Acenar (aprovado em 24/12, entrou no oficial como e1e7)
 - Relatório, imagens e vídeos: `piloto_acenar/PILOTO.md`. Cópia: `experimental/kumo_v9_O_exp_G25_giro_acenar.blend`, feita da corrigida.
 - Só 12 curvas do braço direito, só em O_Acenar. A palma volta a aparecer e a mão não entra mais na cabeça. Ela fica 7 cm mais baixa.
 - Revisado pelo Codex; medidas e textos corrigidos em `piloto_acenar/REVISAO-CODEX.md`. O modelo não mudou.

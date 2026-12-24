@@ -16,7 +16,8 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 ## O que está congelado
 
-- **Modelo oficial:** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
+- **Modelo oficial:** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`.
+- **Oficial anterior, guardado:** `kumo_v9_O_corrigido_e1e6.blend`, na mesma pasta, md5 `9ab48cd424d56030b1ed147b5b597e55`.
 - **Candidata preferida (G25):** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. Ela **não** é a oficial.
 - **Arquivos antigos:** na raiz, `sha256sum -c kumo-3d-rodin/auditoria/hashes-antes.sha256` precisa dar 27 OK.
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.

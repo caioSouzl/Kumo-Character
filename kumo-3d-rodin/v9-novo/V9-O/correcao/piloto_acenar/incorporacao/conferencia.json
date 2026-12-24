@@ -1,0 +1,58 @@
+{
+ "itens comparados": 20736,
+ "itens que mudam": 32,
+ "todos de O_Acenar": true,
+ "todos iguais ao piloto": true,
+ "ações cujo movimento muda": [
+  "O_Acenar"
+ ],
+ "O_Acenar: maior diferença de movimento para o piloto": 0.0,
+ "pele": {
+  "e1e6": {
+   "pior esticada": 7.89,
+   "arestas acima de 2x, média por quadro": 31.8,
+   "arestas abaixo de 0,5x, média por quadro": 6.9
+  },
+  "G25": {
+   "pior esticada": 3.87,
+   "arestas acima de 2x, média por quadro": 23.9,
+   "arestas abaixo de 0,5x, média por quadro": 7.0
+  },
+  "p1": {
+   "pior esticada": 2.35,
+   "arestas acima de 2x, média por quadro": 3.7,
+   "arestas abaixo de 0,5x, média por quadro": 4.6
+  },
+  "e1e7": {
+   "pior esticada": 5.34,
+   "arestas acima de 2x, média por quadro": 23.1,
+   "arestas abaixo de 0,5x, média por quadro": 5.6
+  }
+ },
+ "giro Parado → O_Acenar (graus)": {
+  "e1e6": {
+   "upper_arm.L": 90.7,
+   "forearm.L": 100.1,
+   "hand.L": 100.1,
+   "upper_arm.R": 86.4,
+   "forearm.R": 120.8,
+   "hand.R": 133.0
+  },
+  "e1e7": {
+   "upper_arm.L": 113.8,
+   "forearm.L": 90.4,
+   "hand.L": 100.1,
+   "upper_arm.R": 67.6,
+   "forearm.R": 105.3,
+   "hand.R": 123.0
+  },
+  "p1": {
+   "upper_arm.L": 90.7,
+   "forearm.L": 100.1,
+   "hand.L": 100.1,
+   "upper_arm.R": 77.0,
+   "forearm.R": 95.3,
+   "hand.R": 131.9
+  }
+ }
+}

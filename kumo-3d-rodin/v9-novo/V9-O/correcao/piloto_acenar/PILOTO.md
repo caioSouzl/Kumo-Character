@@ -1,6 +1,6 @@
 # Piloto de O_Acenar
 
-24/12. Autorizado pelo Caio só para esta ação, numa cópia nova da variante corrigida. **Aguarda a avaliação dele.** O método não foi aplicado a nenhuma outra animação.
+24/12. Autorizado pelo Caio só para esta ação, numa cópia nova da variante corrigida. **Aprovado por ele em 24/12** e salvo no oficial: `incorporacao/REGISTRO_E1E7.md`. O método não foi aplicado a nenhuma outra animação.
 
 Medidas e textos corrigidos depois da revisão do Codex: `REVISAO-CODEX.md`. O modelo e as animações não mudaram.
 

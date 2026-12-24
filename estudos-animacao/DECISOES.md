@@ -10,7 +10,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Produção no Blender, com exportação para motor de jogo: só ossos e Shape Keys, até 4 ossos por vértice | 11/11 |
 | Nada de mexer nos pesos da cauda nem nos 15 vértices de `thigh.L` | dezembro |
 | Corretiva da cabeça a 75% | 19/12 |
-| `kumo_v9_O_corrigido_e1e6.blend` é a referência oficial | 21/12 |
+| `kumo_v9_O_corrigido_e1e6.blend` é a referência oficial (até 24/12, quando passou a ser o e1e7) | 21/12 |
 | G25 é a candidata preferida, **sem** entrar na oficial | 22/12 |
 | Dois volumes do corpo não ocupam o mesmo lugar | 22/12 |
 | Não é preciso corrigir todo comportamento matematicamente imperfeito: ele precisa se mover bem e continuar bonito | 22/12 |
@@ -29,6 +29,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | O tranco das trocas se investiga à parte, no Godot | 24/12 |
 | Teste com o ChatGPT (Codex) como revisor pelo GitHub: regras em [`AGENTS.md`](../AGENTS.md) e um pull request que não se junta à `main` | 24/12 |
 | [Correções da revisão do Codex](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/REVISAO-CODEX.md) nos scripts, no relatório e nos textos das imagens do piloto, sem mexer no modelo. Palma vira estimativa com método documentado, e `aplicar.py` ganha travas | 24/12 |
+| O aceno do piloto está **aprovado** e entra no oficial. A nova referência oficial é `kumo_v9_O_corrigido_e1e7.blend`: o e1e6 com só `O_Acenar` trocada ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/incorporacao/REGISTRO_E1E7.md)) | 24/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -47,7 +48,8 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
-| O [piloto de O_Acenar](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/PILOTO.md) ficou bom? | Sim, se a mão 7 cm mais baixa agradar no olho. Depois, o mesmo método em Comemorar, Cair e O_Pensando, um de cada vez |
+| Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
+| Levar a pele da G25 para o oficial? | Sim: no conjunto das 43 animações, ela estica bem menos a pele que o oficial. No aceno, o ombro do oficial ainda marca mais que no vídeo aprovado |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
 | Gravidade única de 70% | Testar num pulo e decidir no olho |

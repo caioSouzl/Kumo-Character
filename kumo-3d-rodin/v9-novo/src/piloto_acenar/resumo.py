@@ -1,6 +1,6 @@
-"""Tabela dos quatro critérios em O_Acenar e nas trocas. python3 src/piloto_acenar/resumo.py <pasta pa> <saida.json>"""
+"""Tabela dos quatro critérios em O_Acenar e nas trocas. python3 src/piloto_acenar/resumo.py <pasta pa> <saida.json> [versões separadas por vírgula]"""
 import sys, json, numpy as np; from scipy.spatial.transform import Rotation as Ro
-D, out = sys.argv[1:3]; V = ('orig', 'G25', 'g1', 'p1'); Z = {v: dict(np.load(f'{D}/md_{v}.npz')) for v in V}; fac = Z['p1']['fac']; AL = ('tronco', 'cabeca', 'perna', 'outro'); ANG = ('frente', '3/4 dir', '3/4 esq', 'perfil esq', 'perfil dir'); R = {'acao': {}, 'trocas': {}}; k = fac == 'O_Acenar'; r1 = lambda x: None if np.isnan(x) else round(float(x), 1); olho = lambda x: [r1(100 * f(x)) if len(x) else None for x in [x[~np.isnan(x)]] for f in (np.mean, np.max)] # None = o olho não aparece nesse ângulo
+D, out = sys.argv[1:3]; V = tuple(sys.argv[3].split(',')) if len(sys.argv) > 3 else ('orig', 'G25', 'g1', 'p1'); Z = {v: dict(np.load(f'{D}/md_{v}.npz')) for v in {*V, 'orig', 'G25', 'p1'}}; fac = Z['p1']['fac']; AL = ('tronco', 'cabeca', 'perna', 'outro'); ANG = ('frente', '3/4 dir', '3/4 esq', 'perfil esq', 'perfil dir'); R = {'acao': {}, 'trocas': {}}; k = fac == 'O_Acenar'; r1 = lambda x: None if np.isnan(x) else round(float(x), 1); olho = lambda x: [r1(100 * f(x)) if len(x) else None for x in [x[~np.isnan(x)]] for f in (np.mean, np.max)] # None = o olho não aparece nesse ângulo
 ang = lambda A, B: np.degrees((Ro.from_matrix(A).inv() * Ro.from_matrix(B)).magnitude())
 def classe(z, k, ai=1): d = z['dentro'][k][:, 1, :, ai].max(1); f = z['folga'][k][:, 1, :, ai].min(1); return {'entra >15': int((d > 15).sum()), 'entra 5 a 15': int(((d > 5) & (d <= 15)).sum()), 'encosta (<5)': int(((d <= 5) & (f < 5)).sum()), 'livre': int(((d <= 5) & (f >= 5)).sum()), 'pior dentro': r1(d.max()), 'folga': [r1(f[d <= 5].min()) if (d <= 5).any() else None, r1(np.median(f))]}
 for v in V:
@@ -14,10 +14,10 @@ for t in [t for t in dict.fromkeys(fac.tolist()) if '>' in t]:
         z = Z[v]; i = np.where(fac == t)[0]; tt = z['tempo'][i]; mx = (tt >= -1e-6) & (tt <= .2501); p = 1000 * z['mao'][i, 1]; c = classe(z, i[mx]); vel = np.linalg.norm(np.diff(p, axis=0), axis=1); tr = np.linalg.norm(np.diff(p, 2, axis=0), axis=1); g = ang(z['R'][i[:-1], 1], z['R'][i[1:], 1]); na = (tt[1:] > 1e-6) & (tt[1:] <= .2501); tc = tt[1:-1]; nt = (tc >= -1e-6) & (tc <= .2501)   # só a troca, do início ao fim dela
         R['trocas'][t][v] = {'mistura': c, 'dentro do tronco': r1(z['dentro'][i[mx], 1, :, 0].max()), 'giro máx por imagem': r1(g[na].max()), 'giro total': r1(ang(z['R'][i[mx][:1], 1], z['R'][i[mx][-1:], 1])[0]), 'avanço máx mm': r1(vel[na].max()), 'tranco máx mm': r1(tr[nt].max()), 'tranco fora da troca mm': r1(tr[~nt].max()), 'caminho mm': r1(vel[na].sum())}
 json.dump(R, open(out, 'w'), ensure_ascii=False, indent=1)
-for kk in R['acao']['p1']:
+for kk in R['acao'][V[-1]]:
     if kk != 'silhueta': print(kk, '|', ' | '.join(f"{v}: {R['acao'][v][kk]}" for v in V))
 for a in ANG:
-    for m in R['acao']['p1']['silhueta'][a]: print(a, m, '|', ' | '.join(f"{v}: {R['acao'][v]['silhueta'][a][m]}" for v in V))
+    for m in R['acao'][V[-1]]['silhueta'][a]: print(a, m, '|', ' | '.join(f"{v}: {R['acao'][v]['silhueta'][a][m]}" for v in V))
 for t, x in R['trocas'].items():
     print('##', t)
     for v in V: print('  ', v, {a: b for a, b in x[v].items()})
