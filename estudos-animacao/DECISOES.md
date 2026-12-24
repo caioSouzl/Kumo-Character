@@ -27,6 +27,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Silhueta se lê pela intenção: a mão parcialmente escondida (como perto do queixo em O_Pensando) não é defeito por si; atravessar a cabeça é | 24/12 |
 | [Piloto](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/PILOTO.md) só em O_Acenar, numa cópia da corrigida, mexendo só nas poses dos braços. O método só vai para outras animações depois da avaliação dele | 24/12 |
 | O tranco das trocas se investiga à parte, no Godot | 24/12 |
+| Teste com o ChatGPT (Codex) como revisor pelo GitHub: regras em [`AGENTS.md`](../AGENTS.md) e um pull request que não se junta à `main` | 24/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
