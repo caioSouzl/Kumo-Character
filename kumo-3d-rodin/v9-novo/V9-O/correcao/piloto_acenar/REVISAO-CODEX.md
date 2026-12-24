@@ -1,6 +1,6 @@
 # Revisão do Codex: o que foi corrigido
 
-24/12. O Codex revisou os scripts, as medidas e o relatório do piloto. O Claude conferiu cada ponto e corrigiu com o ok do Caio. **O modelo, as poses e as animações não mudaram.** A aprovação visual do aceno continua com o Caio.
+24/12. O Codex revisou os scripts, as medidas e o relatório do piloto, em duas rodadas. O Claude conferiu cada ponto e corrigiu com o ok do Caio. **O modelo, as poses e as animações não mudaram.** A aprovação visual do aceno continua com o Caio.
 
 ## Ponto por ponto
 
@@ -29,17 +29,29 @@ Comparação de `medidas/quatro_criterios_antes_da_revisao.json` com `medidas/qu
 
 Interpenetração, folga, silhueta, altura, vaivém e tranco não mudaram. Há 108 valores novos. As imagens anteriores estão no commit `ed27b48`.
 
+## Segunda rodada: uma brecha na proteção de gravação
+
+O Codex confirmou as correções e os números, e achou uma brecha (P1): uma saída escrita como `pasta_inexistente/../base.blend` passava pela verificação e caía na própria base. **Procede.** Numa cópia temporária, a base foi mesmo sobrescrita. Nenhum arquivo do projeto foi atingido: os md5 abaixo conferem.
+
+O que mudou no `aplicar.py`:
+
+- o caminho é resolvido **antes** de ser verificado (atalhos, `..` e barras repetidas);
+- o Blender só grava num arquivo provisório, de nome único;
+- a saída e o registro são criados num modo em que o próprio sistema recusa qualquer arquivo que já exista. Assim, a proteção vale mesmo que uma verificação falhe;
+- a base é conferida antes da entrega, e não depois.
+
 ## Travas do `aplicar.py`
 
-Ele para sem gravar nada se:
+Ele para sem entregar nada se:
 
 - a pose citar um osso fora de `upper_arm.R`, `forearm.R` e `hand.R`;
-- o arquivo de saída ou o registro já existir, inclusive a própria base ou um atalho para ela;
-- alguma curva fora das 12 autorizadas mudar, entre as 10.337 de todas as ações.
+- o arquivo de saída ou o registro já existir, por qualquer caminho;
+- alguma curva fora das 12 autorizadas mudar, entre as 10.337 de todas as ações;
+- o arquivo de base mudar no disco durante o uso.
 
-Depois de gravar, ele confere se a base continua com o mesmo md5.
+`testar_travas.py` testa 18 casos em cópias temporárias: 2 usos normais e 16 que precisam parar. Entre eles estão a brecha, um registro `.json` que já existe e três sabotagens de propósito. Os 18 passam (`medidas/travas.json`). A versão anterior do script falha em 6, inclusive na brecha.
 
-`testar_travas.py` testou sete casos em cópias temporárias: um uso normal e seis que precisam parar. Todos passaram (`medidas/travas.json`). O uso normal gerou um arquivo igual por dentro ao piloto entregue: 20.736 itens comparados.
+O uso normal gera um arquivo idêntico ao piloto entregue, com o mesmo md5.
 
 ## Arquivos congelados
 
