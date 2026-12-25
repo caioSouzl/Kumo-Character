@@ -1,0 +1,874 @@
+{
+ "pescoco_frente_livre": {
+  "16": {
+   "nuca": {
+    "estica_%": 64.1,
+    "encolhe_%": 12.7,
+    "estica_p95_%": 29.4,
+    "encolhe_p95_%": 3.3,
+    "arestas_>50%": 1
+   },
+   "garganta": {
+    "estica_%": 5.5,
+    "encolhe_%": 26.4,
+    "estica_p95_%": 2.4,
+    "encolhe_p95_%": 13.6,
+    "arestas_>50%": 0
+   },
+   "volume": 0.936
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 125.3,
+    "encolhe_%": 25.5,
+    "estica_p95_%": 64.3,
+    "encolhe_p95_%": 6.9,
+    "arestas_>50%": 19
+   },
+   "garganta": {
+    "estica_%": 15.9,
+    "encolhe_%": 44.4,
+    "estica_p95_%": 4.9,
+    "encolhe_p95_%": 20.1,
+    "arestas_>50%": 0
+   },
+   "volume": 0.907
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 161.4,
+    "encolhe_%": 33.0,
+    "estica_p95_%": 83.2,
+    "encolhe_p95_%": 9.6,
+    "arestas_>50%": 25
+   },
+   "garganta": {
+    "estica_%": 24.1,
+    "encolhe_%": 59.2,
+    "estica_p95_%": 6.3,
+    "encolhe_p95_%": 23.6,
+    "arestas_>50%": 0
+   },
+   "volume": 0.908
+  }
+ },
+ "pescoco_tras_livre": {
+  "16": {
+   "nuca": {
+    "estica_%": 12.4,
+    "encolhe_%": 64.6,
+    "estica_p95_%": 3.7,
+    "encolhe_p95_%": 22.7,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 29.4,
+    "encolhe_%": 4.3,
+    "estica_p95_%": 15.7,
+    "encolhe_p95_%": 2.4,
+    "arestas_>50%": 0
+   },
+   "volume": 1.094
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 34.6,
+    "encolhe_%": 82.6,
+    "estica_p95_%": 12.0,
+    "encolhe_p95_%": 30.2,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 58.4,
+    "encolhe_%": 9.0,
+    "estica_p95_%": 32.1,
+    "encolhe_p95_%": 5.1,
+    "arestas_>50%": 4
+   },
+   "volume": 1.21
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 57.2,
+    "encolhe_%": 71.4,
+    "estica_p95_%": 16.1,
+    "encolhe_p95_%": 31.8,
+    "arestas_>50%": 2
+   },
+   "garganta": {
+    "estica_%": 75.7,
+    "encolhe_%": 12.4,
+    "estica_p95_%": 42.9,
+    "encolhe_p95_%": 7.1,
+    "arestas_>50%": 8
+   },
+   "volume": 1.29
+  }
+ },
+ "pescoco_lado_livre": {
+  "16": {
+   "nuca": {
+    "estica_%": 68.2,
+    "encolhe_%": 71.9,
+    "estica_p95_%": 14.4,
+    "encolhe_p95_%": 13.0,
+    "arestas_>50%": 1
+   },
+   "garganta": {
+    "estica_%": 42.1,
+    "encolhe_%": 29.1,
+    "estica_p95_%": 7.5,
+    "encolhe_p95_%": 6.4,
+    "arestas_>50%": 0
+   },
+   "volume": 1.081
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 134.0,
+    "encolhe_%": 65.0,
+    "estica_p95_%": 28.6,
+    "encolhe_p95_%": 22.8,
+    "arestas_>50%": 8
+   },
+   "garganta": {
+    "estica_%": 84.6,
+    "encolhe_%": 50.9,
+    "estica_p95_%": 14.9,
+    "encolhe_p95_%": 11.6,
+    "arestas_>50%": 3
+   },
+   "volume": 1.207
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 173.0,
+    "encolhe_%": 73.8,
+    "estica_p95_%": 36.9,
+    "encolhe_p95_%": 25.1,
+    "arestas_>50%": 10
+   },
+   "garganta": {
+    "estica_%": 110.1,
+    "encolhe_%": 54.4,
+    "estica_p95_%": 20.7,
+    "encolhe_p95_%": 15.5,
+    "arestas_>50%": 3
+   },
+   "volume": 1.303
+  }
+ },
+ "pescoco_giro_livre": {
+  "16": {
+   "nuca": {
+    "estica_%": 40.6,
+    "encolhe_%": 26.2,
+    "estica_p95_%": 15.7,
+    "encolhe_p95_%": 11.3,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 14.7,
+    "encolhe_%": 17.0,
+    "estica_p95_%": 7.0,
+    "encolhe_p95_%": 6.7,
+    "arestas_>50%": 0
+   },
+   "volume": 1.025
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 92.5,
+    "encolhe_%": 52.6,
+    "estica_p95_%": 40.3,
+    "encolhe_p95_%": 22.4,
+    "arestas_>50%": 10
+   },
+   "garganta": {
+    "estica_%": 35.2,
+    "encolhe_%": 26.9,
+    "estica_p95_%": 13.2,
+    "encolhe_p95_%": 11.1,
+    "arestas_>50%": 0
+   },
+   "volume": 1.015
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 126.0,
+    "encolhe_%": 67.9,
+    "estica_p95_%": 56.0,
+    "encolhe_p95_%": 29.9,
+    "arestas_>50%": 14
+   },
+   "garganta": {
+    "estica_%": 58.3,
+    "encolhe_%": 29.7,
+    "estica_p95_%": 16.7,
+    "encolhe_p95_%": 14.7,
+    "arestas_>50%": 1
+   },
+   "volume": 0.993
+  }
+ },
+ "cabeca_frente_livre": {
+  "16": {
+   "nuca": {
+    "estica_%": 42.1,
+    "encolhe_%": 1.6,
+    "estica_p95_%": 17.0,
+    "encolhe_p95_%": 0.8,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 1.9,
+    "encolhe_%": 48.5,
+    "estica_p95_%": 0.7,
+    "encolhe_p95_%": 3.5,
+    "arestas_>50%": 0
+   },
+   "volume": 0.906,
+   "vazamento_mm": 0.0
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 82.7,
+    "encolhe_%": 4.9,
+    "estica_p95_%": 37.3,
+    "encolhe_p95_%": 3.3,
+    "arestas_>50%": 6
+   },
+   "garganta": {
+    "estica_%": 10.3,
+    "encolhe_%": 43.2,
+    "estica_p95_%": 3.1,
+    "encolhe_p95_%": 7.4,
+    "arestas_>50%": 0
+   },
+   "volume": 0.81,
+   "vazamento_mm": 0.0
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 106.6,
+    "encolhe_%": 7.8,
+    "estica_p95_%": 50.6,
+    "encolhe_p95_%": 5.5,
+    "arestas_>50%": 13
+   },
+   "garganta": {
+    "estica_%": 18.1,
+    "encolhe_%": 52.7,
+    "estica_p95_%": 5.6,
+    "encolhe_p95_%": 7.1,
+    "arestas_>50%": 0
+   },
+   "volume": 0.752,
+   "vazamento_mm": 0.0
+  }
+ },
+ "cabeca_tras_livre": {
+  "16": {
+   "nuca": {
+    "estica_%": 0.7,
+    "encolhe_%": 40.2,
+    "estica_p95_%": 0.1,
+    "encolhe_p95_%": 13.4,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 58.7,
+    "encolhe_%": 1.3,
+    "estica_p95_%": 7.0,
+    "encolhe_p95_%": 0.3,
+    "arestas_>50%": 2
+   },
+   "volume": 1.085,
+   "vazamento_mm": 0.0
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 8.8,
+    "encolhe_%": 62.5,
+    "estica_p95_%": 0.8,
+    "encolhe_p95_%": 23.3,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 116.9,
+    "encolhe_%": 4.3,
+    "estica_p95_%": 16.3,
+    "encolhe_p95_%": 1.4,
+    "arestas_>50%": 3
+   },
+   "volume": 1.154,
+   "vazamento_mm": 0.0
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 24.1,
+    "encolhe_%": 68.7,
+    "estica_p95_%": 1.9,
+    "encolhe_p95_%": 23.7,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 151.7,
+    "encolhe_%": 6.9,
+    "estica_p95_%": 24.6,
+    "encolhe_p95_%": 2.3,
+    "arestas_>50%": 6
+   },
+   "volume": 1.187,
+   "vazamento_mm": 0.0
+  }
+ },
+ "cabeca_lado_livre": {
+  "16": {
+   "nuca": {
+    "estica_%": 22.3,
+    "encolhe_%": 31.5,
+    "estica_p95_%": 4.6,
+    "encolhe_p95_%": 3.8,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 40.6,
+    "encolhe_%": 13.4,
+    "estica_p95_%": 3.5,
+    "encolhe_p95_%": 2.9,
+    "arestas_>50%": 0
+   },
+   "volume": 1.008,
+   "vazamento_mm": 0.0
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 43.5,
+    "encolhe_%": 61.4,
+    "estica_p95_%": 12.5,
+    "encolhe_p95_%": 8.1,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 82.7,
+    "encolhe_%": 25.7,
+    "estica_p95_%": 8.3,
+    "encolhe_p95_%": 5.7,
+    "arestas_>50%": 2
+   },
+   "volume": 1.007,
+   "vazamento_mm": 0.0
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 55.8,
+    "encolhe_%": 74.2,
+    "estica_p95_%": 18.7,
+    "encolhe_p95_%": 11.1,
+    "arestas_>50%": 2
+   },
+   "garganta": {
+    "estica_%": 108.4,
+    "encolhe_%": 32.1,
+    "estica_p95_%": 12.6,
+    "encolhe_p95_%": 8.0,
+    "arestas_>50%": 2
+   },
+   "volume": 1.002,
+   "vazamento_mm": 0.0
+  }
+ },
+ "cabeca_giro_livre": {
+  "16": {
+   "nuca": {
+    "estica_%": 18.3,
+    "encolhe_%": 39.7,
+    "estica_p95_%": 7.9,
+    "encolhe_p95_%": 12.8,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 30.1,
+    "encolhe_%": 21.5,
+    "estica_p95_%": 8.5,
+    "encolhe_p95_%": 12.3,
+    "arestas_>50%": 0
+   },
+   "volume": 0.996,
+   "vazamento_mm": 0.0
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 43.0,
+    "encolhe_%": 66.2,
+    "estica_p95_%": 17.2,
+    "encolhe_p95_%": 22.7,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 84.4,
+    "encolhe_%": 40.5,
+    "estica_p95_%": 21.3,
+    "encolhe_p95_%": 23.8,
+    "arestas_>50%": 2
+   },
+   "volume": 0.978,
+   "vazamento_mm": 0.0
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 59.8,
+    "encolhe_%": 65.7,
+    "estica_p95_%": 25.6,
+    "encolhe_p95_%": 27.5,
+    "arestas_>50%": 1
+   },
+   "garganta": {
+    "estica_%": 122.0,
+    "encolhe_%": 48.7,
+    "estica_p95_%": 28.8,
+    "encolhe_p95_%": 31.1,
+    "arestas_>50%": 4
+   },
+   "volume": 0.961,
+   "vazamento_mm": 0.0
+  }
+ },
+ "pescoco_frente_estabilizada": {
+  "16": {
+   "nuca": {
+    "estica_%": 63.6,
+    "encolhe_%": 24.9,
+    "estica_p95_%": 26.7,
+    "encolhe_p95_%": 8.2,
+    "arestas_>50%": 1
+   },
+   "garganta": {
+    "estica_%": 46.0,
+    "encolhe_%": 26.4,
+    "estica_p95_%": 6.1,
+    "encolhe_p95_%": 13.6,
+    "arestas_>50%": 0
+   },
+   "volume": 1.003
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 124.2,
+    "encolhe_%": 46.2,
+    "estica_p95_%": 55.1,
+    "encolhe_p95_%": 13.8,
+    "arestas_>50%": 17
+   },
+   "garganta": {
+    "estica_%": 92.0,
+    "encolhe_%": 44.4,
+    "estica_p95_%": 12.4,
+    "encolhe_p95_%": 20.1,
+    "arestas_>50%": 3
+   },
+   "volume": 1.026
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 160.0,
+    "encolhe_%": 54.7,
+    "estica_p95_%": 72.2,
+    "encolhe_p95_%": 17.0,
+    "arestas_>50%": 20
+   },
+   "garganta": {
+    "estica_%": 120.0,
+    "encolhe_%": 59.2,
+    "estica_p95_%": 19.4,
+    "encolhe_p95_%": 23.6,
+    "arestas_>50%": 3
+   },
+   "volume": 1.05
+  }
+ },
+ "pescoco_tras_estabilizada": {
+  "16": {
+   "nuca": {
+    "estica_%": 25.8,
+    "encolhe_%": 64.1,
+    "estica_p95_%": 10.1,
+    "encolhe_p95_%": 21.9,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 29.4,
+    "encolhe_%": 41.4,
+    "estica_p95_%": 15.7,
+    "encolhe_p95_%": 4.6,
+    "arestas_>50%": 0
+   },
+   "volume": 1.016
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 51.3,
+    "encolhe_%": 82.6,
+    "estica_p95_%": 24.1,
+    "encolhe_p95_%": 28.1,
+    "arestas_>50%": 1
+   },
+   "garganta": {
+    "estica_%": 58.4,
+    "encolhe_%": 55.9,
+    "estica_p95_%": 32.1,
+    "encolhe_p95_%": 8.6,
+    "arestas_>50%": 4
+   },
+   "volume": 1.047
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 66.9,
+    "encolhe_%": 66.7,
+    "estica_p95_%": 34.1,
+    "encolhe_p95_%": 31.4,
+    "arestas_>50%": 6
+   },
+   "garganta": {
+    "estica_%": 75.7,
+    "encolhe_%": 43.5,
+    "estica_p95_%": 42.8,
+    "encolhe_p95_%": 11.8,
+    "arestas_>50%": 8
+   },
+   "volume": 1.072
+  }
+ },
+ "pescoco_lado_estabilizada": {
+  "16": {
+   "nuca": {
+    "estica_%": 66.6,
+    "encolhe_%": 71.9,
+    "estica_p95_%": 14.3,
+    "encolhe_p95_%": 12.9,
+    "arestas_>50%": 1
+   },
+   "garganta": {
+    "estica_%": 42.1,
+    "encolhe_%": 29.1,
+    "estica_p95_%": 7.7,
+    "encolhe_p95_%": 7.7,
+    "arestas_>50%": 0
+   },
+   "volume": 1.062
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 130.8,
+    "encolhe_%": 65.0,
+    "estica_p95_%": 29.6,
+    "encolhe_p95_%": 23.2,
+    "arestas_>50%": 6
+   },
+   "garganta": {
+    "estica_%": 84.5,
+    "encolhe_%": 50.9,
+    "estica_p95_%": 16.0,
+    "encolhe_p95_%": 14.1,
+    "arestas_>50%": 2
+   },
+   "volume": 1.152
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 168.8,
+    "encolhe_%": 73.8,
+    "estica_p95_%": 40.3,
+    "encolhe_p95_%": 25.9,
+    "arestas_>50%": 11
+   },
+   "garganta": {
+    "estica_%": 110.0,
+    "encolhe_%": 56.5,
+    "estica_p95_%": 21.4,
+    "encolhe_p95_%": 19.1,
+    "arestas_>50%": 3
+   },
+   "volume": 1.219
+  }
+ },
+ "pescoco_giro_estabilizada": {
+  "16": {
+   "nuca": {
+    "estica_%": 40.6,
+    "encolhe_%": 25.8,
+    "estica_p95_%": 17.2,
+    "encolhe_p95_%": 11.9,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 28.4,
+    "encolhe_%": 17.0,
+    "estica_p95_%": 9.7,
+    "encolhe_p95_%": 8.4,
+    "arestas_>50%": 0
+   },
+   "volume": 1.019
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 92.5,
+    "encolhe_%": 52.1,
+    "estica_p95_%": 45.5,
+    "encolhe_p95_%": 23.2,
+    "arestas_>50%": 12
+   },
+   "garganta": {
+    "estica_%": 62.7,
+    "encolhe_%": 28.6,
+    "estica_p95_%": 20.1,
+    "encolhe_p95_%": 14.4,
+    "arestas_>50%": 1
+   },
+   "volume": 0.998
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 126.0,
+    "encolhe_%": 67.3,
+    "estica_p95_%": 67.3,
+    "encolhe_p95_%": 30.5,
+    "arestas_>50%": 15
+   },
+   "garganta": {
+    "estica_%": 85.1,
+    "encolhe_%": 37.8,
+    "estica_p95_%": 29.1,
+    "encolhe_p95_%": 18.5,
+    "arestas_>50%": 4
+   },
+   "volume": 0.966
+  }
+ },
+ "cabeca_frente_estabilizada": {
+  "16": {
+   "nuca": {
+    "estica_%": 33.8,
+    "encolhe_%": 1.1,
+    "estica_p95_%": 13.2,
+    "encolhe_p95_%": 0.5,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 1.1,
+    "encolhe_%": 41.2,
+    "estica_p95_%": 0.4,
+    "encolhe_p95_%": 3.0,
+    "arestas_>50%": 0
+   },
+   "volume": 0.925,
+   "vazamento_mm": 0.0
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 66.8,
+    "encolhe_%": 3.3,
+    "estica_p95_%": 29.0,
+    "encolhe_p95_%": 2.2,
+    "arestas_>50%": 4
+   },
+   "garganta": {
+    "estica_%": 6.3,
+    "encolhe_%": 53.6,
+    "estica_p95_%": 2.0,
+    "encolhe_p95_%": 5.8,
+    "arestas_>50%": 0
+   },
+   "volume": 0.848,
+   "vazamento_mm": 0.0
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 86.6,
+    "encolhe_%": 5.3,
+    "estica_p95_%": 39.5,
+    "encolhe_p95_%": 3.6,
+    "arestas_>50%": 8
+   },
+   "garganta": {
+    "estica_%": 11.5,
+    "encolhe_%": 45.0,
+    "estica_p95_%": 3.4,
+    "encolhe_p95_%": 7.8,
+    "arestas_>50%": 0
+   },
+   "volume": 0.8,
+   "vazamento_mm": 0.0
+  }
+ },
+ "cabeca_tras_estabilizada": {
+  "16": {
+   "nuca": {
+    "estica_%": 0.5,
+    "encolhe_%": 32.7,
+    "estica_p95_%": 0.0,
+    "encolhe_p95_%": 10.7,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 46.9,
+    "encolhe_%": 1.1,
+    "estica_p95_%": 5.3,
+    "encolhe_p95_%": 0.3,
+    "arestas_>50%": 0
+   },
+   "volume": 1.069,
+   "vazamento_mm": 0.0
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 3.7,
+    "encolhe_%": 58.2,
+    "estica_p95_%": 0.2,
+    "encolhe_p95_%": 20.8,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 93.9,
+    "encolhe_%": 2.9,
+    "estica_p95_%": 12.4,
+    "encolhe_p95_%": 0.9,
+    "arestas_>50%": 3
+   },
+   "volume": 1.129,
+   "vazamento_mm": 0.0
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 11.0,
+    "encolhe_%": 62.7,
+    "estica_p95_%": 0.9,
+    "encolhe_p95_%": 23.5,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 122.6,
+    "encolhe_%": 4.6,
+    "estica_p95_%": 17.3,
+    "encolhe_p95_%": 1.5,
+    "arestas_>50%": 3
+   },
+   "volume": 1.16,
+   "vazamento_mm": 0.0
+  }
+ },
+ "cabeca_lado_estabilizada": {
+  "16": {
+   "nuca": {
+    "estica_%": 17.9,
+    "encolhe_%": 25.2,
+    "estica_p95_%": 3.6,
+    "encolhe_p95_%": 3.2,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 32.2,
+    "encolhe_%": 10.8,
+    "estica_p95_%": 2.7,
+    "encolhe_p95_%": 2.2,
+    "arestas_>50%": 0
+   },
+   "volume": 1.007,
+   "vazamento_mm": 0.0
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 35.2,
+    "encolhe_%": 50.0,
+    "estica_p95_%": 8.8,
+    "encolhe_p95_%": 6.3,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 65.9,
+    "encolhe_%": 21.0,
+    "estica_p95_%": 5.9,
+    "encolhe_p95_%": 4.2,
+    "arestas_>50%": 2
+   },
+   "volume": 1.009,
+   "vazamento_mm": 0.0
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 45.5,
+    "encolhe_%": 64.0,
+    "estica_p95_%": 13.3,
+    "encolhe_p95_%": 8.6,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 86.9,
+    "encolhe_%": 26.8,
+    "estica_p95_%": 9.3,
+    "encolhe_p95_%": 6.1,
+    "arestas_>50%": 2
+   },
+   "volume": 1.007,
+   "vazamento_mm": 0.0
+  }
+ },
+ "cabeca_giro_estabilizada": {
+  "16": {
+   "nuca": {
+    "estica_%": 14.0,
+    "encolhe_%": 32.1,
+    "estica_p95_%": 6.2,
+    "encolhe_p95_%": 10.4,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 21.2,
+    "encolhe_%": 17.3,
+    "estica_p95_%": 7.0,
+    "encolhe_p95_%": 9.9,
+    "arestas_>50%": 0
+   },
+   "volume": 0.998,
+   "vazamento_mm": 0.0
+  },
+  "32": {
+   "nuca": {
+    "estica_%": 32.7,
+    "encolhe_%": 59.3,
+    "estica_p95_%": 13.4,
+    "encolhe_p95_%": 17.7,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 61.3,
+    "encolhe_%": 33.5,
+    "estica_p95_%": 15.6,
+    "encolhe_p95_%": 19.5,
+    "arestas_>50%": 2
+   },
+   "volume": 0.987,
+   "vazamento_mm": 0.0
+  },
+  "42": {
+   "nuca": {
+    "estica_%": 45.7,
+    "encolhe_%": 66.6,
+    "estica_p95_%": 18.5,
+    "encolhe_p95_%": 23.9,
+    "arestas_>50%": 0
+   },
+   "garganta": {
+    "estica_%": 90.3,
+    "encolhe_%": 42.0,
+    "estica_p95_%": 22.3,
+    "encolhe_p95_%": 25.0,
+    "arestas_>50%": 2
+   },
+   "volume": 0.976,
+   "vazamento_mm": 0.0
+  }
+ }
+}

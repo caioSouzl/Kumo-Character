@@ -1,0 +1,15 @@
+{
+ "largura_x_raio": 3.0,
+ "deslocamento_x_raio": 0.15,
+ "vertices_na_zona": 251,
+ "faixa_antes_mm": 192.4,
+ "faixa_depois_mm": 134.7,
+ "salto_novo_na_borda": 0.009,
+ "cauda_igual": true,
+ "soma_min_max": [
+  0.9999,
+  1.0007
+ ],
+ "max_ossos": 4,
+ "fora_da_zona_igual": true
+}

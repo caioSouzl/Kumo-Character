@@ -1,0 +1,1856 @@
+{
+ "A1": {
+  "841": {
+   "chest": 0.472991,
+   "forearm.R": 0.00259,
+   "spine": 0.127675,
+   "upper_arm.R": 0.396743
+  },
+  "842": {
+   "chest": 0.731334,
+   "forearm.R": 0.009103,
+   "spine": 0.05255,
+   "upper_arm.R": 0.207014
+  },
+  "843": {
+   "chest": 0.019491,
+   "shoulder.R": 0.521059,
+   "spine": 0.119802,
+   "upper_arm.R": 0.339649
+  },
+  "844": {
+   "chest": 0.102975,
+   "shoulder.R": 0.265001,
+   "spine": 0.179529,
+   "upper_arm.R": 0.452494
+  },
+  "845": {
+   "chest": 0.154429,
+   "shoulder.R": 0.054543,
+   "spine": 0.195686,
+   "upper_arm.R": 0.595341
+  },
+  "846": {
+   "chest": 0.070344,
+   "forearm.R": 0.002609,
+   "spine": 0.089137,
+   "upper_arm.R": 0.83791
+  },
+  "847": {
+   "chest": 0.212258,
+   "forearm.R": 0.002015,
+   "spine": 0.053732,
+   "upper_arm.R": 0.731994
+  },
+  "848": {
+   "chest": 0.397711,
+   "forearm.R": 0.000487,
+   "spine": 0.112276,
+   "upper_arm.R": 0.489526
+  },
+  "849": {
+   "shoulder.R": 0.23237,
+   "upper_arm.R": 0.7676
+  },
+  "850": {
+   "forearm.R": 0.00111,
+   "shoulder.R": 0.094563,
+   "spine": 0.028653,
+   "upper_arm.R": 0.875674
+  },
+  "851": {
+   "chest": 0.016293,
+   "shoulder.R": 0.543945,
+   "spine": 0.100727,
+   "upper_arm.R": 0.339035
+  },
+  "853": {
+   "chest": 0.076025,
+   "shoulder.R": 0.556902,
+   "spine": 0.127072,
+   "upper_arm.R": 0.240001
+  },
+  "854": {
+   "chest": 0.0663,
+   "shoulder.R": 0.369408,
+   "spine": 0.119539,
+   "upper_arm.R": 0.444754
+  },
+  "855": {
+   "chest": 0.0454,
+   "shoulder.R": 0.656485,
+   "spine": 0.179653,
+   "upper_arm.R": 0.118462
+  },
+  "857": {
+   "chest": 0.003252,
+   "shoulder.R": 0.217617,
+   "spine": 0.096156,
+   "upper_arm.R": 0.682975
+  },
+  "858": {
+   "chest": 0.001351,
+   "shoulder.R": 0.65127,
+   "spine": 0.103227,
+   "upper_arm.R": 0.244151
+  },
+  "869": {
+   "forearm.R": 0.007112,
+   "shoulder.R": 0.024853,
+   "spine": 0.114174,
+   "upper_arm.R": 0.85386
+  },
+  "929": {
+   "forearm.R": 0.000141,
+   "shoulder.R": 0.484963,
+   "spine": 0.024784,
+   "upper_arm.R": 0.490112
+  },
+  "947": {
+   "forearm.R": 0.006631,
+   "shoulder.R": 0.024822,
+   "spine": 0.032549,
+   "upper_arm.R": 0.935998
+  },
+  "2285": {
+   "chest": 0.244006,
+   "shoulder.R": 0.271442,
+   "spine": 0.169162,
+   "upper_arm.R": 0.315391
+  },
+  "2287": {
+   "chest": 0.497725,
+   "forearm.R": 0.001748,
+   "spine": 0.158216,
+   "upper_arm.R": 0.342311
+  },
+  "2288": {
+   "chest": 0.507105,
+   "forearm.R": 0.001149,
+   "spine": 0.099651,
+   "upper_arm.R": 0.392095
+  },
+  "2289": {
+   "chest": 0.351483,
+   "forearm.R": 0.002312,
+   "spine": 0.02384,
+   "upper_arm.R": 0.622364
+  },
+  "2290": {
+   "chest": 0.308655,
+   "forearm.R": 0.003702,
+   "spine": 0.073807,
+   "upper_arm.R": 0.613835
+  },
+  "2291": {
+   "chest": 0.274113,
+   "forearm.R": 0.004998,
+   "spine": 0.186873,
+   "upper_arm.R": 0.534016
+  },
+  "2569": {
+   "chest": 0.101244,
+   "shoulder.R": 0.578512,
+   "spine": 0.215412,
+   "upper_arm.R": 0.104832
+  },
+  "4098": {
+   "forearm.R": 0.000143,
+   "shoulder.R": 0.131266,
+   "upper_arm.R": 0.868591
+  }
+ },
+ "A2": {
+  "841": {
+   "chest": 0.484885,
+   "forearm.R": 0.00259,
+   "spine": 0.130886,
+   "upper_arm.R": 0.381639
+  },
+  "842": {
+   "chest": 0.744373,
+   "forearm.R": 0.009103,
+   "spine": 0.053487,
+   "upper_arm.R": 0.193037
+  },
+  "843": {
+   "chest": 0.019561,
+   "shoulder.R": 0.522927,
+   "spine": 0.120231,
+   "upper_arm.R": 0.33728
+  },
+  "844": {
+   "chest": 0.104184,
+   "shoulder.R": 0.268112,
+   "spine": 0.181637,
+   "upper_arm.R": 0.446067
+  },
+  "845": {
+   "chest": 0.157516,
+   "shoulder.R": 0.055633,
+   "spine": 0.199597,
+   "upper_arm.R": 0.587253
+  },
+  "846": {
+   "chest": 0.07328,
+   "forearm.R": 0.002609,
+   "spine": 0.092857,
+   "upper_arm.R": 0.831254
+  },
+  "847": {
+   "chest": 0.225712,
+   "forearm.R": 0.002015,
+   "spine": 0.057138,
+   "upper_arm.R": 0.715135
+  },
+  "848": {
+   "chest": 0.413009,
+   "forearm.R": 0.000487,
+   "spine": 0.116595,
+   "upper_arm.R": 0.469909
+  },
+  "849": {
+   "shoulder.R": 0.235748,
+   "upper_arm.R": 0.764222
+  },
+  "850": {
+   "forearm.R": 0.00111,
+   "shoulder.R": 0.097248,
+   "spine": 0.029466,
+   "upper_arm.R": 0.872176
+  },
+  "851": {
+   "chest": 0.017184,
+   "shoulder.R": 0.573672,
+   "spine": 0.106232,
+   "upper_arm.R": 0.302912
+  },
+  "853": {
+   "chest": 0.079112,
+   "shoulder.R": 0.579516,
+   "spine": 0.132233,
+   "upper_arm.R": 0.20914
+  },
+  "854": {
+   "chest": 0.073397,
+   "shoulder.R": 0.408948,
+   "spine": 0.132333,
+   "upper_arm.R": 0.385322
+  },
+  "855": {
+   "chest": 0.045879,
+   "shoulder.R": 0.663401,
+   "spine": 0.181546,
+   "upper_arm.R": 0.109174
+  },
+  "857": {
+   "chest": 0.003469,
+   "shoulder.R": 0.232133,
+   "spine": 0.10257,
+   "upper_arm.R": 0.661828
+  },
+  "858": {
+   "chest": 0.00137,
+   "shoulder.R": 0.660462,
+   "spine": 0.104684,
+   "upper_arm.R": 0.233483
+  },
+  "869": {
+   "forearm.R": 0.007112,
+   "shoulder.R": 0.026213,
+   "spine": 0.120422,
+   "upper_arm.R": 0.846252
+  },
+  "870": {
+   "chest": 0.027019,
+   "spine": 0.122981,
+   "upper_arm.R": 0.85
+  },
+  "929": {
+   "forearm.R": 0.000141,
+   "shoulder.R": 0.486789,
+   "spine": 0.024877,
+   "upper_arm.R": 0.488193
+  },
+  "947": {
+   "forearm.R": 0.006631,
+   "shoulder.R": 0.026022,
+   "spine": 0.034122,
+   "upper_arm.R": 0.933225
+  },
+  "2285": {
+   "chest": 0.258364,
+   "shoulder.R": 0.287415,
+   "spine": 0.179117,
+   "upper_arm.R": 0.275105
+  },
+  "2287": {
+   "chest": 0.525015,
+   "forearm.R": 0.001748,
+   "spine": 0.166891,
+   "upper_arm.R": 0.306346
+  },
+  "2288": {
+   "chest": 0.528293,
+   "forearm.R": 0.001149,
+   "spine": 0.103815,
+   "upper_arm.R": 0.366743
+  },
+  "2289": {
+   "chest": 0.393767,
+   "forearm.R": 0.002312,
+   "spine": 0.026708,
+   "upper_arm.R": 0.577213
+  },
+  "2290": {
+   "chest": 0.369665,
+   "forearm.R": 0.003702,
+   "spine": 0.088396,
+   "upper_arm.R": 0.538237
+  },
+  "2291": {
+   "chest": 0.317273,
+   "forearm.R": 0.004998,
+   "spine": 0.216297,
+   "upper_arm.R": 0.461432
+  },
+  "2292": {
+   "chest": 0.106821,
+   "spine": 0.043179,
+   "upper_arm.R": 0.85
+  },
+  "2293": {
+   "chest": 0.062209,
+   "spine": 0.087777,
+   "upper_arm.R": 0.849921
+  },
+  "2294": {
+   "chest": 0.054962,
+   "spine": 0.095038,
+   "upper_arm.R": 0.85
+  },
+  "2569": {
+   "chest": 0.101292,
+   "shoulder.R": 0.578787,
+   "spine": 0.215514,
+   "upper_arm.R": 0.104407
+  },
+  "4098": {
+   "forearm.R": 0.000143,
+   "shoulder.R": 0.132943,
+   "upper_arm.R": 0.866914
+  },
+  "4111": {
+   "chest": 0.131839,
+   "spine": 0.018161,
+   "upper_arm.R": 0.85
+  }
+ },
+ "A": {
+  "841": {
+   "chest": 0.47932,
+   "forearm.R": 0.00259,
+   "spine": 0.129384,
+   "upper_arm.R": 0.388706
+  },
+  "842": {
+   "chest": 0.738267,
+   "forearm.R": 0.009103,
+   "spine": 0.053048,
+   "upper_arm.R": 0.199582
+  },
+  "843": {
+   "chest": 0.019528,
+   "shoulder.R": 0.522053,
+   "spine": 0.12003,
+   "upper_arm.R": 0.338388
+  },
+  "844": {
+   "chest": 0.103619,
+   "shoulder.R": 0.266657,
+   "spine": 0.180651,
+   "upper_arm.R": 0.449074
+  },
+  "845": {
+   "chest": 0.156072,
+   "shoulder.R": 0.055124,
+   "spine": 0.197768,
+   "upper_arm.R": 0.591036
+  },
+  "846": {
+   "chest": 0.071906,
+   "forearm.R": 0.002609,
+   "spine": 0.091117,
+   "upper_arm.R": 0.834368
+  },
+  "847": {
+   "chest": 0.21942,
+   "forearm.R": 0.002015,
+   "spine": 0.055545,
+   "upper_arm.R": 0.723019
+  },
+  "848": {
+   "chest": 0.405853,
+   "forearm.R": 0.000487,
+   "spine": 0.114575,
+   "upper_arm.R": 0.479085
+  },
+  "849": {
+   "shoulder.R": 0.234168,
+   "upper_arm.R": 0.765802
+  },
+  "850": {
+   "forearm.R": 0.00111,
+   "shoulder.R": 0.095992,
+   "spine": 0.029086,
+   "upper_arm.R": 0.873812
+  },
+  "851": {
+   "chest": 0.016757,
+   "shoulder.R": 0.559435,
+   "spine": 0.103596,
+   "upper_arm.R": 0.320212
+  },
+  "853": {
+   "chest": 0.077651,
+   "shoulder.R": 0.568812,
+   "spine": 0.12979,
+   "upper_arm.R": 0.223747
+  },
+  "854": {
+   "chest": 0.07003,
+   "shoulder.R": 0.390188,
+   "spine": 0.126263,
+   "upper_arm.R": 0.413519
+  },
+  "855": {
+   "chest": 0.04565,
+   "shoulder.R": 0.660086,
+   "spine": 0.180639,
+   "upper_arm.R": 0.113626
+  },
+  "857": {
+   "chest": 0.003364,
+   "shoulder.R": 0.22512,
+   "spine": 0.099471,
+   "upper_arm.R": 0.672045
+  },
+  "858": {
+   "chest": 0.001361,
+   "shoulder.R": 0.656046,
+   "spine": 0.103984,
+   "upper_arm.R": 0.238609
+  },
+  "869": {
+   "forearm.R": 0.007112,
+   "shoulder.R": 0.025556,
+   "spine": 0.117403,
+   "upper_arm.R": 0.849928
+  },
+  "870": {
+   "chest": 0.01441,
+   "spine": 0.06559,
+   "upper_arm.R": 0.92
+  },
+  "929": {
+   "forearm.R": 0.000141,
+   "shoulder.R": 0.485935,
+   "spine": 0.024833,
+   "upper_arm.R": 0.48909
+  },
+  "947": {
+   "forearm.R": 0.006631,
+   "shoulder.R": 0.025442,
+   "spine": 0.033362,
+   "upper_arm.R": 0.934565
+  },
+  "2285": {
+   "chest": 0.251608,
+   "shoulder.R": 0.279899,
+   "spine": 0.174433,
+   "upper_arm.R": 0.294059
+  },
+  "2287": {
+   "chest": 0.512223,
+   "forearm.R": 0.001748,
+   "spine": 0.162825,
+   "upper_arm.R": 0.323205
+  },
+  "2288": {
+   "chest": 0.518377,
+   "forearm.R": 0.001149,
+   "spine": 0.101866,
+   "upper_arm.R": 0.378608
+  },
+  "2289": {
+   "chest": 0.374001,
+   "forearm.R": 0.002312,
+   "spine": 0.025367,
+   "upper_arm.R": 0.59832
+  },
+  "2290": {
+   "chest": 0.341123,
+   "forearm.R": 0.003702,
+   "spine": 0.081571,
+   "upper_arm.R": 0.573604
+  },
+  "2291": {
+   "chest": 0.296972,
+   "forearm.R": 0.004998,
+   "spine": 0.202457,
+   "upper_arm.R": 0.495572
+  },
+  "2292": {
+   "chest": 0.056971,
+   "spine": 0.023029,
+   "upper_arm.R": 0.92
+  },
+  "2293": {
+   "chest": 0.033178,
+   "spine": 0.046815,
+   "upper_arm.R": 0.919915
+  },
+  "2294": {
+   "chest": 0.029313,
+   "spine": 0.050687,
+   "upper_arm.R": 0.92
+  },
+  "2569": {
+   "chest": 0.10127,
+   "shoulder.R": 0.578658,
+   "spine": 0.215466,
+   "upper_arm.R": 0.104606
+  },
+  "4098": {
+   "forearm.R": 0.000143,
+   "shoulder.R": 0.132159,
+   "upper_arm.R": 0.867699
+  },
+  "4111": {
+   "chest": 0.070314,
+   "spine": 0.009686,
+   "upper_arm.R": 0.92
+  }
+ },
+ "B": {
+  "574": {
+   "chest": 0.004063,
+   "shoulder.L": 0.579169,
+   "spine": 0.113444,
+   "upper_arm.L": 0.303325
+  },
+  "575": {
+   "shoulder.L": 0.526045,
+   "spine": 0.094821,
+   "upper_arm.L": 0.379134
+  },
+  "576": {
+   "chest": 0.00179,
+   "shoulder.L": 0.632839,
+   "spine": 0.054862,
+   "upper_arm.L": 0.310509
+  },
+  "577": {
+   "chest": 0.266244,
+   "shoulder.L": 0.500412,
+   "spine": 0.070188,
+   "upper_arm.L": 0.163157
+  },
+  "587": {
+   "shoulder.L": 0.499896,
+   "spine": 0.106785,
+   "upper_arm.L": 0.393319
+  },
+  "588": {
+   "shoulder.L": 0.315326,
+   "spine": 0.112428,
+   "upper_arm.L": 0.572246
+  },
+  "589": {
+   "shoulder.L": 0.27961,
+   "spine": 0.13716,
+   "upper_arm.L": 0.583229
+  },
+  "590": {
+   "shoulder.L": 0.460907,
+   "spine": 0.125186,
+   "upper_arm.L": 0.413907
+  },
+  "591": {
+   "shoulder.L": 0.373222,
+   "spine": 0.117811,
+   "upper_arm.L": 0.508967
+  },
+  "592": {
+   "chest": 0.000748,
+   "shoulder.L": 0.536711,
+   "spine": 0.104108,
+   "upper_arm.L": 0.358433
+  },
+  "593": {
+   "shoulder.L": 0.50805,
+   "spine": 0.081002,
+   "upper_arm.L": 0.410948
+  },
+  "594": {
+   "shoulder.L": 0.431011,
+   "spine": 0.089547,
+   "upper_arm.L": 0.479441
+  },
+  "608": {
+   "chest": 0.432067,
+   "shoulder.L": 0.390975,
+   "spine": 0.102184,
+   "upper_arm.L": 0.074774
+  },
+  "609": {
+   "chest": 0.359644,
+   "shoulder.L": 0.517415,
+   "spine": 0.056232,
+   "upper_arm.L": 0.066709
+  },
+  "613": {
+   "shoulder.L": 0.503016,
+   "spine": 0.033836,
+   "upper_arm.L": 0.463149
+  },
+  "614": {
+   "forearm.L": 0.002579,
+   "shoulder.L": 0.256165,
+   "upper_arm.L": 0.741257
+  },
+  "615": {
+   "shoulder.L": 0.218246,
+   "spine": 0.055585,
+   "upper_arm.L": 0.726169
+  },
+  "616": {
+   "shoulder.L": 0.416194,
+   "spine": 0.073724,
+   "upper_arm.L": 0.510081
+  },
+  "617": {
+   "shoulder.L": 0.57078,
+   "spine": 0.052421,
+   "upper_arm.L": 0.376798
+  },
+  "618": {
+   "chest": 0.064687,
+   "shoulder.L": 0.697768,
+   "spine": 0.031988,
+   "upper_arm.L": 0.205557
+  },
+  "619": {
+   "shoulder.L": 0.552221,
+   "upper_arm.L": 0.447758
+  },
+  "620": {
+   "forearm.L": 0.000776,
+   "shoulder.L": 0.26832,
+   "upper_arm.L": 0.730904
+  },
+  "625": {
+   "chest": 0.229602,
+   "shoulder.L": 0.540628,
+   "spine": 0.143886,
+   "upper_arm.L": 0.085884
+  },
+  "2591": {
+   "forearm.L": 0.000186,
+   "shoulder.L": 0.391994,
+   "upper_arm.L": 0.607819
+  },
+  "2592": {
+   "forearm.L": 0.000526,
+   "shoulder.L": 0.264381,
+   "upper_arm.L": 0.735093
+  },
+  "3857": {
+   "shoulder.L": 0.147463,
+   "spine": 0.103999,
+   "upper_arm.L": 0.748538
+  },
+  "3866": {
+   "shoulder.L": 0.298433,
+   "spine": 0.142387,
+   "upper_arm.L": 0.55918
+  },
+  "3868": {
+   "shoulder.L": 0.354096,
+   "spine": 0.115733,
+   "upper_arm.L": 0.530172
+  },
+  "3869": {
+   "shoulder.L": 0.006933,
+   "spine": 0.244344,
+   "upper_arm.L": 0.748724
+  },
+  "3870": {
+   "shoulder.L": 0.463885,
+   "spine": 0.062608,
+   "upper_arm.L": 0.473507
+  },
+  "3871": {
+   "forearm.L": 0.000935,
+   "shoulder.L": 0.308702,
+   "upper_arm.L": 0.690363
+  },
+  "3872": {
+   "shoulder.L": 0.580096,
+   "upper_arm.L": 0.419889
+  },
+  "3873": {
+   "chest": 0.05169,
+   "shoulder.L": 0.71059,
+   "spine": 0.004728,
+   "upper_arm.L": 0.232992
+  },
+  "3874": {
+   "chest": 0.232991,
+   "shoulder.L": 0.62213,
+   "spine": 0.024608,
+   "upper_arm.L": 0.12027
+  },
+  "3877": {
+   "forearm.L": 0.008339,
+   "shoulder.L": 0.084948,
+   "upper_arm.L": 0.906714
+  },
+  "4068": {
+   "chest": 0.16257,
+   "shoulder.L": 0.518073,
+   "spine": 0.138402,
+   "upper_arm.L": 0.180955
+  },
+  "4069": {
+   "chest": 0.152628,
+   "shoulder.L": 0.581123,
+   "spine": 0.088411,
+   "upper_arm.L": 0.177838
+  }
+ },
+ "C": {
+  "843": {
+   "chest": 0.014528,
+   "shoulder.R": 0.388384,
+   "spine": 0.089297,
+   "upper_arm.R": 0.50779
+  },
+  "844": {
+   "chest": 0.061401,
+   "shoulder.R": 0.158013,
+   "spine": 0.107048,
+   "upper_arm.R": 0.673538
+  },
+  "845": {
+   "chest": 0.066904,
+   "shoulder.R": 0.02363,
+   "spine": 0.084777,
+   "upper_arm.R": 0.824689
+  },
+  "849": {
+   "shoulder.R": 0.128129,
+   "upper_arm.R": 0.87184
+  },
+  "929": {
+   "forearm.R": 0.000141,
+   "shoulder.R": 0.40453,
+   "spine": 0.020673,
+   "upper_arm.R": 0.574656
+  },
+  "965": {
+   "head": 9.7e-05,
+   "shoulder.R": 0.434776,
+   "upper_arm.R": 0.565224
+  },
+  "966": {
+   "shoulder.R": 0.263828,
+   "upper_arm.R": 0.736149
+  },
+  "967": {
+   "shoulder.R": 0.276481,
+   "upper_arm.R": 0.72351
+  },
+  "968": {
+   "chest": 0.010868,
+   "shoulder.R": 0.43712,
+   "upper_arm.R": 0.552002
+  },
+  "971": {
+   "chest": 0.067504,
+   "neck": 0.000619,
+   "shoulder.R": 0.549208,
+   "upper_arm.R": 0.38267
+  },
+  "972": {
+   "shoulder.R": 0.485722,
+   "spine": 0.01122,
+   "upper_arm.R": 0.503047
+  },
+  "973": {
+   "forearm.R": 0.000439,
+   "shoulder.R": 0.504458,
+   "spine": 0.04618,
+   "upper_arm.R": 0.448923
+  },
+  "974": {
+   "chest": 0.001968,
+   "neck": 2e-05,
+   "shoulder.R": 0.634246,
+   "spine": 0.003937,
+   "upper_arm.R": 0.359829
+  },
+  "975": {
+   "shoulder.R": 0.482253,
+   "upper_arm.R": 0.517739
+  },
+  "983": {
+   "chest": 0.082226,
+   "neck": 0.003269,
+   "shoulder.R": 0.683332,
+   "upper_arm.R": 0.231174
+  },
+  "984": {
+   "chest": 0.012891,
+   "neck": 6.9e-05,
+   "shoulder.R": 0.523337,
+   "upper_arm.R": 0.463703
+  },
+  "2568": {
+   "chest": 0.100895,
+   "neck": 0.001424,
+   "shoulder.R": 0.796961,
+   "upper_arm.R": 0.100719
+  },
+  "4099": {
+   "shoulder.R": 0.314438,
+   "upper_arm.R": 0.685558
+  },
+  "4100": {
+   "shoulder.R": 0.373734,
+   "upper_arm.R": 0.626255
+  }
+ },
+ "D": {
+  "841": {
+   "chest": 0.369593,
+   "forearm.R": 0.00259,
+   "spine": 0.099765,
+   "upper_arm.R": 0.528052
+  },
+  "842": {
+   "chest": 0.563251,
+   "forearm.R": 0.009103,
+   "spine": 0.040472,
+   "upper_arm.R": 0.387175
+  },
+  "843": {
+   "chest": 0.019206,
+   "shoulder.R": 0.513432,
+   "spine": 0.118048,
+   "upper_arm.R": 0.349314
+  },
+  "844": {
+   "chest": 0.094784,
+   "shoulder.R": 0.24392,
+   "spine": 0.165248,
+   "upper_arm.R": 0.496048
+  },
+  "845": {
+   "chest": 0.13509,
+   "shoulder.R": 0.047713,
+   "spine": 0.17118,
+   "upper_arm.R": 0.646017
+  },
+  "846": {
+   "chest": 0.057262,
+   "forearm.R": 0.002609,
+   "spine": 0.07256,
+   "upper_arm.R": 0.867569
+  },
+  "847": {
+   "chest": 0.135373,
+   "forearm.R": 0.002015,
+   "spine": 0.034269,
+   "upper_arm.R": 0.828343
+  },
+  "848": {
+   "chest": 0.280168,
+   "forearm.R": 0.000487,
+   "spine": 0.079093,
+   "upper_arm.R": 0.640251
+  },
+  "849": {
+   "shoulder.R": 0.233237,
+   "upper_arm.R": 0.766732
+  },
+  "850": {
+   "forearm.R": 0.00111,
+   "shoulder.R": 0.096899,
+   "spine": 0.029361,
+   "upper_arm.R": 0.87263
+  },
+  "929": {
+   "forearm.R": 0.000141,
+   "shoulder.R": 0.477258,
+   "spine": 0.02439,
+   "upper_arm.R": 0.498211
+  },
+  "973": {
+   "forearm.R": 0.000439,
+   "shoulder.R": 0.651197,
+   "spine": 0.059613,
+   "upper_arm.R": 0.28875
+  },
+  "2288": {
+   "chest": 0.287551,
+   "forearm.R": 0.001149,
+   "spine": 0.056507,
+   "upper_arm.R": 0.654794
+  },
+  "2289": {
+   "chest": 0.13158,
+   "forearm.R": 0.002312,
+   "spine": 0.008925,
+   "upper_arm.R": 0.857183
+  },
+  "2569": {
+   "chest": 0.101363,
+   "shoulder.R": 0.579192,
+   "spine": 0.215665,
+   "upper_arm.R": 0.10378
+  },
+  "4096": {
+   "forearm.R": 0.000216,
+   "shoulder.R": 0.109788,
+   "upper_arm.R": 0.889996
+  },
+  "4097": {
+   "forearm.R": 0.003329,
+   "shoulder.R": 0.066664,
+   "upper_arm.R": 0.930007
+  },
+  "4098": {
+   "forearm.R": 0.000143,
+   "shoulder.R": 0.169968,
+   "upper_arm.R": 0.829889
+  }
+ },
+ "ABC": {
+  "574": {
+   "chest": 0.004063,
+   "shoulder.L": 0.579169,
+   "spine": 0.113444,
+   "upper_arm.L": 0.303325
+  },
+  "575": {
+   "shoulder.L": 0.526045,
+   "spine": 0.094821,
+   "upper_arm.L": 0.379134
+  },
+  "576": {
+   "chest": 0.00179,
+   "shoulder.L": 0.632839,
+   "spine": 0.054862,
+   "upper_arm.L": 0.310509
+  },
+  "577": {
+   "chest": 0.266244,
+   "shoulder.L": 0.500412,
+   "spine": 0.070188,
+   "upper_arm.L": 0.163157
+  },
+  "587": {
+   "shoulder.L": 0.499896,
+   "spine": 0.106785,
+   "upper_arm.L": 0.393319
+  },
+  "588": {
+   "shoulder.L": 0.315326,
+   "spine": 0.112428,
+   "upper_arm.L": 0.572246
+  },
+  "589": {
+   "shoulder.L": 0.27961,
+   "spine": 0.13716,
+   "upper_arm.L": 0.583229
+  },
+  "590": {
+   "shoulder.L": 0.460907,
+   "spine": 0.125186,
+   "upper_arm.L": 0.413907
+  },
+  "591": {
+   "shoulder.L": 0.373222,
+   "spine": 0.117811,
+   "upper_arm.L": 0.508967
+  },
+  "592": {
+   "chest": 0.000748,
+   "shoulder.L": 0.536711,
+   "spine": 0.104108,
+   "upper_arm.L": 0.358433
+  },
+  "593": {
+   "shoulder.L": 0.50805,
+   "spine": 0.081002,
+   "upper_arm.L": 0.410948
+  },
+  "594": {
+   "shoulder.L": 0.431011,
+   "spine": 0.089547,
+   "upper_arm.L": 0.479441
+  },
+  "608": {
+   "chest": 0.432067,
+   "shoulder.L": 0.390975,
+   "spine": 0.102184,
+   "upper_arm.L": 0.074774
+  },
+  "609": {
+   "chest": 0.359644,
+   "shoulder.L": 0.517415,
+   "spine": 0.056232,
+   "upper_arm.L": 0.066709
+  },
+  "613": {
+   "shoulder.L": 0.503016,
+   "spine": 0.033836,
+   "upper_arm.L": 0.463149
+  },
+  "614": {
+   "forearm.L": 0.002579,
+   "shoulder.L": 0.256165,
+   "upper_arm.L": 0.741257
+  },
+  "615": {
+   "shoulder.L": 0.218246,
+   "spine": 0.055585,
+   "upper_arm.L": 0.726169
+  },
+  "616": {
+   "shoulder.L": 0.416194,
+   "spine": 0.073724,
+   "upper_arm.L": 0.510081
+  },
+  "617": {
+   "shoulder.L": 0.57078,
+   "spine": 0.052421,
+   "upper_arm.L": 0.376798
+  },
+  "618": {
+   "chest": 0.064687,
+   "shoulder.L": 0.697768,
+   "spine": 0.031988,
+   "upper_arm.L": 0.205557
+  },
+  "619": {
+   "shoulder.L": 0.552221,
+   "upper_arm.L": 0.447758
+  },
+  "620": {
+   "forearm.L": 0.000776,
+   "shoulder.L": 0.26832,
+   "upper_arm.L": 0.730904
+  },
+  "625": {
+   "chest": 0.229602,
+   "shoulder.L": 0.540628,
+   "spine": 0.143886,
+   "upper_arm.L": 0.085884
+  },
+  "841": {
+   "chest": 0.47932,
+   "forearm.R": 0.00259,
+   "spine": 0.129384,
+   "upper_arm.R": 0.388706
+  },
+  "842": {
+   "chest": 0.738267,
+   "forearm.R": 0.009103,
+   "spine": 0.053048,
+   "upper_arm.R": 0.199582
+  },
+  "843": {
+   "chest": 0.020676,
+   "shoulder.R": 0.552745,
+   "spine": 0.127087,
+   "upper_arm.R": 0.299492
+  },
+  "844": {
+   "chest": 0.110322,
+   "shoulder.R": 0.283908,
+   "spine": 0.192339,
+   "upper_arm.R": 0.413431
+  },
+  "845": {
+   "chest": 0.17021,
+   "shoulder.R": 0.060117,
+   "spine": 0.215683,
+   "upper_arm.R": 0.553991
+  },
+  "846": {
+   "chest": 0.071906,
+   "forearm.R": 0.002609,
+   "spine": 0.091117,
+   "upper_arm.R": 0.834368
+  },
+  "847": {
+   "chest": 0.21942,
+   "forearm.R": 0.002015,
+   "spine": 0.055545,
+   "upper_arm.R": 0.723019
+  },
+  "848": {
+   "chest": 0.405853,
+   "forearm.R": 0.000487,
+   "spine": 0.114575,
+   "upper_arm.R": 0.479085
+  },
+  "849": {
+   "shoulder.R": 0.293609,
+   "upper_arm.R": 0.70636
+  },
+  "850": {
+   "forearm.R": 0.00111,
+   "shoulder.R": 0.095992,
+   "spine": 0.029086,
+   "upper_arm.R": 0.873812
+  },
+  "851": {
+   "chest": 0.016757,
+   "shoulder.R": 0.559435,
+   "spine": 0.103596,
+   "upper_arm.R": 0.320212
+  },
+  "853": {
+   "chest": 0.077651,
+   "shoulder.R": 0.568812,
+   "spine": 0.12979,
+   "upper_arm.R": 0.223747
+  },
+  "854": {
+   "chest": 0.07003,
+   "shoulder.R": 0.390188,
+   "spine": 0.126263,
+   "upper_arm.R": 0.413519
+  },
+  "855": {
+   "chest": 0.04565,
+   "shoulder.R": 0.660086,
+   "spine": 0.180639,
+   "upper_arm.R": 0.113626
+  },
+  "857": {
+   "chest": 0.003364,
+   "shoulder.R": 0.22512,
+   "spine": 0.099471,
+   "upper_arm.R": 0.672045
+  },
+  "858": {
+   "chest": 0.001361,
+   "shoulder.R": 0.656046,
+   "spine": 0.103984,
+   "upper_arm.R": 0.238609
+  },
+  "869": {
+   "forearm.R": 0.007112,
+   "shoulder.R": 0.025556,
+   "spine": 0.117403,
+   "upper_arm.R": 0.849928
+  },
+  "870": {
+   "chest": 0.01441,
+   "spine": 0.06559,
+   "upper_arm.R": 0.92
+  },
+  "929": {
+   "forearm.R": 0.000141,
+   "shoulder.R": 0.575361,
+   "spine": 0.029403,
+   "upper_arm.R": 0.395094
+  },
+  "947": {
+   "forearm.R": 0.006631,
+   "shoulder.R": 0.025442,
+   "spine": 0.033362,
+   "upper_arm.R": 0.934565
+  },
+  "965": {
+   "head": 9.7e-05,
+   "shoulder.R": 0.452857,
+   "upper_arm.R": 0.547143
+  },
+  "966": {
+   "shoulder.R": 0.277167,
+   "upper_arm.R": 0.72281
+  },
+  "967": {
+   "shoulder.R": 0.309933,
+   "upper_arm.R": 0.690059
+  },
+  "968": {
+   "chest": 0.011844,
+   "shoulder.R": 0.476362,
+   "upper_arm.R": 0.511784
+  },
+  "971": {
+   "chest": 0.070098,
+   "neck": 0.000619,
+   "shoulder.R": 0.570312,
+   "upper_arm.R": 0.358971
+  },
+  "972": {
+   "shoulder.R": 0.614336,
+   "spine": 0.014191,
+   "upper_arm.R": 0.371463
+  },
+  "973": {
+   "forearm.R": 0.000439,
+   "shoulder.R": 0.652052,
+   "spine": 0.059692,
+   "upper_arm.R": 0.287817
+  },
+  "974": {
+   "chest": 0.002223,
+   "neck": 2e-05,
+   "shoulder.R": 0.716412,
+   "spine": 0.004447,
+   "upper_arm.R": 0.276898
+  },
+  "975": {
+   "shoulder.R": 0.581631,
+   "upper_arm.R": 0.418361
+  },
+  "983": {
+   "chest": 0.085403,
+   "neck": 0.003269,
+   "shoulder.R": 0.709732,
+   "upper_arm.R": 0.201596
+  },
+  "984": {
+   "chest": 0.014368,
+   "neck": 6.9e-05,
+   "shoulder.R": 0.583278,
+   "upper_arm.R": 0.402286
+  },
+  "2285": {
+   "chest": 0.251608,
+   "shoulder.R": 0.279899,
+   "spine": 0.174433,
+   "upper_arm.R": 0.294059
+  },
+  "2287": {
+   "chest": 0.512223,
+   "forearm.R": 0.001748,
+   "spine": 0.162825,
+   "upper_arm.R": 0.323205
+  },
+  "2288": {
+   "chest": 0.518377,
+   "forearm.R": 0.001149,
+   "spine": 0.101866,
+   "upper_arm.R": 0.378608
+  },
+  "2289": {
+   "chest": 0.374001,
+   "forearm.R": 0.002312,
+   "spine": 0.025367,
+   "upper_arm.R": 0.59832
+  },
+  "2290": {
+   "chest": 0.341123,
+   "forearm.R": 0.003702,
+   "spine": 0.081571,
+   "upper_arm.R": 0.573604
+  },
+  "2291": {
+   "chest": 0.296972,
+   "forearm.R": 0.004998,
+   "spine": 0.202457,
+   "upper_arm.R": 0.495572
+  },
+  "2292": {
+   "chest": 0.056971,
+   "spine": 0.023029,
+   "upper_arm.R": 0.92
+  },
+  "2293": {
+   "chest": 0.033178,
+   "spine": 0.046815,
+   "upper_arm.R": 0.919915
+  },
+  "2294": {
+   "chest": 0.029313,
+   "spine": 0.050687,
+   "upper_arm.R": 0.92
+  },
+  "2568": {
+   "chest": 0.103484,
+   "neck": 0.001424,
+   "shoulder.R": 0.817406,
+   "upper_arm.R": 0.077686
+  },
+  "2569": {
+   "chest": 0.10127,
+   "shoulder.R": 0.578658,
+   "spine": 0.215466,
+   "upper_arm.R": 0.104606
+  },
+  "2591": {
+   "forearm.L": 0.000186,
+   "shoulder.L": 0.391994,
+   "upper_arm.L": 0.607819
+  },
+  "2592": {
+   "forearm.L": 0.000526,
+   "shoulder.L": 0.264381,
+   "upper_arm.L": 0.735093
+  },
+  "3857": {
+   "shoulder.L": 0.147463,
+   "spine": 0.103999,
+   "upper_arm.L": 0.748538
+  },
+  "3866": {
+   "shoulder.L": 0.298433,
+   "spine": 0.142387,
+   "upper_arm.L": 0.55918
+  },
+  "3868": {
+   "shoulder.L": 0.354096,
+   "spine": 0.115733,
+   "upper_arm.L": 0.530172
+  },
+  "3869": {
+   "shoulder.L": 0.006933,
+   "spine": 0.244344,
+   "upper_arm.L": 0.748724
+  },
+  "3870": {
+   "shoulder.L": 0.463885,
+   "spine": 0.062608,
+   "upper_arm.L": 0.473507
+  },
+  "3871": {
+   "forearm.L": 0.000935,
+   "shoulder.L": 0.308702,
+   "upper_arm.L": 0.690363
+  },
+  "3872": {
+   "shoulder.L": 0.580096,
+   "upper_arm.L": 0.419889
+  },
+  "3873": {
+   "chest": 0.05169,
+   "shoulder.L": 0.71059,
+   "spine": 0.004728,
+   "upper_arm.L": 0.232992
+  },
+  "3874": {
+   "chest": 0.232991,
+   "shoulder.L": 0.62213,
+   "spine": 0.024608,
+   "upper_arm.L": 0.12027
+  },
+  "3877": {
+   "forearm.L": 0.008339,
+   "shoulder.L": 0.084948,
+   "upper_arm.L": 0.906714
+  },
+  "4068": {
+   "chest": 0.16257,
+   "shoulder.L": 0.518073,
+   "spine": 0.138402,
+   "upper_arm.L": 0.180955
+  },
+  "4069": {
+   "chest": 0.152628,
+   "shoulder.L": 0.581123,
+   "spine": 0.088411,
+   "upper_arm.L": 0.177838
+  },
+  "4098": {
+   "forearm.R": 0.000143,
+   "shoulder.R": 0.132159,
+   "upper_arm.R": 0.867699
+  },
+  "4099": {
+   "shoulder.R": 0.397151,
+   "upper_arm.R": 0.602844
+  },
+  "4100": {
+   "shoulder.R": 0.51153,
+   "upper_arm.R": 0.488458
+  },
+  "4111": {
+   "chest": 0.070314,
+   "spine": 0.009686,
+   "upper_arm.R": 0.92
+  }
+ },
+ "ABCD": {
+  "574": {
+   "chest": 0.004063,
+   "shoulder.L": 0.579169,
+   "spine": 0.113444,
+   "upper_arm.L": 0.303325
+  },
+  "575": {
+   "shoulder.L": 0.526045,
+   "spine": 0.094821,
+   "upper_arm.L": 0.379134
+  },
+  "576": {
+   "chest": 0.00179,
+   "shoulder.L": 0.632839,
+   "spine": 0.054862,
+   "upper_arm.L": 0.310509
+  },
+  "577": {
+   "chest": 0.266244,
+   "shoulder.L": 0.500412,
+   "spine": 0.070188,
+   "upper_arm.L": 0.163157
+  },
+  "587": {
+   "shoulder.L": 0.499896,
+   "spine": 0.106785,
+   "upper_arm.L": 0.393319
+  },
+  "588": {
+   "shoulder.L": 0.315326,
+   "spine": 0.112428,
+   "upper_arm.L": 0.572246
+  },
+  "589": {
+   "shoulder.L": 0.27961,
+   "spine": 0.13716,
+   "upper_arm.L": 0.583229
+  },
+  "590": {
+   "shoulder.L": 0.460907,
+   "spine": 0.125186,
+   "upper_arm.L": 0.413907
+  },
+  "591": {
+   "shoulder.L": 0.373222,
+   "spine": 0.117811,
+   "upper_arm.L": 0.508967
+  },
+  "592": {
+   "chest": 0.000748,
+   "shoulder.L": 0.536711,
+   "spine": 0.104108,
+   "upper_arm.L": 0.358433
+  },
+  "593": {
+   "shoulder.L": 0.50805,
+   "spine": 0.081002,
+   "upper_arm.L": 0.410948
+  },
+  "594": {
+   "shoulder.L": 0.431011,
+   "spine": 0.089547,
+   "upper_arm.L": 0.479441
+  },
+  "608": {
+   "chest": 0.432067,
+   "shoulder.L": 0.390975,
+   "spine": 0.102184,
+   "upper_arm.L": 0.074774
+  },
+  "609": {
+   "chest": 0.359644,
+   "shoulder.L": 0.517415,
+   "spine": 0.056232,
+   "upper_arm.L": 0.066709
+  },
+  "613": {
+   "shoulder.L": 0.503016,
+   "spine": 0.033836,
+   "upper_arm.L": 0.463149
+  },
+  "614": {
+   "forearm.L": 0.002579,
+   "shoulder.L": 0.256165,
+   "upper_arm.L": 0.741257
+  },
+  "615": {
+   "shoulder.L": 0.218246,
+   "spine": 0.055585,
+   "upper_arm.L": 0.726169
+  },
+  "616": {
+   "shoulder.L": 0.416194,
+   "spine": 0.073724,
+   "upper_arm.L": 0.510081
+  },
+  "617": {
+   "shoulder.L": 0.57078,
+   "spine": 0.052421,
+   "upper_arm.L": 0.376798
+  },
+  "618": {
+   "chest": 0.064687,
+   "shoulder.L": 0.697768,
+   "spine": 0.031988,
+   "upper_arm.L": 0.205557
+  },
+  "619": {
+   "shoulder.L": 0.552221,
+   "upper_arm.L": 0.447758
+  },
+  "620": {
+   "forearm.L": 0.000776,
+   "shoulder.L": 0.26832,
+   "upper_arm.L": 0.730904
+  },
+  "625": {
+   "chest": 0.229602,
+   "shoulder.L": 0.540628,
+   "spine": 0.143886,
+   "upper_arm.L": 0.085884
+  },
+  "841": {
+   "chest": 0.503283,
+   "forearm.R": 0.00259,
+   "spine": 0.135852,
+   "upper_arm.R": 0.358274
+  },
+  "842": {
+   "chest": 0.745605,
+   "forearm.R": 0.009103,
+   "spine": 0.053575,
+   "upper_arm.R": 0.191717
+  },
+  "843": {
+   "chest": 0.021085,
+   "shoulder.R": 0.563668,
+   "spine": 0.129598,
+   "upper_arm.R": 0.285649
+  },
+  "844": {
+   "chest": 0.115584,
+   "shoulder.R": 0.297449,
+   "spine": 0.201512,
+   "upper_arm.R": 0.385456
+  },
+  "845": {
+   "chest": 0.18658,
+   "shoulder.R": 0.065899,
+   "spine": 0.236426,
+   "upper_arm.R": 0.511095
+  },
+  "846": {
+   "chest": 0.101667,
+   "forearm.R": 0.002609,
+   "spine": 0.128828,
+   "upper_arm.R": 0.766896
+  },
+  "847": {
+   "chest": 0.24548,
+   "forearm.R": 0.002015,
+   "spine": 0.062142,
+   "upper_arm.R": 0.690363
+  },
+  "848": {
+   "chest": 0.429693,
+   "forearm.R": 0.000487,
+   "spine": 0.121305,
+   "upper_arm.R": 0.448515
+  },
+  "849": {
+   "shoulder.R": 0.37287,
+   "upper_arm.R": 0.6271
+  },
+  "850": {
+   "forearm.R": 0.00111,
+   "shoulder.R": 0.171087,
+   "spine": 0.05184,
+   "upper_arm.R": 0.775963
+  },
+  "851": {
+   "chest": 0.016757,
+   "shoulder.R": 0.559435,
+   "spine": 0.103596,
+   "upper_arm.R": 0.320212
+  },
+  "853": {
+   "chest": 0.077651,
+   "shoulder.R": 0.568812,
+   "spine": 0.12979,
+   "upper_arm.R": 0.223747
+  },
+  "854": {
+   "chest": 0.07003,
+   "shoulder.R": 0.390188,
+   "spine": 0.126263,
+   "upper_arm.R": 0.413519
+  },
+  "855": {
+   "chest": 0.04565,
+   "shoulder.R": 0.660086,
+   "spine": 0.180639,
+   "upper_arm.R": 0.113626
+  },
+  "857": {
+   "chest": 0.003364,
+   "shoulder.R": 0.22512,
+   "spine": 0.099471,
+   "upper_arm.R": 0.672045
+  },
+  "858": {
+   "chest": 0.001361,
+   "shoulder.R": 0.656046,
+   "spine": 0.103984,
+   "upper_arm.R": 0.238609
+  },
+  "869": {
+   "forearm.R": 0.007112,
+   "shoulder.R": 0.025556,
+   "spine": 0.117403,
+   "upper_arm.R": 0.849928
+  },
+  "870": {
+   "chest": 0.01441,
+   "spine": 0.06559,
+   "upper_arm.R": 0.92
+  },
+  "929": {
+   "forearm.R": 0.000141,
+   "shoulder.R": 0.585651,
+   "spine": 0.029929,
+   "upper_arm.R": 0.384279
+  },
+  "947": {
+   "forearm.R": 0.006631,
+   "shoulder.R": 0.025442,
+   "spine": 0.033362,
+   "upper_arm.R": 0.934565
+  },
+  "965": {
+   "head": 9.7e-05,
+   "shoulder.R": 0.452857,
+   "upper_arm.R": 0.547143
+  },
+  "966": {
+   "shoulder.R": 0.277167,
+   "upper_arm.R": 0.72281
+  },
+  "967": {
+   "shoulder.R": 0.309933,
+   "upper_arm.R": 0.690059
+  },
+  "968": {
+   "chest": 0.011844,
+   "shoulder.R": 0.476362,
+   "upper_arm.R": 0.511784
+  },
+  "971": {
+   "chest": 0.070098,
+   "neck": 0.000619,
+   "shoulder.R": 0.570312,
+   "upper_arm.R": 0.358971
+  },
+  "972": {
+   "shoulder.R": 0.614336,
+   "spine": 0.014191,
+   "upper_arm.R": 0.371463
+  },
+  "973": {
+   "forearm.R": 0.000439,
+   "shoulder.R": 0.657877,
+   "spine": 0.060225,
+   "upper_arm.R": 0.281459
+  },
+  "974": {
+   "chest": 0.002223,
+   "neck": 2e-05,
+   "shoulder.R": 0.716412,
+   "spine": 0.004447,
+   "upper_arm.R": 0.276898
+  },
+  "975": {
+   "shoulder.R": 0.581631,
+   "upper_arm.R": 0.418361
+  },
+  "983": {
+   "chest": 0.085403,
+   "neck": 0.003269,
+   "shoulder.R": 0.709732,
+   "upper_arm.R": 0.201596
+  },
+  "984": {
+   "chest": 0.014368,
+   "neck": 6.9e-05,
+   "shoulder.R": 0.583278,
+   "upper_arm.R": 0.402286
+  },
+  "2285": {
+   "chest": 0.251608,
+   "shoulder.R": 0.279899,
+   "spine": 0.174433,
+   "upper_arm.R": 0.294059
+  },
+  "2287": {
+   "chest": 0.512223,
+   "forearm.R": 0.001748,
+   "spine": 0.162825,
+   "upper_arm.R": 0.323205
+  },
+  "2288": {
+   "chest": 0.530424,
+   "forearm.R": 0.001149,
+   "spine": 0.104234,
+   "upper_arm.R": 0.364194
+  },
+  "2289": {
+   "chest": 0.384657,
+   "forearm.R": 0.002312,
+   "spine": 0.02609,
+   "upper_arm.R": 0.586941
+  },
+  "2290": {
+   "chest": 0.341123,
+   "forearm.R": 0.003702,
+   "spine": 0.081571,
+   "upper_arm.R": 0.573604
+  },
+  "2291": {
+   "chest": 0.296972,
+   "forearm.R": 0.004998,
+   "spine": 0.202457,
+   "upper_arm.R": 0.495572
+  },
+  "2292": {
+   "chest": 0.056971,
+   "spine": 0.023029,
+   "upper_arm.R": 0.92
+  },
+  "2293": {
+   "chest": 0.033178,
+   "spine": 0.046815,
+   "upper_arm.R": 0.919915
+  },
+  "2294": {
+   "chest": 0.029313,
+   "spine": 0.050687,
+   "upper_arm.R": 0.92
+  },
+  "2568": {
+   "chest": 0.103484,
+   "neck": 0.001424,
+   "shoulder.R": 0.817406,
+   "upper_arm.R": 0.077686
+  },
+  "2569": {
+   "chest": 0.102771,
+   "shoulder.R": 0.587237,
+   "spine": 0.21866,
+   "upper_arm.R": 0.091332
+  },
+  "2591": {
+   "forearm.L": 0.000186,
+   "shoulder.L": 0.391994,
+   "upper_arm.L": 0.607819
+  },
+  "2592": {
+   "forearm.L": 0.000526,
+   "shoulder.L": 0.264381,
+   "upper_arm.L": 0.735093
+  },
+  "3857": {
+   "shoulder.L": 0.147463,
+   "spine": 0.103999,
+   "upper_arm.L": 0.748538
+  },
+  "3866": {
+   "shoulder.L": 0.298433,
+   "spine": 0.142387,
+   "upper_arm.L": 0.55918
+  },
+  "3868": {
+   "shoulder.L": 0.354096,
+   "spine": 0.115733,
+   "upper_arm.L": 0.530172
+  },
+  "3869": {
+   "shoulder.L": 0.006933,
+   "spine": 0.244344,
+   "upper_arm.L": 0.748724
+  },
+  "3870": {
+   "shoulder.L": 0.463885,
+   "spine": 0.062608,
+   "upper_arm.L": 0.473507
+  },
+  "3871": {
+   "forearm.L": 0.000935,
+   "shoulder.L": 0.308702,
+   "upper_arm.L": 0.690363
+  },
+  "3872": {
+   "shoulder.L": 0.580096,
+   "upper_arm.L": 0.419889
+  },
+  "3873": {
+   "chest": 0.05169,
+   "shoulder.L": 0.71059,
+   "spine": 0.004728,
+   "upper_arm.L": 0.232992
+  },
+  "3874": {
+   "chest": 0.232991,
+   "shoulder.L": 0.62213,
+   "spine": 0.024608,
+   "upper_arm.L": 0.12027
+  },
+  "3877": {
+   "forearm.L": 0.008339,
+   "shoulder.L": 0.084948,
+   "upper_arm.L": 0.906714
+  },
+  "4068": {
+   "chest": 0.16257,
+   "shoulder.L": 0.518073,
+   "spine": 0.138402,
+   "upper_arm.L": 0.180955
+  },
+  "4069": {
+   "chest": 0.152628,
+   "shoulder.L": 0.581123,
+   "spine": 0.088411,
+   "upper_arm.L": 0.177838
+  },
+  "4096": {
+   "forearm.R": 0.000216,
+   "shoulder.R": 0.186216,
+   "upper_arm.R": 0.813568
+  },
+  "4097": {
+   "forearm.R": 0.003329,
+   "shoulder.R": 0.090217,
+   "spine": 0.014935,
+   "upper_arm.R": 0.891518
+  },
+  "4098": {
+   "forearm.R": 0.000143,
+   "shoulder.R": 0.278519,
+   "upper_arm.R": 0.721339
+  },
+  "4099": {
+   "shoulder.R": 0.397151,
+   "upper_arm.R": 0.602844
+  },
+  "4100": {
+   "shoulder.R": 0.51153,
+   "upper_arm.R": 0.488458
+  },
+  "4111": {
+   "chest": 0.070314,
+   "spine": 0.009686,
+   "upper_arm.R": 0.92
+  }
+ }
+}

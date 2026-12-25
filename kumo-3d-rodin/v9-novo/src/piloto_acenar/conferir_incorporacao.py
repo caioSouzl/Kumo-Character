@@ -1,0 +1,13 @@
+"""Confere o oficial novo contra o anterior e o piloto (só leitura). python3 src/piloto_acenar/conferir_incorporacao.py <pasta com i_of, i_e1e7, i_p1 (integridade.py)> <saida.json>
+Pele: arestas do braço direito e do ombro, comprimento em relação ao repouso, nos 49 quadros de O_Acenar, cada versão com os pesos dela. Giro: do quadro 0 de Parado ao quadro 0 de O_Acenar."""
+import sys, json; sys.path.insert(0, 'src/piloto_acenar'); from modelo import *; from scipy.spatial.transform import Rotation as Ro
+D, OUT = sys.argv[1:3]; J = {v: json.load(open(f'{D}/i_{v}.json')) for v in ('of', 'e1e7', 'p1')}; d = [k for k in J['of'].keys() | J['e1e7'].keys() if J['of'].get(k) != J['e1e7'].get(k)]; Z = {v: np.load(f'{AC}/m_{v}.npz') for v in ('e1e6', 'e1e7', 'p1')}; N = {v: [str(x) for x in Z[v]['nomes']] for v in Z}; f0 = Z['e1e6']['fac']; k = f0 == ACAO; dm = np.abs(Z['e1e6']['M'] - Z['e1e7']['M']).max((1, 2, 3))
+R = {'itens comparados': len(J['of']), 'itens que mudam': len(d), 'todos de O_Acenar': all(ACAO in x for x in d), 'todos iguais ao piloto': all(J['e1e7'][x] == J['p1'][x] for x in d), 'ações cujo movimento muda': sorted({str(x) for x in f0[dm > 0]}), 'O_Acenar: maior diferença de movimento para o piloto': float(np.abs(Z['e1e7']['M'][k] - Z['p1']['M'][k]).max()), 'pele': {}, 'giro Parado → O_Acenar (graus)': {}}
+c = Braco().c; g = [i for i in range(len(c.gn)) if c.gn[i] in CAD + ('shoulder.R',) or c.gn[i].startswith(('dedo', 'polegar', 'meta')) and c.gn[i].endswith('.R')]; s = c.W[:, g].sum(1) > .02; e = c.edges[s[c.edges].any(1) & c.corpo[c.edges].all(1)]; r = np.linalg.norm(c.co[e[:, 0]] - c.co[e[:, 1]], axis=1); e, r = e[r > .002], r[r > .002]
+for v in ('e1e6', 'G25', 'p1', 'e1e7'):
+    L = LBS(f'{AC}/m_{v}.npz', f'{AC}/c_{v}.npz'); W = np.load(f'{AC}/c_{v}.npz')['W']; q = []
+    for j in np.where(L.fac == ACAO)[0]: X = L.deform(W, j, np.arange(c.nv)); q.append(np.linalg.norm(X[e[:, 0]] - X[e[:, 1]], axis=1) / r)
+    q = np.array(q); R['pele'][v] = {'pior esticada': round(float(q.max()), 2), 'arestas acima de 2x, média por quadro': round(float((q > 2).sum(1).mean()), 1), 'arestas abaixo de 0,5x, média por quadro': round(float((q < .5).sum(1).mean()), 1)}
+for v in Z:
+    i, j = (np.where(Z[v]['fac'] == a)[0][0] for a in ('Parado', ACAO)); R['giro Parado → O_Acenar (graus)'][v] = {b: round(float(np.degrees((Ro.from_matrix(Z[v]['M'][j][N[v].index(b)][:3, :3]) * Ro.from_matrix(Z[v]['M'][i][N[v].index(b)][:3, :3]).inv()).magnitude())), 1) for b in ('upper_arm.L', 'forearm.L', 'hand.L', 'upper_arm.R', 'forearm.R', 'hand.R')}
+json.dump(R, open(OUT, 'w'), ensure_ascii=False, indent=1); print(json.dumps(R, ensure_ascii=False))

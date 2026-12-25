@@ -1,0 +1,12 @@
+{
+ "comprimento_m": 1.325,
+ "corte_ponta_frac": 0.1,
+ "aneis_ponta": 41,
+ "pontos_por_anel": 26,
+ "pontes_cortadas": 22,
+ "puxados": 113,
+ "sinal_esticar": 1,
+ "raiz_erguida_graus": 14,
+ "triangulos": 10560,
+ "max_ossos_por_vertice": 4
+}

@@ -1,0 +1,2914 @@
+{
+ "Parado > Acenar": {
+  "braços": [
+   67.3,
+   6
+  ],
+  "pernas": [
+   0.7,
+   2
+  ],
+  "tronco e cabeça": [
+   8.0,
+   8
+  ],
+  "cauda": [
+   3.2,
+   2
+  ],
+  "fim": 12.6,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   8.1
+  ],
+  "passo_godot": [
+   "hand.R",
+   8.8
+  ]
+ },
+ "Parado > Apontar": {
+  "braços": [
+   4.9,
+   2
+  ],
+  "pernas": [
+   2.7,
+   8
+  ],
+  "tronco e cabeça": [
+   1.2,
+   10
+  ],
+  "cauda": [
+   2.7,
+   2
+  ],
+  "fim": 3.0,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   7.0
+  ],
+  "passo_godot": [
+   "upper_arm.R",
+   6.7
+  ]
+ },
+ "Parado > Boca_Abrir": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   76.9,
+   14
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cair": {
+  "braços": [
+   88.2,
+   8
+  ],
+  "pernas": [
+   18.4,
+   6
+  ],
+  "tronco e cabeça": [
+   6.8,
+   8
+  ],
+  "cauda": [
+   39.9,
+   2
+  ],
+  "fim": 18.2,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   9.2
+  ],
+  "passo_godot": [
+   "hand.L",
+   10.1
+  ]
+ },
+ "Parado > Caminhar": {
+  "braços": [
+   20.8,
+   14
+  ],
+  "pernas": [
+   13.3,
+   6
+  ],
+  "tronco e cabeça": [
+   4.3,
+   6
+  ],
+  "cauda": [
+   4.3,
+   2
+  ],
+  "fim": 20.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.R",
+   2.3
+  ],
+  "passo_godot": [
+   "upper_arm.R",
+   2.2
+  ]
+ },
+ "Parado > Cauda_Alegre": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   41.0,
+   2
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cauda_Balanco": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   45.0,
+   2
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cauda_Contracao": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   217.2,
+   6
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cauda_Curiosa": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   46.8,
+   2
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cauda_Curva": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   134.4,
+   12
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cauda_Esticar": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   34.3,
+   14
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cauda_Extensao": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   27.8,
+   14
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cauda_Irritada": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   61.4,
+   2
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cauda_Medo": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   20.0,
+   14
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cauda_Onda": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   70.3,
+   2
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Cauda_Repouso": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   19.9,
+   14
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Comemorar": {
+  "braços": [
+   10.8,
+   10
+  ],
+  "pernas": [
+   10.1,
+   10
+  ],
+  "tronco e cabeça": [
+   3.2,
+   12
+  ],
+  "cauda": [
+   3.4,
+   12
+  ],
+  "fim": 4.4,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   4.1
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.4
+  ]
+ },
+ "Parado > Correr": {
+  "braços": [
+   38.2,
+   6
+  ],
+  "pernas": [
+   28.3,
+   6
+  ],
+  "tronco e cabeça": [
+   17.0,
+   6
+  ],
+  "cauda": [
+   16.7,
+   2
+  ],
+  "fim": 23.5,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.L",
+   7.8
+  ],
+  "passo_godot": [
+   "hand.L",
+   8.1
+  ]
+ },
+ "Parado > KQ_Andar": {
+  "braços": [
+   31.8,
+   8
+  ],
+  "pernas": [
+   101.9,
+   10
+  ],
+  "tronco e cabeça": [
+   10.9,
+   8
+  ],
+  "cauda": [
+   7.5,
+   2
+  ],
+  "fim": 22.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.R",
+   2.5
+  ],
+  "passo_godot": [
+   "upper_arm.R",
+   2.7
+  ]
+ },
+ "Parado > KQ_Conversar": {
+  "braços": [
+   46.5,
+   8
+  ],
+  "pernas": [
+   1.8,
+   8
+  ],
+  "tronco e cabeça": [
+   4.1,
+   8
+  ],
+  "cauda": [
+   5.1,
+   2
+  ],
+  "fim": 23.7,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   5.4
+  ],
+  "passo_godot": [
+   "hand.R",
+   6.2
+  ]
+ },
+ "Parado > KQ_Dancar": {
+  "braços": [
+   30.2,
+   8
+  ],
+  "pernas": [
+   49.6,
+   10
+  ],
+  "tronco e cabeça": [
+   20.3,
+   8
+  ],
+  "cauda": [
+   15.4,
+   10
+  ],
+  "fim": 26.0,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.L",
+   4.1
+  ],
+  "passo_godot": [
+   "forearm.L",
+   4.4
+  ]
+ },
+ "Parado > KQ_Levantar": {
+  "braços": [
+   40.5,
+   10
+  ],
+  "pernas": [
+   129.2,
+   4
+  ],
+  "tronco e cabeça": [
+   23.9,
+   6
+  ],
+  "cauda": [
+   24.4,
+   6
+  ],
+  "fim": 26.5,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   13.4
+  ],
+  "passo_godot": [
+   "hand.L",
+   14.4
+  ]
+ },
+ "Parado > KQ_Levar_Golpe": {
+  "braços": [
+   20.9,
+   12
+  ],
+  "pernas": [
+   3.3,
+   10
+  ],
+  "tronco e cabeça": [
+   45.0,
+   8
+  ],
+  "cauda": [
+   5.1,
+   2
+  ],
+  "fim": 20.5,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   1.8
+  ],
+  "passo_godot": [
+   "hand.R",
+   1.8
+  ]
+ },
+ "Parado > KQ_Mexer": {
+  "braços": [
+   20.8,
+   14
+  ],
+  "pernas": [
+   2.2,
+   8
+  ],
+  "tronco e cabeça": [
+   1.3,
+   2
+  ],
+  "cauda": [
+   5.0,
+   2
+  ],
+  "fim": 20.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   4.0
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   3.9
+  ]
+ },
+ "Parado > KQ_No_Ar": {
+  "braços": [
+   40.0,
+   8
+  ],
+  "pernas": [
+   115.5,
+   4
+  ],
+  "tronco e cabeça": [
+   29.5,
+   8
+  ],
+  "cauda": [
+   31.3,
+   4
+  ],
+  "fim": 23.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   3.6
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   3.9
+  ]
+ },
+ "Parado > KQ_Parado": {
+  "braços": [
+   20.8,
+   14
+  ],
+  "pernas": [
+   2.4,
+   8
+  ],
+  "tronco e cabeça": [
+   1.3,
+   10
+  ],
+  "cauda": [
+   5.1,
+   2
+  ],
+  "fim": 20.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   0.8
+  ],
+  "passo_godot": [
+   "forearm.R",
+   0.9
+  ]
+ },
+ "Parado > KQ_Pousar": {
+  "braços": [
+   40.5,
+   10
+  ],
+  "pernas": [
+   138.4,
+   6
+  ],
+  "tronco e cabeça": [
+   36.9,
+   8
+  ],
+  "cauda": [
+   31.5,
+   8
+  ],
+  "fim": 29.3,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   11.0
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   11.6
+  ]
+ },
+ "Parado > KQ_Sentado": {
+  "braços": [
+   32.3,
+   6
+  ],
+  "pernas": [
+   130.3,
+   4
+  ],
+  "tronco e cabeça": [
+   23.7,
+   6
+  ],
+  "cauda": [
+   23.7,
+   6
+  ],
+  "fim": 21.9,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   3.8
+  ],
+  "passo_godot": [
+   "hand.L",
+   4.4
+  ]
+ },
+ "Parado > KQ_Sentar": {
+  "braços": [
+   26.5,
+   10
+  ],
+  "pernas": [
+   45.0,
+   10
+  ],
+  "tronco e cabeça": [
+   14.4,
+   10
+  ],
+  "cauda": [
+   5.3,
+   2
+  ],
+  "fim": 23.7,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   5.3
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   5.5
+  ]
+ },
+ "Parado > KQ_Trotar": {
+  "braços": [
+   51.3,
+   2
+  ],
+  "pernas": [
+   160.9,
+   4
+  ],
+  "tronco e cabeça": [
+   27.2,
+   10
+  ],
+  "cauda": [
+   29.9,
+   10
+  ],
+  "fim": 26.9,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   9.3
+  ],
+  "passo_godot": [
+   "hand.L",
+   9.4
+  ]
+ },
+ "Parado > Lingua_Lancar": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   76.9,
+   14
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > O_Acenar": {
+  "braços": [
+   79.8,
+   8
+  ],
+  "pernas": [
+   1.0,
+   2
+  ],
+  "tronco e cabeça": [
+   16.4,
+   8
+  ],
+  "cauda": [
+   3.5,
+   2
+  ],
+  "fim": 17.9,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   9.2
+  ],
+  "passo_godot": [
+   "forearm.R",
+   10.6
+  ]
+ },
+ "Parado > O_Agachar": {
+  "braços": [
+   5.9,
+   8
+  ],
+  "pernas": [
+   9.2,
+   14
+  ],
+  "tronco e cabeça": [
+   4.3,
+   8
+  ],
+  "cauda": [
+   2.2,
+   10
+  ],
+  "fim": 9.2,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   2.4
+  ],
+  "passo_godot": [
+   "hand.R",
+   2.1
+  ]
+ },
+ "Parado > O_Andar": {
+  "braços": [
+   12.9,
+   8
+  ],
+  "pernas": [
+   15.1,
+   6
+  ],
+  "tronco e cabeça": [
+   6.6,
+   6
+  ],
+  "cauda": [
+   4.2,
+   6
+  ],
+  "fim": 4.3,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   2.4
+  ],
+  "passo_godot": [
+   "forearm.R",
+   2.6
+  ]
+ },
+ "Parado > O_Apontar": {
+  "braços": [
+   8.2,
+   10
+  ],
+  "pernas": [
+   4.3,
+   10
+  ],
+  "tronco e cabeça": [
+   1.3,
+   4
+  ],
+  "cauda": [
+   2.8,
+   4
+  ],
+  "fim": 4.9,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   6.9
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   7.3
+  ]
+ },
+ "Parado > O_Correr": {
+  "braços": [
+   50.3,
+   8
+  ],
+  "pernas": [
+   36.2,
+   6
+  ],
+  "tronco e cabeça": [
+   22.2,
+   8
+  ],
+  "cauda": [
+   15.0,
+   2
+  ],
+  "fim": 10.2,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   8.4
+  ],
+  "passo_godot": [
+   "hand.R",
+   9.2
+  ]
+ },
+ "Parado > O_Duvida": {
+  "braços": [
+   10.6,
+   10
+  ],
+  "pernas": [
+   5.0,
+   10
+  ],
+  "tronco e cabeça": [
+   2.2,
+   8
+  ],
+  "cauda": [
+   1.5,
+   8
+  ],
+  "fim": 7.3,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   8.2
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   8.1
+  ]
+ },
+ "Parado > O_Mostrar": {
+  "braços": [
+   13.1,
+   6
+  ],
+  "pernas": [
+   5.0,
+   10
+  ],
+  "tronco e cabeça": [
+   2.8,
+   12
+  ],
+  "cauda": [
+   1.5,
+   8
+  ],
+  "fim": 4.4,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   9.1
+  ],
+  "passo_godot": [
+   "hand.L",
+   8.4
+  ]
+ },
+ "Parado > O_Pensando": {
+  "braços": [
+   9.1,
+   12
+  ],
+  "pernas": [
+   3.5,
+   10
+  ],
+  "tronco e cabeça": [
+   1.4,
+   14
+  ],
+  "cauda": [
+   1.5,
+   8
+  ],
+  "fim": 4.9,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   6.2
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   6.0
+  ]
+ },
+ "Parado > Piscar": {
+  "braços": [
+   168.2,
+   14
+  ],
+  "pernas": [
+   28.7,
+   14
+  ],
+  "tronco e cabeça": [
+   52.4,
+   14
+  ],
+  "cauda": [
+   76.9,
+   14
+  ],
+  "fim": 168.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.8
+  ]
+ },
+ "Parado > Pose_Apresentacao": {
+  "braços": [
+   154.5,
+   2
+  ],
+  "pernas": [
+   30.5,
+   4
+  ],
+  "tronco e cabeça": [
+   20.2,
+   4
+  ],
+  "cauda": [
+   82.9,
+   4
+  ],
+  "fim": 82.9,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   10.7
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   24.8
+  ]
+ },
+ "Parado > Pular": {
+  "braços": [
+   27.1,
+   12
+  ],
+  "pernas": [
+   8.5,
+   10
+  ],
+  "tronco e cabeça": [
+   11.8,
+   10
+  ],
+  "cauda": [
+   4.8,
+   6
+  ],
+  "fim": 23.4,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.R",
+   6.4
+  ],
+  "passo_godot": [
+   "upper_arm.R",
+   6.8
+  ]
+ },
+ "Acenar > Parado": {
+  "braços": [
+   46.2,
+   8
+  ],
+  "pernas": [
+   0.7,
+   2
+  ],
+  "tronco e cabeça": [
+   8.3,
+   6
+  ],
+  "cauda": [
+   3.1,
+   2
+  ],
+  "fim": 15.3,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   6.9
+  ],
+  "passo_godot": [
+   "forearm.R",
+   7.3
+  ]
+ },
+ "Apontar > Parado": {
+  "braços": [
+   61.5,
+   8
+  ],
+  "pernas": [
+   0.8,
+   2
+  ],
+  "tronco e cabeça": [
+   8.4,
+   2
+  ],
+  "cauda": [
+   1.9,
+   2
+  ],
+  "fim": 15.3,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.R",
+   5.6
+  ],
+  "passo_godot": [
+   "upper_arm.R",
+   5.9
+  ]
+ },
+ "Boca_Abrir > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   5.0,
+   2
+  ],
+  "fim": 1.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cair > Parado": {
+  "braços": [
+   69.0,
+   8
+  ],
+  "pernas": [
+   10.6,
+   10
+  ],
+  "tronco e cabeça": [
+   8.5,
+   8
+  ],
+  "cauda": [
+   27.0,
+   2
+  ],
+  "fim": 21.2,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.L",
+   9.7
+  ],
+  "passo_godot": [
+   "forearm.L",
+   10.2
+  ]
+ },
+ "Caminhar > Parado": {
+  "braços": [
+   11.9,
+   8
+  ],
+  "pernas": [
+   10.3,
+   8
+  ],
+  "tronco e cabeça": [
+   3.0,
+   2
+  ],
+  "cauda": [
+   3.7,
+   2
+  ],
+  "fim": 3.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   1.9
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   2.0
+  ]
+ },
+ "Cauda_Alegre > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   47.1,
+   2
+  ],
+  "fim": 3.6,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cauda_Balanco > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   51.5,
+   2
+  ],
+  "fim": 3.6,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cauda_Contracao > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   63.3,
+   8
+  ],
+  "fim": 1.9,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cauda_Curiosa > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   39.2,
+   2
+  ],
+  "fim": 3.9,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cauda_Curva > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   63.3,
+   8
+  ],
+  "fim": 1.9,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cauda_Esticar > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   145.0,
+   2
+  ],
+  "fim": 5.7,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cauda_Extensao > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   269.6,
+   8
+  ],
+  "fim": 8.0,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cauda_Irritada > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   116.0,
+   2
+  ],
+  "fim": 6.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cauda_Medo > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   15.7,
+   2
+  ],
+  "fim": 1.5,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cauda_Onda > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   144.7,
+   2
+  ],
+  "fim": 5.8,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Cauda_Repouso > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   7.2,
+   2
+  ],
+  "fim": 1.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Comemorar > Parado": {
+  "braços": [
+   9.1,
+   6
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   1.7,
+   2
+  ],
+  "cauda": [
+   2.1,
+   2
+  ],
+  "fim": 1.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   1.2
+  ],
+  "passo_godot": [
+   "hand.L",
+   1.3
+  ]
+ },
+ "Correr > Parado": {
+  "braços": [
+   38.2,
+   8
+  ],
+  "pernas": [
+   20.2,
+   8
+  ],
+  "tronco e cabeça": [
+   11.4,
+   8
+  ],
+  "cauda": [
+   17.8,
+   2
+  ],
+  "fim": 9.4,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   4.5
+  ],
+  "passo_godot": [
+   "forearm.R",
+   4.9
+  ]
+ },
+ "KQ_Andar > Parado": {
+  "braços": [
+   27.3,
+   8
+  ],
+  "pernas": [
+   38.4,
+   14
+  ],
+  "tronco e cabeça": [
+   69.6,
+   14
+  ],
+  "cauda": [
+   8.2,
+   2
+  ],
+  "fim": 69.6,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.R",
+   2.6
+  ],
+  "passo_godot": [
+   "upper_arm.R",
+   2.9
+  ]
+ },
+ "KQ_Conversar > Parado": {
+  "braços": [
+   44.5,
+   8
+  ],
+  "pernas": [
+   3.2,
+   4
+  ],
+  "tronco e cabeça": [
+   8.5,
+   8
+  ],
+  "cauda": [
+   5.1,
+   2
+  ],
+  "fim": 11.0,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.L",
+   5.8
+  ],
+  "passo_godot": [
+   "forearm.L",
+   6.5
+  ]
+ },
+ "KQ_Dancar > Parado": {
+  "braços": [
+   27.9,
+   8
+  ],
+  "pernas": [
+   69.7,
+   14
+  ],
+  "tronco e cabeça": [
+   59.7,
+   14
+  ],
+  "cauda": [
+   19.0,
+   14
+  ],
+  "fim": 69.7,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.L",
+   3.8
+  ],
+  "passo_godot": [
+   "forearm.L",
+   4.7
+  ]
+ },
+ "KQ_Levantar > Parado": {
+  "braços": [
+   12.4,
+   2
+  ],
+  "pernas": [
+   33.3,
+   8
+  ],
+  "tronco e cabeça": [
+   23.1,
+   6
+  ],
+  "cauda": [
+   12.0,
+   14
+  ],
+  "fim": 29.7,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   2.1
+  ],
+  "passo_godot": [
+   "hand.R",
+   2.1
+  ]
+ },
+ "KQ_Levar_Golpe > Parado": {
+  "braços": [
+   5.9,
+   8
+  ],
+  "pernas": [
+   4.7,
+   4
+  ],
+  "tronco e cabeça": [
+   8.2,
+   10
+  ],
+  "cauda": [
+   5.0,
+   2
+  ],
+  "fim": 5.4,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   1.5
+  ],
+  "passo_godot": [
+   "forearm.R",
+   1.6
+  ]
+ },
+ "KQ_Mexer > Parado": {
+  "braços": [
+   8.2,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   7.9,
+   8
+  ],
+  "cauda": [
+   5.0,
+   2
+  ],
+  "fim": 4.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   2.2
+  ],
+  "passo_godot": [
+   "hand.L",
+   2.2
+  ]
+ },
+ "KQ_No_Ar > Parado": {
+  "braços": [
+   36.2,
+   8
+  ],
+  "pernas": [
+   97.6,
+   10
+  ],
+  "tronco e cabeça": [
+   56.9,
+   14
+  ],
+  "cauda": [
+   30.0,
+   14
+  ],
+  "fim": 90.4,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   3.8
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   4.0
+  ]
+ },
+ "KQ_Parado > Parado": {
+  "braços": [
+   5.9,
+   8
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   2.3,
+   8
+  ],
+  "cauda": [
+   5.1,
+   2
+  ],
+  "fim": 1.7,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   1.4
+  ],
+  "passo_godot": [
+   "forearm.R",
+   1.4
+  ]
+ },
+ "KQ_Pousar > Parado": {
+  "braços": [
+   10.0,
+   8
+  ],
+  "pernas": [
+   4.2,
+   14
+  ],
+  "tronco e cabeça": [
+   8.2,
+   14
+  ],
+  "cauda": [
+   4.9,
+   2
+  ],
+  "fim": 8.2,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   1.6
+  ],
+  "passo_godot": [
+   "forearm.R",
+   1.6
+  ]
+ },
+ "KQ_Sentado > Parado": {
+  "braços": [
+   28.8,
+   6
+  ],
+  "pernas": [
+   121.0,
+   10
+  ],
+  "tronco e cabeça": [
+   56.8,
+   14
+  ],
+  "cauda": [
+   33.5,
+   12
+  ],
+  "fim": 108.2,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   4.0
+  ],
+  "passo_godot": [
+   "hand.L",
+   4.5
+  ]
+ },
+ "KQ_Sentar > Parado": {
+  "braços": [
+   28.4,
+   6
+  ],
+  "pernas": [
+   135.4,
+   10
+  ],
+  "tronco e cabeça": [
+   34.4,
+   8
+  ],
+  "cauda": [
+   36.5,
+   12
+  ],
+  "fim": 103.2,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   4.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.5
+  ]
+ },
+ "KQ_Trotar > Parado": {
+  "braços": [
+   35.4,
+   8
+  ],
+  "pernas": [
+   161.4,
+   10
+  ],
+  "tronco e cabeça": [
+   204.0,
+   14
+  ],
+  "cauda": [
+   15.1,
+   2
+  ],
+  "fim": 204.0,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   6.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   6.5
+  ]
+ },
+ "Lingua_Lancar > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   5.0,
+   2
+  ],
+  "fim": 1.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "O_Acenar > Parado": {
+  "braços": [
+   73.4,
+   6
+  ],
+  "pernas": [
+   1.5,
+   2
+  ],
+  "tronco e cabeça": [
+   18.1,
+   8
+  ],
+  "cauda": [
+   3.9,
+   2
+  ],
+  "fim": 18.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   9.3
+  ],
+  "passo_godot": [
+   "hand.R",
+   9.8
+  ]
+ },
+ "O_Agachar > Parado": {
+  "braços": [
+   3.7,
+   10
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   1.7,
+   2
+  ],
+  "cauda": [
+   1.8,
+   2
+  ],
+  "fim": 1.3,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   1.2
+  ],
+  "passo_godot": [
+   "forearm.R",
+   1.1
+  ]
+ },
+ "O_Andar > Parado": {
+  "braços": [
+   10.7,
+   8
+  ],
+  "pernas": [
+   7.4,
+   10
+  ],
+  "tronco e cabeça": [
+   6.6,
+   8
+  ],
+  "cauda": [
+   2.6,
+   2
+  ],
+  "fim": 3.0,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   1.7
+  ],
+  "passo_godot": [
+   "hand.R",
+   1.8
+  ]
+ },
+ "O_Apontar > Parado": {
+  "braços": [
+   57.2,
+   8
+  ],
+  "pernas": [
+   1.5,
+   2
+  ],
+  "tronco e cabeça": [
+   11.1,
+   2
+  ],
+  "cauda": [
+   2.1,
+   2
+  ],
+  "fim": 15.5,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   7.9
+  ],
+  "passo_godot": [
+   "hand.L",
+   8.2
+  ]
+ },
+ "O_Correr > Parado": {
+  "braços": [
+   48.5,
+   8
+  ],
+  "pernas": [
+   20.6,
+   10
+  ],
+  "tronco e cabeça": [
+   22.9,
+   8
+  ],
+  "cauda": [
+   15.8,
+   2
+  ],
+  "fim": 12.9,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   5.6
+  ],
+  "passo_godot": [
+   "hand.L",
+   6.0
+  ]
+ },
+ "O_Duvida > Parado": {
+  "braços": [
+   36.0,
+   8
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   4.3,
+   2
+  ],
+  "cauda": [
+   1.8,
+   2
+  ],
+  "fim": 9.6,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   7.0
+  ],
+  "passo_godot": [
+   "forearm.R",
+   7.2
+  ]
+ },
+ "O_Mostrar > Parado": {
+  "braços": [
+   44.6,
+   8
+  ],
+  "pernas": [
+   1.2,
+   2
+  ],
+  "tronco e cabeça": [
+   15.4,
+   8
+  ],
+  "cauda": [
+   3.2,
+   2
+  ],
+  "fim": 12.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   8.2
+  ],
+  "passo_godot": [
+   "forearm.R",
+   8.4
+  ]
+ },
+ "O_Pensando > Parado": {
+  "braços": [
+   58.8,
+   2
+  ],
+  "pernas": [
+   2.8,
+   4
+  ],
+  "tronco e cabeça": [
+   19.3,
+   6
+  ],
+  "cauda": [
+   7.4,
+   2
+  ],
+  "fim": 16.1,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   11.2
+  ],
+  "passo_godot": [
+   "hand.R",
+   11.9
+  ]
+ },
+ "Piscar > Parado": {
+  "braços": [
+   13.5,
+   2
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   5.0,
+   2
+  ],
+  "fim": 1.2,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.9
+  ],
+  "passo_godot": [
+   "hand.R",
+   4.2
+  ]
+ },
+ "Pose_Apresentacao > Parado": {
+  "braços": [
+   16.7,
+   8
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   3.6,
+   8
+  ],
+  "cauda": [
+   5.0,
+   2
+  ],
+  "fim": 4.2,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   1.9
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   2.0
+  ]
+ },
+ "Pular > Parado": {
+  "braços": [
+   6.0,
+   8
+  ],
+  "pernas": [
+   4.4,
+   4
+  ],
+  "tronco e cabeça": [
+   1.7,
+   2
+  ],
+  "cauda": [
+   3.0,
+   2
+  ],
+  "fim": 1.5,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   1.4
+  ],
+  "passo_godot": [
+   "forearm.R",
+   1.4
+  ]
+ },
+ "Caminhar > Correr": {
+  "braços": [
+   21.1,
+   2
+  ],
+  "pernas": [
+   15.3,
+   12
+  ],
+  "tronco e cabeça": [
+   6.2,
+   6
+  ],
+  "cauda": [
+   14.8,
+   2
+  ],
+  "fim": 7.6,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.L",
+   9.0
+  ],
+  "passo_godot": [
+   "forearm.L",
+   9.3
+  ]
+ },
+ "Correr > Pular": {
+  "braços": [
+   43.7,
+   8
+  ],
+  "pernas": [
+   14.7,
+   4
+  ],
+  "tronco e cabeça": [
+   6.7,
+   2
+  ],
+  "cauda": [
+   21.0,
+   2
+  ],
+  "fim": 15.1,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   9.5
+  ],
+  "passo_godot": [
+   "forearm.R",
+   10.2
+  ]
+ },
+ "Pular > Caminhar": {
+  "braços": [
+   13.5,
+   4
+  ],
+  "pernas": [
+   28.1,
+   6
+  ],
+  "tronco e cabeça": [
+   7.2,
+   2
+  ],
+  "cauda": [
+   7.7,
+   2
+  ],
+  "fim": 5.4,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   2.2
+  ],
+  "passo_godot": [
+   "forearm.L",
+   2.1
+  ]
+ },
+ "Caminhar > Piscar": {
+  "braços": [
+   214.1,
+   14
+  ],
+  "pernas": [
+   124.9,
+   14
+  ],
+  "tronco e cabeça": [
+   71.1,
+   14
+  ],
+  "cauda": [
+   123.5,
+   14
+  ],
+  "fim": 214.1,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "upper_arm.L",
+   0.0
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.9
+  ]
+ },
+ "KQ_Parado > KQ_Sentar": {
+  "braços": [
+   11.5,
+   10
+  ],
+  "pernas": [
+   33.5,
+   8
+  ],
+  "tronco e cabeça": [
+   7.4,
+   10
+  ],
+  "cauda": [
+   3.2,
+   10
+  ],
+  "fim": 11.3,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   4.9
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   5.3
+  ]
+ },
+ "KQ_Sentar > KQ_Sentado": {
+  "braços": [
+   7.4,
+   2
+  ],
+  "pernas": [
+   14.0,
+   8
+  ],
+  "tronco e cabeça": [
+   11.0,
+   2
+  ],
+  "cauda": [
+   11.9,
+   2
+  ],
+  "fim": 3.7,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   1.1
+  ],
+  "passo_godot": [
+   "hand.R",
+   1.2
+  ]
+ },
+ "KQ_Sentado > KQ_Levantar": {
+  "braços": [
+   18.4,
+   12
+  ],
+  "pernas": [
+   4.9,
+   10
+  ],
+  "tronco e cabeça": [
+   13.6,
+   10
+  ],
+  "cauda": [
+   4.2,
+   10
+  ],
+  "fim": 10.1,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   9.9
+  ],
+  "passo_godot": [
+   "hand.L",
+   10.6
+  ]
+ },
+ "KQ_Levantar > KQ_Parado": {
+  "braços": [
+   8.8,
+   2
+  ],
+  "pernas": [
+   20.1,
+   12
+  ],
+  "tronco e cabeça": [
+   10.7,
+   2
+  ],
+  "cauda": [
+   12.4,
+   2
+  ],
+  "fim": 3.3,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   1.4
+  ],
+  "passo_godot": [
+   "hand.R",
+   1.5
+  ]
+ },
+ "KQ_Parado > KQ_Andar": {
+  "braços": [
+   21.1,
+   6
+  ],
+  "pernas": [
+   95.1,
+   8
+  ],
+  "tronco e cabeça": [
+   12.2,
+   8
+  ],
+  "cauda": [
+   4.7,
+   6
+  ],
+  "fim": 17.7,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.R",
+   2.1
+  ],
+  "passo_godot": [
+   "upper_arm.R",
+   2.2
+  ]
+ },
+ "KQ_Andar > KQ_Trotar": {
+  "braços": [
+   39.0,
+   2
+  ],
+  "pernas": [
+   205.9,
+   4
+  ],
+  "tronco e cabeça": [
+   31.0,
+   4
+  ],
+  "cauda": [
+   25.1,
+   10
+  ],
+  "fim": 26.5,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   9.3
+  ],
+  "passo_godot": [
+   "hand.L",
+   9.8
+  ]
+ },
+ "KQ_Trotar > KQ_No_Ar": {
+  "braços": [
+   42.4,
+   8
+  ],
+  "pernas": [
+   124.3,
+   8
+  ],
+  "tronco e cabeça": [
+   31.8,
+   2
+  ],
+  "cauda": [
+   21.0,
+   2
+  ],
+  "fim": 31.7,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.R",
+   4.9
+  ],
+  "passo_godot": [
+   "upper_arm.R",
+   5.8
+  ]
+ },
+ "KQ_No_Ar > KQ_Pousar": {
+  "braços": [
+   22.2,
+   10
+  ],
+  "pernas": [
+   53.9,
+   10
+  ],
+  "tronco e cabeça": [
+   21.9,
+   4
+  ],
+  "cauda": [
+   14.6,
+   8
+  ],
+  "fim": 12.5,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.R",
+   9.3
+  ],
+  "passo_godot": [
+   "upper_arm.R",
+   9.9
+  ]
+ },
+ "KQ_Pousar > KQ_Parado": {
+  "braços": [
+   5.8,
+   6
+  ],
+  "pernas": [
+   1.5,
+   2
+  ],
+  "tronco e cabeça": [
+   2.5,
+   2
+  ],
+  "cauda": [
+   0.5,
+   2
+  ],
+  "fim": 1.3,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.L",
+   0.6
+  ],
+  "passo_godot": [
+   "hand.L",
+   0.7
+  ]
+ },
+ "KQ_Parado > KQ_Conversar": {
+  "braços": [
+   38.4,
+   6
+  ],
+  "pernas": [
+   0.4,
+   8
+  ],
+  "tronco e cabeça": [
+   3.4,
+   6
+  ],
+  "cauda": [
+   0.1,
+   8
+  ],
+  "fim": 7.9,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   5.2
+  ],
+  "passo_godot": [
+   "hand.R",
+   6.2
+  ]
+ },
+ "KQ_Parado > KQ_Mexer": {
+  "braços": [
+   4.9,
+   4
+  ],
+  "pernas": [
+   0.3,
+   10
+  ],
+  "tronco e cabeça": [
+   0.9,
+   12
+  ],
+  "cauda": [
+   0.2,
+   4
+  ],
+  "fim": 1.7,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "upper_arm.L",
+   3.7
+  ],
+  "passo_godot": [
+   "upper_arm.L",
+   3.7
+  ]
+ },
+ "KQ_Parado > KQ_Levar_Golpe": {
+  "braços": [
+   6.1,
+   6
+  ],
+  "pernas": [
+   0.4,
+   6
+  ],
+  "tronco e cabeça": [
+   30.5,
+   4
+  ],
+  "cauda": [
+   0.4,
+   6
+  ],
+  "fim": 7.8,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   1.3
+  ],
+  "passo_godot": [
+   "forearm.R",
+   1.3
+  ]
+ },
+ "O_Andar > O_Correr": {
+  "braços": [
+   39.5,
+   8
+  ],
+  "pernas": [
+   21.0,
+   10
+  ],
+  "tronco e cabeça": [
+   5.9,
+   8
+  ],
+  "cauda": [
+   13.7,
+   2
+  ],
+  "fim": 12.0,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   9.3
+  ],
+  "passo_godot": [
+   "hand.R",
+   10.2
+  ]
+ },
+ "O_Andar > O_Acenar": {
+  "braços": [
+   80.8,
+   8
+  ],
+  "pernas": [
+   9.9,
+   10
+  ],
+  "tronco e cabeça": [
+   10.5,
+   2
+  ],
+  "cauda": [
+   5.3,
+   2
+  ],
+  "fim": 18.2,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "forearm.R",
+   9.2
+  ],
+  "passo_godot": [
+   "forearm.R",
+   10.8
+  ]
+ },
+ "O_Pensando > O_Duvida": {
+  "braços": [
+   71.9,
+   10
+  ],
+  "pernas": [
+   0.8,
+   10
+  ],
+  "tronco e cabeça": [
+   10.3,
+   8
+  ],
+  "cauda": [
+   7.1,
+   2
+  ],
+  "fim": 18.4,
+  "so_parte_do_corpo": false,
+  "passo_blender": [
+   "hand.R",
+   13.6
+  ],
+  "passo_godot": [
+   "hand.R",
+   14.4
+  ]
+ },
+ "Piscar > KQ_Parado": {
+  "braços": [
+   10.6,
+   2
+  ],
+  "pernas": [
+   0.2,
+   10
+  ],
+  "tronco e cabeça": [
+   2.9,
+   2
+  ],
+  "cauda": [
+   0.1,
+   8
+  ],
+  "fim": 0.5,
+  "so_parte_do_corpo": true,
+  "passo_blender": [
+   "hand.R",
+   3.2
+  ],
+  "passo_godot": [
+   "hand.R",
+   3.5
+  ]
+ }
+}

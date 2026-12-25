@@ -1,0 +1,22 @@
+{
+ "L": {
+  "calota_raio_m": 0.372,
+  "abertura_raio_m": 0.2538,
+  "altura_m": 0.1,
+  "centro": [
+   0.161,
+   -0.1436,
+   1.3555
+  ]
+ },
+ "R": {
+  "calota_raio_m": 0.2909,
+  "abertura_raio_m": 0.2195,
+  "altura_m": 0.1,
+  "centro": [
+   -0.1096,
+   -0.3405,
+   1.3365
+  ]
+ }
+}

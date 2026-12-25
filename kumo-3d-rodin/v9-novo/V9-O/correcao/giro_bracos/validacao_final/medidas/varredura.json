@@ -1,0 +1,231 @@
+{
+ "itens comparados": 461069,
+ "itens diferentes": 3648,
+ "canais": [
+  {
+   "osso": "forearm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "forearm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "forearm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "forearm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "forearm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "forearm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "forearm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "forearm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "hand.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "hand.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "hand.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "hand.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "hand.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "hand.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "hand.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "hand.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "shoulder.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "shoulder.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "shoulder.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "shoulder.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "shoulder.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "shoulder.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "shoulder.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "shoulder.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "upper_arm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "upper_arm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "upper_arm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "upper_arm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "upper_arm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "upper_arm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 29,
+   "curvas": 116
+  },
+  {
+   "osso": "upper_arm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 28,
+   "curvas": 112
+  },
+  {
+   "osso": "upper_arm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 28,
+   "curvas": 112
+  }
+ ],
+ "fora dos canais de osso": []
+}

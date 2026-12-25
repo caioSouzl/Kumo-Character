@@ -1,0 +1,712 @@
+{
+ "original": {
+  "esticadas": 41953,
+  "esmagadas": 8859,
+  "por_acao": {
+   "Acenar": [
+    1578,
+    110,
+    3718
+   ],
+   "Apontar": [
+    913,
+    276,
+    1359
+   ],
+   "Boca_Abrir": [
+    523,
+    0,
+    8235
+   ],
+   "Cair": [
+    2246,
+    401,
+    5431
+   ],
+   "Caminhar": [
+    271,
+    90,
+    371
+   ],
+   "Cauda_Alegre": [
+    96,
+    125,
+    142
+   ],
+   "Cauda_Balanco": [
+    214,
+    129,
+    147
+   ],
+   "Cauda_Contracao": [
+    39,
+    6,
+    141
+   ],
+   "Cauda_Curiosa": [
+    147,
+    0,
+    119
+   ],
+   "Cauda_Curva": [
+    337,
+    268,
+    170
+   ],
+   "Cauda_Esticar": [
+    105,
+    0,
+    141
+   ],
+   "Cauda_Extensao": [
+    284,
+    20,
+    165
+   ],
+   "Cauda_Irritada": [
+    551,
+    222,
+    149
+   ],
+   "Cauda_Medo": [
+    0,
+    0,
+    67
+   ],
+   "Cauda_Onda": [
+    745,
+    0,
+    142
+   ],
+   "Cauda_Repouso": [
+    0,
+    0,
+    40
+   ],
+   "Comemorar": [
+    2014,
+    642,
+    8235
+   ],
+   "Correr": [
+    341,
+    278,
+    525
+   ],
+   "KQ_Andar": [
+    1055,
+    106,
+    551
+   ],
+   "KQ_Conversar": [
+    95,
+    29,
+    173
+   ],
+   "KQ_Dancar": [
+    165,
+    95,
+    293
+   ],
+   "KQ_Levantar": [
+    1168,
+    167,
+    298
+   ],
+   "KQ_Levar_Golpe": [
+    0,
+    0,
+    41
+   ],
+   "KQ_Mexer": [
+    3,
+    67,
+    101
+   ],
+   "KQ_No_Ar": [
+    6110,
+    1296,
+    414
+   ],
+   "KQ_Parado": [
+    0,
+    0,
+    40
+   ],
+   "KQ_Pousar": [
+    1488,
+    336,
+    608
+   ],
+   "KQ_Sentado": [
+    2993,
+    410,
+    285
+   ],
+   "KQ_Sentar": [
+    1365,
+    228,
+    339
+   ],
+   "KQ_Trotar": [
+    1479,
+    343,
+    545
+   ],
+   "Lingua_Lancar": [
+    510,
+    0,
+    5930
+   ],
+   "O_Acenar": [
+    3201,
+    178,
+    3718
+   ],
+   "O_Agachar": [
+    2932,
+    1351,
+    3718
+   ],
+   "O_Andar": [
+    511,
+    115,
+    3718
+   ],
+   "O_Apontar": [
+    1795,
+    341,
+    3718
+   ],
+   "O_Correr": [
+    259,
+    258,
+    615
+   ],
+   "O_Duvida": [
+    858,
+    40,
+    3718
+   ],
+   "O_Mostrar": [
+    2324,
+    142,
+    3718
+   ],
+   "O_Pensando": [
+    1842,
+    219,
+    3718
+   ],
+   "Parado": [
+    303,
+    12,
+    3718
+   ],
+   "Piscar": [
+    269,
+    12,
+    3718
+   ],
+   "Pose_Apresentacao": [
+    0,
+    6,
+    57
+   ],
+   "Pular": [
+    824,
+    541,
+    458
+   ]
+  },
+  "por_parte": {
+   "tronco": 8399,
+   "cabeca": 7453,
+   "pe.D": 6407,
+   "pe.E": 5035,
+   "braco.D": 4474,
+   "canela.D": 3536,
+   "cauda": 2907,
+   "braco.E": 2019,
+   "canela.E": 1121,
+   "mao.D": 463,
+   "coxa.E": 80,
+   "mao.E": 45,
+   "coxa.D": 14
+  }
+ },
+ "G25": {
+  "esticadas": 41135,
+  "esmagadas": 11432,
+  "por_acao": {
+   "Acenar": [
+    1837,
+    159,
+    3718
+   ],
+   "Apontar": [
+    801,
+    252,
+    1359
+   ],
+   "Boca_Abrir": [
+    523,
+    0,
+    8235
+   ],
+   "Cair": [
+    2004,
+    428,
+    5431
+   ],
+   "Caminhar": [
+    340,
+    174,
+    371
+   ],
+   "Cauda_Alegre": [
+    96,
+    125,
+    142
+   ],
+   "Cauda_Balanco": [
+    214,
+    129,
+    147
+   ],
+   "Cauda_Contracao": [
+    39,
+    6,
+    141
+   ],
+   "Cauda_Curiosa": [
+    147,
+    0,
+    119
+   ],
+   "Cauda_Curva": [
+    337,
+    268,
+    170
+   ],
+   "Cauda_Esticar": [
+    105,
+    0,
+    141
+   ],
+   "Cauda_Extensao": [
+    284,
+    20,
+    165
+   ],
+   "Cauda_Irritada": [
+    551,
+    222,
+    149
+   ],
+   "Cauda_Medo": [
+    0,
+    0,
+    67
+   ],
+   "Cauda_Onda": [
+    745,
+    0,
+    142
+   ],
+   "Cauda_Repouso": [
+    0,
+    0,
+    40
+   ],
+   "Comemorar": [
+    1890,
+    711,
+    8235
+   ],
+   "Correr": [
+    433,
+    316,
+    525
+   ],
+   "KQ_Andar": [
+    1101,
+    205,
+    551
+   ],
+   "KQ_Conversar": [
+    323,
+    451,
+    169
+   ],
+   "KQ_Dancar": [
+    224,
+    224,
+    293
+   ],
+   "KQ_Levantar": [
+    1144,
+    292,
+    298
+   ],
+   "KQ_Levar_Golpe": [
+    4,
+    48,
+    107
+   ],
+   "KQ_Mexer": [
+    116,
+    300,
+    156
+   ],
+   "KQ_No_Ar": [
+    6441,
+    1224,
+    414
+   ],
+   "KQ_Parado": [
+    0,
+    215,
+    93
+   ],
+   "KQ_Pousar": [
+    1451,
+    472,
+    608
+   ],
+   "KQ_Sentado": [
+    3034,
+    492,
+    285
+   ],
+   "KQ_Sentar": [
+    1404,
+    316,
+    339
+   ],
+   "KQ_Trotar": [
+    1695,
+    343,
+    545
+   ],
+   "Lingua_Lancar": [
+    510,
+    0,
+    5930
+   ],
+   "O_Acenar": [
+    3155,
+    293,
+    3718
+   ],
+   "O_Agachar": [
+    2584,
+    1313,
+    3718
+   ],
+   "O_Andar": [
+    525,
+    166,
+    3718
+   ],
+   "O_Apontar": [
+    1578,
+    339,
+    3718
+   ],
+   "O_Correr": [
+    292,
+    383,
+    615
+   ],
+   "O_Duvida": [
+    1310,
+    90,
+    3718
+   ],
+   "O_Mostrar": [
+    1737,
+    366,
+    3718
+   ],
+   "O_Pensando": [
+    615,
+    339,
+    3718
+   ],
+   "Parado": [
+    352,
+    114,
+    3718
+   ],
+   "Piscar": [
+    269,
+    12,
+    3718
+   ],
+   "Pose_Apresentacao": [
+    9,
+    4,
+    166
+   ],
+   "Pular": [
+    916,
+    621,
+    458
+   ]
+  },
+  "por_parte": {
+   "tronco": 10874,
+   "cabeca": 7453,
+   "pe.D": 6407,
+   "pe.E": 5035,
+   "canela.D": 3536,
+   "cauda": 2907,
+   "braco.E": 2268,
+   "canela.E": 1121,
+   "braco.D": 927,
+   "mao.D": 463,
+   "coxa.E": 80,
+   "mao.E": 45,
+   "coxa.D": 14,
+   "pescoco": 5
+  }
+ },
+ "corrigida": {
+  "esticadas": 37771,
+  "esmagadas": 9474,
+  "por_acao": {
+   "Acenar": [
+    1298,
+    110,
+    3718
+   ],
+   "Apontar": [
+    524,
+    188,
+    1359
+   ],
+   "Boca_Abrir": [
+    523,
+    0,
+    8235
+   ],
+   "Cair": [
+    1865,
+    384,
+    5431
+   ],
+   "Caminhar": [
+    271,
+    90,
+    371
+   ],
+   "Cauda_Alegre": [
+    96,
+    125,
+    142
+   ],
+   "Cauda_Balanco": [
+    214,
+    129,
+    147
+   ],
+   "Cauda_Contracao": [
+    39,
+    6,
+    141
+   ],
+   "Cauda_Curiosa": [
+    147,
+    0,
+    119
+   ],
+   "Cauda_Curva": [
+    337,
+    268,
+    170
+   ],
+   "Cauda_Esticar": [
+    105,
+    0,
+    141
+   ],
+   "Cauda_Extensao": [
+    284,
+    20,
+    165
+   ],
+   "Cauda_Irritada": [
+    551,
+    222,
+    149
+   ],
+   "Cauda_Medo": [
+    0,
+    0,
+    67
+   ],
+   "Cauda_Onda": [
+    745,
+    0,
+    142
+   ],
+   "Cauda_Repouso": [
+    0,
+    0,
+    40
+   ],
+   "Comemorar": [
+    1789,
+    622,
+    8235
+   ],
+   "Correr": [
+    344,
+    267,
+    525
+   ],
+   "KQ_Andar": [
+    1046,
+    106,
+    551
+   ],
+   "KQ_Conversar": [
+    11,
+    82,
+    121
+   ],
+   "KQ_Dancar": [
+    157,
+    95,
+    293
+   ],
+   "KQ_Levantar": [
+    1089,
+    205,
+    298
+   ],
+   "KQ_Levar_Golpe": [
+    0,
+    0,
+    35
+   ],
+   "KQ_Mexer": [
+    232,
+    125,
+    190
+   ],
+   "KQ_No_Ar": [
+    6142,
+    1275,
+    414
+   ],
+   "KQ_Parado": [
+    0,
+    0,
+    40
+   ],
+   "KQ_Pousar": [
+    1345,
+    367,
+    608
+   ],
+   "KQ_Sentado": [
+    2993,
+    410,
+    285
+   ],
+   "KQ_Sentar": [
+    1351,
+    228,
+    339
+   ],
+   "KQ_Trotar": [
+    1459,
+    371,
+    545
+   ],
+   "Lingua_Lancar": [
+    510,
+    0,
+    5930
+   ],
+   "O_Acenar": [
+    2496,
+    273,
+    3718
+   ],
+   "O_Agachar": [
+    2511,
+    1384,
+    3718
+   ],
+   "O_Andar": [
+    511,
+    115,
+    3718
+   ],
+   "O_Apontar": [
+    1380,
+    329,
+    3718
+   ],
+   "O_Correr": [
+    255,
+    291,
+    615
+   ],
+   "O_Duvida": [
+    1116,
+    47,
+    3718
+   ],
+   "O_Mostrar": [
+    1828,
+    275,
+    3718
+   ],
+   "O_Pensando": [
+    893,
+    511,
+    3718
+   ],
+   "Parado": [
+    303,
+    12,
+    3718
+   ],
+   "Piscar": [
+    269,
+    12,
+    3718
+   ],
+   "Pose_Apresentacao": [
+    0,
+    3,
+    85
+   ],
+   "Pular": [
+    742,
+    527,
+    458
+   ]
+  },
+  "por_parte": {
+   "cabeca": 7453,
+   "tronco": 7436,
+   "pe.D": 6407,
+   "pe.E": 5035,
+   "canela.D": 3536,
+   "cauda": 2907,
+   "braco.E": 2640,
+   "canela.E": 1121,
+   "braco.D": 629,
+   "mao.D": 463,
+   "coxa.E": 80,
+   "mao.E": 45,
+   "coxa.D": 14,
+   "pescoco": 5
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "referencia": "shoulder.L espelhado em x=-0.07, gaussiana 2,5 cm",
+ "travados": 1547,
+ "variantes": {
+  "F25": {
+   "fracao": 0.25,
+   "destino": "neck e chest",
+   "z_entrada": [
+    1.02,
+    1.06
+   ],
+   "vertices_mudados": 90,
+   "shoulder.R_tirado_max": 0.159,
+   "shoulder.R_tirado_soma": 3.51,
+   "z": [
+    1.037,
+    1.186
+   ]
+  },
+  "F50": {
+   "fracao": 0.5,
+   "destino": "neck e chest",
+   "z_entrada": [
+    1.02,
+    1.06
+   ],
+   "vertices_mudados": 91,
+   "shoulder.R_tirado_max": 0.317,
+   "shoulder.R_tirado_soma": 7.02,
+   "z": [
+    1.037,
+    1.186
+   ]
+  },
+  "F75": {
+   "fracao": 0.75,
+   "destino": "neck e chest",
+   "z_entrada": [
+    1.02,
+    1.06
+   ],
+   "vertices_mudados": 91,
+   "shoulder.R_tirado_max": 0.476,
+   "shoulder.R_tirado_soma": 10.52,
+   "z": [
+    1.037,
+    1.186
+   ]
+  },
+  "F100": {
+   "fracao": 1.0,
+   "destino": "neck e chest",
+   "z_entrada": [
+    1.02,
+    1.06
+   ],
+   "vertices_mudados": 91,
+   "shoulder.R_tirado_max": 0.635,
+   "shoulder.R_tirado_soma": 14.03,
+   "z": [
+    1.037,
+    1.186
+   ]
+  },
+  "F50_alto": {
+   "fracao": 0.5,
+   "destino": "neck e chest",
+   "z_entrada": [
+    1.06,
+    1.1
+   ],
+   "vertices_mudados": 87,
+   "shoulder.R_tirado_max": 0.317,
+   "shoulder.R_tirado_soma": 6.68,
+   "z": [
+    1.064,
+    1.186
+   ]
+  },
+  "F100_alto": {
+   "fracao": 1.0,
+   "destino": "neck e chest",
+   "z_entrada": [
+    1.06,
+    1.1
+   ],
+   "vertices_mudados": 87,
+   "shoulder.R_tirado_max": 0.635,
+   "shoulder.R_tirado_soma": 13.35,
+   "z": [
+    1.064,
+    1.186
+   ]
+  },
+  "F25c": {
+   "fracao": 0.25,
+   "destino": "chest",
+   "z_entrada": [
+    1.02,
+    1.06
+   ],
+   "vertices_mudados": 90,
+   "shoulder.R_tirado_max": 0.159,
+   "shoulder.R_tirado_soma": 3.51,
+   "z": [
+    1.037,
+    1.186
+   ]
+  },
+  "F50c": {
+   "fracao": 0.5,
+   "destino": "chest",
+   "z_entrada": [
+    1.02,
+    1.06
+   ],
+   "vertices_mudados": 91,
+   "shoulder.R_tirado_max": 0.317,
+   "shoulder.R_tirado_soma": 7.02,
+   "z": [
+    1.037,
+    1.186
+   ]
+  },
+  "F100c": {
+   "fracao": 1.0,
+   "destino": "chest",
+   "z_entrada": [
+    1.02,
+    1.06
+   ],
+   "vertices_mudados": 91,
+   "shoulder.R_tirado_max": 0.635,
+   "shoulder.R_tirado_soma": 14.03,
+   "z": [
+    1.037,
+    1.186
+   ]
+  }
+ }
+}

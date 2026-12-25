@@ -1,0 +1,20 @@
+{
+ "vertices": [
+  5394,
+  5394
+ ],
+ "posicoes_iguais": true,
+ "faces_iguais": true,
+ "uv_iguais": true,
+ "material_igual": true,
+ "normais_dif_max_graus": 0.046,
+ "repouso_dif_max_mm": 0.00015,
+ "pesos_cauda_iguais_ao_original": true,
+ "vertices_cauda_mais_thighL": 76,
+ "esses_vertices_iguais_ao_original": true,
+ "max_ossos_por_vertice": 4,
+ "soma_pesos_min_max": [
+  0.9999,
+  1.0007
+ ]
+}

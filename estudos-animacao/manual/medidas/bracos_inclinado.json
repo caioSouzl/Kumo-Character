@@ -1,0 +1,351 @@
+{
+ "sobre": "maior elevação do braço, em graus acima da horizontal, sem entrar mais de 5 mm na cabeça; colunas = 0 frente, 25, 50, 75, 90 lado; teste de 10 em 10 graus acima da horizontal, até 50",
+ "cotovelo 0, braço esquerdo": {
+  "repouso": [
+   30,
+   30,
+   30,
+   30,
+   30
+  ],
+  "cabeça 15° à frente": [
+   10,
+   20,
+   20,
+   20,
+   30
+  ],
+  "cabeça 15° para trás": [
+   40,
+   40,
+   40,
+   30,
+   20
+  ],
+  "cabeça 15° para o lado do braço": [
+   20,
+   20,
+   10,
+   10,
+   10
+  ],
+  "cabeça 15° para o outro lado": [
+   30,
+   40,
+   50,
+   40,
+   40
+  ],
+  "cabeça girada 30° para o braço": [
+   30,
+   30,
+   30,
+   30,
+   30
+  ],
+  "tronco 15° à frente, cabeça firme": [
+   20,
+   30,
+   30,
+   20,
+   20
+  ],
+  "tronco 15° para o lado do braço, cabeça firme": [
+   30,
+   30,
+   30,
+   30,
+   30
+  ]
+ },
+ "cotovelo 0, braço direito": {
+  "repouso": [
+   30,
+   30,
+   30,
+   20,
+   20
+  ],
+  "cabeça 15° à frente": [
+   20,
+   20,
+   30,
+   30,
+   30
+  ],
+  "cabeça 15° para trás": [
+   40,
+   40,
+   30,
+   20,
+   20
+  ],
+  "cabeça 15° para o lado do braço": [
+   20,
+   20,
+   10,
+   0,
+   0
+  ],
+  "cabeça 15° para o outro lado": [
+   40,
+   40,
+   40,
+   40,
+   40
+  ],
+  "cabeça girada 30° para o braço": [
+   30,
+   30,
+   30,
+   30,
+   30
+  ],
+  "tronco 15° à frente, cabeça firme": [
+   20,
+   20,
+   20,
+   20,
+   20
+  ],
+  "tronco 15° para o lado do braço, cabeça firme": [
+   30,
+   30,
+   30,
+   30,
+   30
+  ]
+ },
+ "cotovelo 60, braço esquerdo": {
+  "repouso": [
+   0,
+   0,
+   10,
+   20,
+   20
+  ],
+  "cabeça 15° à frente": [
+   -15,
+   -15,
+   0,
+   10,
+   10
+  ],
+  "cabeça 15° para trás": [
+   10,
+   20,
+   20,
+   30,
+   20
+  ],
+  "cabeça 15° para o lado do braço": [
+   -15,
+   -15,
+   0,
+   0,
+   0
+  ],
+  "cabeça 15° para o outro lado": [
+   0,
+   10,
+   20,
+   30,
+   30
+  ],
+  "cabeça girada 30° para o braço": [
+   0,
+   0,
+   10,
+   20,
+   30
+  ],
+  "tronco 15° à frente, cabeça firme": [
+   0,
+   0,
+   20,
+   20,
+   20
+  ],
+  "tronco 15° para o lado do braço, cabeça firme": [
+   0,
+   0,
+   10,
+   20,
+   20
+  ]
+ },
+ "cotovelo 60, braço direito": {
+  "repouso": [
+   0,
+   0,
+   10,
+   20,
+   20
+  ],
+  "cabeça 15° à frente": [
+   -15,
+   -15,
+   0,
+   10,
+   20
+  ],
+  "cabeça 15° para trás": [
+   10,
+   10,
+   20,
+   20,
+   20
+  ],
+  "cabeça 15° para o lado do braço": [
+   -15,
+   -15,
+   0,
+   0,
+   0
+  ],
+  "cabeça 15° para o outro lado": [
+   0,
+   10,
+   20,
+   30,
+   40
+  ],
+  "cabeça girada 30° para o braço": [
+   0,
+   10,
+   10,
+   20,
+   30
+  ],
+  "tronco 15° à frente, cabeça firme": [
+   -15,
+   0,
+   10,
+   10,
+   20
+  ],
+  "tronco 15° para o lado do braço, cabeça firme": [
+   0,
+   0,
+   10,
+   20,
+   20
+  ]
+ },
+ "cotovelo 90, braço esquerdo": {
+  "repouso": [
+   -15,
+   -15,
+   0,
+   10,
+   20
+  ],
+  "cabeça 15° à frente": [
+   -30,
+   -30,
+   -15,
+   0,
+   10
+  ],
+  "cabeça 15° para trás": [
+   0,
+   10,
+   10,
+   20,
+   20
+  ],
+  "cabeça 15° para o lado do braço": [
+   -30,
+   -30,
+   -15,
+   -15,
+   0
+  ],
+  "cabeça 15° para o outro lado": [
+   -15,
+   0,
+   10,
+   30,
+   30
+  ],
+  "cabeça girada 30° para o braço": [
+   -15,
+   -15,
+   0,
+   10,
+   20
+  ],
+  "tronco 15° à frente, cabeça firme": [
+   -15,
+   -15,
+   0,
+   20,
+   20
+  ],
+  "tronco 15° para o lado do braço, cabeça firme": [
+   -15,
+   -15,
+   0,
+   10,
+   20
+  ]
+ },
+ "cotovelo 90, braço direito": {
+  "repouso": [
+   -15,
+   -15,
+   -15,
+   0,
+   10
+  ],
+  "cabeça 15° à frente": [
+   -30,
+   -30,
+   -15,
+   0,
+   10
+  ],
+  "cabeça 15° para trás": [
+   -15,
+   -15,
+   0,
+   10,
+   10
+  ],
+  "cabeça 15° para o lado do braço": [
+   -30,
+   -30,
+   -30,
+   -15,
+   -15
+  ],
+  "cabeça 15° para o outro lado": [
+   0,
+   0,
+   10,
+   20,
+   30
+  ],
+  "cabeça girada 30° para o braço": [
+   -15,
+   -15,
+   0,
+   10,
+   20
+  ],
+  "tronco 15° à frente, cabeça firme": [
+   -30,
+   -30,
+   -15,
+   10,
+   10
+  ],
+  "tronco 15° para o lado do braço, cabeça firme": [
+   0,
+   -15,
+   0,
+   10,
+   10
+  ]
+ }
+}

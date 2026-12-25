@@ -1,0 +1,46 @@
+{
+ "modo": "pesos",
+ "vertices_livres": 124,
+ "pulados_4_ossos": 0,
+ "Z0": 1.03,
+ "Z1": 0.2,
+ "variante": "hc",
+ "vertices_mudados": 124,
+ "grupos_que_mudaram": [
+  "chest",
+  "neck"
+ ],
+ "peso_de_chest_para_neck_soma": 6.2,
+ "peso_dos_ombros_para_neck_soma": 0.0,
+ "vertices_pulados_ja_com_4_ossos": 0,
+ "head_igual": true,
+ "cauda_igual": true,
+ "frente_igual_(angulo<30)": true,
+ "soma_min_max": [
+  0.9999,
+  1.0007
+ ],
+ "max_ossos": 4,
+ "movel_0.1_a_0.9": {
+  "lados": {
+   "antes": [
+    1.082,
+    1.156
+   ],
+   "depois": [
+    1.063,
+    1.156
+   ]
+  },
+  "tras": {
+   "antes": [
+    1.055,
+    1.156
+   ],
+   "depois": [
+    1.055,
+    1.156
+   ]
+  }
+ }
+}

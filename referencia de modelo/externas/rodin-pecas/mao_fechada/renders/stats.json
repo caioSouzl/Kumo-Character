@@ -1,0 +1,26 @@
+{
+ "model": "referencia de modelo/externas/rodin-pecas/mao_fechada/base_basic_pbr.glb",
+ "meshes": [
+  {
+   "name": "model",
+   "vertices": 4732,
+   "faces": 8966,
+   "face_sides": {
+    "3": 8966
+   },
+   "non_manifold_edges": 492
+  }
+ ],
+ "bbox": [
+  [
+   -0.8200920224189758,
+   -0.465069979429245,
+   -0.9417269825935364
+  ],
+  [
+   0.8214390277862549,
+   0.46483394503593445,
+   0.9463080167770386
+  ]
+ ]
+}

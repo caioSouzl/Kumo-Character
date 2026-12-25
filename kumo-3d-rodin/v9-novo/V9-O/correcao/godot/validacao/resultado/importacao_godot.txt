@@ -1,0 +1,12 @@
+; Configuração de importação do glb no Godot 4.4 (arquivo <cena>.glb.import, seção [params])
+; usada na validação. As duas linhas abaixo são necessárias para o Godot reproduzir o Blender.
+animation/fps=24
+_subresources={
+"nodes": {
+"PATH:AnimationPlayer": {
+"optimizer/enabled": false
+}
+}
+}
+; No editor: selecione o .glb > Importação > Avançado > AnimationPlayer > desmarque Optimizer;
+; e em Importação > Animation > FPS = 24. Depois clique em Reimportar.

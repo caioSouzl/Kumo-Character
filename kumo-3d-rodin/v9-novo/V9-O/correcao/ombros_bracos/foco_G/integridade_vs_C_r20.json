@@ -1,0 +1,49 @@
+{
+ "co_igual": true,
+ "edges_igual": true,
+ "faces_igual": true,
+ "uv_igual": true,
+ "sk_igual": true,
+ "materiais_igual": true,
+ "modificadores_igual": true,
+ "sk_meta_igual": true,
+ "drivers_igual": true,
+ "ossos_igual": true,
+ "constraints_igual": true,
+ "acoes_igual": true,
+ "grupos_mudados": {
+  "shoulder.L": {
+   "vertices": 4,
+   "maior_diferenca": 0.122
+  },
+  "upper_arm.L": {
+   "vertices": 4,
+   "maior_diferenca": 0.122
+  }
+ },
+ "vertices_mudados": 4,
+ "vertices_mudados_z": [
+  1.004,
+  1.024
+ ],
+ "cauda_igual": true,
+ "thigh.L": {
+  "vertices": 345,
+  "iguais": true
+ },
+ "head_igual": true,
+ "shoulder.L_igual": false,
+ "shoulder.R_igual": true,
+ "upper_arm.L_igual": false,
+ "upper_arm.R_igual": true,
+ "max_ossos_por_vertice": {
+  "e1e5": 5,
+  "copia": 5,
+  "copia_peso_acima_1e-4": 4
+ },
+ "soma_pesos": [
+  0.9999,
+  1.0007
+ ],
+ "tudo_igual_fora_pesos_chest_neck": false
+}

@@ -1,0 +1,90 @@
+{
+ "Caminhar": {
+  "quadros": [
+   0,
+   24
+  ],
+  "loop": true,
+  "pico_cima_baixo_graus": 3.6,
+  "pico_lados_graus": 3.5,
+  "cauda_z_min_m": 0.223,
+  "loop_ponta_mm": 1.6
+ },
+ "Correr": {
+  "quadros": [
+   0,
+   16
+  ],
+  "loop": true,
+  "pico_cima_baixo_graus": 7.5,
+  "pico_lados_graus": 7.6,
+  "cauda_z_min_m": 0.137,
+  "loop_ponta_mm": 9.5
+ },
+ "Pular": {
+  "quadros": [
+   0,
+   36
+  ],
+  "loop": false,
+  "pico_cima_baixo_graus": 40.1,
+  "pico_lados_graus": 0.0,
+  "cauda_z_min_m": 0.038,
+  "loop_ponta_mm": null
+ },
+ "Comemorar": {
+  "quadros": [
+   0,
+   36
+  ],
+  "loop": false,
+  "pico_cima_baixo_graus": 17.0,
+  "pico_lados_graus": 0.0,
+  "cauda_z_min_m": 0.147,
+  "loop_ponta_mm": null
+ },
+ "Cair": {
+  "quadros": [
+   0,
+   24
+  ],
+  "loop": true,
+  "pico_cima_baixo_graus": 0.0,
+  "pico_lados_graus": 0.0,
+  "cauda_z_min_m": 0.396,
+  "loop_ponta_mm": 0.0
+ },
+ "Acenar": {
+  "quadros": [
+   0,
+   48
+  ],
+  "loop": true,
+  "pico_cima_baixo_graus": 0.0,
+  "pico_lados_graus": 0.0,
+  "cauda_z_min_m": 0.243,
+  "loop_ponta_mm": 0.0
+ },
+ "Apontar": {
+  "quadros": [
+   0,
+   30
+  ],
+  "loop": false,
+  "pico_cima_baixo_graus": 0.7,
+  "pico_lados_graus": 0.7,
+  "cauda_z_min_m": 0.267,
+  "loop_ponta_mm": null
+ },
+ "Parado": {
+  "quadros": [
+   0,
+   48
+  ],
+  "loop": true,
+  "pico_cima_baixo_graus": 0.1,
+  "pico_lados_graus": 0.1,
+  "cauda_z_min_m": 0.244,
+  "loop_ponta_mm": 0.0
+ }
+}

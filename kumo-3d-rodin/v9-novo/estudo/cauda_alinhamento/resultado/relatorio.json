@@ -1,0 +1,18 @@
+{
+ "eixo_graus": 9.7,
+ "eixo_c": -0.127,
+ "S_GIRO": 0.16,
+ "L_CURVA": 0.45,
+ "rho": 0.16,
+ "delta0_graus": 52.55,
+ "c_lateral_m": -0.0893,
+ "translacao_espiral_m": [
+  -0.2743,
+  0.1684,
+  -0.0021
+ ],
+ "raiz_erguida_graus": 16,
+ "sinal_esticar": 1,
+ "triangulos": 10716,
+ "max_ossos_por_vertice": 4
+}

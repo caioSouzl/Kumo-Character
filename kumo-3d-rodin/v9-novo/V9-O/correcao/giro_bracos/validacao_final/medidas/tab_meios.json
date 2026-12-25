@@ -1,0 +1,918 @@
+{
+ "G25": {
+  "quadros": 1037,
+  "limpos": 395,
+  "mais de 15 mm": 642,
+  "mais de 40 mm": 544,
+  "por parte": {
+   "braco": 0,
+   "antebraco": 584,
+   "mao": 408
+  },
+  "por alvo": {
+   "tronco": 557,
+   "cabeça": 85,
+   "perna": 95,
+   "cauda": 0,
+   "outro braço": 34
+  },
+  "axila >15 mm": {
+   "E": 582,
+   "D": 331
+  },
+  "acoes": {
+   "Acenar": {
+    "quadros": 48,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     0,
+     0
+    ]
+   },
+   "Apontar": {
+    "quadros": 30,
+    "entra": 7,
+    "pior_mm": 49,
+    "soma_mm": 235,
+    "axila": [
+     7,
+     22
+    ],
+    "tronco": [
+     7,
+     49
+    ]
+   },
+   "Cair": {
+    "quadros": 24,
+    "entra": 8,
+    "pior_mm": 65,
+    "soma_mm": 422,
+    "axila": [
+     0,
+     8
+    ],
+    "cabeça": [
+     8,
+     65
+    ]
+   },
+   "Caminhar": {
+    "quadros": 24,
+    "entra": 14,
+    "pior_mm": 62,
+    "soma_mm": 724,
+    "axila": [
+     24,
+     0
+    ],
+    "tronco": [
+     14,
+     62
+    ]
+   },
+   "Comemorar": {
+    "quadros": 36,
+    "entra": 16,
+    "pior_mm": 82,
+    "soma_mm": 885,
+    "axila": [
+     7,
+     12
+    ],
+    "tronco": [
+     7,
+     82
+    ],
+    "cabeça": [
+     9,
+     56
+    ]
+   },
+   "Correr": {
+    "quadros": 16,
+    "entra": 10,
+    "pior_mm": 68,
+    "soma_mm": 573,
+    "axila": [
+     16,
+     0
+    ],
+    "tronco": [
+     10,
+     68
+    ],
+    "perna": [
+     6,
+     50
+    ]
+   },
+   "KQ_Andar": {
+    "quadros": 31,
+    "entra": 12,
+    "pior_mm": 65,
+    "soma_mm": 519,
+    "axila": [
+     12,
+     3
+    ],
+    "tronco": [
+     12,
+     65
+    ]
+   },
+   "KQ_Conversar": {
+    "quadros": 70,
+    "entra": 70,
+    "pior_mm": 186,
+    "soma_mm": 10930,
+    "axila": [
+     70,
+     64
+    ],
+    "tronco": [
+     70,
+     186
+    ],
+    "perna": [
+     2,
+     59
+    ],
+    "outro braço": [
+     14,
+     178
+    ]
+   },
+   "KQ_Dancar": {
+    "quadros": 24,
+    "entra": 22,
+    "pior_mm": 59,
+    "soma_mm": 950,
+    "axila": [
+     8,
+     0
+    ],
+    "tronco": [
+     22,
+     59
+    ],
+    "perna": [
+     13,
+     49
+    ]
+   },
+   "KQ_Levantar": {
+    "quadros": 25,
+    "entra": 25,
+    "pior_mm": 180,
+    "soma_mm": 2718,
+    "axila": [
+     24,
+     12
+    ],
+    "tronco": [
+     25,
+     180
+    ],
+    "perna": [
+     7,
+     84
+    ],
+    "outro braço": [
+     8,
+     180
+    ]
+   },
+   "KQ_Levar_Golpe": {
+    "quadros": 10,
+    "entra": 10,
+    "pior_mm": 65,
+    "soma_mm": 525,
+    "axila": [
+     10,
+     0
+    ],
+    "tronco": [
+     10,
+     65
+    ]
+   },
+   "KQ_Mexer": {
+    "quadros": 48,
+    "entra": 48,
+    "pior_mm": 184,
+    "soma_mm": 4707,
+    "axila": [
+     48,
+     0
+    ],
+    "tronco": [
+     48,
+     184
+    ]
+   },
+   "KQ_No_Ar": {
+    "quadros": 60,
+    "entra": 60,
+    "pior_mm": 151,
+    "soma_mm": 7597,
+    "axila": [
+     60,
+     60
+    ],
+    "tronco": [
+     60,
+     151
+    ]
+   },
+   "KQ_Parado": {
+    "quadros": 60,
+    "entra": 60,
+    "pior_mm": 63,
+    "soma_mm": 2924,
+    "axila": [
+     60,
+     0
+    ],
+    "tronco": [
+     60,
+     63
+    ]
+   },
+   "KQ_Pousar": {
+    "quadros": 30,
+    "entra": 30,
+    "pior_mm": 181,
+    "soma_mm": 4219,
+    "axila": [
+     30,
+     21
+    ],
+    "tronco": [
+     30,
+     181
+    ],
+    "perna": [
+     3,
+     82
+    ],
+    "outro braço": [
+     12,
+     180
+    ]
+   },
+   "KQ_Sentado": {
+    "quadros": 40,
+    "entra": 40,
+    "pior_mm": 87,
+    "soma_mm": 3146,
+    "axila": [
+     40,
+     0
+    ],
+    "tronco": [
+     40,
+     87
+    ],
+    "perna": [
+     40,
+     67
+    ]
+   },
+   "KQ_Sentar": {
+    "quadros": 31,
+    "entra": 31,
+    "pior_mm": 154,
+    "soma_mm": 2513,
+    "axila": [
+     23,
+     10
+    ],
+    "tronco": [
+     31,
+     154
+    ],
+    "perna": [
+     23,
+     91
+    ]
+   },
+   "KQ_Trotar": {
+    "quadros": 21,
+    "entra": 21,
+    "pior_mm": 166,
+    "soma_mm": 3043,
+    "axila": [
+     21,
+     13
+    ],
+    "tronco": [
+     21,
+     166
+    ]
+   },
+   "O_Acenar": {
+    "quadros": 48,
+    "entra": 23,
+    "pior_mm": 59,
+    "soma_mm": 917,
+    "axila": [
+     0,
+     48
+    ],
+    "cabeça": [
+     23,
+     59
+    ]
+   },
+   "O_Agachar": {
+    "quadros": 48,
+    "entra": 16,
+    "pior_mm": 51,
+    "soma_mm": 592,
+    "axila": [
+     16,
+     30
+    ],
+    "tronco": [
+     16,
+     51
+    ]
+   },
+   "O_Andar": {
+    "quadros": 24,
+    "entra": 9,
+    "pior_mm": 41,
+    "soma_mm": 270,
+    "axila": [
+     11,
+     0
+    ],
+    "tronco": [
+     9,
+     41
+    ]
+   },
+   "O_Apontar": {
+    "quadros": 36,
+    "entra": 11,
+    "pior_mm": 57,
+    "soma_mm": 504,
+    "axila": [
+     12,
+     26
+    ],
+    "tronco": [
+     11,
+     57
+    ]
+   },
+   "O_Correr": {
+    "quadros": 16,
+    "entra": 3,
+    "pior_mm": 26,
+    "soma_mm": 68,
+    "axila": [
+     8,
+     0
+    ],
+    "tronco": [
+     3,
+     26
+    ]
+   },
+   "O_Duvida": {
+    "quadros": 48,
+    "entra": 13,
+    "pior_mm": 66,
+    "soma_mm": 657,
+    "axila": [
+     15,
+     2
+    ],
+    "tronco": [
+     13,
+     66
+    ]
+   },
+   "O_Mostrar": {
+    "quadros": 44,
+    "entra": 7,
+    "pior_mm": 61,
+    "soma_mm": 383,
+    "axila": [
+     7,
+     0
+    ],
+    "tronco": [
+     7,
+     61
+    ]
+   },
+   "O_Pensando": {
+    "quadros": 60,
+    "entra": 57,
+    "pior_mm": 59,
+    "soma_mm": 2122,
+    "axila": [
+     13,
+     0
+    ],
+    "tronco": [
+     12,
+     59
+    ],
+    "cabeça": [
+     45,
+     49
+    ]
+   },
+   "Parado": {
+    "quadros": 48,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     14,
+     0
+    ]
+   },
+   "Pose_Apresentacao": {
+    "quadros": 1,
+    "entra": 1,
+    "pior_mm": 84,
+    "soma_mm": 84,
+    "axila": [
+     1,
+     0
+    ],
+    "tronco": [
+     1,
+     84
+    ],
+    "perna": [
+     1,
+     50
+    ]
+   },
+   "Pular": {
+    "quadros": 36,
+    "entra": 18,
+    "pior_mm": 75,
+    "soma_mm": 983,
+    "axila": [
+     25,
+     0
+    ],
+    "tronco": [
+     18,
+     75
+    ]
+   }
+  }
+ },
+ "g1": {
+  "quadros": 1037,
+  "limpos": 578,
+  "mais de 15 mm": 459,
+  "mais de 40 mm": 399,
+  "por parte": {
+   "braco": 9,
+   "antebraco": 402,
+   "mao": 417
+  },
+  "por alvo": {
+   "tronco": 337,
+   "cabeça": 124,
+   "perna": 50,
+   "cauda": 0,
+   "outro braço": 30
+  },
+  "axila >15 mm": {
+   "E": 254,
+   "D": 318
+  },
+  "acoes": {
+   "Acenar": {
+    "quadros": 48,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     0,
+     0
+    ]
+   },
+   "Apontar": {
+    "quadros": 30,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     0,
+     22
+    ]
+   },
+   "Cair": {
+    "quadros": 24,
+    "entra": 11,
+    "pior_mm": 80,
+    "soma_mm": 705,
+    "axila": [
+     15,
+     8
+    ],
+    "cabeça": [
+     11,
+     80
+    ]
+   },
+   "Caminhar": {
+    "quadros": 24,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     0,
+     0
+    ]
+   },
+   "Comemorar": {
+    "quadros": 36,
+    "entra": 14,
+    "pior_mm": 72,
+    "soma_mm": 729,
+    "axila": [
+     14,
+     1
+    ],
+    "tronco": [
+     3,
+     41
+    ],
+    "cabeça": [
+     11,
+     72
+    ]
+   },
+   "Correr": {
+    "quadros": 16,
+    "entra": 5,
+    "pior_mm": 31,
+    "soma_mm": 138,
+    "axila": [
+     2,
+     0
+    ],
+    "tronco": [
+     5,
+     31
+    ]
+   },
+   "KQ_Andar": {
+    "quadros": 31,
+    "entra": 12,
+    "pior_mm": 69,
+    "soma_mm": 523,
+    "axila": [
+     2,
+     9
+    ],
+    "tronco": [
+     12,
+     69
+    ],
+    "perna": [
+     3,
+     31
+    ]
+   },
+   "KQ_Conversar": {
+    "quadros": 70,
+    "entra": 70,
+    "pior_mm": 184,
+    "soma_mm": 10924,
+    "axila": [
+     44,
+     70
+    ],
+    "tronco": [
+     70,
+     184
+    ],
+    "outro braço": [
+     8,
+     170
+    ]
+   },
+   "KQ_Dancar": {
+    "quadros": 24,
+    "entra": 16,
+    "pior_mm": 82,
+    "soma_mm": 858,
+    "axila": [
+     0,
+     8
+    ],
+    "tronco": [
+     16,
+     82
+    ],
+    "perna": [
+     7,
+     57
+    ]
+   },
+   "KQ_Levantar": {
+    "quadros": 25,
+    "entra": 22,
+    "pior_mm": 185,
+    "soma_mm": 2784,
+    "axila": [
+     8,
+     20
+    ],
+    "tronco": [
+     22,
+     185
+    ],
+    "perna": [
+     4,
+     73
+    ],
+    "outro braço": [
+     9,
+     169
+    ]
+   },
+   "KQ_Levar_Golpe": {
+    "quadros": 10,
+    "entra": 1,
+    "pior_mm": 36,
+    "soma_mm": 36,
+    "axila": [
+     0,
+     2
+    ],
+    "cabeça": [
+     1,
+     36
+    ]
+   },
+   "KQ_Mexer": {
+    "quadros": 48,
+    "entra": 27,
+    "pior_mm": 186,
+    "soma_mm": 3146,
+    "axila": [
+     28,
+     0
+    ],
+    "tronco": [
+     27,
+     186
+    ]
+   },
+   "KQ_No_Ar": {
+    "quadros": 60,
+    "entra": 60,
+    "pior_mm": 137,
+    "soma_mm": 7352,
+    "axila": [
+     60,
+     60
+    ],
+    "tronco": [
+     60,
+     137
+    ]
+   },
+   "KQ_Parado": {
+    "quadros": 60,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     0,
+     0
+    ]
+   },
+   "KQ_Pousar": {
+    "quadros": 30,
+    "entra": 26,
+    "pior_mm": 184,
+    "soma_mm": 3728,
+    "axila": [
+     24,
+     25
+    ],
+    "tronco": [
+     26,
+     184
+    ],
+    "perna": [
+     3,
+     78
+    ],
+    "outro braço": [
+     13,
+     171
+    ]
+   },
+   "KQ_Sentado": {
+    "quadros": 40,
+    "entra": 40,
+    "pior_mm": 97,
+    "soma_mm": 3683,
+    "axila": [
+     0,
+     10
+    ],
+    "tronco": [
+     40,
+     97
+    ],
+    "perna": [
+     20,
+     38
+    ]
+   },
+   "KQ_Sentar": {
+    "quadros": 31,
+    "entra": 27,
+    "pior_mm": 150,
+    "soma_mm": 2667,
+    "axila": [
+     3,
+     25
+    ],
+    "tronco": [
+     27,
+     150
+    ],
+    "perna": [
+     12,
+     70
+    ]
+   },
+   "KQ_Trotar": {
+    "quadros": 21,
+    "entra": 21,
+    "pior_mm": 163,
+    "soma_mm": 3024,
+    "axila": [
+     21,
+     21
+    ],
+    "tronco": [
+     21,
+     163
+    ],
+    "cabeça": [
+     2,
+     25
+    ]
+   },
+   "O_Acenar": {
+    "quadros": 48,
+    "entra": 48,
+    "pior_mm": 82,
+    "soma_mm": 2409,
+    "axila": [
+     0,
+     0
+    ],
+    "cabeça": [
+     48,
+     82
+    ]
+   },
+   "O_Agachar": {
+    "quadros": 48,
+    "entra": 6,
+    "pior_mm": 64,
+    "soma_mm": 209,
+    "axila": [
+     19,
+     28
+    ],
+    "cabeça": [
+     6,
+     64
+    ]
+   },
+   "O_Andar": {
+    "quadros": 24,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     0,
+     0
+    ]
+   },
+   "O_Apontar": {
+    "quadros": 36,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     2,
+     0
+    ]
+   },
+   "O_Correr": {
+    "quadros": 16,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     0,
+     0
+    ]
+   },
+   "O_Duvida": {
+    "quadros": 48,
+    "entra": 2,
+    "pior_mm": 28,
+    "soma_mm": 50,
+    "axila": [
+     5,
+     6
+    ],
+    "tronco": [
+     2,
+     28
+    ]
+   },
+   "O_Mostrar": {
+    "quadros": 44,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     2,
+     2
+    ]
+   },
+   "O_Pensando": {
+    "quadros": 60,
+    "entra": 45,
+    "pior_mm": 58,
+    "soma_mm": 2090,
+    "axila": [
+     2,
+     0
+    ],
+    "cabeça": [
+     45,
+     58
+    ]
+   },
+   "Parado": {
+    "quadros": 48,
+    "entra": 0,
+    "pior_mm": 0,
+    "soma_mm": 0,
+    "axila": [
+     0,
+     0
+    ]
+   },
+   "Pose_Apresentacao": {
+    "quadros": 1,
+    "entra": 1,
+    "pior_mm": 58,
+    "soma_mm": 58,
+    "axila": [
+     1,
+     1
+    ],
+    "tronco": [
+     1,
+     58
+    ],
+    "perna": [
+     1,
+     27
+    ]
+   },
+   "Pular": {
+    "quadros": 36,
+    "entra": 5,
+    "pior_mm": 40,
+    "soma_mm": 151,
+    "axila": [
+     2,
+     0
+    ],
+    "tronco": [
+     5,
+     40
+    ]
+   }
+  }
+ }
+}

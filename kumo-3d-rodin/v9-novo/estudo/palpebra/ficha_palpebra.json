@@ -1,0 +1,61 @@
+{
+ "perfil_t": [
+  0.0,
+  0.2,
+  0.4,
+  0.55,
+  0.7,
+  0.85,
+  1.0
+ ],
+ "perfil_h": [
+  0.07,
+  0.04,
+  0.05,
+  0.09,
+  0.14,
+  0.2,
+  0.29
+ ],
+ "regra": "pele real do olho, dobrada em cima quando aberta",
+ "olhos": {
+  "L": {
+   "centro": [
+    0.0576,
+    -0.0475,
+    1.4546
+   ],
+   "raio": 0.2714,
+   "folga_m": 0.01,
+   "abrir_graus": [
+    72.0,
+    68.0,
+    43.7,
+    21.3
+   ],
+   "abrir_baixo_graus": 16.3,
+   "canto_de_dentro": "min"
+  },
+  "R": {
+   "centro": [
+    -0.2577,
+    -0.0678,
+    1.4519
+   ],
+   "raio": 0.2598,
+   "folga_m": 0.009,
+   "abrir_graus": [
+    79.1,
+    75.1,
+    48.1,
+    23.0
+   ],
+   "abrir_baixo_graus": 17.6,
+   "canto_de_dentro": "max"
+  }
+ },
+ "fora_da_pele_q1": 1,
+ "fora_da_pele_q2": 57,
+ "fora_da_pele_q3": 67,
+ "triangulos": 10716
+}

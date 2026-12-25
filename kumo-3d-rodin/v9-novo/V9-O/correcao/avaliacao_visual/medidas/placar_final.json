@@ -1,0 +1,204 @@
+{
+ "acoes": {
+  "Acenar": {
+   "gesto": "G25",
+   "silhueta": "igual",
+   "distancia": "igual",
+   "transicao": "igual"
+  },
+  "Apontar": {
+   "gesto": "igual x",
+   "silhueta": "igual",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "Cair": {
+   "gesto": "igual",
+   "silhueta": "G25",
+   "distancia": "G25 x",
+   "transicao": "igual"
+  },
+  "Caminhar": {
+   "gesto": "Corrigida",
+   "silhueta": "igual",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "Comemorar": {
+   "gesto": "G25",
+   "silhueta": "G25",
+   "distancia": "igual x",
+   "transicao": "Corrigida"
+  },
+  "Correr": {
+   "gesto": "Corrigida",
+   "silhueta": "igual",
+   "distancia": "Corrigida x",
+   "transicao": "Corrigida"
+  },
+  "KQ_Andar": {
+   "gesto": "Corrigida",
+   "silhueta": "igual",
+   "distancia": "Corrigida x",
+   "transicao": "G25"
+  },
+  "KQ_Conversar": {
+   "gesto": "igual x",
+   "silhueta": "igual x",
+   "distancia": "igual x",
+   "transicao": "Corrigida x"
+  },
+  "KQ_Dancar": {
+   "gesto": "Corrigida",
+   "silhueta": "igual x",
+   "distancia": "Corrigida x",
+   "transicao": "Corrigida"
+  },
+  "KQ_Levantar": {
+   "gesto": "igual",
+   "silhueta": "G25 x",
+   "distancia": "Corrigida x",
+   "transicao": "Corrigida x"
+  },
+  "KQ_Levar_Golpe": {
+   "gesto": "Corrigida",
+   "silhueta": "igual",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "KQ_Mexer": {
+   "gesto": "Corrigida",
+   "silhueta": "igual",
+   "distancia": "Corrigida x",
+   "transicao": "Corrigida"
+  },
+  "KQ_No_Ar": {
+   "gesto": "igual",
+   "silhueta": "igual x",
+   "distancia": "igual x",
+   "transicao": "Corrigida x"
+  },
+  "KQ_Parado": {
+   "gesto": "Corrigida",
+   "silhueta": "igual",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "KQ_Pousar": {
+   "gesto": "igual",
+   "silhueta": "igual x",
+   "distancia": "Corrigida x",
+   "transicao": "Corrigida x"
+  },
+  "KQ_Sentado": {
+   "gesto": "igual",
+   "silhueta": "Corrigida",
+   "distancia": "igual x",
+   "transicao": "igual x"
+  },
+  "KQ_Sentar": {
+   "gesto": "igual",
+   "silhueta": "G25",
+   "distancia": "Corrigida x",
+   "transicao": "Corrigida x"
+  },
+  "KQ_Trotar": {
+   "gesto": "igual",
+   "silhueta": "G25 x",
+   "distancia": "igual x",
+   "transicao": "Corrigida x"
+  },
+  "O_Acenar": {
+   "gesto": "G25",
+   "silhueta": "G25",
+   "distancia": "G25 x",
+   "transicao": "G25"
+  },
+  "O_Agachar": {
+   "gesto": "igual",
+   "silhueta": "igual",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "O_Andar": {
+   "gesto": "Corrigida",
+   "silhueta": "igual",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "O_Apontar": {
+   "gesto": "igual x",
+   "silhueta": "Corrigida",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "O_Correr": {
+   "gesto": "igual",
+   "silhueta": "igual",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "O_Duvida": {
+   "gesto": "igual",
+   "silhueta": "G25",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "O_Mostrar": {
+   "gesto": "igual",
+   "silhueta": "igual",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "O_Pensando": {
+   "gesto": "igual",
+   "silhueta": "G25",
+   "distancia": "Corrigida x",
+   "transicao": "Corrigida"
+  },
+  "Parado": {
+   "gesto": "Corrigida",
+   "silhueta": "igual",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  },
+  "Pose_Apresentacao": {
+   "gesto": "Corrigida",
+   "silhueta": "Corrigida x",
+   "distancia": "igual x",
+   "transicao": "Corrigida x"
+  },
+  "Pular": {
+   "gesto": "igual",
+   "silhueta": "igual",
+   "distancia": "Corrigida",
+   "transicao": "Corrigida"
+  }
+ },
+ "contagem": {
+  "gesto": {
+   "G25": 3,
+   "Corrigida": 10,
+   "igual": 16,
+   "reprovam": 3
+  },
+  "silhueta": {
+   "G25": 8,
+   "Corrigida": 3,
+   "igual": 18,
+   "reprovam": 7
+  },
+  "distancia": {
+   "G25": 2,
+   "Corrigida": 20,
+   "igual": 7,
+   "reprovam": 16
+  },
+  "transicao": {
+   "G25": 2,
+   "Corrigida": 24,
+   "igual": 3,
+   "reprovam": 8
+  }
+ }
+}

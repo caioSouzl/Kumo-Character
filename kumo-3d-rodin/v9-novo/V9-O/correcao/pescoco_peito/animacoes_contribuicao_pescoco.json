@@ -1,0 +1,134 @@
+{
+ "original": {
+  "KQ_Trotar": {
+   "max_%_com_pescoco": 116.9,
+   "max_%_pescoco_zerado": 97.5,
+   "arestas>30%_com": 425,
+   "arestas>30%_zerado": 111
+  },
+  "Lingua_Lancar": {
+   "max_%_com_pescoco": 116.9,
+   "max_%_pescoco_zerado": 97.5,
+   "arestas>30%_com": 1484,
+   "arestas>30%_zerado": 364
+  },
+  "KQ_Pousar": {
+   "max_%_com_pescoco": 118.8,
+   "max_%_pescoco_zerado": 123.7,
+   "arestas>30%_com": 280,
+   "arestas>30%_zerado": 249
+  },
+  "KQ_Levantar": {
+   "max_%_com_pescoco": 124.1,
+   "max_%_pescoco_zerado": 125.0,
+   "arestas>30%_com": 77,
+   "arestas>30%_zerado": 75
+  },
+  "KQ_Levar_Golpe": {
+   "max_%_com_pescoco": 41.2,
+   "max_%_pescoco_zerado": 37.9,
+   "arestas>30%_com": 8,
+   "arestas>30%_zerado": 6
+  },
+  "O_Mostrar": {
+   "max_%_com_pescoco": 24.7,
+   "max_%_pescoco_zerado": 25.9,
+   "arestas>30%_com": 0,
+   "arestas>30%_zerado": 0
+  },
+  "O_Duvida": {
+   "max_%_com_pescoco": 38.6,
+   "max_%_pescoco_zerado": 38.6,
+   "arestas>30%_com": 12,
+   "arestas>30%_zerado": 15
+  }
+ },
+ "e1e5": {
+  "KQ_Trotar": {
+   "max_%_com_pescoco": 116.0,
+   "max_%_pescoco_zerado": 62.3,
+   "arestas>30%_com": 998,
+   "arestas>30%_zerado": 448
+  },
+  "Lingua_Lancar": {
+   "max_%_com_pescoco": 116.0,
+   "max_%_pescoco_zerado": 62.3,
+   "arestas>30%_com": 2940,
+   "arestas>30%_zerado": 1372
+  },
+  "KQ_Pousar": {
+   "max_%_com_pescoco": 89.7,
+   "max_%_pescoco_zerado": 89.6,
+   "arestas>30%_com": 681,
+   "arestas>30%_zerado": 656
+  },
+  "KQ_Levantar": {
+   "max_%_com_pescoco": 52.5,
+   "max_%_pescoco_zerado": 52.5,
+   "arestas>30%_com": 56,
+   "arestas>30%_zerado": 64
+  },
+  "KQ_Levar_Golpe": {
+   "max_%_com_pescoco": 35.6,
+   "max_%_pescoco_zerado": 35.6,
+   "arestas>30%_com": 12,
+   "arestas>30%_zerado": 13
+  },
+  "O_Mostrar": {
+   "max_%_com_pescoco": 102.7,
+   "max_%_pescoco_zerado": 102.7,
+   "arestas>30%_com": 195,
+   "arestas>30%_zerado": 177
+  },
+  "O_Duvida": {
+   "max_%_com_pescoco": 107.5,
+   "max_%_pescoco_zerado": 107.5,
+   "arestas>30%_com": 212,
+   "arestas>30%_zerado": 277
+  }
+ },
+ "teste_hc": {
+  "KQ_Trotar": {
+   "max_%_com_pescoco": 107.5,
+   "max_%_pescoco_zerado": 62.3,
+   "arestas>30%_com": 937,
+   "arestas>30%_zerado": 448
+  },
+  "Lingua_Lancar": {
+   "max_%_com_pescoco": 107.5,
+   "max_%_pescoco_zerado": 62.3,
+   "arestas>30%_com": 2856,
+   "arestas>30%_zerado": 1372
+  },
+  "KQ_Pousar": {
+   "max_%_com_pescoco": 89.7,
+   "max_%_pescoco_zerado": 89.6,
+   "arestas>30%_com": 624,
+   "arestas>30%_zerado": 656
+  },
+  "KQ_Levantar": {
+   "max_%_com_pescoco": 52.5,
+   "max_%_pescoco_zerado": 52.5,
+   "arestas>30%_com": 51,
+   "arestas>30%_zerado": 64
+  },
+  "KQ_Levar_Golpe": {
+   "max_%_com_pescoco": 35.6,
+   "max_%_pescoco_zerado": 35.6,
+   "arestas>30%_com": 13,
+   "arestas>30%_zerado": 13
+  },
+  "O_Mostrar": {
+   "max_%_com_pescoco": 102.7,
+   "max_%_pescoco_zerado": 102.7,
+   "arestas>30%_com": 177,
+   "arestas>30%_zerado": 177
+  },
+  "O_Duvida": {
+   "max_%_com_pescoco": 107.5,
+   "max_%_pescoco_zerado": 107.5,
+   "arestas>30%_com": 224,
+   "arestas>30%_zerado": 277
+  }
+ }
+}

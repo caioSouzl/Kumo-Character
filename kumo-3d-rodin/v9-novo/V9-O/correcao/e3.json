@@ -1,0 +1,18 @@
+{
+ "vertices_refeitos": 785,
+ "cortados_para_4_ossos": 6,
+ "antes": {
+  "head_no_tronco_z<1": 0,
+  "vertices_dominados_por_neck": 28
+ },
+ "depois": {
+  "head_no_tronco_z<1": 0,
+  "vertices_dominados_por_neck": 101
+ },
+ "soma_min_max": [
+  0.9999,
+  1.0007
+ ],
+ "cauda_igual": true,
+ "max_ossos": 4
+}

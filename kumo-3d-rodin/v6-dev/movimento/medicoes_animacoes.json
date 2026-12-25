@@ -1,0 +1,90 @@
+{
+ "Caminhar": {
+  "quadros": 24,
+  "segundos": 1.0,
+  "passo_m": 0.18,
+  "velocidade_m_s": 0.36,
+  "pe_no_apoio_erro_mm": 0.0,
+  "pe_longe_do_controle_mm": 2.8,
+  "loop_fecha": true
+ },
+ "Correr": {
+  "quadros": 16,
+  "segundos": 0.67,
+  "passo_m": 0.26,
+  "velocidade_m_s": 0.78,
+  "pe_no_apoio_erro_mm": 0.0,
+  "pe_longe_do_controle_mm": 2.2,
+  "loop_fecha": true
+ },
+ "Pular": {
+  "quadros": 36,
+  "segundos": 1.5,
+  "altura_m": 0.4,
+  "altura_pe_por_quadro": [
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.106,
+   0.125,
+   0.176,
+   0.221,
+   0.302,
+   0.39,
+   0.472,
+   0.539,
+   0.584,
+   0.6,
+   0.598,
+   0.586,
+   0.559,
+   0.51,
+   0.437,
+   0.348,
+   0.257,
+   0.18,
+   0.124,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ]
+ },
+ "euler_para_quaternio": {
+  "Boca_Abrir": [
+   "jaw"
+  ],
+  "Lingua_Lancar": [
+   "jaw"
+  ],
+  "Pose_Apresentacao": [
+   "upper_arm.L",
+   "thigh.L",
+   "upper_arm.R",
+   "thigh.R"
+  ]
+ },
+ "emenda_inclinacao_max": {
+  "Caminhar": 0.0,
+  "Correr": 0.0
+ },
+ "Boca_Abrir_mandibula_graus": [
+  0.0,
+  29.7,
+  32.0,
+  32.0,
+  25.7,
+  0.0
+ ]
+}

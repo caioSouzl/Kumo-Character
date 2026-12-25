@@ -1,0 +1,877 @@
+{
+ "repouso_cruzando": {
+  "cabeca-cabeca": 7,
+  "mao.E-mao.E": 32
+ },
+ "pares": {
+  "cabeca-tronco": {
+   "tipo": "partes distantes",
+   "cruzam": 88,
+   "fundo_15": 88,
+   "fundo_max": 81
+  },
+  "cabeca-braco.D": {
+   "tipo": "partes distantes",
+   "cruzam": 11,
+   "fundo_15": 25,
+   "fundo_max": 49
+  },
+  "cabeca-antebraco.E": {
+   "tipo": "partes distantes",
+   "cruzam": 21,
+   "fundo_15": 21,
+   "fundo_max": 61
+  },
+  "cabeca-antebraco.D": {
+   "tipo": "partes distantes",
+   "cruzam": 52,
+   "fundo_15": 93,
+   "fundo_max": 82
+  },
+  "cabeca-mao.E": {
+   "tipo": "partes distantes",
+   "cruzam": 24,
+   "fundo_15": 23,
+   "fundo_max": 81
+  },
+  "cabeca-mao.D": {
+   "tipo": "partes distantes",
+   "cruzam": 71,
+   "fundo_15": 74,
+   "fundo_max": 77
+  },
+  "tronco-antebraco.E": {
+   "tipo": "partes distantes",
+   "cruzam": 283,
+   "fundo_15": 268,
+   "fundo_max": 186
+  },
+  "tronco-antebraco.D": {
+   "tipo": "partes distantes",
+   "cruzam": 303,
+   "fundo_15": 304,
+   "fundo_max": 186
+  },
+  "tronco-mao.E": {
+   "tipo": "partes distantes",
+   "cruzam": 316,
+   "fundo_15": 303,
+   "fundo_max": 187
+  },
+  "tronco-mao.D": {
+   "tipo": "partes distantes",
+   "cruzam": 253,
+   "fundo_15": 295,
+   "fundo_max": 188
+  },
+  "tronco-canela.E": {
+   "tipo": "partes distantes",
+   "cruzam": 63,
+   "fundo_15": 94,
+   "fundo_max": 79
+  },
+  "tronco-pe.E": {
+   "tipo": "partes distantes",
+   "cruzam": 32,
+   "fundo_15": 5,
+   "fundo_max": 80
+  },
+  "antebraco.D-mao.E": {
+   "tipo": "partes distantes",
+   "cruzam": 30,
+   "fundo_15": 21,
+   "fundo_max": 177
+  },
+  "mao.E-coxa.E": {
+   "tipo": "partes distantes",
+   "cruzam": 76,
+   "fundo_15": 45,
+   "fundo_max": 94
+  },
+  "mao.D-coxa.D": {
+   "tipo": "partes distantes",
+   "cruzam": 25,
+   "fundo_15": 50,
+   "fundo_max": 89
+  },
+  "coxa.E-pe.E": {
+   "tipo": "partes distantes",
+   "cruzam": 121,
+   "fundo_15": 119,
+   "fundo_max": 92
+  },
+  "coxa.E-cauda": {
+   "tipo": "partes distantes",
+   "cruzam": 68,
+   "fundo_15": 68,
+   "fundo_max": 79
+  },
+  "coxa.D-pe.D": {
+   "tipo": "partes distantes",
+   "cruzam": 185,
+   "fundo_15": 183,
+   "fundo_max": 97
+  },
+  "canela.E-cauda": {
+   "tipo": "partes distantes",
+   "cruzam": 70,
+   "fundo_15": 69,
+   "fundo_max": 78
+  },
+  "pe.E-cauda": {
+   "tipo": "partes distantes",
+   "cruzam": 51,
+   "fundo_15": 50,
+   "fundo_max": 81
+  },
+  "cabeca-pescoco": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 0,
+   "fundo_15": 32,
+   "fundo_max": 64
+  },
+  "pescoco-tronco": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 33,
+   "fundo_15": 33,
+   "fundo_max": 75
+  },
+  "tronco-braco.E": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 350,
+   "fundo_15": 264,
+   "fundo_max": 138
+  },
+  "tronco-braco.D": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 511,
+   "fundo_15": 323,
+   "fundo_max": 144
+  },
+  "tronco-coxa.E": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 86,
+   "fundo_15": 111,
+   "fundo_max": 89
+  },
+  "tronco-coxa.D": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 63,
+   "fundo_15": 27,
+   "fundo_max": 91
+  },
+  "tronco-cauda": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 0,
+   "fundo_15": 43,
+   "fundo_max": 56
+  },
+  "braco.E-antebraco.E": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 3,
+   "fundo_15": 161,
+   "fundo_max": 162
+  },
+  "braco.D-antebraco.D": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 2,
+   "fundo_15": 205,
+   "fundo_max": 179
+  },
+  "antebraco.E-mao.E": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 0,
+   "fundo_15": 253,
+   "fundo_max": 177
+  },
+  "antebraco.D-mao.D": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 0,
+   "fundo_15": 325,
+   "fundo_max": 182
+  },
+  "coxa.E-canela.E": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 112,
+   "fundo_15": 173,
+   "fundo_max": 92
+  },
+  "coxa.D-canela.D": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 63,
+   "fundo_15": 100,
+   "fundo_max": 106
+  },
+  "canela.E-pe.E": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 213,
+   "fundo_15": 184,
+   "fundo_max": 81
+  },
+  "canela.D-pe.D": {
+   "tipo": "vizinhas (dobra)",
+   "cruzam": 234,
+   "fundo_15": 200,
+   "fundo_max": 74
+  },
+  "cabeca-cabeca": {
+   "tipo": "mesma parte",
+   "cruzam": 1049,
+   "fundo_15": 849,
+   "fundo_max": 64
+  },
+  "tronco-tronco": {
+   "tipo": "mesma parte",
+   "cruzam": 347,
+   "fundo_15": 430,
+   "fundo_max": 80
+  },
+  "braco.E-braco.E": {
+   "tipo": "mesma parte",
+   "cruzam": 36,
+   "fundo_15": 230,
+   "fundo_max": 141
+  },
+  "braco.D-braco.D": {
+   "tipo": "mesma parte",
+   "cruzam": 179,
+   "fundo_15": 308,
+   "fundo_max": 145
+  },
+  "antebraco.E-antebraco.E": {
+   "tipo": "mesma parte",
+   "cruzam": 0,
+   "fundo_15": 268,
+   "fundo_max": 170
+  },
+  "antebraco.D-antebraco.D": {
+   "tipo": "mesma parte",
+   "cruzam": 0,
+   "fundo_15": 330,
+   "fundo_max": 178
+  },
+  "mao.E-mao.E": {
+   "tipo": "mesma parte",
+   "cruzam": 17,
+   "fundo_15": 305,
+   "fundo_max": 184
+  },
+  "mao.D-mao.D": {
+   "tipo": "mesma parte",
+   "cruzam": 197,
+   "fundo_15": 274,
+   "fundo_max": 164
+  },
+  "coxa.E-coxa.E": {
+   "tipo": "mesma parte",
+   "cruzam": 46,
+   "fundo_15": 130,
+   "fundo_max": 92
+  },
+  "coxa.D-coxa.D": {
+   "tipo": "mesma parte",
+   "cruzam": 71,
+   "fundo_15": 69,
+   "fundo_max": 102
+  },
+  "canela.E-canela.E": {
+   "tipo": "mesma parte",
+   "cruzam": 115,
+   "fundo_15": 208,
+   "fundo_max": 79
+  },
+  "canela.D-canela.D": {
+   "tipo": "mesma parte",
+   "cruzam": 245,
+   "fundo_15": 173,
+   "fundo_max": 80
+  },
+  "pe.E-pe.E": {
+   "tipo": "mesma parte",
+   "cruzam": 100,
+   "fundo_15": 186,
+   "fundo_max": 68
+  },
+  "pe.D-pe.D": {
+   "tipo": "mesma parte",
+   "cruzam": 205,
+   "fundo_15": 193,
+   "fundo_max": 69
+  },
+  "cauda-cauda": {
+   "tipo": "mesma parte",
+   "cruzam": 290,
+   "fundo_15": 328,
+   "fundo_max": 75
+  }
+ },
+ "partes distantes": {
+  "quadros": 1546,
+  "cruzam": 526,
+  "fundo_5": 528,
+  "fundo_15": 513,
+  "cruzam_sem_fundo_5": 1,
+  "fundo_5_sem_cruzar": 3,
+  "fundo_15_sem_cruzar": 3
+ },
+ "vizinhas (dobra)": {
+  "quadros": 1546,
+  "cruzam": 690,
+  "fundo_5": 692,
+  "fundo_15": 575,
+  "cruzam_sem_fundo_5": 80,
+  "fundo_5_sem_cruzar": 82,
+  "fundo_15_sem_cruzar": 54
+ },
+ "mesma parte": {
+  "quadros": 1546,
+  "cruzam": 1375,
+  "fundo_5": 1448,
+  "fundo_15": 1139,
+  "cruzam_sem_fundo_5": 87,
+  "fundo_5_sem_cruzar": 160,
+  "fundo_15_sem_cruzar": 127
+ },
+ "braco_corpo_quadros": {
+  "livre (mais de 20 mm)": 1008,
+  "perto (5 a 20 mm)": 47,
+  "encosta (até 5 mm, sem cruzar)": 8,
+  "cruza de leve (até 15 mm)": 20,
+  "entra (15 a 40 mm)": 50,
+  "entra muito (mais de 40 mm)": 413
+ },
+ "por_acao": {
+  "Acenar": [
+   49,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Apontar": [
+   31,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Boca_Abrir": [
+   26,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cair": [
+   10,
+   2,
+   0,
+   1,
+   1,
+   11
+  ],
+  "Caminhar": [
+   21,
+   4,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Alegre": [
+   25,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Balanco": [
+   49,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Contracao": [
+   13,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Curiosa": [
+   49,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Curva": [
+   64,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Esticar": [
+   36,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Extensao": [
+   25,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Irritada": [
+   25,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Medo": [
+   37,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Onda": [
+   48,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Cauda_Repouso": [
+   49,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Comemorar": [
+   20,
+   2,
+   0,
+   1,
+   2,
+   12
+  ],
+  "Correr": [
+   6,
+   2,
+   0,
+   4,
+   5,
+   0
+  ],
+  "KQ_Andar": [
+   10,
+   5,
+   1,
+   4,
+   4,
+   8
+  ],
+  "KQ_Conversar": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   71
+  ],
+  "KQ_Dancar": [
+   0,
+   0,
+   1,
+   7,
+   5,
+   12
+  ],
+  "KQ_Levantar": [
+   2,
+   2,
+   0,
+   0,
+   1,
+   21
+  ],
+  "KQ_Levar_Golpe": [
+   8,
+   3,
+   0,
+   0,
+   0,
+   0
+  ],
+  "KQ_Mexer": [
+   18,
+   4,
+   0,
+   0,
+   3,
+   24
+  ],
+  "KQ_No_Ar": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   61
+  ],
+  "KQ_Parado": [
+   61,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "KQ_Pousar": [
+   0,
+   3,
+   1,
+   1,
+   1,
+   25
+  ],
+  "KQ_Sentado": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   41
+  ],
+  "KQ_Sentar": [
+   3,
+   1,
+   0,
+   0,
+   1,
+   27
+  ],
+  "KQ_Trotar": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   22
+  ],
+  "Lingua_Lancar": [
+   28,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "O_Acenar": [
+   0,
+   0,
+   0,
+   1,
+   19,
+   29
+  ],
+  "O_Agachar": [
+   47,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  "O_Andar": [
+   25,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "O_Apontar": [
+   34,
+   2,
+   0,
+   0,
+   0,
+   1
+  ],
+  "O_Correr": [
+   17,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "O_Duvida": [
+   36,
+   5,
+   4,
+   0,
+   4,
+   0
+  ],
+  "O_Mostrar": [
+   40,
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "O_Pensando": [
+   8,
+   5,
+   0,
+   1,
+   1,
+   46
+  ],
+  "Parado": [
+   49,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Piscar": [
+   7,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Pose_Apresentacao": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "Pular": [
+   32,
+   0,
+   1,
+   0,
+   3,
+   1
+  ]
+ },
+ "entra": {
+  "Acenar": {},
+  "Apontar": {},
+  "Boca_Abrir": {},
+  "Cair": {
+   "cabeça": [
+    12,
+    81
+   ]
+  },
+  "Caminhar": {},
+  "Cauda_Alegre": {},
+  "Cauda_Balanco": {},
+  "Cauda_Contracao": {},
+  "Cauda_Curiosa": {},
+  "Cauda_Curva": {},
+  "Cauda_Esticar": {},
+  "Cauda_Extensao": {},
+  "Cauda_Irritada": {},
+  "Cauda_Medo": {},
+  "Cauda_Onda": {},
+  "Cauda_Repouso": {},
+  "Comemorar": {
+   "tronco": [
+    3,
+    41
+   ],
+   "cabeça": [
+    11,
+    72
+   ]
+  },
+  "Correr": {
+   "tronco": [
+    5,
+    29
+   ]
+  },
+  "KQ_Andar": {
+   "tronco": [
+    12,
+    69
+   ],
+   "perna": [
+    1,
+    23
+   ]
+  },
+  "KQ_Conversar": {
+   "tronco": [
+    71,
+    187
+   ],
+   "outro braço": [
+    7,
+    168
+   ]
+  },
+  "KQ_Dancar": {
+   "tronco": [
+    17,
+    83
+   ],
+   "perna": [
+    9,
+    53
+   ]
+  },
+  "KQ_Levantar": {
+   "tronco": [
+    22,
+    188
+   ],
+   "perna": [
+    5,
+    60
+   ],
+   "outro braço": [
+    9,
+    172
+   ]
+  },
+  "KQ_Levar_Golpe": {},
+  "KQ_Mexer": {
+   "tronco": [
+    27,
+    186
+   ]
+  },
+  "KQ_No_Ar": {
+   "tronco": [
+    61,
+    137
+   ]
+  },
+  "KQ_Parado": {},
+  "KQ_Pousar": {
+   "tronco": [
+    26,
+    186
+   ],
+   "perna": [
+    2,
+    73
+   ],
+   "outro braço": [
+    13,
+    182
+   ]
+  },
+  "KQ_Sentado": {
+   "tronco": [
+    41,
+    97
+   ],
+   "perna": [
+    21,
+    39
+   ]
+  },
+  "KQ_Sentar": {
+   "tronco": [
+    28,
+    154
+   ],
+   "perna": [
+    13,
+    71
+   ]
+  },
+  "KQ_Trotar": {
+   "tronco": [
+    22,
+    165
+   ]
+  },
+  "Lingua_Lancar": {},
+  "O_Acenar": {
+   "cabeça": [
+    48,
+    82
+   ]
+  },
+  "O_Agachar": {},
+  "O_Andar": {},
+  "O_Apontar": {
+   "tronco": [
+    1,
+    41
+   ]
+  },
+  "O_Correr": {},
+  "O_Duvida": {
+   "tronco": [
+    3,
+    28
+   ]
+  },
+  "O_Mostrar": {},
+  "O_Pensando": {
+   "tronco": [
+    1,
+    22
+   ],
+   "cabeça": [
+    46,
+    59
+   ]
+  },
+  "Parado": {},
+  "Piscar": {},
+  "Pose_Apresentacao": {
+   "tronco": [
+    1,
+    58
+   ],
+   "perna": [
+    1,
+    27
+   ]
+  },
+  "Pular": {
+   "tronco": [
+    4,
+    40
+   ]
+  }
+ }
+}

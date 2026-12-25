@@ -1,0 +1,998 @@
+{
+ "acao": {
+  "orig": {
+   "quadros": 97,
+   "cabeça": {
+    "entra >15": 57,
+    "entra 5 a 15": 1,
+    "encosta (<5)": 5,
+    "livre": 34,
+    "pior dentro": 70.1,
+    "folga": [
+     2.9,
+     3.0
+    ]
+   },
+   "mão x cabeça dentro": 70.1,
+   "antebraço x cabeça dentro": 66.5,
+   "outros alvos dentro": {
+    "E tronco": 0.0,
+    "E perna": 0.0,
+    "E outro": 0.0,
+    "D tronco": 0.0,
+    "D perna": 0.0,
+    "D outro": 0.0
+   },
+   "palma para quem olha": [
+    24.0,
+    8.4
+   ],
+   "dedos para cima": 43.2,
+   "giro da mão vs G25": 44.9,
+   "giro da mão vs original": 0.0,
+   "balanço (mm, x e z)": [
+    137.2,
+    102.3
+   ],
+   "altura média": 1240.0,
+   "caminho da mão mm": 876.5,
+   "fecha o ciclo mm": 0.0,
+   "silhueta": {
+    "frente": {
+     "mão à vista %": 99.4,
+     "mão fora do contorno % (média, pior)": [
+      85.9,
+      53.1
+     ],
+     "quadros com mais da metade fora %": 100.0,
+     "cabeça tapada %": 0.6,
+     "olho tapado % (média, pior)": [
+      0.2,
+      1.8
+     ]
+    },
+    "3/4 dir": {
+     "mão à vista %": 100.0,
+     "mão fora do contorno % (média, pior)": [
+      5.9,
+      0.0
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 4.7,
+     "olho tapado % (média, pior)": [
+      1.2,
+      4.0
+     ]
+    },
+    "3/4 esq": {
+     "mão à vista %": 55.7,
+     "mão fora do contorno % (média, pior)": [
+      67.8,
+      27.7
+     ],
+     "quadros com mais da metade fora %": 66.0,
+     "cabeça tapada %": 0.0,
+     "olho tapado % (média, pior)": [
+      0.0,
+      0.0
+     ]
+    },
+    "perfil esq": {
+     "mão à vista %": 0.8,
+     "mão fora do contorno % (média, pior)": [
+      5.4,
+      0.0
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 0.0,
+     "olho tapado % (média, pior)": [
+      100.0,
+      100.0
+     ]
+    }
+   }
+  },
+  "G25": {
+   "quadros": 97,
+   "cabeça": {
+    "entra >15": 48,
+    "entra 5 a 15": 3,
+    "encosta (<5)": 1,
+    "livre": 45,
+    "pior dentro": 60.1,
+    "folga": [
+     4.9,
+     4.9
+    ]
+   },
+   "mão x cabeça dentro": 60.1,
+   "antebraço x cabeça dentro": 53.8,
+   "outros alvos dentro": {
+    "E tronco": 0.0,
+    "E perna": 0.0,
+    "E outro": 0.0,
+    "D tronco": 0.0,
+    "D perna": 0.0,
+    "D outro": 0.0
+   },
+   "palma para quem olha": [
+    -41.5,
+    -57.8
+   ],
+   "dedos para cima": 53.2,
+   "giro da mão vs G25": 0.0,
+   "giro da mão vs original": 44.9,
+   "balanço (mm, x e z)": [
+    141.7,
+    100.5
+   ],
+   "altura média": 1247.7,
+   "caminho da mão mm": 890.2,
+   "fecha o ciclo mm": 0.0,
+   "silhueta": {
+    "frente": {
+     "mão à vista %": 99.4,
+     "mão fora do contorno % (média, pior)": [
+      93.4,
+      71.9
+     ],
+     "quadros com mais da metade fora %": 100.0,
+     "cabeça tapada %": 0.5,
+     "olho tapado % (média, pior)": [
+      0.4,
+      2.6
+     ]
+    },
+    "3/4 dir": {
+     "mão à vista %": 100.0,
+     "mão fora do contorno % (média, pior)": [
+      13.1,
+      0.0
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 5.1,
+     "olho tapado % (média, pior)": [
+      1.6,
+      4.4
+     ]
+    },
+    "3/4 esq": {
+     "mão à vista %": 47.7,
+     "mão fora do contorno % (média, pior)": [
+      69.6,
+      32.3
+     ],
+     "quadros com mais da metade fora %": 70.1,
+     "cabeça tapada %": 0.0,
+     "olho tapado % (média, pior)": [
+      0.0,
+      0.0
+     ]
+    },
+    "perfil esq": {
+     "mão à vista %": 0.0,
+     "mão fora do contorno % (média, pior)": [
+      0.0,
+      0.0
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 0.0,
+     "olho tapado % (média, pior)": [
+      100.0,
+      100.0
+     ]
+    }
+   }
+  },
+  "g1": {
+   "quadros": 97,
+   "cabeça": {
+    "entra >15": 96,
+    "entra 5 a 15": 1,
+    "encosta (<5)": 0,
+    "livre": 0,
+    "pior dentro": 81.9,
+    "folga": [
+     null,
+     1.3
+    ]
+   },
+   "mão x cabeça dentro": 77.3,
+   "antebraço x cabeça dentro": 81.9,
+   "outros alvos dentro": {
+    "E tronco": 0.0,
+    "E perna": 0.0,
+    "E outro": 0.0,
+    "D tronco": 0.0,
+    "D perna": 0.0,
+    "D outro": 0.0
+   },
+   "palma para quem olha": [
+    24.4,
+    8.7
+   ],
+   "dedos para cima": 42.9,
+   "giro da mão vs G25": 45.0,
+   "giro da mão vs original": 0.2,
+   "balanço (mm, x e z)": [
+    133.8,
+    81.8
+   ],
+   "altura média": 1240.7,
+   "caminho da mão mm": 803.3,
+   "fecha o ciclo mm": 0.0,
+   "silhueta": {
+    "frente": {
+     "mão à vista %": 98.1,
+     "mão fora do contorno % (média, pior)": [
+      77.4,
+      37.0
+     ],
+     "quadros com mais da metade fora %": 81.4,
+     "cabeça tapada %": 1.0,
+     "olho tapado % (média, pior)": [
+      0.3,
+      1.8
+     ]
+    },
+    "3/4 dir": {
+     "mão à vista %": 99.9,
+     "mão fora do contorno % (média, pior)": [
+      1.5,
+      0.0
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 5.0,
+     "olho tapado % (média, pior)": [
+      0.8,
+      3.0
+     ]
+    },
+    "3/4 esq": {
+     "mão à vista %": 47.8,
+     "mão fora do contorno % (média, pior)": [
+      58.9,
+      22.1
+     ],
+     "quadros com mais da metade fora %": 57.7,
+     "cabeça tapada %": 0.0,
+     "olho tapado % (média, pior)": [
+      0.0,
+      0.0
+     ]
+    },
+    "perfil esq": {
+     "mão à vista %": 0.6,
+     "mão fora do contorno % (média, pior)": [
+      4.8,
+      0.3
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 0.0,
+     "olho tapado % (média, pior)": [
+      100.0,
+      100.0
+     ]
+    }
+   }
+  },
+  "p1": {
+   "quadros": 97,
+   "cabeça": {
+    "entra >15": 0,
+    "entra 5 a 15": 0,
+    "encosta (<5)": 0,
+    "livre": 97,
+    "pior dentro": 0.0,
+    "folga": [
+     9.4,
+     33.6
+    ]
+   },
+   "mão x cabeça dentro": 0.0,
+   "antebraço x cabeça dentro": 0.0,
+   "outros alvos dentro": {
+    "E tronco": 0.0,
+    "E perna": 0.0,
+    "E outro": 0.0,
+    "D tronco": 0.0,
+    "D perna": 0.0,
+    "D outro": 0.0
+   },
+   "palma para quem olha": [
+    -28.9,
+    -49.3
+   ],
+   "dedos para cima": 46.2,
+   "giro da mão vs G25": 10.6,
+   "giro da mão vs original": 40.0,
+   "balanço (mm, x e z)": [
+    132.7,
+    99.1
+   ],
+   "altura média": 1178.7,
+   "caminho da mão mm": 966.5,
+   "fecha o ciclo mm": 0.0,
+   "silhueta": {
+    "frente": {
+     "mão à vista %": 99.5,
+     "mão fora do contorno % (média, pior)": [
+      97.8,
+      86.7
+     ],
+     "quadros com mais da metade fora %": 100.0,
+     "cabeça tapada %": 0.1,
+     "olho tapado % (média, pior)": [
+      0.0,
+      0.0
+     ]
+    },
+    "3/4 dir": {
+     "mão à vista %": 100.0,
+     "mão fora do contorno % (média, pior)": [
+      40.9,
+      9.3
+     ],
+     "quadros com mais da metade fora %": 40.2,
+     "cabeça tapada %": 2.7,
+     "olho tapado % (média, pior)": [
+      0.0,
+      0.0
+     ]
+    },
+    "3/4 esq": {
+     "mão à vista %": 75.8,
+     "mão fora do contorno % (média, pior)": [
+      99.3,
+      95.1
+     ],
+     "quadros com mais da metade fora %": 100.0,
+     "cabeça tapada %": 0.0,
+     "olho tapado % (média, pior)": [
+      0.0,
+      0.0
+     ]
+    },
+    "perfil esq": {
+     "mão à vista %": 1.2,
+     "mão fora do contorno % (média, pior)": [
+      8.9,
+      3.7
+     ],
+     "quadros com mais da metade fora %": 0.0,
+     "cabeça tapada %": 0.0,
+     "olho tapado % (média, pior)": [
+      100.0,
+      100.0
+     ]
+    }
+   }
+  }
+ },
+ "trocas": {
+  "Parado > O_Acenar @50": {
+   "orig": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      10.8,
+      247.5
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 8.6,
+    "giro total": 108.5,
+    "avanço máx mm": 64.5,
+    "tranco máx mm": 57.8,
+    "caminho mm": 778.3
+   },
+   "G25": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      23.8,
+      239.9
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 8.7,
+    "giro total": 106.9,
+    "avanço máx mm": 65.9,
+    "tranco máx mm": 59.9,
+    "caminho mm": 800.7
+   },
+   "g1": {
+    "mistura": {
+     "entra >15": 2,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 14,
+     "pior dentro": 36.2,
+     "folga": [
+      23.1,
+      220.2
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 8.5,
+    "giro total": 108.4,
+    "avanço máx mm": 61.4,
+    "tranco máx mm": 56.4,
+    "caminho mm": 764.6
+   },
+   "p1": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      49.9,
+      240.4
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 8.7,
+    "giro total": 113.6,
+    "avanço máx mm": 58.1,
+    "tranco máx mm": 52.7,
+    "caminho mm": 693.9
+   }
+  },
+  "Parado > O_Acenar @100": {
+   "orig": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      10.8,
+      244.1
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.0,
+    "giro total": 108.5,
+    "avanço máx mm": 60.9,
+    "tranco máx mm": 54.1,
+    "caminho mm": 773.4
+   },
+   "G25": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      23.8,
+      236.4
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 8.7,
+    "giro total": 106.9,
+    "avanço máx mm": 62.7,
+    "tranco máx mm": 56.3,
+    "caminho mm": 795.1
+   },
+   "g1": {
+    "mistura": {
+     "entra >15": 2,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 14,
+     "pior dentro": 36.2,
+     "folga": [
+      22.1,
+      216.6
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.0,
+    "giro total": 108.4,
+    "avanço máx mm": 57.9,
+    "tranco máx mm": 52.8,
+    "caminho mm": 760.1
+   },
+   "p1": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      49.9,
+      236.3
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.2,
+    "giro total": 113.6,
+    "avanço máx mm": 54.1,
+    "tranco máx mm": 48.5,
+    "caminho mm": 690.3
+   }
+  },
+  "O_Acenar > Parado @50": {
+   "orig": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 15,
+     "pior dentro": 21.0,
+     "folga": [
+      19.9,
+      247.6
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.7,
+    "giro total": 110.2,
+    "avanço máx mm": 58.9,
+    "tranco máx mm": 57.4,
+    "caminho mm": 763.1
+   },
+   "G25": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 15,
+     "pior dentro": 16.3,
+     "folga": [
+      22.9,
+      226.0
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.2,
+    "giro total": 108.4,
+    "avanço máx mm": 61.2,
+    "tranco máx mm": 61.2,
+    "caminho mm": 762.3
+   },
+   "g1": {
+    "mistura": {
+     "entra >15": 2,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 14,
+     "pior dentro": 48.9,
+     "folga": [
+      31.8,
+      226.4
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.7,
+    "giro total": 110.1,
+    "avanço máx mm": 57.5,
+    "tranco máx mm": 56.5,
+    "caminho mm": 740.1
+   },
+   "p1": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      34.5,
+      250.5
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.2,
+    "giro total": 111.8,
+    "avanço máx mm": 49.7,
+    "tranco máx mm": 51.2,
+    "caminho mm": 675.3
+   }
+  },
+  "O_Acenar > Parado @100": {
+   "orig": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 15,
+     "pior dentro": 17.7,
+     "folga": [
+      25.8,
+      255.5
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.9,
+    "giro total": 132.3,
+    "avanço máx mm": 58.7,
+    "tranco máx mm": 53.8,
+    "caminho mm": 795.4
+   },
+   "G25": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 15,
+     "pior dentro": 16.8,
+     "folga": [
+      27.9,
+      231.5
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.9,
+    "giro total": 131.6,
+    "avanço máx mm": 58.2,
+    "tranco máx mm": 58.3,
+    "caminho mm": 792.2
+   },
+   "g1": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 1,
+     "livre": 14,
+     "pior dentro": 52.0,
+     "folga": [
+      1.9,
+      233.6
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.9,
+    "giro total": 132.2,
+    "avanço máx mm": 56.6,
+    "tranco máx mm": 53.1,
+    "caminho mm": 773.6
+   },
+   "p1": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      32.3,
+      255.0
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.5,
+    "giro total": 128.3,
+    "avanço máx mm": 53.0,
+    "tranco máx mm": 48.9,
+    "caminho mm": 691.8
+   }
+  },
+  "O_Andar > O_Acenar @50": {
+   "orig": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      10.8,
+      253.4
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.4,
+    "giro total": 111.2,
+    "avanço máx mm": 71.2,
+    "tranco máx mm": 64.7,
+    "caminho mm": 759.9
+   },
+   "G25": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      23.8,
+      251.1
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.0,
+    "giro total": 109.2,
+    "avanço máx mm": 74.3,
+    "tranco máx mm": 69.1,
+    "caminho mm": 780.9
+   },
+   "g1": {
+    "mistura": {
+     "entra >15": 2,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 14,
+     "pior dentro": 36.2,
+     "folga": [
+      28.0,
+      228.8
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.4,
+    "giro total": 111.1,
+    "avanço máx mm": 68.6,
+    "tranco máx mm": 63.9,
+    "caminho mm": 742.8
+   },
+   "p1": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      49.9,
+      246.2
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.0,
+    "giro total": 111.7,
+    "avanço máx mm": 61.8,
+    "tranco máx mm": 56.6,
+    "caminho mm": 676.8
+   }
+  },
+  "O_Andar > O_Acenar @100": {
+   "orig": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      10.8,
+      237.4
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.1,
+    "giro total": 119.3,
+    "avanço máx mm": 60.4,
+    "tranco máx mm": 54.0,
+    "caminho mm": 829.5
+   },
+   "G25": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      23.8,
+      227.2
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.7,
+    "giro total": 116.3,
+    "avanço máx mm": 63.3,
+    "tranco máx mm": 53.9,
+    "caminho mm": 855.9
+   },
+   "g1": {
+    "mistura": {
+     "entra >15": 2,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 14,
+     "pior dentro": 36.2,
+     "folga": [
+      18.4,
+      207.6
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.1,
+    "giro total": 119.2,
+    "avanço máx mm": 60.4,
+    "tranco máx mm": 54.2,
+    "caminho mm": 816.3
+   },
+   "p1": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      49.9,
+      227.8
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.6,
+    "giro total": 128.2,
+    "avanço máx mm": 54.9,
+    "tranco máx mm": 48.2,
+    "caminho mm": 746.1
+   }
+  },
+  "O_Acenar > O_Andar @50": {
+   "orig": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 15,
+     "pior dentro": 21.0,
+     "folga": [
+      20.6,
+      245.3
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.1,
+    "giro total": 118.7,
+    "avanço máx mm": 54.4,
+    "tranco máx mm": 59.5,
+    "caminho mm": 753.3
+   },
+   "G25": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 15,
+     "pior dentro": 16.3,
+     "folga": [
+      23.4,
+      224.6
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.5,
+    "giro total": 115.4,
+    "avanço máx mm": 57.3,
+    "tranco máx mm": 58.2,
+    "caminho mm": 757.6
+   },
+   "g1": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 1,
+     "encosta (<5)": 0,
+     "livre": 14,
+     "pior dentro": 48.9,
+     "folga": [
+      32.7,
+      219.0
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.1,
+    "giro total": 118.5,
+    "avanço máx mm": 51.9,
+    "tranco máx mm": 56.5,
+    "caminho mm": 716.0
+   },
+   "p1": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      34.5,
+      242.5
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 9.1,
+    "giro total": 117.4,
+    "avanço máx mm": 52.2,
+    "tranco máx mm": 56.1,
+    "caminho mm": 650.0
+   }
+  },
+  "O_Acenar > O_Andar @100": {
+   "orig": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 15,
+     "pior dentro": 17.7,
+     "folga": [
+      26.5,
+      252.9
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.6,
+    "giro total": 141.1,
+    "avanço máx mm": 63.2,
+    "tranco máx mm": 56.3,
+    "caminho mm": 787.6
+   },
+   "G25": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 15,
+     "pior dentro": 16.8,
+     "folga": [
+      28.5,
+      230.1
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.3,
+    "giro total": 139.0,
+    "avanço máx mm": 59.9,
+    "tranco máx mm": 55.4,
+    "caminho mm": 789.9
+   },
+   "g1": {
+    "mistura": {
+     "entra >15": 1,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 1,
+     "livre": 14,
+     "pior dentro": 52.0,
+     "folga": [
+      2.3,
+      226.0
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.6,
+    "giro total": 141.0,
+    "avanço máx mm": 60.6,
+    "tranco máx mm": 54.9,
+    "caminho mm": 751.7
+   },
+   "p1": {
+    "mistura": {
+     "entra >15": 0,
+     "entra 5 a 15": 0,
+     "encosta (<5)": 0,
+     "livre": 16,
+     "pior dentro": 0.0,
+     "folga": [
+      32.3,
+      246.8
+     ]
+    },
+    "dentro do tronco": 0.0,
+    "giro máx por imagem": 10.5,
+    "giro total": 134.7,
+    "avanço máx mm": 57.8,
+    "tranco máx mm": 53.9,
+    "caminho mm": 673.0
+   }
+  }
+ }
+}

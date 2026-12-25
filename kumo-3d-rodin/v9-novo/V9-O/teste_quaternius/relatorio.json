@@ -1,0 +1,184 @@
+{
+ "rel": {
+  "escala_quadril": 0.513,
+  "UAL_Andar": {
+   "origem": "Walk_Loop",
+   "quadros": 32,
+   "loop": true,
+   "tornozelo_z_min_m": 0.09,
+   "pe_apoiado_desliza_mm_por_quadro": 20.9,
+   "esteira_mm_por_quadro": 15.1,
+   "desvio_da_esteira_mm": 26.3,
+   "limite_cortou_ate_graus": 0.0,
+   "loop_quadril_mm": 0.0
+  },
+  "UAL_Correr": {
+   "origem": "Jog_Fwd_Loop",
+   "quadros": 22,
+   "loop": true,
+   "tornozelo_z_min_m": 0.104,
+   "pe_apoiado_desliza_mm_por_quadro": 112.3,
+   "esteira_mm_por_quadro": 103.5,
+   "desvio_da_esteira_mm": 29.1,
+   "limite_cortou_ate_graus": 17.5,
+   "loop_quadril_mm": 11.8
+  },
+  "UAL_Agachar": {
+   "origem": "Crouch_Idle_Loop",
+   "quadros": 70,
+   "loop": true,
+   "tornozelo_z_min_m": 0.09,
+   "pe_apoiado_desliza_mm_por_quadro": 0.2,
+   "esteira_mm_por_quadro": 0.0,
+   "desvio_da_esteira_mm": 0.2,
+   "limite_cortou_ate_graus": 10.1,
+   "loop_quadril_mm": 0.0
+  },
+  "UAL_Dancar": {
+   "origem": "Dance_Loop",
+   "quadros": 24,
+   "loop": true,
+   "tornozelo_z_min_m": 0.09,
+   "pe_apoiado_desliza_mm_por_quadro": 1.9,
+   "esteira_mm_por_quadro": 0.1,
+   "desvio_da_esteira_mm": 8.7,
+   "limite_cortou_ate_graus": 0.0,
+   "loop_quadril_mm": 0.0
+  },
+  "UAL_Conversar": {
+   "origem": "Idle_Talking_Loop",
+   "quadros": 70,
+   "loop": true,
+   "tornozelo_z_min_m": 0.09,
+   "pe_apoiado_desliza_mm_por_quadro": 0.0,
+   "esteira_mm_por_quadro": 0.0,
+   "desvio_da_esteira_mm": 0.0,
+   "limite_cortou_ate_graus": 0.0,
+   "loop_quadril_mm": 0.0
+  }
+ },
+ "chao": {
+  "UAL_Andar": {
+   "quadros_corrigidos": 14,
+   "entrava_mm": {
+    "L": -0.0,
+    "R": 19.8
+   },
+   "subiu_total_mm": {
+    "L": 0.0,
+    "R": 227.5
+   },
+   "depois_mm": -0.01,
+   "quadril_subiu_total_mm": 0.0
+  },
+  "UAL_Correr": {
+   "quadros_corrigidos": 6,
+   "entrava_mm": {
+    "L": 22.2,
+    "R": 28.2
+   },
+   "subiu_total_mm": {
+    "L": 44.1,
+    "R": 69.4
+   },
+   "depois_mm": -0.0,
+   "quadril_subiu_total_mm": 35.6
+  },
+  "UAL_Agachar": {
+   "quadros_corrigidos": 71,
+   "entrava_mm": {
+    "L": -0.0,
+    "R": 49.0
+   },
+   "subiu_total_mm": {
+    "L": 0.0,
+    "R": 3281.7
+   },
+   "depois_mm": -0.02,
+   "quadril_subiu_total_mm": 9085.6
+  },
+  "UAL_Dancar": {
+   "quadros_corrigidos": 0,
+   "entrava_mm": {
+    "L": -0.0,
+    "R": -0.0
+   },
+   "subiu_total_mm": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "depois_mm": 0.0,
+   "quadril_subiu_total_mm": 0.0
+  },
+  "UAL_Conversar": {
+   "quadros_corrigidos": 0,
+   "entrava_mm": {
+    "L": -0.0,
+    "R": -0.0
+   },
+   "subiu_total_mm": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "depois_mm": -0.0,
+   "quadril_subiu_total_mm": 0.0
+  }
+ },
+ "cauda": {
+  "UAL_Andar": {
+   "quadros": [
+    0,
+    32
+   ],
+   "loop": true,
+   "pico_cima_baixo_graus": 2.3,
+   "pico_lados_graus": 4.7,
+   "cauda_z_min_m": 0.309,
+   "loop_ponta_mm": 0.9
+  },
+  "UAL_Correr": {
+   "quadros": [
+    0,
+    22
+   ],
+   "loop": true,
+   "pico_cima_baixo_graus": 15.7,
+   "pico_lados_graus": 8.0,
+   "cauda_z_min_m": 0.271,
+   "loop_ponta_mm": 10.7
+  },
+  "UAL_Agachar": {
+   "quadros": [
+    0,
+    70
+   ],
+   "loop": true,
+   "pico_cima_baixo_graus": 0.0,
+   "pico_lados_graus": 11.1,
+   "cauda_z_min_m": 0.415,
+   "loop_ponta_mm": 0.0
+  },
+  "UAL_Dancar": {
+   "quadros": [
+    0,
+    24
+   ],
+   "loop": true,
+   "pico_cima_baixo_graus": 4.9,
+   "pico_lados_graus": 16.1,
+   "cauda_z_min_m": 0.331,
+   "loop_ponta_mm": 1.6
+  },
+  "UAL_Conversar": {
+   "quadros": [
+    0,
+    70
+   ],
+   "loop": true,
+   "pico_cima_baixo_graus": 0.1,
+   "pico_lados_graus": 0.3,
+   "cauda_z_min_m": 0.278,
+   "loop_ponta_mm": 0.1
+  }
+ }
+}

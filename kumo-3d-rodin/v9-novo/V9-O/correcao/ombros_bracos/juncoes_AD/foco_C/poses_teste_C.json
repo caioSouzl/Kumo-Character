@@ -1,0 +1,518 @@
+{
+ "descricao": "cruzamentos totais nas poses de teste (investigar_cruzamentos), por variante de C",
+ "casos": {
+  "cotovelo_mundo.L 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_mundo.L 90": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_mundo.L 120": {
+   "e1e6": 42,
+   "ABCD": 42,
+   "C_volta": 42,
+   "C_t50": 42,
+   "C_r15": 42,
+   "C_r20": 42,
+   "C_r25": 42
+  },
+  "cotovelo_eixo_do_osso.L 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_eixo_do_osso.L 90": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_eixo_do_osso.L 120": {
+   "e1e6": 48,
+   "ABCD": 48,
+   "C_volta": 48,
+   "C_t50": 48,
+   "C_r15": 48,
+   "C_r20": 48,
+   "C_r25": 48
+  },
+  "ombro.L 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "ombro.L 90": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "ombro.L 120": {
+   "e1e6": 97,
+   "ABCD": 97,
+   "C_volta": 97,
+   "C_t50": 97,
+   "C_r15": 97,
+   "C_r20": 97,
+   "C_r25": 97
+  },
+  "cotovelo_mundo.R 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_mundo.R 90": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_mundo.R 120": {
+   "e1e6": 77,
+   "ABCD": 77,
+   "C_volta": 77,
+   "C_t50": 77,
+   "C_r15": 77,
+   "C_r20": 77,
+   "C_r25": 77
+  },
+  "cotovelo_eixo_do_osso.R 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_eixo_do_osso.R 90": {
+   "e1e6": 35,
+   "ABCD": 35,
+   "C_volta": 35,
+   "C_t50": 35,
+   "C_r15": 35,
+   "C_r20": 35,
+   "C_r25": 35
+  },
+  "cotovelo_eixo_do_osso.R 120": {
+   "e1e6": 191,
+   "ABCD": 191,
+   "C_volta": 191,
+   "C_t50": 191,
+   "C_r15": 191,
+   "C_r20": 191,
+   "C_r25": 191
+  },
+  "ombro.R 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "ombro.R 90": {
+   "e1e6": 3,
+   "ABCD": 3,
+   "C_volta": 3,
+   "C_t50": 3,
+   "C_r15": 3,
+   "C_r20": 3,
+   "C_r25": 3
+  },
+  "ombro.R 120": {
+   "e1e6": 182,
+   "ABCD": 180,
+   "C_volta": 180,
+   "C_t50": 180,
+   "C_r15": 179,
+   "C_r20": 164,
+   "C_r25": 148
+  },
+  "ombro_automatico.L 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "ombro_automatico.L 90": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "ombro_automatico.L 120": {
+   "e1e6": 221,
+   "ABCD": 221,
+   "C_volta": 221,
+   "C_t50": 221,
+   "C_r15": 221,
+   "C_r20": 221,
+   "C_r25": 221
+  },
+  "ombro_automatico.R 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "ombro_automatico.R 90": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "ombro_automatico.R 120": {
+   "e1e6": 253,
+   "ABCD": 253,
+   "C_volta": 253,
+   "C_t50": 253,
+   "C_r15": 253,
+   "C_r20": 253,
+   "C_r25": 253
+  },
+  "cotovelo_braco_erguido.L 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_braco_erguido.L 90": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_braco_erguido.L 120": {
+   "e1e6": 48,
+   "ABCD": 48,
+   "C_volta": 48,
+   "C_t50": 48,
+   "C_r15": 48,
+   "C_r20": 48,
+   "C_r25": 48
+  },
+  "cotovelo_braco_erguido.R 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_braco_erguido.R 90": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "cotovelo_braco_erguido.R 120": {
+   "e1e6": 79,
+   "ABCD": 77,
+   "C_volta": 77,
+   "C_t50": 79,
+   "C_r15": 77,
+   "C_r20": 77,
+   "C_r25": 77
+  },
+  "antebraco_torcao.L 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "antebraco_torcao.L 90": {
+   "e1e6": 65,
+   "ABCD": 65,
+   "C_volta": 65,
+   "C_t50": 65,
+   "C_r15": 65,
+   "C_r20": 65,
+   "C_r25": 65
+  },
+  "antebraco_torcao.L 120": {
+   "e1e6": 56,
+   "ABCD": 56,
+   "C_volta": 56,
+   "C_t50": 56,
+   "C_r15": 56,
+   "C_r20": 56,
+   "C_r25": 56
+  },
+  "antebraco_torcao.R 45": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "antebraco_torcao.R 90": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "antebraco_torcao.R 120": {
+   "e1e6": 0,
+   "ABCD": 0,
+   "C_volta": 0,
+   "C_t50": 0,
+   "C_r15": 0,
+   "C_r20": 0,
+   "C_r25": 0
+  },
+  "pescoco 45": {
+   "e1e6": 29,
+   "ABCD": 29,
+   "C_volta": 29,
+   "C_t50": 29,
+   "C_r15": 29,
+   "C_r20": 29,
+   "C_r25": 29
+  },
+  "pescoco 90": {
+   "e1e6": 32,
+   "ABCD": 32,
+   "C_volta": 32,
+   "C_t50": 32,
+   "C_r15": 32,
+   "C_r20": 32,
+   "C_r25": 32
+  },
+  "pescoco 120": {
+   "e1e6": 34,
+   "ABCD": 34,
+   "C_volta": 34,
+   "C_t50": 34,
+   "C_r15": 34,
+   "C_r20": 34,
+   "C_r25": 34
+  },
+  "pescoco_tras 45": {
+   "e1e6": 37,
+   "ABCD": 37,
+   "C_volta": 37,
+   "C_t50": 37,
+   "C_r15": 37,
+   "C_r20": 37,
+   "C_r25": 37
+  },
+  "pescoco_tras 90": {
+   "e1e6": 86,
+   "ABCD": 86,
+   "C_volta": 86,
+   "C_t50": 86,
+   "C_r15": 86,
+   "C_r20": 86,
+   "C_r25": 86
+  },
+  "pescoco_tras 120": {
+   "e1e6": 134,
+   "ABCD": 134,
+   "C_volta": 134,
+   "C_t50": 134,
+   "C_r15": 134,
+   "C_r20": 134,
+   "C_r25": 134
+  },
+  "cabeca_frente 45": {
+   "e1e6": 24,
+   "ABCD": 24,
+   "C_volta": 24,
+   "C_t50": 24,
+   "C_r15": 24,
+   "C_r20": 24,
+   "C_r25": 24
+  },
+  "cabeca_frente 90": {
+   "e1e6": 31,
+   "ABCD": 31,
+   "C_volta": 31,
+   "C_t50": 31,
+   "C_r15": 31,
+   "C_r20": 31,
+   "C_r25": 31
+  },
+  "cabeca_frente 120": {
+   "e1e6": 32,
+   "ABCD": 32,
+   "C_volta": 32,
+   "C_t50": 32,
+   "C_r15": 32,
+   "C_r20": 32,
+   "C_r25": 32
+  },
+  "cabeca_tras 45": {
+   "e1e6": 39,
+   "ABCD": 39,
+   "C_volta": 39,
+   "C_t50": 39,
+   "C_r15": 39,
+   "C_r20": 39,
+   "C_r25": 39
+  },
+  "cabeca_tras 90": {
+   "e1e6": 89,
+   "ABCD": 89,
+   "C_volta": 89,
+   "C_t50": 89,
+   "C_r15": 89,
+   "C_r20": 89,
+   "C_r25": 89
+  },
+  "cabeca_tras 120": {
+   "e1e6": 140,
+   "ABCD": 140,
+   "C_volta": 140,
+   "C_t50": 140,
+   "C_r15": 140,
+   "C_r20": 140,
+   "C_r25": 140
+  },
+  "cabeca_giro 45": {
+   "e1e6": 23,
+   "ABCD": 23,
+   "C_volta": 23,
+   "C_t50": 23,
+   "C_r15": 23,
+   "C_r20": 23,
+   "C_r25": 23
+  },
+  "cabeca_giro 90": {
+   "e1e6": 29,
+   "ABCD": 29,
+   "C_volta": 29,
+   "C_t50": 29,
+   "C_r15": 29,
+   "C_r20": 29,
+   "C_r25": 29
+  },
+  "cabeca_giro 120": {
+   "e1e6": 28,
+   "ABCD": 28,
+   "C_volta": 28,
+   "C_t50": 28,
+   "C_r15": 28,
+   "C_r20": 28,
+   "C_r25": 28
+  },
+  "tronco_frente 45": {
+   "e1e6": 20,
+   "ABCD": 20,
+   "C_volta": 20,
+   "C_t50": 20,
+   "C_r15": 20,
+   "C_r20": 20,
+   "C_r25": 20
+  },
+  "tronco_frente 90": {
+   "e1e6": 24,
+   "ABCD": 24,
+   "C_volta": 24,
+   "C_t50": 24,
+   "C_r15": 24,
+   "C_r20": 24,
+   "C_r25": 24
+  },
+  "tronco_frente 120": {
+   "e1e6": 20,
+   "ABCD": 20,
+   "C_volta": 20,
+   "C_t50": 20,
+   "C_r15": 20,
+   "C_r20": 20,
+   "C_r25": 20
+  },
+  "tronco_torcao 45": {
+   "e1e6": 25,
+   "ABCD": 25,
+   "C_volta": 25,
+   "C_t50": 25,
+   "C_r15": 25,
+   "C_r20": 25,
+   "C_r25": 25
+  },
+  "tronco_torcao 90": {
+   "e1e6": 24,
+   "ABCD": 24,
+   "C_volta": 24,
+   "C_t50": 24,
+   "C_r15": 24,
+   "C_r20": 24,
+   "C_r25": 24
+  },
+  "tronco_torcao 120": {
+   "e1e6": 59,
+   "ABCD": 59,
+   "C_volta": 59,
+   "C_t50": 59,
+   "C_r15": 59,
+   "C_r20": 59,
+   "C_r25": 59
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "model": "referencia de modelo/externas/rodin-pecas/olho_fechado/base_basic_pbr.glb",
+ "meshes": [
+  {
+   "name": "model",
+   "vertices": 5006,
+   "faces": 9128,
+   "face_sides": {
+    "3": 9128
+   },
+   "non_manifold_edges": 870
+  }
+ ],
+ "bbox": [
+  [
+   -0.9436799883842468,
+   -0.8417070508003235,
+   -0.9176089763641357
+  ],
+  [
+   0.9442520141601562,
+   0.8373460173606873,
+   0.9074180126190186
+  ]
+ ]
+}

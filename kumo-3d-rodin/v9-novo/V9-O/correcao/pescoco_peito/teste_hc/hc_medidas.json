@@ -1,0 +1,163 @@
+{
+ "rotulo": "hc",
+ "quadros": {
+  "trote_maior_giro": 7,
+  "trote_b": 9,
+  "aceno": 30
+ },
+ "poses": {
+  "repouso": {
+   "titulo": "Repouso",
+   "arestas_>30%": 0,
+   "esticamento_max_%": 0.0,
+   "encolhimento_max_%": 0.0,
+   "perimetro_%": {
+    "z1.00": 0.0,
+    "z1.03": 0.0,
+    "z1.06": 0.0,
+    "z1.09": 0.0,
+    "z1.12": 0.0
+   }
+  },
+  "giro16": {
+   "titulo": "Pescoço girando 16°",
+   "arestas_>30%": 0,
+   "esticamento_max_%": 22.5,
+   "encolhimento_max_%": -22.9,
+   "perimetro_%": {
+    "z1.00": 0.0,
+    "z1.03": -0.1,
+    "z1.06": 0.2,
+    "z1.09": -0.8,
+    "z1.12": 10.0
+   },
+   "giro_acompanha_%": {
+    "0.96": 0.0,
+    "0.98": 0.0,
+    "1.00": 0.0,
+    "1.02": 0.0,
+    "1.04": 0.0,
+    "1.06": 16.0,
+    "1.08": 25.0,
+    "1.10": 46.0,
+    "1.12": 65.0,
+    "1.14": 89.0
+   }
+  },
+  "giro24": {
+   "titulo": "Pescoço girando 24°",
+   "arestas_>30%": 2,
+   "esticamento_max_%": 34.4,
+   "encolhimento_max_%": -29.7,
+   "perimetro_%": {
+    "z1.00": 0.0,
+    "z1.03": 1.7,
+    "z1.06": 0.1,
+    "z1.09": -1.2,
+    "z1.12": 14.2
+   },
+   "giro_acompanha_%": {
+    "0.96": 0.0,
+    "0.98": 0.0,
+    "1.00": 0.0,
+    "1.02": 0.0,
+    "1.04": 0.0,
+    "1.06": 16.0,
+    "1.08": 25.0,
+    "1.10": 46.0,
+    "1.12": 66.0,
+    "1.14": 90.0
+   }
+  },
+  "giro24_estab": {
+   "titulo": "Girando 24°, cabeça estabilizada",
+   "arestas_>30%": 2,
+   "esticamento_max_%": 31.7,
+   "encolhimento_max_%": -26.0,
+   "perimetro_%": {
+    "z1.00": 0.0,
+    "z1.03": 1.7,
+    "z1.06": 0.1,
+    "z1.09": -1.3,
+    "z1.12": 5.0
+   },
+   "giro_acompanha_%": {
+    "0.96": 0.0,
+    "0.98": 0.0,
+    "1.00": 0.0,
+    "1.02": 0.0,
+    "1.04": 0.0,
+    "1.06": 15.0,
+    "1.08": 24.0,
+    "1.10": 42.0,
+    "1.12": 55.0,
+    "1.14": 57.0
+   }
+  },
+  "lado24_estab": {
+   "titulo": "Inclinando 24° de lado, cabeça estabilizada",
+   "arestas_>30%": 3,
+   "esticamento_max_%": 41.7,
+   "encolhimento_max_%": -38.1,
+   "perimetro_%": {
+    "z1.00": 0.0,
+    "z1.03": -0.6,
+    "z1.06": -1.7,
+    "z1.09": -8.2,
+    "z1.12": 62.8
+   }
+  },
+  "trote_a": {
+   "titulo": "Trote, quadro 7 (maior giro do pescoço)",
+   "arestas_>30%": 23,
+   "esticamento_max_%": 162.3,
+   "encolhimento_max_%": -70.4,
+   "perimetro_%": {
+    "z1.00": 7.2,
+    "z1.03": 1.9,
+    "z1.06": -4.8,
+    "z1.09": 51.3,
+    "z1.12": 129.7
+   }
+  },
+  "trote_b": {
+   "titulo": "Trote, quadro 9",
+   "arestas_>30%": 22,
+   "esticamento_max_%": 161.2,
+   "encolhimento_max_%": -74.1,
+   "perimetro_%": {
+    "z1.00": -1.4,
+    "z1.03": -7.1,
+    "z1.06": 26.3,
+    "z1.09": 252.6,
+    "z1.12": 14.7
+   }
+  },
+  "bracos150": {
+   "titulo": "Braços erguidos de lado 150°",
+   "arestas_>30%": 36,
+   "esticamento_max_%": 159.4,
+   "encolhimento_max_%": -84.3,
+   "perimetro_%": {
+    "z1.00": 124.7,
+    "z1.03": 99.0,
+    "z1.06": 176.2,
+    "z1.09": 82.6,
+    "z1.12": 222.5
+   }
+  },
+  "aceno": {
+   "titulo": "Aceno, quadro 30 (braço mais alto)",
+   "arestas_>30%": 5,
+   "esticamento_max_%": 63.8,
+   "encolhimento_max_%": -37.9,
+   "perimetro_%": {
+    "z1.00": 2.5,
+    "z1.03": -2.8,
+    "z1.06": -11.6,
+    "z1.09": -14.0,
+    "z1.12": -32.3
+   }
+  }
+ }
+}
