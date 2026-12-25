@@ -93,9 +93,9 @@
    0,
    0.96
   ],
-  "com_apoio": 24,
-  "fora_do_apoio": 18,
-  "pior_margem_mm": -172.0
+  "com_apoio": 25,
+  "fora_do_apoio": 15,
+  "pior_margem_mm": -121.7
  },
  "Cauda_Alegre": {
   "quadros": 25,
@@ -253,8 +253,8 @@
   ],
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 23,
-  "fora_do_apoio": 2,
-  "pior_margem_mm": -154.6
+  "fora_do_apoio": 0,
+  "pior_margem_mm": 39.2
  },
  "Correr": {
   "quadros": 17,
@@ -268,9 +268,9 @@
    7,
    0.88
   ],
-  "com_apoio": 15,
-  "fora_do_apoio": 14,
-  "pior_margem_mm": -214.7
+  "com_apoio": 16,
+  "fora_do_apoio": 15,
+  "pior_margem_mm": -128.8
  },
  "KQ_Andar": {
   "quadros": 32,
@@ -288,8 +288,8 @@
    0.91
   ],
   "com_apoio": 32,
-  "fora_do_apoio": 21,
-  "pior_margem_mm": -249.2
+  "fora_do_apoio": 16,
+  "pior_margem_mm": -129.9
  },
  "KQ_Conversar": {
   "quadros": 71,
@@ -323,8 +323,8 @@
    0.92
   ],
   "com_apoio": 25,
-  "fora_do_apoio": 14,
-  "pior_margem_mm": -254.9
+  "fora_do_apoio": 9,
+  "pior_margem_mm": -244.0
  },
  "KQ_Levantar": {
   "quadros": 26,
@@ -342,7 +342,7 @@
    0.99
   ],
   "com_apoio": 26,
-  "fora_do_apoio": 20,
+  "fora_do_apoio": 18,
   "pior_margem_mm": -107.2
  },
  "KQ_Levar_Golpe": {
@@ -391,7 +391,7 @@
   ],
   "com_apoio": 61,
   "fora_do_apoio": 61,
-  "pior_margem_mm": -267.5
+  "pior_margem_mm": -232.6
  },
  "KQ_Parado": {
   "quadros": 61,
@@ -428,8 +428,8 @@
    0.56
   ],
   "com_apoio": 31,
-  "fora_do_apoio": 23,
-  "pior_margem_mm": -187.8
+  "fora_do_apoio": 18,
+  "pior_margem_mm": -180.3
  },
  "KQ_Sentado": {
   "quadros": 41,
@@ -463,8 +463,8 @@
    0.96
   ],
   "com_apoio": 32,
-  "fora_do_apoio": 24,
-  "pior_margem_mm": -302.0
+  "fora_do_apoio": 20,
+  "pior_margem_mm": -248.1
  },
  "KQ_Trotar": {
   "quadros": 22,
@@ -527,8 +527,8 @@
   ],
   "atraso_quadril_ponta_cauda": null,
   "com_apoio": 49,
-  "fora_do_apoio": 4,
-  "pior_margem_mm": -41.4
+  "fora_do_apoio": 0,
+  "pior_margem_mm": 15.4
  },
  "O_Andar": {
   "quadros": 25,
@@ -546,8 +546,8 @@
    0.99
   ],
   "com_apoio": 25,
-  "fora_do_apoio": 13,
-  "pior_margem_mm": -107.3
+  "fora_do_apoio": 10,
+  "pior_margem_mm": -106.9
  },
  "O_Apontar": {
   "quadros": 37,
@@ -580,9 +580,9 @@
    8,
    0.82
   ],
-  "com_apoio": 11,
-  "fora_do_apoio": 11,
-  "pior_margem_mm": -155.6
+  "com_apoio": 12,
+  "fora_do_apoio": 12,
+  "pior_margem_mm": -168.4
  },
  "O_Duvida": {
   "quadros": 49,
@@ -683,8 +683,8 @@
    1.0
   ],
   "atraso_quadril_ponta_cauda": null,
-  "com_apoio": 20,
+  "com_apoio": 21,
   "fora_do_apoio": 2,
-  "pior_margem_mm": -100.4
+  "pior_margem_mm": -220.9
  }
 }

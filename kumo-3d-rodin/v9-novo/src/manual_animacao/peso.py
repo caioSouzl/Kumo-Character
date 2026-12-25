@@ -2,7 +2,8 @@
 python3 src/manual_animacao/peso.py <pasta npz> <versao> <pasta de trabalho> <pasta medidas> [lado do bloco em mm]
   grava <trabalho>/peso.json.0 (centro por quadro) e <medidas>/peso.json (repouso e margens por densidade da cabeça)
   enche o corpo de cubinhos (dentro = envolvido pela pele em pelo menos 2 de 3 direções, ou dentro de um olho), prende cada um aos pesos do vértice mais perto e move com as matrizes de cada quadro.
-  densidade: quanto a cabeça pesa em relação ao corpo por volume (1 = igual). apoio = casco convexo dos pontos do pé até 15 mm do chão."""
+  densidade: quanto a cabeça pesa em relação ao corpo por volume (1 = igual). apoio = casco convexo dos pontos do pé até 15 mm do chão, mais os da sola que subiram menos de 15 mm.
+  Sem essa segunda parte (versão 1.1 do manual), bastava o pé inteiro subir 6 mm para o calcanhar sair da conta, e o O_Agachar parecia cair para trás: alarme falso de 41 mm."""
 import sys, json; sys.path[:0] = ['src/auditoria_corpo', 'src/juntas_ombro']; from corpo import *; from lbs import LBS; from scipy.spatial import ConvexHull, cKDTree; from scipy.spatial.transform import Rotation as Ro
 D, v, TR, out = sys.argv[1:5]; h = float(sys.argv[5]) / 1000 if len(sys.argv) > 5 else .012; c = Corpo(f'{D}/c_{v}.npz'); L = LBS(f'{D}/m_{v}.npz', f'{D}/c_{v}.npz'); I = PARTES.index; X = c.co; C = np.load(f'{D}/c_{v}.npz')
 ed = collections.Counter(tuple(sorted(e)) for t in c.T for e in ((t[0], t[1]), (t[1], t[2]), (t[2], t[0]))); ab = [e for e, n in ed.items() if n == 1]; print('arestas abertas na pele:', len(ab), 'partes', collections.Counter(PARTES[c.pv[e[0]]] for e in ab))
@@ -14,7 +15,7 @@ for k in np.unique(comp[~c.corpo]):
 q = Q[den | olho]; so = np.where(c.corpo)[0]; i = so[cKDTree(X[so]).query(q)[1]]; pt = c.pv[i]; cab = pt == I('cabeca'); w = c.W[i][:, L.ix]; w = w / np.maximum(w.sum(1, keepdims=True), 1e-12); qh = np.c_[q, np.ones(len(q))]
 PE = np.where(np.isin(c.pv, [I('pe.E'), I('pe.D')]) & c.corpo)[0]; DIR = {'frente': (0, -1.), 'tras': (0, 1.), 'esquerda_dele': (1., 0), 'direita_dele': (-1., 0)}
 def casco(P):
-    P = P[P[:, 2] < .015][:, :2]
+    z = X[PE][:, 2]; P = P[(P[:, 2] < .015) | ((z < .015) & (P[:, 2] < z + .015))][:, :2]
     try: return ConvexHull(P).equations if len(P) >= 3 else None
     except Exception: return None
 folga = lambda e, p, u: min(-(a[:2] @ p + a[2]) / (a[:2] @ np.array(u)) for a in e if a[:2] @ np.array(u) > 1e-9); margem = lambda e, p: float(-(e[:, :2] @ p + e[:, 2]).max())

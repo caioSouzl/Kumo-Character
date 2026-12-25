@@ -1,0 +1,320 @@
+{
+ "Em_pe": {
+  "cabeca_centro_mm": [
+   -98.0,
+   3.0,
+   1485.0
+  ],
+  "quadril_desce_mm": -0.0,
+  "quadril_recua_mm": 0.0,
+  "cabeca_avanca_mm": -0.0,
+  "cabeca_desce_mm": -0.0,
+  "topo_mm": 1948.0,
+  "tronco_inclina_graus": 0.0,
+  "giro_por_trecho_graus": {
+   "coluna": 0.0,
+   "bacia": 0.0,
+   "peito": 0.0,
+   "pescoco": -0.0,
+   "cabeca": -0.0
+  },
+  "peso_folga_mm": {
+   "cabeça igual ao corpo": 38.0,
+   "cabeça 2x mais leve": 37.0,
+   "cabeça 5x mais leve": 36.0
+  },
+  "centro_do_peso": [
+   -95.0,
+   55.0,
+   1192.0
+  ],
+  "pernas": {
+   "E": {
+    "joelho": 35.0,
+    "coxa_da_vertical": 15.0,
+    "canela_da_vertical": 20.0,
+    "joelho_avanca_mm": -0.0,
+    "pe_longe_do_alvo_mm": 0.0
+   },
+   "D": {
+    "joelho": 33.0,
+    "coxa_da_vertical": 29.0,
+    "canela_da_vertical": 17.0,
+    "joelho_avanca_mm": -0.0,
+    "pe_longe_do_alvo_mm": 0.0
+   }
+  },
+  "pes_saem_do_lugar_mm": 0.0,
+  "sola_sai_do_lugar_mm": 0.0,
+  "ponto_mais_baixo_mm": -0.0,
+  "cauda_mais_baixa_mm": 178.4,
+  "arestas_acima_de_2x": 1,
+  "pior_esticada": 2.06,
+  "arestas_abaixo_de_0,4x": 2
+ },
+ "Hoje": {
+  "cabeca_centro_mm": [
+   -64.0,
+   -100.0,
+   1231.0
+  ],
+  "quadril_desce_mm": 184.0,
+  "quadril_recua_mm": 42.0,
+  "cabeca_avanca_mm": 103.0,
+  "cabeca_desce_mm": 254.0,
+  "topo_mm": 1676.0,
+  "tronco_inclina_graus": 18.0,
+  "giro_por_trecho_graus": {
+   "coluna": 17.7,
+   "bacia": 0.0,
+   "peito": 35.4,
+   "pescoco": 29.2,
+   "cabeca": -12.5
+  },
+  "peso_folga_mm": {
+   "cabeça igual ao corpo": 108.0,
+   "cabeça 2x mais leve": 96.0,
+   "cabeça 5x mais leve": 81.0
+  },
+  "centro_do_peso": [
+   -73.0,
+   -27.0,
+   962.0
+  ],
+  "pernas": {
+   "E": {
+    "joelho": 135.0,
+    "coxa_da_vertical": 61.0,
+    "canela_da_vertical": 74.0,
+    "joelho_avanca_mm": 78.0,
+    "pe_longe_do_alvo_mm": 0.0
+   },
+   "D": {
+    "joelho": 119.0,
+    "coxa_da_vertical": 78.0,
+    "canela_da_vertical": 48.0,
+    "joelho_avanca_mm": 74.0,
+    "pe_longe_do_alvo_mm": 0.0
+   }
+  },
+  "pes_saem_do_lugar_mm": 66.1,
+  "sola_sai_do_lugar_mm": 0.0,
+  "ponto_mais_baixo_mm": -0.0,
+  "cauda_mais_baixa_mm": 7.5,
+  "arestas_acima_de_2x": 85,
+  "pior_esticada": 4.96,
+  "arestas_abaixo_de_0,4x": 42
+ },
+ "Leve": {
+  "cabeca_centro_mm": [
+   -98.0,
+   -17.0,
+   1436.0
+  ],
+  "quadril_desce_mm": 44.0,
+  "quadril_recua_mm": 36.0,
+  "cabeca_avanca_mm": 20.0,
+  "cabeca_desce_mm": 49.0,
+  "topo_mm": 1899.0,
+  "tronco_inclina_graus": 5.0,
+  "giro_por_trecho_graus": {
+   "coluna": 4.7,
+   "bacia": 7.0,
+   "peito": 3.5,
+   "pescoco": 1.5,
+   "cabeca": 0.0
+  },
+  "peso_folga_mm": {
+   "cabeça igual ao corpo": 50.0,
+   "cabeça 2x mais leve": 45.0,
+   "cabeça 5x mais leve": 39.0
+  },
+  "centro_do_peso": [
+   -95.0,
+   43.0,
+   1150.0
+  ],
+  "pernas": {
+   "E": {
+    "joelho": 68.0,
+    "coxa_da_vertical": 35.0,
+    "canela_da_vertical": 33.0,
+    "joelho_avanca_mm": 21.0,
+    "pe_longe_do_alvo_mm": 0.0
+   },
+   "D": {
+    "joelho": 57.0,
+    "coxa_da_vertical": 45.0,
+    "canela_da_vertical": 17.0,
+    "joelho_avanca_mm": 12.0,
+    "pe_longe_do_alvo_mm": 0.0
+   }
+  },
+  "pes_saem_do_lugar_mm": 17.8,
+  "sola_sai_do_lugar_mm": 0.0,
+  "ponto_mais_baixo_mm": -0.0,
+  "cauda_mais_baixa_mm": 208.2,
+  "arestas_acima_de_2x": 6,
+  "pior_esticada": 2.32,
+  "arestas_abaixo_de_0,4x": 8
+ },
+ "Medio_A": {
+  "cabeca_centro_mm": [
+   -98.0,
+   -18.0,
+   1366.0
+  ],
+  "quadril_desce_mm": 96.0,
+  "quadril_recua_mm": 120.0,
+  "cabeca_avanca_mm": 21.0,
+  "cabeca_desce_mm": 119.0,
+  "topo_mm": 1829.0,
+  "tronco_inclina_graus": 12.9,
+  "giro_por_trecho_graus": {
+   "coluna": 12.0,
+   "bacia": 18.0,
+   "peito": 9.0,
+   "pescoco": 4.0,
+   "cabeca": 0.0
+  },
+  "peso_folga_mm": {
+   "cabeça igual ao corpo": 42.0,
+   "cabeça 2x mais leve": 33.0,
+   "cabeça 5x mais leve": 20.0
+  },
+  "centro_do_peso": [
+   -95.0,
+   51.0,
+   1091.0
+  ],
+  "pernas": {
+   "E": {
+    "joelho": 77.0,
+    "coxa_da_vertical": 59.0,
+    "canela_da_vertical": 21.0,
+    "joelho_avanca_mm": -11.0,
+    "pe_longe_do_alvo_mm": 0.0
+   },
+   "D": {
+    "joelho": 54.0,
+    "coxa_da_vertical": 61.0,
+    "canela_da_vertical": 11.0,
+    "joelho_avanca_mm": -33.0,
+    "pe_longe_do_alvo_mm": 0.0
+   }
+  },
+  "pes_saem_do_lugar_mm": 28.4,
+  "sola_sai_do_lugar_mm": 0.0,
+  "ponto_mais_baixo_mm": -0.0,
+  "cauda_mais_baixa_mm": 255.9,
+  "arestas_acima_de_2x": 20,
+  "pior_esticada": 3.59,
+  "arestas_abaixo_de_0,4x": 20
+ },
+ "Medio_B": {
+  "cabeca_centro_mm": [
+   -98.0,
+   -17.0,
+   1366.0
+  ],
+  "quadril_desce_mm": 114.0,
+  "quadril_recua_mm": 40.0,
+  "cabeca_avanca_mm": 20.0,
+  "cabeca_desce_mm": 119.0,
+  "topo_mm": 1828.0,
+  "tronco_inclina_graus": 5.4,
+  "giro_por_trecho_graus": {
+   "coluna": 5.0,
+   "bacia": 7.5,
+   "peito": 3.8,
+   "pescoco": 1.7,
+   "cabeca": 0.0
+  },
+  "peso_folga_mm": {
+   "cabeça igual ao corpo": 51.0,
+   "cabeça 2x mais leve": 47.0,
+   "cabeça 5x mais leve": 42.0
+  },
+  "centro_do_peso": [
+   -95.0,
+   41.0,
+   1084.0
+  ],
+  "pernas": {
+   "E": {
+    "joelho": 104.0,
+    "coxa_da_vertical": 51.0,
+    "canela_da_vertical": 54.0,
+    "joelho_avanca_mm": 54.0,
+    "pe_longe_do_alvo_mm": 0.0
+   },
+   "D": {
+    "joelho": 92.0,
+    "coxa_da_vertical": 63.0,
+    "canela_da_vertical": 33.0,
+    "joelho_avanca_mm": 48.0,
+    "pe_longe_do_alvo_mm": 0.0
+   }
+  },
+  "pes_saem_do_lugar_mm": 43.8,
+  "sola_sai_do_lugar_mm": 0.0,
+  "ponto_mais_baixo_mm": -0.0,
+  "cauda_mais_baixa_mm": 147.0,
+  "arestas_acima_de_2x": 31,
+  "pior_esticada": 3.61,
+  "arestas_abaixo_de_0,4x": 30
+ },
+ "Profundo": {
+  "cabeca_centro_mm": [
+   -98.0,
+   -15.0,
+   1279.0
+  ],
+  "quadril_desce_mm": 190.0,
+  "quadril_recua_mm": 100.0,
+  "cabeca_avanca_mm": 18.0,
+  "cabeca_desce_mm": 207.0,
+  "topo_mm": 1741.0,
+  "tronco_inclina_graus": 10.8,
+  "giro_por_trecho_graus": {
+   "coluna": 10.0,
+   "bacia": 15.0,
+   "peito": 7.5,
+   "pescoco": 3.3,
+   "cabeca": 0.0
+  },
+  "peso_folga_mm": {
+   "cabeça igual ao corpo": 44.0,
+   "cabeça 2x mais leve": 37.0,
+   "cabeça 5x mais leve": 27.0
+  },
+  "centro_do_peso": [
+   -95.0,
+   49.0,
+   1007.0
+  ],
+  "pernas": {
+   "E": {
+    "joelho": 121.0,
+    "coxa_da_vertical": 80.0,
+    "canela_da_vertical": 43.0,
+    "joelho_avanca_mm": 34.0,
+    "pe_longe_do_alvo_mm": 0.0
+   },
+   "D": {
+    "joelho": 100.0,
+    "coxa_da_vertical": 86.0,
+    "canela_da_vertical": 22.0,
+    "joelho_avanca_mm": 18.0,
+    "pe_longe_do_alvo_mm": 0.0
+   }
+  },
+  "pes_saem_do_lugar_mm": 26.2,
+  "sola_sai_do_lugar_mm": 0.0,
+  "ponto_mais_baixo_mm": -0.0,
+  "cauda_mais_baixa_mm": 147.6,
+  "arestas_acima_de_2x": 48,
+  "pior_esticada": 4.31,
+  "arestas_abaixo_de_0,4x": 40
+ }
+}

@@ -540,6 +540,11 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Sobram a quina do ombro direito em O_Agachar e defeitos pequenos na axila direita em O_Duvida, KQ_Levantar e Comemorar.
 - O e1e7 fica guardado, sem mudança.
 
+## Estudo de poses do agachar (só leitura, em avaliação)
+- Relatório e imagens: `agachar/AGACHAR.md`. Poses leve, média (duas versões) e profunda, contra o `O_Agachar` de hoje.
+- A leve e a média A cabem na perna de hoje. A média B e a profunda esperam a correção da perna.
+- Nenhum `.blend` mudou. O manual passou para a 1.2: o "peso fora dos pés" do `O_Agachar` era alarme falso.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.

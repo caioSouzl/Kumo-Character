@@ -1,0 +1,130 @@
+{
+ "Em_pe": {
+  "folga_dos_pes_mm [aqui, poses.py]": [
+   37,
+   38
+  ],
+  "tronco_graus [pele, ossos]": [
+   0.0,
+   0.0
+  ],
+  "cabeca_desce_mm [aqui, poses.py]": [
+   0,
+   0
+  ],
+  "cabeca_avanca_mm [aqui, poses.py]": [
+   0,
+   0
+  ]
+ },
+ "Hoje": {
+  "folga_dos_pes_mm [aqui, poses.py]": [
+   103,
+   108
+  ],
+  "tronco_graus [pele, ossos]": [
+   20.1,
+   18.0
+  ],
+  "cabeca_desce_mm [aqui, poses.py]": [
+   254,
+   254
+  ],
+  "cabeca_avanca_mm [aqui, poses.py]": [
+   103,
+   103
+  ]
+ },
+ "Leve": {
+  "salvar_e_reabrir_mm": 0.0007,
+  "corpo_por_conta_mm (sem as corretivas da cabeça)": {
+   "fora da cabeça": 0.27,
+   "cabeça": 0.33
+  },
+  "folga_dos_pes_mm [aqui, poses.py]": [
+   49,
+   50
+  ],
+  "tronco_graus [pele, ossos]": [
+   4.6,
+   5.0
+  ],
+  "cabeca_desce_mm [aqui, poses.py]": [
+   49,
+   49
+  ],
+  "cabeca_avanca_mm [aqui, poses.py]": [
+   20,
+   20
+  ]
+ },
+ "Medio_A": {
+  "salvar_e_reabrir_mm": 0.0004,
+  "corpo_por_conta_mm (sem as corretivas da cabeça)": {
+   "fora da cabeça": 0.87,
+   "cabeça": 1.05
+  },
+  "folga_dos_pes_mm [aqui, poses.py]": [
+   42,
+   42
+  ],
+  "tronco_graus [pele, ossos]": [
+   11.8,
+   12.9
+  ],
+  "cabeca_desce_mm [aqui, poses.py]": [
+   119,
+   119
+  ],
+  "cabeca_avanca_mm [aqui, poses.py]": [
+   21,
+   21
+  ]
+ },
+ "Medio_B": {
+  "salvar_e_reabrir_mm": 0.0004,
+  "corpo_por_conta_mm (sem as corretivas da cabeça)": {
+   "fora da cabeça": 0.32,
+   "cabeça": 0.39
+  },
+  "folga_dos_pes_mm [aqui, poses.py]": [
+   49,
+   51
+  ],
+  "tronco_graus [pele, ossos]": [
+   4.9,
+   5.4
+  ],
+  "cabeca_desce_mm [aqui, poses.py]": [
+   119,
+   119
+  ],
+  "cabeca_avanca_mm [aqui, poses.py]": [
+   20,
+   20
+  ]
+ },
+ "Profundo": {
+  "salvar_e_reabrir_mm": 0.0006,
+  "corpo_por_conta_mm (sem as corretivas da cabeça)": {
+   "fora da cabeça": 0.7,
+   "cabeça": 0.85
+  },
+  "folga_dos_pes_mm [aqui, poses.py]": [
+   43,
+   44
+  ],
+  "tronco_graus [pele, ossos]": [
+   9.8,
+   10.8
+  ],
+  "cabeca_desce_mm [aqui, poses.py]": [
+   207,
+   207
+  ],
+  "cabeca_avanca_mm [aqui, poses.py]": [
+   18,
+   18
+  ]
+ }
+}

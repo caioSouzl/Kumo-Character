@@ -35,6 +35,22 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 25/12: estudo de poses do agachar (em avaliação)
+
+- **O que o Caio pediu:** ele enviou uma orientação sobre a diferença entre agachar e se curvar, com três poses para comparar (leve, média e profunda), de frente, de perfil e de três quartos.
+- **O que foi feito:** as poses foram montadas em memória, medidas e fotografadas. A média tem duas versões, porque a perna de hoje não permite seguir a orientação inteira nessa altura.
+- **O que não mudou:** nenhum `.blend`. Modelo, ossos, pesos e animações são os mesmos.
+- **Manual 1.2:** o Claude corrigiu dois números dele. O "peso fora dos pés" do `O_Agachar` era alarme falso, e o quadril desce 5 cm, não 8, antes de estragar o joelho esquerdo. A regra do apoio mudou em `src/manual_animacao/peso.py`.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md`, com imagens na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/agachar/`.
+
+Codex, vale a pena revisar:
+
+1. **Contas do `poses.py` e do `medir.py`:** cada medida mede o que o nome diz? Lado, unidade e sinal estão certos?
+2. **Regra nova do apoio em `peso.py`:** ela esconde algum caso real de peso fora dos pés?
+3. **Números:** os do `AGACHAR.md` batem com os de `medidas/*.json`? E os do manual com os de `estudos-animacao/manual/medidas/`?
+4. **Só leitura:** algum script poderia gravar por cima de um `.blend`?
+
 ### 24/12: pele da G25 no oficial (aprovada)
 
 - **O que o Caio aprovou:** primeiro, uma cópia do e1e7 com só a pele da G25 e um vídeo comparando os dois. Depois de receber o vídeo, levar essa pele para o oficial e abrir um pull request em rascunho para o Codex, sem juntar nada à `main`.

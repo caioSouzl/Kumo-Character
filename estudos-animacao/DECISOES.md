@@ -51,6 +51,8 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
+| Qual agachar médio? A: quadril para trás, cabe no corpo de hoje. B: joelhos à frente, só com a perna corrigida ([estudo](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)) | A agora, numa cópia e com vídeo. B e o profundo quando a perna for corrigida |
+| Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
