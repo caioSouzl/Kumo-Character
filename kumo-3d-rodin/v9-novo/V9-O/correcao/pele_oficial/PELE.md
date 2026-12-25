@@ -1,6 +1,8 @@
-# Pele da G25 no oficial: cópia para comparar
+# Pele da G25 no oficial
 
-24/12. O Caio autorizou uma **cópia** do e1e7 com só a pele da G25 e um vídeo comparando os dois. **Nada entrou no oficial.** A decisão é do Caio, depois de ver o vídeo.
+24/12. O Caio autorizou uma **cópia** do e1e7 com só a pele da G25 e um vídeo comparando os dois. **Aprovada por ele em 24/12** e salva no oficial como e1e8: `incorporacao/REGISTRO_E1E8.md`.
+
+Neste relatório, "oficial" é o e1e7, o oficial de antes.
 
 - **Cópia:** `V9-O/correcao/experimental/kumo_v9_O_exp_e1e7_pele_G25.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`
 - **Vídeo:** `video_antes_depois.mp4`. As 29 animações que mudam, primeiro de frente e depois de costas. Corpo inteiro em cima, axilas de perto embaixo.
@@ -53,7 +55,7 @@ As 29 animações do corpo melhoram em esticamento e em dobras. As 14 de rosto e
 
 ## O Kumo parado
 
-Em repouso, sem animação, o Kumo é idêntico: a malha não muda. Na animação `Parado`, a axila direita fica mais limpa e o contorno muda até 0,13%. A regra "a aparência do Kumo parado não muda" é do Caio, então ele precisa olhar isso também (primeira linha de `1_antes_depois.jpg`).
+Em repouso, sem animação, o Kumo é idêntico: a malha não muda. Na animação `Parado`, a axila direita fica mais limpa e o contorno muda até 0,13%. A regra "a aparência do Kumo parado não muda" é do Caio, e ele foi avisado dessa mudança antes de aprovar (primeira linha de `1_antes_depois.jpg`).
 
 ## Como conferir
 
@@ -67,5 +69,6 @@ Os scripts ficam em `kumo-3d-rodin/v9-novo/src/pele_oficial/`. Cada um explica n
 | Esticamento e dobras, animação por animação | `medidas/pele.json` | `medir_pele.py` |
 | Gesto, silhueta, distância e aceno | `medidas/corpo.json` | `medir_corpo.py` |
 | Trocas no Godot | `medidas/trocas.json` | `medir_trocas.py` |
+| Oficial novo contra a cópia, o e1e7 e a G25 | `incorporacao/conferencia.json` | `conferir_incorporacao.py` |
 
 O `trocar_pele.py` só aceita o e1e7 como base e a G25 como fonte, pelo md5. Ele para sem entregar nada se a diferença passar dos 6 ossos ou dos 105 pontos, se tocar a cauda ou os 15 pontos de `thigh.L`, ou se a saída já existir. Rodar de novo gera o mesmo arquivo, com o mesmo md5.

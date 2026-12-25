@@ -1,0 +1,62 @@
+{
+ "arquivo": "kumo_v9_O_corrigido_e1e8.blend",
+ "md5": "fe19bb85ae2c7acc3795669e5ae68849",
+ "sha256": "ddbe73c97618bfef285d3d0081afb059c0b37b34c41d69dee820d5df8a70ffc6",
+ "idêntico à cópia aprovada, byte a byte": true,
+ "itens comparados": 20736,
+ "diferentes do e1e7": [
+  "pesos Kumo"
+ ],
+ "diferentes da G25": {
+  "quantos": 32,
+  "todos são curvas de O_Acenar": true
+ },
+ "pesos dos 15 travados iguais ao e1e7": true,
+ "pesos por vértice": {
+  "e1e7": {
+   "md5": "6eb22982257fb59bd491c80fd5915682",
+   "vértices": 5394,
+   "vértices sem peso": 0,
+   "máximo de ossos com peso acima de 0,0001": 4,
+   "vértices com um 5º osso quase nulo": {
+    "869": 2.7e-05,
+    "973": 2.6e-05,
+    "974": 2e-05
+   },
+   "soma dos pesos [menor, maior]": [
+    0.999889,
+    1.000729
+   ],
+   "vértices com soma fora de 1 (mais de 0,0001)": {
+    "643": 1.000452,
+    "2316": 1.000729,
+    "5338": 0.999889
+   }
+  },
+  "e1e8": {
+   "md5": "fe19bb85ae2c7acc3795669e5ae68849",
+   "vértices": 5394,
+   "vértices sem peso": 0,
+   "máximo de ossos com peso acima de 0,0001": 4,
+   "vértices com um 5º osso quase nulo": {
+    "974": 2e-05
+   },
+   "soma dos pesos [menor, maior]": [
+    0.999889,
+    1.000729
+   ],
+   "vértices com soma fora de 1 (mais de 0,0001)": {
+    "643": 1.000452,
+    "2316": 1.000729,
+    "5338": 0.999889
+   }
+  }
+ },
+ "soma fora de 1 igual à do e1e7 e fora dos 105 vértices": true,
+ "arquivos guardados intactos": {
+  "kumo_v9_O_corrigido_e1e7.blend": true,
+  "kumo_v9_O_corrigido_e1e6.blend": true,
+  "kumo_v9_O_corrigido_e1e5.blend": true,
+  "experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend": true
+ }
+}

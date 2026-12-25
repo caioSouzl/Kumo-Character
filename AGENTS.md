@@ -16,10 +16,10 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 ## O que está congelado
 
-- **Modelo oficial:** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`.
-- **Oficial anterior, guardado:** `kumo_v9_O_corrigido_e1e6.blend`, na mesma pasta, md5 `9ab48cd424d56030b1ed147b5b597e55`.
-- **Candidata preferida (G25):** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. Ela **não** é a oficial.
-- **Cópia em avaliação (e1e7 com a pele da G25):** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_e1e7_pele_G25.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`. Também **não** é a oficial.
+- **Modelo oficial (e1e8):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`.
+- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
+- **G25, guardada:** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. A pele dela entrou no e1e8, mas o arquivo **não** é o oficial.
+- **Cópia do vídeo, guardada:** `kumo_v9_O_exp_e1e7_pele_G25.blend`, na pasta da G25. É idêntica ao e1e8 e tem o mesmo md5.
 - **Arquivos antigos:** na raiz, `sha256sum -c kumo-3d-rodin/auditoria/hashes-antes.sha256` precisa dar 27 OK.
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.
 - **Aparência:** nenhuma animação muda o Kumo parado.
@@ -35,26 +35,28 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 24/12: pele da G25 numa cópia do e1e7 (em avaliação)
+### 24/12: pele da G25 no oficial (aprovada)
 
-- **O que o Caio autorizou:** uma cópia do oficial com só a pele da G25, um vídeo comparando os dois e este registro. Ele **não** autorizou mudar o oficial.
-- **O que foi feito:** os pesos de 105 vértices das axilas e dos ombros foram copiados da G25 para uma cópia do e1e7, em 6 grupos (`chest`, `spine`, `shoulder.L/R`, `upper_arm.L/R`).
+- **O que o Caio aprovou:** primeiro, uma cópia do e1e7 com só a pele da G25 e um vídeo comparando os dois. Depois de receber o vídeo, levar essa pele para o oficial e abrir um pull request em rascunho para o Codex, sem juntar nada à `main`.
+- **O que foi feito:** o e1e8, um arquivo novo. É o e1e7 com os pesos de 105 vértices das axilas e dos ombros copiados da G25, em 6 grupos (`chest`, `spine`, `shoulder.L/R`, `upper_arm.L/R`).
 - **O que não mudou:** malha, ossos, Shape Keys, animações, cauda e os 15 vértices de `thigh.L`. O e1e7, o e1e6 e a G25 estão intactos.
+- **Registro:** `kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/incorporacao/REGISTRO_E1E8.md`, com a conferência na mesma pasta.
 - **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/PELE.md`, com vídeo e imagens na mesma pasta e números em `medidas/`.
 - **Scripts:** `kumo-3d-rodin/v9-novo/src/pele_oficial/`.
 - **Defeitos já conhecidos:** estão no relatório, em "O que não melhora ou piora".
-- **Kumo parado:** em repouso ele é idêntico, mas na animação `Parado` a pele da axila muda um pouco. Quem decide se pode é o Caio.
+- **Kumo parado:** em repouso ele é idêntico, mas na animação `Parado` a pele da axila muda um pouco. O Caio foi avisado disso antes de aprovar.
 
 Codex, vale a pena revisar:
 
 1. **Travas do `trocar_pele.py`:** existe algum jeito de ele gravar por cima de um arquivo que já existe, ou de mudar algo fora dos 105 vértices e dos 6 grupos?
 2. **Contas do `medir_pele.py`, `medir_corpo.py` e `medir_trocas.py`:** cada medida mede o que o nome diz? Lado, unidade e quadros estão certos?
-3. **Números:** os do `PELE.md` batem com os de `medidas/*.json`?
-4. **Arquivos congelados:** os md5 acima continuam iguais?
+3. **Conferência do oficial novo (`conferir_incorporacao.py`):** ela deixaria passar alguma diferença que não foi aprovada?
+4. **Números:** os do `PELE.md` batem com os de `medidas/*.json`? E os do `REGISTRO_E1E8.md` com os de `incorporacao/conferencia.json`?
+5. **Arquivos congelados:** os md5 acima continuam iguais?
 
 ### 24/12: aceno novo no oficial (aprovado)
 
-O e1e7 virou o oficial: é o e1e6 com só `O_Acenar` trocada. Registro em `kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/incorporacao/REGISTRO_E1E7.md`.
+O e1e7 virou o oficial, até o e1e8 entrar: é o e1e6 com só `O_Acenar` trocada. Registro em `kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/incorporacao/REGISTRO_E1E7.md`.
 
 ## Code Review Rules
 

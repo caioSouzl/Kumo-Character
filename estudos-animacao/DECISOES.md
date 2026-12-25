@@ -11,7 +11,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Nada de mexer nos pesos da cauda nem nos 15 vértices de `thigh.L` | dezembro |
 | Corretiva da cabeça a 75% | 19/12 |
 | `kumo_v9_O_corrigido_e1e6.blend` é a referência oficial (até 24/12, quando passou a ser o e1e7) | 21/12 |
-| G25 é a candidata preferida, **sem** entrar na oficial | 22/12 |
+| G25 é a candidata preferida, **sem** entrar na oficial (até 24/12, quando a pele dela entrou no e1e8) | 22/12 |
 | Dois volumes do corpo não ocupam o mesmo lugar | 22/12 |
 | Não é preciso corrigir todo comportamento matematicamente imperfeito: ele precisa se mover bem e continuar bonito | 22/12 |
 | Cada correção numa cópia, julgada no corpo inteiro, antes da próxima | 22/12 |
@@ -31,6 +31,8 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | [Correções da revisão do Codex](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/REVISAO-CODEX.md) nos scripts, no relatório e nos textos das imagens do piloto, sem mexer no modelo. Palma vira estimativa com método documentado, e `aplicar.py` ganha travas | 24/12 |
 | O aceno do piloto está **aprovado** e entra no oficial. A nova referência oficial é `kumo_v9_O_corrigido_e1e7.blend`: o e1e6 com só `O_Acenar` trocada ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/incorporacao/REGISTRO_E1E7.md)) | 24/12 |
 | Fazer uma **cópia** do e1e7 com só a pele da G25, com um vídeo comparando os dois ([relatório](../kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/PELE.md)), e registrar no `AGENTS.md`. O oficial não muda sem nova aprovação | 24/12 |
+| A pele da G25 está **aprovada** e entra no oficial. A nova referência oficial é `kumo_v9_O_corrigido_e1e8.blend`: o e1e7 com só os pesos de 105 vértices ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/incorporacao/REGISTRO_E1E8.md)). Ele foi avisado antes de que a axila também muda um pouco na animação `Parado` | 24/12 |
+| Abrir um pull request em rascunho para o Codex revisar essa mudança, sem juntar nada à `main` | 24/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -50,7 +52,6 @@ Reduzir interseções não basta para aprovar uma candidata.
 | Pergunta | Minha recomendação |
 |---|---|
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
-| Levar a pele da G25 para o oficial? | Sim. A cópia já existe ([relatório e vídeo](../kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/PELE.md)): a pele muito esticada cai de 30.465 para 11.536, e o gesto e o movimento das trocas não mudam. Sobram defeitos pequenos, listados no relatório. Falta o Caio ver o vídeo |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
 | Gravidade única de 70% | Testar num pulo e decidir no olho |

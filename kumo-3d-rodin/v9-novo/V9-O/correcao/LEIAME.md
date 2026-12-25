@@ -1,10 +1,8 @@
 # Correção do V9-O, etapas 1 a 6 (cópia experimental)
 
-**Referência atual: `kumo_v9_O_corrigido_e1e7.blend`** (o e1e6 com o aceno novo, aprovado em 24/12: `piloto_acenar/incorporacao/REGISTRO_E1E7.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
+**Referência atual: `kumo_v9_O_corrigido_e1e8.blend`** (o e1e7 com a pele da G25, aprovado em 24/12: `pele_oficial/incorporacao/REGISTRO_E1E8.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
 
-**Candidata experimental preferida: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (G25, aprovada como candidata em 22/12, **não incorporada**). Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
-
-**Cópia em avaliação:** `experimental/kumo_v9_O_exp_e1e7_pele_G25.blend`, o e1e7 com só a pele da G25 (24/12, **não incorporada**): `pele_oficial/PELE.md`.
+**G25: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (candidata preferida de 22/12 até 24/12, quando a pele dela entrou no oficial). Fica guardada. Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
 
 **Diagnóstico das pernas** (22/12, só leitura): `pernas/diagnostico/RELATORIO.md`. **Etapa 1 das pernas** (joelhos das KQ, cópia experimental, não incorporada): `pernas/etapa1/RELATORIO.md`. As medições das 43 animações anteriores a ele não zeravam a pose entre as ações; os números corrigidos estão em `fechamento_superior/RELATORIO.md`.
 
@@ -12,7 +10,7 @@ O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_
 
 Regras seguidas: geometria idêntica, aparência em repouso idêntica, pesos da cauda idênticos, soma dos pesos = 1, no máximo 4 ossos por vértice. As 29 animações só foram reajustadas na etapa 1, e cada pose continua igual (erro 0,0°).
 
-> **Correção (auditoria do corpo):** o "erro 0,0°" vale para a direção dos ossos, não para a pele. Como o repouso dos ossos dos braços mudou, a pele dos braços ficou com um giro extra constante nas 29 animações com braços, do e1e3c até a G25 (até 28° no braço, 38° no antebraço e 47° na mão). Corrigido só na cópia experimental `kumo_v9_O_exp_G25_giro_bracos.blend`; o oficial e a G25 continuam com ele, menos em `O_Acenar` do e1e7. Ver `giro_bracos/RELATORIO.md`.
+> **Correção (auditoria do corpo):** o "erro 0,0°" vale para a direção dos ossos, não para a pele. Como o repouso dos ossos dos braços mudou, a pele dos braços ficou com um giro extra constante nas 29 animações com braços, do e1e3c até a G25 (até 28° no braço, 38° no antebraço e 47° na mão). Corrigido só na cópia experimental `kumo_v9_O_exp_G25_giro_bracos.blend`; o oficial e a G25 continuam com ele, menos em `O_Acenar` do e1e7 e do e1e8. Ver `giro_bracos/RELATORIO.md`.
 
 ## Etapa 1: ossos dos braços (`src/correcao_e1_ombros.py`)
 - Ombro e braço passam pelo centro da malha do braço.
@@ -462,7 +460,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - A correção do pescoço → peito está encerrada.
 - O nome "etapa 6" também foi usado para a mudança do exportador (acima). As duas foram aprovadas.
 
-**Regra:** o e1e7 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `6eb22982257fb59bd491c80fd5915682` é conferido antes de cada commit. O e1e6 (md5 `9ab48cd424d56030b1ed147b5b597e55`) e o e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continuam conferidos.
+**Regra:** o e1e8 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `fe19bb85ae2c7acc3795669e5ae68849` é conferido antes de cada commit. O e1e7 (md5 `6eb22982257fb59bd491c80fd5915682`), o e1e6 (md5 `9ab48cd424d56030b1ed147b5b597e55`) e o e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continuam conferidos.
 
 ## Etapa 7: ombros e braços, diagnóstico (nada alterado)
 - Relatório e imagens: `ombros_bracos/diagnostico/RELATORIO.md`.
@@ -534,12 +532,13 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Revisado pelo Codex; medidas e textos corrigidos em `piloto_acenar/REVISAO-CODEX.md`. O modelo não mudou.
 - O tranco da troca continua. As outras 42 animações não mudaram. O método não foi aplicado a mais nenhuma.
 
-## Pele da G25 no e1e7 (cópia experimental, em avaliação)
-- Relatório, vídeo e imagens: `pele_oficial/PELE.md`. Cópia: `experimental/kumo_v9_O_exp_e1e7_pele_G25.blend` (md5 `fe19bb85ae2c7acc3795669e5ae68849`).
+## Pele da G25 no e1e7 (aprovada em 24/12, entrou no oficial como e1e8)
+- Registro e md5: `pele_oficial/incorporacao/REGISTRO_E1E8.md`.
+- Relatório, vídeo e imagens: `pele_oficial/PELE.md`. Cópia, idêntica ao e1e8: `experimental/kumo_v9_O_exp_e1e7_pele_G25.blend` (md5 `fe19bb85ae2c7acc3795669e5ae68849`).
 - Só os pesos de 105 vértices mudam contra o e1e7. Contra a G25, só as 32 curvas do aceno aprovado.
 - Arestas esticadas a mais que o dobro: 30 465 → 11 536. Dobras: 29 830 → 16 330. Mãos, cabeça e movimento dos ossos não mudam, também nas trocas; os quadros com mão ou antebraço dentro do corpo são os mesmos. O contorno muda até 0,4%.
 - Sobram a quina do ombro direito em O_Agachar e defeitos pequenos na axila direita em O_Duvida, KQ_Levantar e Comemorar.
-- O oficial não mudou. Falta o Caio ver o vídeo e decidir.
+- O e1e7 fica guardado, sem mudança.
 
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
