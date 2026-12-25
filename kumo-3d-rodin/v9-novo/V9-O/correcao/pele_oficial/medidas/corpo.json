@@ -1,0 +1,648 @@
+{
+ "quadros": 1546,
+ "gesto: maior movimento da pele das mãos e da cabeça (mm)": 0.0,
+ "silhueta: parte do contorno que muda (%)": {
+  "frente": {
+   "média": 0.07,
+   "maior": 0.4,
+   "onde": "O_Agachar quadro 38"
+  },
+  "3/4 esquerda": {
+   "média": 0.069,
+   "maior": 0.27,
+   "onde": "KQ_Levantar quadro 16"
+  },
+  "3/4 direita": {
+   "média": 0.023,
+   "maior": 0.28,
+   "onde": "O_Agachar quadro 14"
+  },
+  "perfil": {
+   "média": 0.002,
+   "maior": 0.16,
+   "onde": "KQ_Trotar quadro 20"
+  }
+ },
+ "silhueta: leituras da mão que mudam de lado (de 12368)": {
+  "ganha": 0,
+  "perde": 0
+ },
+ "distância": {
+  "tronco": {
+   "quadros dentro (mais de 15 mm) [e1e7, nova]": [
+    585,
+    585
+   ],
+   "pior (mm) [e1e7, nova]": [
+    -187.6,
+    -187.6
+   ],
+   "maior mudança num quadro (mm)": 47.9,
+   "são os mesmos quadros": true,
+   "quadros em que a folga muda mais de 5 mm [mais perto, mais longe]": [
+    0,
+    175
+   ]
+  },
+  "cabeça": {
+   "quadros dentro (mais de 15 mm) [e1e7, nova]": [
+    65,
+    65
+   ],
+   "pior (mm) [e1e7, nova]": [
+    -63.6,
+    -63.6
+   ],
+   "maior mudança num quadro (mm)": 0.0,
+   "são os mesmos quadros": true,
+   "quadros em que a folga muda mais de 5 mm [mais perto, mais longe]": [
+    0,
+    0
+   ]
+  },
+  "pernas": {
+   "quadros dentro (mais de 15 mm) [e1e7, nova]": [
+    114,
+    114
+   ],
+   "pior (mm) [e1e7, nova]": [
+    -85.5,
+    -85.5
+   ],
+   "maior mudança num quadro (mm)": 0.0,
+   "são os mesmos quadros": true,
+   "quadros em que a folga muda mais de 5 mm [mais perto, mais longe]": [
+    0,
+    0
+   ]
+  },
+  "outro braço": {
+   "quadros dentro (mais de 15 mm) [e1e7, nova]": [
+    51,
+    51
+   ],
+   "pior (mm) [e1e7, nova]": [
+    -182.4,
+    -182.4
+   ],
+   "maior mudança num quadro (mm)": 33.6,
+   "são os mesmos quadros": true,
+   "quadros em que a folga muda mais de 5 mm [mais perto, mais longe]": [
+    89,
+    28
+   ]
+  },
+  "cauda": {
+   "quadros dentro (mais de 15 mm) [e1e7, nova]": [
+    0,
+    0
+   ],
+   "pior (mm) [e1e7, nova]": [
+    11.4,
+    11.4
+   ],
+   "maior mudança num quadro (mm)": 0.0,
+   "são os mesmos quadros": true,
+   "quadros em que a folga muda mais de 5 mm [mais perto, mais longe]": [
+    0,
+    0
+   ]
+  }
+ },
+ "pele do aceno (p1 = piloto aprovado)": {
+  "e1e7": {
+   "pior esticada": 5.34,
+   "arestas acima de 2x, média por quadro": 23.1,
+   "arestas abaixo de 0,5x, média por quadro": 5.6
+  },
+  "nova": {
+   "pior esticada": 2.35,
+   "arestas acima de 2x, média por quadro": 3.7,
+   "arestas abaixo de 0,5x, média por quadro": 4.6
+  },
+  "p1": {
+   "pior esticada": 2.35,
+   "arestas acima de 2x, média por quadro": 3.7,
+   "arestas abaixo de 0,5x, média por quadro": 4.6
+  }
+ },
+ "por ação": {
+  "Acenar": {
+   "contorno que muda, maior (%)": 0.15,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "D tronco": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      213.0,
+      255.2
+     ],
+     "maior mudança": [
+      30,
+      213.0,
+      260.9
+     ]
+    }
+   }
+  },
+  "Apontar": {
+   "contorno que muda, maior (%)": 0.27,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "D tronco": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      66.4,
+      66.4
+     ],
+     "maior mudança": [
+      10,
+      174.0,
+      189.9
+     ]
+    }
+   }
+  },
+  "Boca_Abrir": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cair": {
+   "contorno que muda, maior (%)": 0.19,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "D tronco": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      208.2,
+      237.7
+     ],
+     "maior mudança": [
+      8,
+      218.3,
+      256.1
+     ]
+    }
+   }
+  },
+  "Caminhar": {
+   "contorno que muda, maior (%)": 0.14,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Alegre": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Balanco": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Contracao": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Curiosa": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Curva": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Esticar": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Extensao": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Irritada": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Medo": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Onda": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Cauda_Repouso": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Comemorar": {
+   "contorno que muda, maior (%)": 0.22,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "D tronco": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      54.6,
+      54.6
+     ],
+     "maior mudança": [
+      24,
+      219.4,
+      254.3
+     ]
+    }
+   }
+  },
+  "Correr": {
+   "contorno que muda, maior (%)": 0.21,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "E outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      371.3,
+      370.1
+     ],
+     "maior mudança": [
+      8,
+      424.9,
+      408.5
+     ]
+    }
+   }
+  },
+  "KQ_Andar": {
+   "contorno que muda, maior (%)": 0.2,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "KQ_Conversar": {
+   "contorno que muda, maior (%)": 0.24,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "KQ_Dancar": {
+   "contorno que muda, maior (%)": 0.15,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "E outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      302.5,
+      302.5
+     ],
+     "maior mudança": [
+      9,
+      360.5,
+      353.1
+     ]
+    }
+   }
+  },
+  "KQ_Levantar": {
+   "contorno que muda, maior (%)": 0.33,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "KQ_Levar_Golpe": {
+   "contorno que muda, maior (%)": 0.15,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "KQ_Mexer": {
+   "contorno que muda, maior (%)": 0.14,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "KQ_No_Ar": {
+   "contorno que muda, maior (%)": 0.13,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "KQ_Parado": {
+   "contorno que muda, maior (%)": 0.15,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "KQ_Pousar": {
+   "contorno que muda, maior (%)": 0.33,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "E outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      13,
+      13
+     ],
+     "pior [e1e7, nova]": [
+      -177.4,
+      -177.4
+     ],
+     "maior mudança": [
+      7,
+      -157.7,
+      -124.2
+     ]
+    }
+   }
+  },
+  "KQ_Sentado": {
+   "contorno que muda, maior (%)": 0.24,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "KQ_Sentar": {
+   "contorno que muda, maior (%)": 0.24,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "KQ_Trotar": {
+   "contorno que muda, maior (%)": 0.16,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Lingua_Lancar": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "O_Acenar": {
+   "contorno que muda, maior (%)": 0.1,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "D tronco": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      184.7,
+      200.9
+     ],
+     "maior mudança": [
+      39,
+      210.8,
+      228.8
+     ]
+    }
+   }
+  },
+  "O_Agachar": {
+   "contorno que muda, maior (%)": 0.4,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "O_Andar": {
+   "contorno que muda, maior (%)": 0.13,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "E outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      407.8,
+      405.9
+     ],
+     "maior mudança": [
+      19,
+      440.8,
+      427.1
+     ]
+    }
+   }
+  },
+  "O_Apontar": {
+   "contorno que muda, maior (%)": 0.18,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "D tronco": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      80.2,
+      80.2
+     ],
+     "maior mudança": [
+      10,
+      191.9,
+      198.1
+     ]
+    },
+    "D outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      456.4,
+      456.4
+     ],
+     "maior mudança": [
+      11,
+      527.7,
+      537.7
+     ]
+    }
+   }
+  },
+  "O_Correr": {
+   "contorno que muda, maior (%)": 0.17,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "E outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      390.3,
+      377.3
+     ],
+     "maior mudança": [
+      10,
+      438.2,
+      419.9
+     ]
+    }
+   }
+  },
+  "O_Duvida": {
+   "contorno que muda, maior (%)": 0.2,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "E outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      351.9,
+      366.2
+     ],
+     "maior mudança": [
+      45,
+      351.9,
+      380.5
+     ]
+    },
+    "D tronco": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      56.3,
+      56.3
+     ],
+     "maior mudança": [
+      13,
+      165.4,
+      171.1
+     ]
+    }
+   }
+  },
+  "O_Mostrar": {
+   "contorno que muda, maior (%)": 0.24,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "E tronco": {
+     "quadros dentro [e1e7, nova]": [
+      8,
+      8
+     ],
+     "pior [e1e7, nova]": [
+      -63.5,
+      -63.5
+     ],
+     "maior mudança": [
+      10,
+      148.0,
+      159.2
+     ]
+    },
+    "E outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      373.7,
+      373.7
+     ],
+     "maior mudança": [
+      10,
+      568.2,
+      561.2
+     ]
+    }
+   }
+  },
+  "O_Pensando": {
+   "contorno que muda, maior (%)": 0.14,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "E outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      376.7,
+      376.7
+     ],
+     "maior mudança": [
+      16,
+      509.0,
+      501.2
+     ]
+    },
+    "D tronco": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      47.5,
+      69.7
+     ],
+     "maior mudança": [
+      11,
+      60.7,
+      88.3
+     ]
+    },
+    "D outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      361.6,
+      361.0
+     ],
+     "maior mudança": [
+      12,
+      406.2,
+      417.9
+     ]
+    }
+   }
+  },
+  "Parado": {
+   "contorno que muda, maior (%)": 0.13,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Piscar": {
+   "contorno que muda, maior (%)": 0.0,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Pose_Apresentacao": {
+   "contorno que muda, maior (%)": 0.21,
+   "mão lê menos (quadros-ângulo)": 0
+  },
+  "Pular": {
+   "contorno que muda, maior (%)": 0.21,
+   "mão lê menos (quadros-ângulo)": 0,
+   "distância muda mais de 5 mm": {
+    "E outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      382.6,
+      382.8
+     ],
+     "maior mudança": [
+      18,
+      486.3,
+      464.6
+     ]
+    },
+    "D outro braço": {
+     "quadros dentro [e1e7, nova]": [
+      0,
+      0
+     ],
+     "pior [e1e7, nova]": [
+      438.2,
+      438.2
+     ],
+     "maior mudança": [
+      14,
+      486.5,
+      495.2
+     ]
+    }
+   }
+  }
+ }
+}

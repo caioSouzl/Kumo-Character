@@ -30,6 +30,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Teste com o ChatGPT (Codex) como revisor pelo GitHub: regras em [`AGENTS.md`](../AGENTS.md) e um pull request que não se junta à `main` | 24/12 |
 | [Correções da revisão do Codex](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/REVISAO-CODEX.md) nos scripts, no relatório e nos textos das imagens do piloto, sem mexer no modelo. Palma vira estimativa com método documentado, e `aplicar.py` ganha travas | 24/12 |
 | O aceno do piloto está **aprovado** e entra no oficial. A nova referência oficial é `kumo_v9_O_corrigido_e1e7.blend`: o e1e6 com só `O_Acenar` trocada ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/incorporacao/REGISTRO_E1E7.md)) | 24/12 |
+| Fazer uma **cópia** do e1e7 com só a pele da G25, com um vídeo comparando os dois ([relatório](../kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/PELE.md)), e registrar no `AGENTS.md`. O oficial não muda sem nova aprovação | 24/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -49,7 +50,7 @@ Reduzir interseções não basta para aprovar uma candidata.
 | Pergunta | Minha recomendação |
 |---|---|
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
-| Levar a pele da G25 para o oficial? | Sim: no conjunto das 43 animações, ela estica bem menos a pele que o oficial. No aceno, o ombro do oficial ainda marca mais que no vídeo aprovado |
+| Levar a pele da G25 para o oficial? | Sim. A cópia já existe ([relatório e vídeo](../kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/PELE.md)): a pele muito esticada cai de 30.465 para 11.536, e o gesto e o movimento das trocas não mudam. Sobram defeitos pequenos, listados no relatório. Falta o Caio ver o vídeo |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
 | Gravidade única de 70% | Testar num pulo e decidir no olho |

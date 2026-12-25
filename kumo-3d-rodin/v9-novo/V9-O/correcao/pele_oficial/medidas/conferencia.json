@@ -1,0 +1,68 @@
+{
+ "itens comparados": 20736,
+ "diferentes do e1e7": [
+  "pesos Kumo"
+ ],
+ "diferentes da G25": {
+  "quantos": 32,
+  "todos são curvas de O_Acenar": true,
+  "pesos do corpo iguais aos da G25": true
+ },
+ "pesos dos 15 travados iguais ao e1e7": true,
+ "arquivo do jogo (.glb)": {
+  "fora das animações": {
+   "comparados": 26,
+   "diferentes": [
+    "malha Kumo/0 JOINTS_0",
+    "malha Kumo/0 WEIGHTS_0"
+   ]
+  },
+  "canais de animação comparados": 14362,
+  "ações que mudam": [],
+  "problemas": []
+ },
+ "pele, tronco de cima e braços [e1e7, nova]": {
+  "arestas acima de 30%": [
+   93838,
+   86706
+  ],
+  "arestas acima de 100%": [
+   30465,
+   11536
+  ],
+  "crônicas (acima de 100% em mais da metade dos quadros)": [
+   13,
+   0
+  ],
+  "dobras acima de 60°": [
+   29830,
+   16330
+  ],
+  "maior esticamento (%)": [
+   979,
+   446
+  ],
+  "peito e costas, arestas acima de 30%": [
+   445,
+   663
+  ],
+  "peito e costas, maior esticamento (%)": [
+   66,
+   66
+  ]
+ },
+ "cruzamentos no tronco de cima, pares somados nos quadros [e1e7, nova]": {
+  "dobra local": [
+   29976,
+   17650
+  ],
+  "dobra larga": [
+   22946,
+   17634
+  ],
+  "contato entre partes": [
+   10761,
+   10241
+  ]
+ }
+}

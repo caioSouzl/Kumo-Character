@@ -4,6 +4,8 @@
 
 **Candidata experimental preferida: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (G25, aprovada como candidata em 22/12, **não incorporada**). Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
 
+**Cópia em avaliação:** `experimental/kumo_v9_O_exp_e1e7_pele_G25.blend`, o e1e7 com só a pele da G25 (24/12, **não incorporada**): `pele_oficial/PELE.md`.
+
 **Diagnóstico das pernas** (22/12, só leitura): `pernas/diagnostico/RELATORIO.md`. **Etapa 1 das pernas** (joelhos das KQ, cópia experimental, não incorporada): `pernas/etapa1/RELATORIO.md`. As medições das 43 animações anteriores a ele não zeravam a pose entre as ações; os números corrigidos estão em `fechamento_superior/RELATORIO.md`.
 
 O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_v9_O_corrigido_e1e3c.blend` (etapas 1 a 3c). A etapa 4a, em avaliação, está em `kumo_v9_O_corrigido_e1e4a.blend`.
@@ -505,6 +507,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Fechamento da parte superior
 - Relatório, números e imagens: `fechamento_superior/RELATORIO.md`.
 - A G25 é bem melhor que o e1e6: crônicas 17 → 2, quadros com aresta >100% de 39 381 para 14 249. Nos números ainda fica atrás do original (12 310), que tinha a barbatana.
+- **Correção dos números:** os da linha acima são de antes de zerar a pose entre as ações. Valem crônicas 13 → 0 e aresta >100% de 30 768 para 12 484 (original: 11 557), como em `fechamento_superior/RELATORIO.md`.
 - O foco E, nas costas da axila esquerda, foi resolvido pela correção de B no esticamento. Sobram dobras.
 - Próxima fase proposta, não iniciada: tornozelos, joelhos e quadril. O pior ponto é a borda do pé direito.
 
@@ -530,6 +533,13 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Só 12 curvas do braço direito, só em O_Acenar. A palma volta a aparecer e a mão não entra mais na cabeça. Ela fica 7 cm mais baixa.
 - Revisado pelo Codex; medidas e textos corrigidos em `piloto_acenar/REVISAO-CODEX.md`. O modelo não mudou.
 - O tranco da troca continua. As outras 42 animações não mudaram. O método não foi aplicado a mais nenhuma.
+
+## Pele da G25 no e1e7 (cópia experimental, em avaliação)
+- Relatório, vídeo e imagens: `pele_oficial/PELE.md`. Cópia: `experimental/kumo_v9_O_exp_e1e7_pele_G25.blend` (md5 `fe19bb85ae2c7acc3795669e5ae68849`).
+- Só os pesos de 105 vértices mudam contra o e1e7. Contra a G25, só as 32 curvas do aceno aprovado.
+- Arestas esticadas a mais que o dobro: 30 465 → 11 536. Dobras: 29 830 → 16 330. Mãos, cabeça e movimento dos ossos não mudam, também nas trocas; os quadros com mão ou antebraço dentro do corpo são os mesmos. O contorno muda até 0,4%.
+- Sobram a quina do ombro direito em O_Agachar e defeitos pequenos na axila direita em O_Duvida, KQ_Levantar e Comemorar.
+- O oficial não mudou. Falta o Caio ver o vídeo e decidir.
 
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
