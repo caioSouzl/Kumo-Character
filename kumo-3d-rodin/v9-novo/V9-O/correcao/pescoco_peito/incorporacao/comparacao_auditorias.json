@@ -1,0 +1,143 @@
+{
+ "repouso_max_mm": 0.0001,
+ "diagnostico_igual_ao_teste_hc": true,
+ "diagnostico_e1e5_igual_ao_anterior": true,
+ "shape_keys_corretivas": {
+  "valores_em_repouso_iguais": true,
+  "chaves_iguais": true,
+  "animacoes_iguais": true,
+  "unica_diferenca": "hash dos pesos"
+ },
+ "cruzamentos_19_testes": {
+  "total_e1e5": 2388,
+  "total_candidato": 2356,
+  "testes_que_mudaram": {
+   "pescoco 120": [
+    41,
+    34
+   ],
+   "pescoco_tras 90": [
+    109,
+    86
+   ],
+   "pescoco_tras 120": [
+    136,
+    134
+   ]
+  }
+ },
+ "auditoria_deformacao_diferencas": {
+  "/pesos/influencias_por_vertice/3": [
+   1062,
+   1043
+  ],
+  "/pesos/influencias_por_vertice/4": [
+   1500,
+   1519
+  ],
+  "/pesos/rigidez_por_regiao/ombro.L/vertices": [
+   59,
+   60
+  ],
+  "/pesos/rigidez_por_regiao/ombro.R/vertices": [
+   71,
+   68
+  ],
+  "/pesos/rigidez_por_regiao/pescoco/vertices": [
+   94,
+   101
+  ],
+  "/pesos/rigidez_por_regiao/tronco/vertices": [
+   307,
+   302
+  ],
+  "/pesos/transicao_juntas/pescoco/faixa_mm": [
+   24.2,
+   24.6
+  ],
+  "/pesos/transicao_juntas/pescoco/vertices_na_faixa": [
+   88,
+   89
+  ],
+  "/pesos/transicao_juntas/pescoco/centro_da_faixa_mm": [
+   8.4,
+   8.3
+  ],
+  "/pesos/transicao_juntas/peito_pescoco/faixa_mm": [
+   73.7,
+   90.0
+  ],
+  "/pesos/transicao_juntas/peito_pescoco/vertices_na_faixa": [
+   72,
+   105
+  ],
+  "/pesos/transicao_juntas/peito_pescoco/centro_da_faixa_mm": [
+   40.6,
+   51.9
+  ],
+  "/testes/pescoco/45/mexeu_fora_do_esperado/ombro.R/vertices": [
+   15,
+   19
+  ],
+  "/testes/pescoco/45/mexeu_fora_do_esperado/ombro.R/mov_max_mm": [
+   15.1,
+   15.3
+  ],
+  "/testes/pescoco/45/mexeu_fora_do_esperado/tronco/vertices": [
+   32,
+   31
+  ],
+  "/testes/pescoco/45/mexeu_fora_do_esperado/tronco/mov_max_mm": [
+   16.2,
+   19.2
+  ],
+  "/testes/pescoco/90/mexeu_fora_do_esperado/ombro.R/vertices": [
+   19,
+   21
+  ],
+  "/testes/pescoco/90/mexeu_fora_do_esperado/ombro.R/mov_max_mm": [
+   29.9,
+   30.4
+  ],
+  "/testes/pescoco/90/mexeu_fora_do_esperado/tronco/vertices": [
+   41,
+   36
+  ],
+  "/testes/pescoco/90/mexeu_fora_do_esperado/tronco/mov_max_mm": [
+   32.0,
+   38.1
+  ],
+  "/testes/pescoco/120/cruzamentos_novos": [
+   21,
+   14
+  ],
+  "/testes/pescoco/120/cruzamentos_por_regiao/pescoco+tronco": [
+   11,
+   4
+  ],
+  "/testes/pescoco/120/encolhe_junta_p5": [
+   0.95,
+   0.94
+  ],
+  "/testes/pescoco/120/mexeu_fora_do_esperado/ombro.L/vertices": [
+   1,
+   10
+  ],
+  "/testes/pescoco/120/mexeu_fora_do_esperado/ombro.L/mov_max_mm": [
+   2.4,
+   11.2
+  ],
+  "/testes/pescoco/120/mexeu_fora_do_esperado/ombro.R/mov_max_mm": [
+   39.5,
+   40.1
+  ],
+  "/testes/pescoco/120/mexeu_fora_do_esperado/tronco/vertices": [
+   41,
+   37
+  ],
+  "/testes/pescoco/120/mexeu_fora_do_esperado/tronco/mov_max_mm": [
+   42.3,
+   50.2
+  ]
+ }
+}

@@ -1,0 +1,14894 @@
+{
+ "regioes": {
+  "pescoco": 98,
+  "base_E": 77,
+  "base_D": 117,
+  "ombro_E": 35,
+  "axila_E": 75,
+  "peito": 34
+ },
+ "colunas": [
+  ">30%",
+  ">100%",
+  "encolhe>25%",
+  "dobras"
+ ],
+ "casos": {
+  "C_r20": {
+   "43_animacoes": {
+    "pescoco": [
+     1108,
+     0,
+     868,
+     0
+    ],
+    "base_E": [
+     4218,
+     81,
+     2713,
+     1372
+    ],
+    "base_D": [
+     17344,
+     521,
+     6099,
+     597
+    ],
+    "ombro_E": [
+     2913,
+     51,
+     5979,
+     1612
+    ],
+    "axila_E": [
+     3953,
+     117,
+     5865,
+     1262
+    ],
+    "peito": [
+     7450,
+     2209,
+     3092,
+     1675
+    ]
+   },
+   "KQ_Trotar": {
+    "pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "base_E": [
+     262,
+     5,
+     118,
+     15
+    ],
+    "base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "ombro_E": [
+     72,
+     0,
+     103,
+     8
+    ],
+    "axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "peito": [
+     154,
+     52,
+     79,
+     58
+    ]
+   },
+   "pico_num_quadro": {
+    "pescoco": [
+     23,
+     0,
+     22,
+     0
+    ],
+    "base_E": [
+     29,
+     2,
+     10,
+     8
+    ],
+    "base_D": [
+     86,
+     6,
+     23,
+     6
+    ],
+    "ombro_E": [
+     19,
+     2,
+     20,
+     14
+    ],
+    "axila_E": [
+     20,
+     1,
+     11,
+     10
+    ],
+    "peito": [
+     20,
+     9,
+     11,
+     5
+    ]
+   },
+   "poses": {
+    "repouso": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_D60": {
+     "pescoco": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      6,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "frente35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "tras35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      8,
+      1,
+      4,
+      6
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      7,
+      1,
+      15,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado150": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      15,
+      3,
+      0,
+      7
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      14,
+      1,
+      17,
+      17
+     ],
+     "axila_E": [
+      21,
+      3,
+      2,
+      1
+     ],
+     "peito": [
+      20,
+      11,
+      2,
+      0
+     ]
+    },
+    "bracoE_frente90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      14,
+      1,
+      3,
+      9
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      21,
+      2,
+      11,
+      10
+     ],
+     "axila_E": [
+      12,
+      0,
+      3,
+      4
+     ],
+     "peito": [
+      13,
+      5,
+      9,
+      3
+     ]
+    },
+    "ombroE_cima15": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90_lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      8,
+      1,
+      4,
+      6
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      7,
+      1,
+      15,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      11,
+      1,
+      4,
+      6
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      9,
+      1,
+      15,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      10,
+      1,
+      5,
+      6
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      7,
+      1,
+      15,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    }
+   },
+   "por_animacao": {
+    "Acenar|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Acenar|base_D": [
+     762,
+     98,
+     588,
+     49
+    ],
+    "Acenar|ombro_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Acenar|axila_E": [
+     49,
+     0,
+     49,
+     0
+    ],
+    "Acenar|peito": [
+     196,
+     0,
+     49,
+     0
+    ],
+    "Apontar|base_D": [
+     299,
+     0,
+     343,
+     22
+    ],
+    "Apontar|axila_E": [
+     31,
+     0,
+     40,
+     0
+    ],
+    "Apontar|peito": [
+     43,
+     0,
+     9,
+     13
+    ],
+    "Boca_Abrir|base_D": [
+     286,
+     0,
+     390,
+     26
+    ],
+    "Boca_Abrir|axila_E": [
+     26,
+     0,
+     26,
+     0
+    ],
+    "Boca_Abrir|peito": [
+     26,
+     0,
+     0,
+     0
+    ],
+    "Cair|base_E": [
+     167,
+     14,
+     161,
+     86
+    ],
+    "Cair|base_D": [
+     419,
+     66,
+     506,
+     0
+    ],
+    "Cair|ombro_E": [
+     197,
+     23,
+     359,
+     123
+    ],
+    "Cair|axila_E": [
+     440,
+     16,
+     0,
+     9
+    ],
+    "Cair|peito": [
+     309,
+     148,
+     0,
+     25
+    ],
+    "Caminhar|base_E": [
+     28,
+     0,
+     23,
+     0
+    ],
+    "Caminhar|base_D": [
+     138,
+     0,
+     0,
+     0
+    ],
+    "Caminhar|ombro_E": [
+     16,
+     0,
+     43,
+     0
+    ],
+    "Caminhar|axila_E": [
+     25,
+     0,
+     63,
+     32
+    ],
+    "Caminhar|peito": [
+     118,
+     23,
+     57,
+     54
+    ],
+    "Cauda_Alegre|base_E": [
+     0,
+     0,
+     25,
+     0
+    ],
+    "Cauda_Alegre|ombro_E": [
+     0,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Balanco|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Cauda_Balanco|ombro_E": [
+     0,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Contracao|base_E": [
+     0,
+     0,
+     13,
+     0
+    ],
+    "Cauda_Contracao|ombro_E": [
+     0,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|axila_E": [
+     13,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|peito": [
+     13,
+     0,
+     26,
+     0
+    ],
+    "Cauda_Curiosa|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Cauda_Curiosa|ombro_E": [
+     0,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Curva|base_E": [
+     0,
+     0,
+     64,
+     0
+    ],
+    "Cauda_Curva|ombro_E": [
+     0,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|axila_E": [
+     64,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|peito": [
+     64,
+     0,
+     128,
+     0
+    ],
+    "Cauda_Esticar|base_E": [
+     0,
+     0,
+     36,
+     0
+    ],
+    "Cauda_Esticar|ombro_E": [
+     0,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|axila_E": [
+     36,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|peito": [
+     36,
+     0,
+     72,
+     0
+    ],
+    "Cauda_Extensao|base_E": [
+     0,
+     0,
+     25,
+     0
+    ],
+    "Cauda_Extensao|ombro_E": [
+     0,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Irritada|base_E": [
+     0,
+     0,
+     25,
+     0
+    ],
+    "Cauda_Irritada|ombro_E": [
+     0,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Medo|base_E": [
+     0,
+     0,
+     37,
+     0
+    ],
+    "Cauda_Medo|ombro_E": [
+     0,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|axila_E": [
+     37,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|peito": [
+     37,
+     0,
+     74,
+     0
+    ],
+    "Cauda_Onda|base_E": [
+     0,
+     0,
+     48,
+     0
+    ],
+    "Cauda_Onda|ombro_E": [
+     0,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|axila_E": [
+     48,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|peito": [
+     48,
+     0,
+     96,
+     0
+    ],
+    "Cauda_Repouso|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Cauda_Repouso|ombro_E": [
+     0,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Comemorar|base_E": [
+     117,
+     10,
+     129,
+     50
+    ],
+    "Comemorar|base_D": [
+     356,
+     30,
+     319,
+     3
+    ],
+    "Comemorar|ombro_E": [
+     147,
+     10,
+     250,
+     77
+    ],
+    "Comemorar|axila_E": [
+     305,
+     12,
+     49,
+     10
+    ],
+    "Comemorar|peito": [
+     303,
+     104,
+     34,
+     40
+    ],
+    "Correr|base_E": [
+     34,
+     0,
+     24,
+     2
+    ],
+    "Correr|base_D": [
+     127,
+     1,
+     9,
+     0
+    ],
+    "Correr|ombro_E": [
+     24,
+     0,
+     44,
+     2
+    ],
+    "Correr|axila_E": [
+     24,
+     0,
+     56,
+     34
+    ],
+    "Correr|peito": [
+     109,
+     27,
+     49,
+     36
+    ],
+    "KQ_Andar|base_E": [
+     30,
+     0,
+     33,
+     3
+    ],
+    "KQ_Andar|base_D": [
+     644,
+     8,
+     10,
+     0
+    ],
+    "KQ_Andar|ombro_E": [
+     27,
+     0,
+     116,
+     3
+    ],
+    "KQ_Andar|axila_E": [
+     32,
+     0,
+     174,
+     0
+    ],
+    "KQ_Andar|peito": [
+     85,
+     0,
+     52,
+     7
+    ],
+    "KQ_Conversar|base_E": [
+     308,
+     0,
+     151,
+     65
+    ],
+    "KQ_Conversar|base_D": [
+     2087,
+     142,
+     71,
+     0
+    ],
+    "KQ_Conversar|ombro_E": [
+     232,
+     0,
+     519,
+     65
+    ],
+    "KQ_Conversar|axila_E": [
+     86,
+     0,
+     615,
+     30
+    ],
+    "KQ_Conversar|peito": [
+     114,
+     6,
+     205,
+     93
+    ],
+    "KQ_Dancar|pescoco": [
+     8,
+     0,
+     1,
+     0
+    ],
+    "KQ_Dancar|base_E": [
+     37,
+     0,
+     28,
+     0
+    ],
+    "KQ_Dancar|base_D": [
+     518,
+     0,
+     6,
+     0
+    ],
+    "KQ_Dancar|ombro_E": [
+     11,
+     0,
+     47,
+     0
+    ],
+    "KQ_Dancar|axila_E": [
+     24,
+     0,
+     98,
+     0
+    ],
+    "KQ_Dancar|peito": [
+     128,
+     9,
+     55,
+     38
+    ],
+    "KQ_Levantar|pescoco": [
+     3,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levantar|base_E": [
+     62,
+     0,
+     60,
+     1
+    ],
+    "KQ_Levantar|base_D": [
+     597,
+     32,
+     16,
+     0
+    ],
+    "KQ_Levantar|ombro_E": [
+     37,
+     0,
+     124,
+     1
+    ],
+    "KQ_Levantar|axila_E": [
+     29,
+     0,
+     163,
+     12
+    ],
+    "KQ_Levantar|peito": [
+     35,
+     0,
+     60,
+     36
+    ],
+    "KQ_Levar_Golpe|pescoco": [
+     7,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levar_Golpe|base_E": [
+     6,
+     0,
+     27,
+     3
+    ],
+    "KQ_Levar_Golpe|base_D": [
+     83,
+     0,
+     22,
+     4
+    ],
+    "KQ_Levar_Golpe|ombro_E": [
+     0,
+     0,
+     17,
+     0
+    ],
+    "KQ_Levar_Golpe|axila_E": [
+     11,
+     0,
+     43,
+     0
+    ],
+    "KQ_Levar_Golpe|peito": [
+     25,
+     0,
+     20,
+     22
+    ],
+    "KQ_Mexer|base_E": [
+     420,
+     17,
+     86,
+     118
+    ],
+    "KQ_Mexer|base_D": [
+     196,
+     0,
+     0,
+     0
+    ],
+    "KQ_Mexer|ombro_E": [
+     339,
+     15,
+     347,
+     247
+    ],
+    "KQ_Mexer|axila_E": [
+     157,
+     8,
+     359,
+     47
+    ],
+    "KQ_Mexer|peito": [
+     130,
+     9,
+     161,
+     69
+    ],
+    "KQ_No_Ar|pescoco": [
+     0,
+     0,
+     31,
+     0
+    ],
+    "KQ_No_Ar|base_E": [
+     622,
+     0,
+     122,
+     305
+    ],
+    "KQ_No_Ar|base_D": [
+     1365,
+     0,
+     122,
+     0
+    ],
+    "KQ_No_Ar|ombro_E": [
+     439,
+     0,
+     427,
+     366
+    ],
+    "KQ_No_Ar|axila_E": [
+     244,
+     61,
+     624,
+     403
+    ],
+    "KQ_No_Ar|peito": [
+     815,
+     338,
+     345,
+     178
+    ],
+    "KQ_Parado|base_E": [
+     34,
+     0,
+     31,
+     0
+    ],
+    "KQ_Parado|base_D": [
+     299,
+     0,
+     0,
+     0
+    ],
+    "KQ_Parado|ombro_E": [
+     0,
+     0,
+     59,
+     0
+    ],
+    "KQ_Parado|axila_E": [
+     61,
+     0,
+     183,
+     0
+    ],
+    "KQ_Parado|peito": [
+     135,
+     0,
+     105,
+     122
+    ],
+    "KQ_Pousar|pescoco": [
+     70,
+     0,
+     11,
+     0
+    ],
+    "KQ_Pousar|base_E": [
+     464,
+     0,
+     117,
+     77
+    ],
+    "KQ_Pousar|base_D": [
+     774,
+     28,
+     58,
+     3
+    ],
+    "KQ_Pousar|ombro_E": [
+     308,
+     0,
+     228,
+     94
+    ],
+    "KQ_Pousar|axila_E": [
+     51,
+     1,
+     265,
+     108
+    ],
+    "KQ_Pousar|peito": [
+     95,
+     26,
+     174,
+     78
+    ],
+    "KQ_Sentado|base_E": [
+     9,
+     0,
+     4,
+     0
+    ],
+    "KQ_Sentado|base_D": [
+     763,
+     0,
+     0,
+     0
+    ],
+    "KQ_Sentado|ombro_E": [
+     0,
+     0,
+     45,
+     0
+    ],
+    "KQ_Sentado|axila_E": [
+     27,
+     0,
+     82,
+     0
+    ],
+    "KQ_Sentado|peito": [
+     23,
+     0,
+     15,
+     0
+    ],
+    "KQ_Sentar|base_E": [
+     36,
+     0,
+     25,
+     0
+    ],
+    "KQ_Sentar|base_D": [
+     665,
+     0,
+     6,
+     0
+    ],
+    "KQ_Sentar|ombro_E": [
+     16,
+     0,
+     93,
+     0
+    ],
+    "KQ_Sentar|axila_E": [
+     27,
+     0,
+     130,
+     0
+    ],
+    "KQ_Sentar|peito": [
+     20,
+     0,
+     32,
+     14
+    ],
+    "KQ_Trotar|pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "KQ_Trotar|base_E": [
+     262,
+     5,
+     118,
+     15
+    ],
+    "KQ_Trotar|base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "KQ_Trotar|ombro_E": [
+     72,
+     0,
+     103,
+     8
+    ],
+    "KQ_Trotar|axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "KQ_Trotar|peito": [
+     154,
+     52,
+     79,
+     58
+    ],
+    "Lingua_Lancar|pescoco": [
+     644,
+     0,
+     224,
+     0
+    ],
+    "Lingua_Lancar|base_E": [
+     588,
+     28,
+     280,
+     28
+    ],
+    "Lingua_Lancar|base_D": [
+     2408,
+     0,
+     504,
+     112
+    ],
+    "Lingua_Lancar|ombro_E": [
+     56,
+     0,
+     112,
+     0
+    ],
+    "Lingua_Lancar|axila_E": [
+     112,
+     0,
+     252,
+     140
+    ],
+    "Lingua_Lancar|peito": [
+     252,
+     84,
+     112,
+     56
+    ],
+    "O_Acenar|base_E": [
+     147,
+     0,
+     196,
+     245
+    ],
+    "O_Acenar|base_D": [
+     393,
+     0,
+     875,
+     98
+    ],
+    "O_Acenar|ombro_E": [
+     147,
+     0,
+     343,
+     245
+    ],
+    "O_Acenar|axila_E": [
+     454,
+     0,
+     49,
+     0
+    ],
+    "O_Acenar|peito": [
+     735,
+     392,
+     68,
+     196
+    ],
+    "O_Agachar|pescoco": [
+     145,
+     0,
+     0,
+     0
+    ],
+    "O_Agachar|base_E": [
+     271,
+     0,
+     79,
+     136
+    ],
+    "O_Agachar|base_D": [
+     973,
+     113,
+     348,
+     116
+    ],
+    "O_Agachar|ombro_E": [
+     191,
+     0,
+     150,
+     112
+    ],
+    "O_Agachar|axila_E": [
+     285,
+     4,
+     64,
+     8
+    ],
+    "O_Agachar|peito": [
+     417,
+     119,
+     125,
+     97
+    ],
+    "O_Andar|base_E": [
+     15,
+     0,
+     18,
+     0
+    ],
+    "O_Andar|base_D": [
+     99,
+     0,
+     0,
+     0
+    ],
+    "O_Andar|ombro_E": [
+     6,
+     0,
+     32,
+     0
+    ],
+    "O_Andar|axila_E": [
+     13,
+     0,
+     34,
+     0
+    ],
+    "O_Andar|peito": [
+     73,
+     0,
+     25,
+     11
+    ],
+    "O_Apontar|base_E": [
+     98,
+     2,
+     116,
+     97
+    ],
+    "O_Apontar|base_D": [
+     452,
+     0,
+     406,
+     79
+    ],
+    "O_Apontar|ombro_E": [
+     112,
+     0,
+     196,
+     106
+    ],
+    "O_Apontar|axila_E": [
+     196,
+     2,
+     90,
+     33
+    ],
+    "O_Apontar|peito": [
+     431,
+     191,
+     57,
+     101
+    ],
+    "O_Correr|base_E": [
+     30,
+     0,
+     33,
+     1
+    ],
+    "O_Correr|base_D": [
+     102,
+     0,
+     2,
+     0
+    ],
+    "O_Correr|ombro_E": [
+     26,
+     0,
+     54,
+     1
+    ],
+    "O_Correr|axila_E": [
+     16,
+     0,
+     55,
+     6
+    ],
+    "O_Correr|peito": [
+     69,
+     15,
+     27,
+     15
+    ],
+    "O_Duvida|pescoco": [
+     36,
+     0,
+     482,
+     0
+    ],
+    "O_Duvida|base_E": [
+     99,
+     2,
+     162,
+     23
+    ],
+    "O_Duvida|base_D": [
+     134,
+     0,
+     144,
+     4
+    ],
+    "O_Duvida|ombro_E": [
+     93,
+     0,
+     139,
+     43
+    ],
+    "O_Duvida|axila_E": [
+     134,
+     4,
+     67,
+     125
+    ],
+    "O_Duvida|peito": [
+     627,
+     215,
+     72,
+     45
+    ],
+    "O_Mostrar|base_E": [
+     165,
+     3,
+     153,
+     37
+    ],
+    "O_Mostrar|base_D": [
+     223,
+     0,
+     204,
+     0
+    ],
+    "O_Mostrar|ombro_E": [
+     234,
+     3,
+     266,
+     39
+    ],
+    "O_Mostrar|axila_E": [
+     436,
+     0,
+     99,
+     52
+    ],
+    "O_Mostrar|peito": [
+     596,
+     264,
+     24,
+     60
+    ],
+    "O_Pensando|pescoco": [
+     0,
+     0,
+     46,
+     0
+    ],
+    "O_Pensando|base_E": [
+     65,
+     0,
+     4,
+     2
+    ],
+    "O_Pensando|base_D": [
+     712,
+     0,
+     795,
+     46
+    ],
+    "O_Pensando|ombro_E": [
+     60,
+     0,
+     12,
+     5
+    ],
+    "O_Pensando|axila_E": [
+     18,
+     0,
+     45,
+     26
+    ],
+    "O_Pensando|peito": [
+     417,
+     73,
+     37,
+     80
+    ],
+    "Parado|base_D": [
+     217,
+     0,
+     0,
+     0
+    ],
+    "Parado|axila_E": [
+     26,
+     0,
+     89,
+     0
+    ],
+    "Parado|peito": [
+     196,
+     0,
+     49,
+     28
+    ],
+    "Piscar|base_D": [
+     28,
+     0,
+     0,
+     0
+    ],
+    "Piscar|axila_E": [
+     7,
+     0,
+     14,
+     0
+    ],
+    "Piscar|peito": [
+     28,
+     0,
+     7,
+     7
+    ],
+    "Pose_Apresentacao|base_E": [
+     6,
+     0,
+     1,
+     0
+    ],
+    "Pose_Apresentacao|base_D": [
+     13,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|ombro_E": [
+     5,
+     0,
+     4,
+     0
+    ],
+    "Pose_Apresentacao|axila_E": [
+     1,
+     0,
+     5,
+     5
+    ],
+    "Pose_Apresentacao|peito": [
+     8,
+     3,
+     4,
+     3
+    ],
+    "Pular|base_E": [
+     98,
+     0,
+     63,
+     78
+    ],
+    "Pular|base_D": [
+     311,
+     3,
+     158,
+     5
+    ],
+    "Pular|ombro_E": [
+     118,
+     0,
+     121,
+     75
+    ],
+    "Pular|axila_E": [
+     124,
+     5,
+     116,
+     73
+    ],
+    "Pular|peito": [
+     318,
+     111,
+     144,
+     93
+    ]
+   }
+  },
+  "G25": {
+   "43_animacoes": {
+    "pescoco": [
+     1108,
+     0,
+     868,
+     0
+    ],
+    "base_E": [
+     3265,
+     33,
+     2629,
+     753
+    ],
+    "base_D": [
+     17344,
+     521,
+     6099,
+     597
+    ],
+    "ombro_E": [
+     2875,
+     9,
+     6255,
+     1064
+    ],
+    "axila_E": [
+     3953,
+     117,
+     5865,
+     1262
+    ],
+    "peito": [
+     7450,
+     2209,
+     3092,
+     1675
+    ]
+   },
+   "KQ_Trotar": {
+    "pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "base_E": [
+     228,
+     5,
+     124,
+     7
+    ],
+    "base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "ombro_E": [
+     60,
+     0,
+     133,
+     0
+    ],
+    "axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "peito": [
+     154,
+     52,
+     79,
+     58
+    ]
+   },
+   "pico_num_quadro": {
+    "pescoco": [
+     23,
+     0,
+     22,
+     0
+    ],
+    "base_E": [
+     28,
+     1,
+     10,
+     8
+    ],
+    "base_D": [
+     86,
+     6,
+     23,
+     6
+    ],
+    "ombro_E": [
+     19,
+     1,
+     17,
+     12
+    ],
+    "axila_E": [
+     20,
+     1,
+     11,
+     10
+    ],
+    "peito": [
+     20,
+     9,
+     11,
+     5
+    ]
+   },
+   "poses": {
+    "repouso": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_D60": {
+     "pescoco": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      6,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "frente35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "tras35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      7,
+      0,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      8,
+      0,
+      15,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado150": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      13,
+      0,
+      1,
+      6
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      12,
+      0,
+      16,
+      16
+     ],
+     "axila_E": [
+      21,
+      3,
+      2,
+      1
+     ],
+     "peito": [
+      20,
+      11,
+      2,
+      0
+     ]
+    },
+    "bracoE_frente90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      10,
+      0,
+      3,
+      8
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      18,
+      1,
+      11,
+      11
+     ],
+     "axila_E": [
+      12,
+      0,
+      3,
+      4
+     ],
+     "peito": [
+      13,
+      5,
+      9,
+      4
+     ]
+    },
+    "ombroE_cima15": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90_lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      7,
+      0,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      8,
+      0,
+      15,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      10,
+      0,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      10,
+      0,
+      15,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      9,
+      0,
+      5,
+      4
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      8,
+      0,
+      15,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    }
+   },
+   "por_animacao": {
+    "Acenar|base_D": [
+     762,
+     98,
+     588,
+     49
+    ],
+    "Acenar|axila_E": [
+     49,
+     0,
+     49,
+     0
+    ],
+    "Acenar|peito": [
+     196,
+     0,
+     49,
+     0
+    ],
+    "Apontar|base_D": [
+     299,
+     0,
+     343,
+     22
+    ],
+    "Apontar|axila_E": [
+     31,
+     0,
+     40,
+     0
+    ],
+    "Apontar|peito": [
+     43,
+     0,
+     9,
+     13
+    ],
+    "Boca_Abrir|base_D": [
+     286,
+     0,
+     390,
+     26
+    ],
+    "Boca_Abrir|axila_E": [
+     26,
+     0,
+     26,
+     0
+    ],
+    "Boca_Abrir|peito": [
+     26,
+     0,
+     0,
+     0
+    ],
+    "Cair|base_E": [
+     147,
+     0,
+     175,
+     82
+    ],
+    "Cair|base_D": [
+     419,
+     66,
+     506,
+     0
+    ],
+    "Cair|ombro_E": [
+     222,
+     9,
+     363,
+     119
+    ],
+    "Cair|axila_E": [
+     440,
+     16,
+     0,
+     9
+    ],
+    "Cair|peito": [
+     309,
+     148,
+     0,
+     25
+    ],
+    "Caminhar|base_E": [
+     9,
+     0,
+     17,
+     0
+    ],
+    "Caminhar|base_D": [
+     138,
+     0,
+     0,
+     0
+    ],
+    "Caminhar|ombro_E": [
+     9,
+     0,
+     37,
+     0
+    ],
+    "Caminhar|axila_E": [
+     25,
+     0,
+     63,
+     32
+    ],
+    "Caminhar|peito": [
+     118,
+     23,
+     57,
+     54
+    ],
+    "Cauda_Alegre|base_E": [
+     0,
+     0,
+     25,
+     0
+    ],
+    "Cauda_Alegre|ombro_E": [
+     0,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Balanco|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Cauda_Balanco|ombro_E": [
+     0,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Contracao|base_E": [
+     0,
+     0,
+     13,
+     0
+    ],
+    "Cauda_Contracao|ombro_E": [
+     0,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|axila_E": [
+     13,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|peito": [
+     13,
+     0,
+     26,
+     0
+    ],
+    "Cauda_Curiosa|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Cauda_Curiosa|ombro_E": [
+     0,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Curva|base_E": [
+     0,
+     0,
+     64,
+     0
+    ],
+    "Cauda_Curva|ombro_E": [
+     0,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|axila_E": [
+     64,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|peito": [
+     64,
+     0,
+     128,
+     0
+    ],
+    "Cauda_Esticar|base_E": [
+     0,
+     0,
+     36,
+     0
+    ],
+    "Cauda_Esticar|ombro_E": [
+     0,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|axila_E": [
+     36,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|peito": [
+     36,
+     0,
+     72,
+     0
+    ],
+    "Cauda_Extensao|base_E": [
+     0,
+     0,
+     25,
+     0
+    ],
+    "Cauda_Extensao|ombro_E": [
+     0,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Irritada|base_E": [
+     0,
+     0,
+     25,
+     0
+    ],
+    "Cauda_Irritada|ombro_E": [
+     0,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Medo|base_E": [
+     0,
+     0,
+     37,
+     0
+    ],
+    "Cauda_Medo|ombro_E": [
+     0,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|axila_E": [
+     37,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|peito": [
+     37,
+     0,
+     74,
+     0
+    ],
+    "Cauda_Onda|base_E": [
+     0,
+     0,
+     48,
+     0
+    ],
+    "Cauda_Onda|ombro_E": [
+     0,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|axila_E": [
+     48,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|peito": [
+     48,
+     0,
+     96,
+     0
+    ],
+    "Cauda_Repouso|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Cauda_Repouso|ombro_E": [
+     0,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Comemorar|base_E": [
+     95,
+     0,
+     130,
+     49
+    ],
+    "Comemorar|base_D": [
+     356,
+     30,
+     319,
+     3
+    ],
+    "Comemorar|ombro_E": [
+     162,
+     0,
+     253,
+     76
+    ],
+    "Comemorar|axila_E": [
+     305,
+     12,
+     49,
+     10
+    ],
+    "Comemorar|peito": [
+     303,
+     104,
+     34,
+     40
+    ],
+    "Correr|base_E": [
+     10,
+     0,
+     24,
+     0
+    ],
+    "Correr|base_D": [
+     127,
+     1,
+     9,
+     0
+    ],
+    "Correr|ombro_E": [
+     16,
+     0,
+     56,
+     0
+    ],
+    "Correr|axila_E": [
+     24,
+     0,
+     56,
+     34
+    ],
+    "Correr|peito": [
+     109,
+     27,
+     49,
+     36
+    ],
+    "KQ_Andar|base_E": [
+     7,
+     0,
+     29,
+     0
+    ],
+    "KQ_Andar|base_D": [
+     644,
+     8,
+     10,
+     0
+    ],
+    "KQ_Andar|ombro_E": [
+     19,
+     0,
+     124,
+     0
+    ],
+    "KQ_Andar|axila_E": [
+     32,
+     0,
+     174,
+     0
+    ],
+    "KQ_Andar|peito": [
+     85,
+     0,
+     52,
+     7
+    ],
+    "KQ_Conversar|base_E": [
+     212,
+     0,
+     151,
+     5
+    ],
+    "KQ_Conversar|base_D": [
+     2087,
+     142,
+     71,
+     0
+    ],
+    "KQ_Conversar|ombro_E": [
+     202,
+     0,
+     568,
+     6
+    ],
+    "KQ_Conversar|axila_E": [
+     86,
+     0,
+     615,
+     30
+    ],
+    "KQ_Conversar|peito": [
+     114,
+     6,
+     205,
+     93
+    ],
+    "KQ_Dancar|pescoco": [
+     8,
+     0,
+     1,
+     0
+    ],
+    "KQ_Dancar|base_E": [
+     34,
+     0,
+     26,
+     0
+    ],
+    "KQ_Dancar|base_D": [
+     518,
+     0,
+     6,
+     0
+    ],
+    "KQ_Dancar|ombro_E": [
+     11,
+     0,
+     53,
+     0
+    ],
+    "KQ_Dancar|axila_E": [
+     24,
+     0,
+     98,
+     0
+    ],
+    "KQ_Dancar|peito": [
+     128,
+     9,
+     55,
+     38
+    ],
+    "KQ_Levantar|pescoco": [
+     3,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levantar|base_E": [
+     27,
+     0,
+     57,
+     0
+    ],
+    "KQ_Levantar|base_D": [
+     597,
+     32,
+     16,
+     0
+    ],
+    "KQ_Levantar|ombro_E": [
+     33,
+     0,
+     139,
+     0
+    ],
+    "KQ_Levantar|axila_E": [
+     29,
+     0,
+     163,
+     12
+    ],
+    "KQ_Levantar|peito": [
+     35,
+     0,
+     60,
+     36
+    ],
+    "KQ_Levar_Golpe|pescoco": [
+     7,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levar_Golpe|base_E": [
+     0,
+     0,
+     25,
+     3
+    ],
+    "KQ_Levar_Golpe|base_D": [
+     83,
+     0,
+     22,
+     4
+    ],
+    "KQ_Levar_Golpe|ombro_E": [
+     0,
+     0,
+     15,
+     0
+    ],
+    "KQ_Levar_Golpe|axila_E": [
+     11,
+     0,
+     43,
+     0
+    ],
+    "KQ_Levar_Golpe|peito": [
+     25,
+     0,
+     20,
+     22
+    ],
+    "KQ_Mexer|base_E": [
+     385,
+     0,
+     95,
+     80
+    ],
+    "KQ_Mexer|base_D": [
+     196,
+     0,
+     0,
+     0
+    ],
+    "KQ_Mexer|ombro_E": [
+     380,
+     0,
+     377,
+     222
+    ],
+    "KQ_Mexer|axila_E": [
+     157,
+     8,
+     359,
+     47
+    ],
+    "KQ_Mexer|peito": [
+     130,
+     9,
+     161,
+     69
+    ],
+    "KQ_No_Ar|pescoco": [
+     0,
+     0,
+     31,
+     0
+    ],
+    "KQ_No_Ar|base_E": [
+     500,
+     0,
+     122,
+     0
+    ],
+    "KQ_No_Ar|base_D": [
+     1365,
+     0,
+     122,
+     0
+    ],
+    "KQ_No_Ar|ombro_E": [
+     378,
+     0,
+     508,
+     61
+    ],
+    "KQ_No_Ar|axila_E": [
+     244,
+     61,
+     624,
+     403
+    ],
+    "KQ_No_Ar|peito": [
+     815,
+     338,
+     345,
+     178
+    ],
+    "KQ_Parado|base_D": [
+     299,
+     0,
+     0,
+     0
+    ],
+    "KQ_Parado|ombro_E": [
+     0,
+     0,
+     28,
+     0
+    ],
+    "KQ_Parado|axila_E": [
+     61,
+     0,
+     183,
+     0
+    ],
+    "KQ_Parado|peito": [
+     135,
+     0,
+     105,
+     122
+    ],
+    "KQ_Pousar|pescoco": [
+     70,
+     0,
+     11,
+     0
+    ],
+    "KQ_Pousar|base_E": [
+     432,
+     0,
+     114,
+     46
+    ],
+    "KQ_Pousar|base_D": [
+     774,
+     28,
+     58,
+     3
+    ],
+    "KQ_Pousar|ombro_E": [
+     287,
+     0,
+     241,
+     90
+    ],
+    "KQ_Pousar|axila_E": [
+     51,
+     1,
+     265,
+     108
+    ],
+    "KQ_Pousar|peito": [
+     95,
+     26,
+     174,
+     78
+    ],
+    "KQ_Sentado|base_D": [
+     763,
+     0,
+     0,
+     0
+    ],
+    "KQ_Sentado|ombro_E": [
+     0,
+     0,
+     41,
+     0
+    ],
+    "KQ_Sentado|axila_E": [
+     27,
+     0,
+     82,
+     0
+    ],
+    "KQ_Sentado|peito": [
+     23,
+     0,
+     15,
+     0
+    ],
+    "KQ_Sentar|base_E": [
+     4,
+     0,
+     19,
+     0
+    ],
+    "KQ_Sentar|base_D": [
+     665,
+     0,
+     6,
+     0
+    ],
+    "KQ_Sentar|ombro_E": [
+     16,
+     0,
+     102,
+     0
+    ],
+    "KQ_Sentar|axila_E": [
+     27,
+     0,
+     130,
+     0
+    ],
+    "KQ_Sentar|peito": [
+     20,
+     0,
+     32,
+     14
+    ],
+    "KQ_Trotar|pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "KQ_Trotar|base_E": [
+     228,
+     5,
+     124,
+     7
+    ],
+    "KQ_Trotar|base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "KQ_Trotar|ombro_E": [
+     60,
+     0,
+     133,
+     0
+    ],
+    "KQ_Trotar|axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "KQ_Trotar|peito": [
+     154,
+     52,
+     79,
+     58
+    ],
+    "Lingua_Lancar|pescoco": [
+     644,
+     0,
+     224,
+     0
+    ],
+    "Lingua_Lancar|base_E": [
+     532,
+     28,
+     280,
+     28
+    ],
+    "Lingua_Lancar|base_D": [
+     2408,
+     0,
+     504,
+     112
+    ],
+    "Lingua_Lancar|ombro_E": [
+     28,
+     0,
+     140,
+     0
+    ],
+    "Lingua_Lancar|axila_E": [
+     112,
+     0,
+     252,
+     140
+    ],
+    "Lingua_Lancar|peito": [
+     252,
+     84,
+     112,
+     56
+    ],
+    "O_Acenar|base_E": [
+     49,
+     0,
+     196,
+     147
+    ],
+    "O_Acenar|base_D": [
+     393,
+     0,
+     875,
+     98
+    ],
+    "O_Acenar|ombro_E": [
+     196,
+     0,
+     392,
+     147
+    ],
+    "O_Acenar|axila_E": [
+     454,
+     0,
+     49,
+     0
+    ],
+    "O_Acenar|peito": [
+     735,
+     392,
+     68,
+     196
+    ],
+    "O_Agachar|pescoco": [
+     145,
+     0,
+     0,
+     0
+    ],
+    "O_Agachar|base_E": [
+     237,
+     0,
+     79,
+     108
+    ],
+    "O_Agachar|base_D": [
+     973,
+     113,
+     348,
+     116
+    ],
+    "O_Agachar|ombro_E": [
+     192,
+     0,
+     152,
+     106
+    ],
+    "O_Agachar|axila_E": [
+     285,
+     4,
+     64,
+     8
+    ],
+    "O_Agachar|peito": [
+     417,
+     119,
+     125,
+     97
+    ],
+    "O_Andar|base_E": [
+     3,
+     0,
+     10,
+     0
+    ],
+    "O_Andar|base_D": [
+     99,
+     0,
+     0,
+     0
+    ],
+    "O_Andar|ombro_E": [
+     6,
+     0,
+     29,
+     0
+    ],
+    "O_Andar|axila_E": [
+     13,
+     0,
+     34,
+     0
+    ],
+    "O_Andar|peito": [
+     73,
+     0,
+     25,
+     11
+    ],
+    "O_Apontar|base_E": [
+     49,
+     0,
+     115,
+     63
+    ],
+    "O_Apontar|base_D": [
+     452,
+     0,
+     406,
+     79
+    ],
+    "O_Apontar|ombro_E": [
+     133,
+     0,
+     212,
+     72
+    ],
+    "O_Apontar|axila_E": [
+     196,
+     2,
+     90,
+     33
+    ],
+    "O_Apontar|peito": [
+     431,
+     191,
+     57,
+     101
+    ],
+    "O_Correr|base_E": [
+     16,
+     0,
+     31,
+     0
+    ],
+    "O_Correr|base_D": [
+     102,
+     0,
+     2,
+     0
+    ],
+    "O_Correr|ombro_E": [
+     19,
+     0,
+     52,
+     0
+    ],
+    "O_Correr|axila_E": [
+     16,
+     0,
+     55,
+     6
+    ],
+    "O_Correr|peito": [
+     69,
+     15,
+     27,
+     15
+    ],
+    "O_Duvida|pescoco": [
+     36,
+     0,
+     482,
+     0
+    ],
+    "O_Duvida|base_E": [
+     46,
+     0,
+     163,
+     16
+    ],
+    "O_Duvida|base_D": [
+     134,
+     0,
+     144,
+     4
+    ],
+    "O_Duvida|ombro_E": [
+     99,
+     0,
+     139,
+     36
+    ],
+    "O_Duvida|axila_E": [
+     134,
+     4,
+     67,
+     125
+    ],
+    "O_Duvida|peito": [
+     627,
+     215,
+     72,
+     45
+    ],
+    "O_Mostrar|base_E": [
+     158,
+     0,
+     153,
+     68
+    ],
+    "O_Mostrar|base_D": [
+     223,
+     0,
+     204,
+     0
+    ],
+    "O_Mostrar|ombro_E": [
+     270,
+     0,
+     268,
+     70
+    ],
+    "O_Mostrar|axila_E": [
+     436,
+     0,
+     99,
+     52
+    ],
+    "O_Mostrar|peito": [
+     596,
+     264,
+     24,
+     60
+    ],
+    "O_Pensando|pescoco": [
+     0,
+     0,
+     46,
+     0
+    ],
+    "O_Pensando|base_E": [
+     16,
+     0,
+     4,
+     1
+    ],
+    "O_Pensando|base_D": [
+     712,
+     0,
+     795,
+     46
+    ],
+    "O_Pensando|ombro_E": [
+     17,
+     0,
+     12,
+     4
+    ],
+    "O_Pensando|axila_E": [
+     18,
+     0,
+     45,
+     26
+    ],
+    "O_Pensando|peito": [
+     417,
+     73,
+     37,
+     80
+    ],
+    "Parado|base_D": [
+     217,
+     0,
+     0,
+     0
+    ],
+    "Parado|axila_E": [
+     26,
+     0,
+     89,
+     0
+    ],
+    "Parado|peito": [
+     196,
+     0,
+     49,
+     28
+    ],
+    "Piscar|base_D": [
+     28,
+     0,
+     0,
+     0
+    ],
+    "Piscar|axila_E": [
+     7,
+     0,
+     14,
+     0
+    ],
+    "Piscar|peito": [
+     28,
+     0,
+     7,
+     7
+    ],
+    "Pose_Apresentacao|base_E": [
+     4,
+     0,
+     1,
+     0
+    ],
+    "Pose_Apresentacao|base_D": [
+     13,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|ombro_E": [
+     4,
+     0,
+     5,
+     0
+    ],
+    "Pose_Apresentacao|axila_E": [
+     1,
+     0,
+     5,
+     5
+    ],
+    "Pose_Apresentacao|peito": [
+     8,
+     3,
+     4,
+     3
+    ],
+    "Pular|base_E": [
+     65,
+     0,
+     69,
+     50
+    ],
+    "Pular|base_D": [
+     311,
+     3,
+     158,
+     5
+    ],
+    "Pular|ombro_E": [
+     116,
+     0,
+     136,
+     55
+    ],
+    "Pular|axila_E": [
+     124,
+     5,
+     116,
+     73
+    ],
+    "Pular|peito": [
+     318,
+     111,
+     144,
+     93
+    ]
+   }
+  },
+  "G50": {
+   "43_animacoes": {
+    "pescoco": [
+     1108,
+     0,
+     868,
+     0
+    ],
+    "base_E": [
+     2738,
+     33,
+     2034,
+     869
+    ],
+    "base_D": [
+     17344,
+     521,
+     6099,
+     597
+    ],
+    "ombro_E": [
+     3042,
+     86,
+     6583,
+     1552
+    ],
+    "axila_E": [
+     3953,
+     117,
+     5865,
+     1262
+    ],
+    "peito": [
+     7450,
+     2209,
+     3092,
+     1679
+    ]
+   },
+   "KQ_Trotar": {
+    "pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "base_E": [
+     221,
+     5,
+     105,
+     19
+    ],
+    "base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "ombro_E": [
+     66,
+     0,
+     115,
+     22
+    ],
+    "axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "peito": [
+     154,
+     52,
+     79,
+     58
+    ]
+   },
+   "pico_num_quadro": {
+    "pescoco": [
+     23,
+     0,
+     22,
+     0
+    ],
+    "base_E": [
+     27,
+     1,
+     8,
+     6
+    ],
+    "base_D": [
+     86,
+     6,
+     23,
+     6
+    ],
+    "ombro_E": [
+     21,
+     2,
+     17,
+     12
+    ],
+    "axila_E": [
+     20,
+     1,
+     11,
+     10
+    ],
+    "peito": [
+     20,
+     9,
+     11,
+     5
+    ]
+   },
+   "poses": {
+    "repouso": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_D60": {
+     "pescoco": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      6,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "frente35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "tras35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      5,
+      0,
+      5,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      8,
+      0,
+      16,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado150": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      11,
+      0,
+      1,
+      5
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      12,
+      0,
+      13,
+      16
+     ],
+     "axila_E": [
+      21,
+      3,
+      2,
+      1
+     ],
+     "peito": [
+      20,
+      11,
+      2,
+      0
+     ]
+    },
+    "bracoE_frente90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      9,
+      0,
+      3,
+      7
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      19,
+      2,
+      11,
+      10
+     ],
+     "axila_E": [
+      12,
+      0,
+      3,
+      4
+     ],
+     "peito": [
+      13,
+      5,
+      9,
+      4
+     ]
+    },
+    "ombroE_cima15": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90_lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      5,
+      0,
+      5,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      8,
+      0,
+      16,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      8,
+      0,
+      5,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      10,
+      0,
+      16,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      7,
+      0,
+      6,
+      4
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      8,
+      0,
+      16,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    }
+   },
+   "por_animacao": {
+    "Acenar|base_D": [
+     762,
+     98,
+     588,
+     49
+    ],
+    "Acenar|axila_E": [
+     49,
+     0,
+     49,
+     0
+    ],
+    "Acenar|peito": [
+     196,
+     0,
+     49,
+     0
+    ],
+    "Apontar|base_D": [
+     299,
+     0,
+     343,
+     22
+    ],
+    "Apontar|axila_E": [
+     31,
+     0,
+     40,
+     0
+    ],
+    "Apontar|peito": [
+     43,
+     0,
+     9,
+     13
+    ],
+    "Boca_Abrir|base_D": [
+     286,
+     0,
+     390,
+     26
+    ],
+    "Boca_Abrir|axila_E": [
+     26,
+     0,
+     26,
+     0
+    ],
+    "Boca_Abrir|peito": [
+     26,
+     0,
+     0,
+     0
+    ],
+    "Cair|base_E": [
+     97,
+     0,
+     166,
+     68
+    ],
+    "Cair|base_D": [
+     419,
+     66,
+     506,
+     0
+    ],
+    "Cair|ombro_E": [
+     172,
+     34,
+     354,
+     105
+    ],
+    "Cair|axila_E": [
+     440,
+     16,
+     0,
+     9
+    ],
+    "Cair|peito": [
+     309,
+     148,
+     0,
+     25
+    ],
+    "Caminhar|base_E": [
+     9,
+     0,
+     3,
+     0
+    ],
+    "Caminhar|base_D": [
+     138,
+     0,
+     0,
+     0
+    ],
+    "Caminhar|ombro_E": [
+     9,
+     0,
+     41,
+     0
+    ],
+    "Caminhar|axila_E": [
+     25,
+     0,
+     63,
+     32
+    ],
+    "Caminhar|peito": [
+     118,
+     23,
+     57,
+     54
+    ],
+    "Cauda_Alegre|ombro_E": [
+     0,
+     0,
+     125,
+     0
+    ],
+    "Cauda_Alegre|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Balanco|ombro_E": [
+     0,
+     0,
+     245,
+     0
+    ],
+    "Cauda_Balanco|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Contracao|ombro_E": [
+     0,
+     0,
+     65,
+     0
+    ],
+    "Cauda_Contracao|axila_E": [
+     13,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|peito": [
+     13,
+     0,
+     26,
+     0
+    ],
+    "Cauda_Curiosa|ombro_E": [
+     0,
+     0,
+     245,
+     0
+    ],
+    "Cauda_Curiosa|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Curva|ombro_E": [
+     0,
+     0,
+     320,
+     0
+    ],
+    "Cauda_Curva|axila_E": [
+     64,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|peito": [
+     64,
+     0,
+     128,
+     0
+    ],
+    "Cauda_Esticar|ombro_E": [
+     0,
+     0,
+     180,
+     0
+    ],
+    "Cauda_Esticar|axila_E": [
+     36,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|peito": [
+     36,
+     0,
+     72,
+     0
+    ],
+    "Cauda_Extensao|ombro_E": [
+     0,
+     0,
+     125,
+     0
+    ],
+    "Cauda_Extensao|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Irritada|ombro_E": [
+     0,
+     0,
+     125,
+     0
+    ],
+    "Cauda_Irritada|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Medo|ombro_E": [
+     0,
+     0,
+     185,
+     0
+    ],
+    "Cauda_Medo|axila_E": [
+     37,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|peito": [
+     37,
+     0,
+     74,
+     0
+    ],
+    "Cauda_Onda|ombro_E": [
+     0,
+     0,
+     240,
+     0
+    ],
+    "Cauda_Onda|axila_E": [
+     48,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|peito": [
+     48,
+     0,
+     96,
+     0
+    ],
+    "Cauda_Repouso|ombro_E": [
+     0,
+     0,
+     245,
+     0
+    ],
+    "Cauda_Repouso|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Comemorar|base_E": [
+     60,
+     0,
+     124,
+     38
+    ],
+    "Comemorar|base_D": [
+     356,
+     30,
+     319,
+     3
+    ],
+    "Comemorar|ombro_E": [
+     132,
+     15,
+     249,
+     65
+    ],
+    "Comemorar|axila_E": [
+     305,
+     12,
+     49,
+     10
+    ],
+    "Comemorar|peito": [
+     303,
+     104,
+     34,
+     40
+    ],
+    "Correr|base_E": [
+     9,
+     0,
+     20,
+     4
+    ],
+    "Correr|base_D": [
+     127,
+     1,
+     9,
+     0
+    ],
+    "Correr|ombro_E": [
+     15,
+     0,
+     54,
+     6
+    ],
+    "Correr|axila_E": [
+     24,
+     0,
+     56,
+     34
+    ],
+    "Correr|peito": [
+     109,
+     27,
+     49,
+     36
+    ],
+    "KQ_Andar|base_E": [
+     5,
+     0,
+     25,
+     11
+    ],
+    "KQ_Andar|base_D": [
+     644,
+     8,
+     10,
+     0
+    ],
+    "KQ_Andar|ombro_E": [
+     38,
+     0,
+     129,
+     17
+    ],
+    "KQ_Andar|axila_E": [
+     32,
+     0,
+     174,
+     0
+    ],
+    "KQ_Andar|peito": [
+     85,
+     0,
+     52,
+     7
+    ],
+    "KQ_Conversar|base_E": [
+     160,
+     0,
+     151,
+     72
+    ],
+    "KQ_Conversar|base_D": [
+     2087,
+     142,
+     71,
+     0
+    ],
+    "KQ_Conversar|ombro_E": [
+     300,
+     0,
+     582,
+     114
+    ],
+    "KQ_Conversar|axila_E": [
+     86,
+     0,
+     615,
+     30
+    ],
+    "KQ_Conversar|peito": [
+     114,
+     6,
+     205,
+     93
+    ],
+    "KQ_Dancar|pescoco": [
+     8,
+     0,
+     1,
+     0
+    ],
+    "KQ_Dancar|base_E": [
+     34,
+     0,
+     8,
+     0
+    ],
+    "KQ_Dancar|base_D": [
+     518,
+     0,
+     6,
+     0
+    ],
+    "KQ_Dancar|ombro_E": [
+     11,
+     0,
+     43,
+     0
+    ],
+    "KQ_Dancar|axila_E": [
+     24,
+     0,
+     98,
+     0
+    ],
+    "KQ_Dancar|peito": [
+     128,
+     9,
+     55,
+     38
+    ],
+    "KQ_Levantar|pescoco": [
+     3,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levantar|base_E": [
+     16,
+     0,
+     51,
+     9
+    ],
+    "KQ_Levantar|base_D": [
+     597,
+     32,
+     16,
+     0
+    ],
+    "KQ_Levantar|ombro_E": [
+     45,
+     0,
+     146,
+     12
+    ],
+    "KQ_Levantar|axila_E": [
+     29,
+     0,
+     163,
+     12
+    ],
+    "KQ_Levantar|peito": [
+     35,
+     0,
+     60,
+     36
+    ],
+    "KQ_Levar_Golpe|pescoco": [
+     7,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levar_Golpe|base_E": [
+     0,
+     0,
+     20,
+     3
+    ],
+    "KQ_Levar_Golpe|base_D": [
+     83,
+     0,
+     22,
+     4
+    ],
+    "KQ_Levar_Golpe|ombro_E": [
+     0,
+     0,
+     19,
+     0
+    ],
+    "KQ_Levar_Golpe|axila_E": [
+     11,
+     0,
+     43,
+     0
+    ],
+    "KQ_Levar_Golpe|peito": [
+     25,
+     0,
+     20,
+     22
+    ],
+    "KQ_Mexer|base_E": [
+     355,
+     0,
+     91,
+     72
+    ],
+    "KQ_Mexer|base_D": [
+     196,
+     0,
+     0,
+     0
+    ],
+    "KQ_Mexer|ombro_E": [
+     427,
+     0,
+     322,
+     236
+    ],
+    "KQ_Mexer|axila_E": [
+     157,
+     8,
+     359,
+     47
+    ],
+    "KQ_Mexer|peito": [
+     130,
+     9,
+     161,
+     69
+    ],
+    "KQ_No_Ar|pescoco": [
+     0,
+     0,
+     31,
+     0
+    ],
+    "KQ_No_Ar|base_E": [
+     439,
+     0,
+     122,
+     122
+    ],
+    "KQ_No_Ar|base_D": [
+     1365,
+     0,
+     122,
+     0
+    ],
+    "KQ_No_Ar|ombro_E": [
+     378,
+     0,
+     488,
+     305
+    ],
+    "KQ_No_Ar|axila_E": [
+     244,
+     61,
+     624,
+     403
+    ],
+    "KQ_No_Ar|peito": [
+     815,
+     338,
+     345,
+     178
+    ],
+    "KQ_Parado|base_D": [
+     299,
+     0,
+     0,
+     0
+    ],
+    "KQ_Parado|ombro_E": [
+     0,
+     0,
+     52,
+     0
+    ],
+    "KQ_Parado|axila_E": [
+     61,
+     0,
+     183,
+     0
+    ],
+    "KQ_Parado|peito": [
+     135,
+     0,
+     105,
+     122
+    ],
+    "KQ_Pousar|pescoco": [
+     70,
+     0,
+     11,
+     0
+    ],
+    "KQ_Pousar|base_E": [
+     420,
+     0,
+     111,
+     46
+    ],
+    "KQ_Pousar|base_D": [
+     774,
+     28,
+     58,
+     3
+    ],
+    "KQ_Pousar|ombro_E": [
+     315,
+     0,
+     227,
+     117
+    ],
+    "KQ_Pousar|axila_E": [
+     51,
+     1,
+     265,
+     108
+    ],
+    "KQ_Pousar|peito": [
+     95,
+     26,
+     174,
+     78
+    ],
+    "KQ_Sentado|base_D": [
+     763,
+     0,
+     0,
+     0
+    ],
+    "KQ_Sentado|ombro_E": [
+     0,
+     0,
+     56,
+     0
+    ],
+    "KQ_Sentado|axila_E": [
+     27,
+     0,
+     82,
+     0
+    ],
+    "KQ_Sentado|peito": [
+     23,
+     0,
+     15,
+     0
+    ],
+    "KQ_Sentar|base_E": [
+     0,
+     0,
+     12,
+     1
+    ],
+    "KQ_Sentar|base_D": [
+     665,
+     0,
+     6,
+     0
+    ],
+    "KQ_Sentar|ombro_E": [
+     22,
+     0,
+     109,
+     1
+    ],
+    "KQ_Sentar|axila_E": [
+     27,
+     0,
+     130,
+     0
+    ],
+    "KQ_Sentar|peito": [
+     20,
+     0,
+     32,
+     14
+    ],
+    "KQ_Trotar|pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "KQ_Trotar|base_E": [
+     221,
+     5,
+     105,
+     19
+    ],
+    "KQ_Trotar|base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "KQ_Trotar|ombro_E": [
+     66,
+     0,
+     115,
+     22
+    ],
+    "KQ_Trotar|axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "KQ_Trotar|peito": [
+     154,
+     52,
+     79,
+     58
+    ],
+    "Lingua_Lancar|pescoco": [
+     644,
+     0,
+     224,
+     0
+    ],
+    "Lingua_Lancar|base_E": [
+     532,
+     28,
+     224,
+     28
+    ],
+    "Lingua_Lancar|base_D": [
+     2408,
+     0,
+     504,
+     112
+    ],
+    "Lingua_Lancar|ombro_E": [
+     28,
+     0,
+     84,
+     0
+    ],
+    "Lingua_Lancar|axila_E": [
+     112,
+     0,
+     252,
+     140
+    ],
+    "Lingua_Lancar|peito": [
+     252,
+     84,
+     112,
+     56
+    ],
+    "O_Acenar|base_E": [
+     0,
+     0,
+     196,
+     147
+    ],
+    "O_Acenar|base_D": [
+     393,
+     0,
+     875,
+     98
+    ],
+    "O_Acenar|ombro_E": [
+     147,
+     0,
+     392,
+     196
+    ],
+    "O_Acenar|axila_E": [
+     454,
+     0,
+     49,
+     0
+    ],
+    "O_Acenar|peito": [
+     735,
+     392,
+     68,
+     196
+    ],
+    "O_Agachar|pescoco": [
+     145,
+     0,
+     0,
+     0
+    ],
+    "O_Agachar|base_E": [
+     166,
+     0,
+     79,
+     78
+    ],
+    "O_Agachar|base_D": [
+     973,
+     113,
+     348,
+     116
+    ],
+    "O_Agachar|ombro_E": [
+     192,
+     0,
+     152,
+     132
+    ],
+    "O_Agachar|axila_E": [
+     285,
+     4,
+     64,
+     8
+    ],
+    "O_Agachar|peito": [
+     417,
+     119,
+     125,
+     97
+    ],
+    "O_Andar|base_E": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "O_Andar|base_D": [
+     99,
+     0,
+     0,
+     0
+    ],
+    "O_Andar|ombro_E": [
+     6,
+     0,
+     21,
+     0
+    ],
+    "O_Andar|axila_E": [
+     13,
+     0,
+     34,
+     0
+    ],
+    "O_Andar|peito": [
+     73,
+     0,
+     25,
+     11
+    ],
+    "O_Apontar|base_E": [
+     19,
+     0,
+     112,
+     59
+    ],
+    "O_Apontar|base_D": [
+     452,
+     0,
+     406,
+     79
+    ],
+    "O_Apontar|ombro_E": [
+     140,
+     0,
+     211,
+     88
+    ],
+    "O_Apontar|axila_E": [
+     196,
+     2,
+     90,
+     33
+    ],
+    "O_Apontar|peito": [
+     431,
+     191,
+     57,
+     101
+    ],
+    "O_Correr|base_E": [
+     6,
+     0,
+     27,
+     0
+    ],
+    "O_Correr|base_D": [
+     102,
+     0,
+     2,
+     0
+    ],
+    "O_Correr|ombro_E": [
+     32,
+     0,
+     53,
+     3
+    ],
+    "O_Correr|axila_E": [
+     16,
+     0,
+     55,
+     6
+    ],
+    "O_Correr|peito": [
+     69,
+     15,
+     27,
+     15
+    ],
+    "O_Duvida|pescoco": [
+     36,
+     0,
+     482,
+     0
+    ],
+    "O_Duvida|base_E": [
+     32,
+     0,
+     167,
+     12
+    ],
+    "O_Duvida|base_D": [
+     134,
+     0,
+     144,
+     4
+    ],
+    "O_Duvida|ombro_E": [
+     139,
+     0,
+     146,
+     36
+    ],
+    "O_Duvida|axila_E": [
+     134,
+     4,
+     67,
+     125
+    ],
+    "O_Duvida|peito": [
+     627,
+     215,
+     72,
+     45
+    ],
+    "O_Mostrar|base_E": [
+     117,
+     0,
+     150,
+     36
+    ],
+    "O_Mostrar|base_D": [
+     223,
+     0,
+     204,
+     0
+    ],
+    "O_Mostrar|ombro_E": [
+     242,
+     37,
+     271,
+     38
+    ],
+    "O_Mostrar|axila_E": [
+     436,
+     0,
+     99,
+     52
+    ],
+    "O_Mostrar|peito": [
+     596,
+     264,
+     24,
+     60
+    ],
+    "O_Pensando|pescoco": [
+     0,
+     0,
+     46,
+     0
+    ],
+    "O_Pensando|base_E": [
+     8,
+     0,
+     1,
+     2
+    ],
+    "O_Pensando|base_D": [
+     712,
+     0,
+     795,
+     46
+    ],
+    "O_Pensando|ombro_E": [
+     71,
+     0,
+     16,
+     5
+    ],
+    "O_Pensando|axila_E": [
+     18,
+     0,
+     45,
+     26
+    ],
+    "O_Pensando|peito": [
+     417,
+     73,
+     37,
+     80
+    ],
+    "Parado|base_D": [
+     217,
+     0,
+     0,
+     0
+    ],
+    "Parado|axila_E": [
+     26,
+     0,
+     89,
+     0
+    ],
+    "Parado|peito": [
+     196,
+     0,
+     49,
+     28
+    ],
+    "Piscar|base_D": [
+     28,
+     0,
+     0,
+     0
+    ],
+    "Piscar|axila_E": [
+     7,
+     0,
+     14,
+     0
+    ],
+    "Piscar|peito": [
+     28,
+     0,
+     7,
+     7
+    ],
+    "Pose_Apresentacao|base_E": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|base_D": [
+     13,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|ombro_E": [
+     4,
+     0,
+     5,
+     0
+    ],
+    "Pose_Apresentacao|axila_E": [
+     1,
+     0,
+     5,
+     5
+    ],
+    "Pose_Apresentacao|peito": [
+     8,
+     3,
+     4,
+     3
+    ],
+    "Pular|base_E": [
+     27,
+     0,
+     69,
+     42
+    ],
+    "Pular|base_D": [
+     311,
+     3,
+     158,
+     5
+    ],
+    "Pular|ombro_E": [
+     111,
+     0,
+     146,
+     54
+    ],
+    "Pular|axila_E": [
+     124,
+     5,
+     116,
+     73
+    ],
+    "Pular|peito": [
+     318,
+     111,
+     144,
+     97
+    ]
+   }
+  },
+  "G75": {
+   "43_animacoes": {
+    "pescoco": [
+     1108,
+     0,
+     868,
+     0
+    ],
+    "base_E": [
+     2685,
+     33,
+     1627,
+     1548
+    ],
+    "base_D": [
+     17344,
+     521,
+     6099,
+     597
+    ],
+    "ombro_E": [
+     3904,
+     170,
+     6068,
+     2498
+    ],
+    "axila_E": [
+     3953,
+     117,
+     5865,
+     1262
+    ],
+    "peito": [
+     7450,
+     2209,
+     3092,
+     1682
+    ]
+   },
+   "KQ_Trotar": {
+    "pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "base_E": [
+     228,
+     5,
+     95,
+     26
+    ],
+    "base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "ombro_E": [
+     89,
+     0,
+     106,
+     38
+    ],
+    "axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "peito": [
+     154,
+     52,
+     79,
+     58
+    ]
+   },
+   "pico_num_quadro": {
+    "pescoco": [
+     23,
+     0,
+     22,
+     0
+    ],
+    "base_E": [
+     26,
+     1,
+     8,
+     6
+    ],
+    "base_D": [
+     86,
+     6,
+     23,
+     6
+    ],
+    "ombro_E": [
+     20,
+     2,
+     15,
+     11
+    ],
+    "axila_E": [
+     20,
+     1,
+     11,
+     10
+    ],
+    "peito": [
+     20,
+     9,
+     11,
+     5
+    ]
+   },
+   "poses": {
+    "repouso": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_D60": {
+     "pescoco": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      6,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "frente35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "tras35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      2,
+      0,
+      3,
+      3
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      6,
+      1,
+      12,
+      8
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado150": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      7,
+      0,
+      0,
+      5
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      11,
+      1,
+      10,
+      16
+     ],
+     "axila_E": [
+      21,
+      3,
+      2,
+      1
+     ],
+     "peito": [
+      20,
+      11,
+      2,
+      0
+     ]
+    },
+    "bracoE_frente90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      7,
+      0,
+      3,
+      5
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      17,
+      3,
+      9,
+      9
+     ],
+     "axila_E": [
+      12,
+      0,
+      3,
+      4
+     ],
+     "peito": [
+      13,
+      5,
+      9,
+      4
+     ]
+    },
+    "ombroE_cima15": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90_lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      2,
+      0,
+      3,
+      3
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      6,
+      1,
+      12,
+      8
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      5,
+      0,
+      3,
+      3
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      8,
+      1,
+      12,
+      8
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      4,
+      0,
+      4,
+      3
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      6,
+      1,
+      12,
+      8
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    }
+   },
+   "por_animacao": {
+    "Acenar|base_D": [
+     762,
+     98,
+     588,
+     49
+    ],
+    "Acenar|axila_E": [
+     49,
+     0,
+     49,
+     0
+    ],
+    "Acenar|peito": [
+     196,
+     0,
+     49,
+     0
+    ],
+    "Apontar|base_D": [
+     299,
+     0,
+     343,
+     22
+    ],
+    "Apontar|axila_E": [
+     31,
+     0,
+     40,
+     0
+    ],
+    "Apontar|peito": [
+     43,
+     0,
+     9,
+     13
+    ],
+    "Boca_Abrir|base_D": [
+     286,
+     0,
+     390,
+     26
+    ],
+    "Boca_Abrir|axila_E": [
+     26,
+     0,
+     26,
+     0
+    ],
+    "Boca_Abrir|peito": [
+     26,
+     0,
+     0,
+     0
+    ],
+    "Cair|base_E": [
+     72,
+     0,
+     143,
+     68
+    ],
+    "Cair|base_D": [
+     419,
+     66,
+     506,
+     0
+    ],
+    "Cair|ombro_E": [
+     172,
+     34,
+     319,
+     117
+    ],
+    "Cair|axila_E": [
+     440,
+     16,
+     0,
+     9
+    ],
+    "Cair|peito": [
+     309,
+     148,
+     0,
+     25
+    ],
+    "Caminhar|base_E": [
+     9,
+     0,
+     0,
+     2
+    ],
+    "Caminhar|base_D": [
+     138,
+     0,
+     0,
+     0
+    ],
+    "Caminhar|ombro_E": [
+     14,
+     0,
+     42,
+     2
+    ],
+    "Caminhar|axila_E": [
+     25,
+     0,
+     63,
+     32
+    ],
+    "Caminhar|peito": [
+     118,
+     23,
+     57,
+     54
+    ],
+    "Cauda_Alegre|base_E": [
+     0,
+     0,
+     0,
+     25
+    ],
+    "Cauda_Alegre|ombro_E": [
+     0,
+     0,
+     125,
+     25
+    ],
+    "Cauda_Alegre|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Balanco|base_E": [
+     0,
+     0,
+     0,
+     49
+    ],
+    "Cauda_Balanco|ombro_E": [
+     0,
+     0,
+     245,
+     49
+    ],
+    "Cauda_Balanco|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Contracao|base_E": [
+     0,
+     0,
+     0,
+     13
+    ],
+    "Cauda_Contracao|ombro_E": [
+     0,
+     0,
+     65,
+     13
+    ],
+    "Cauda_Contracao|axila_E": [
+     13,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|peito": [
+     13,
+     0,
+     26,
+     0
+    ],
+    "Cauda_Curiosa|base_E": [
+     0,
+     0,
+     0,
+     49
+    ],
+    "Cauda_Curiosa|ombro_E": [
+     0,
+     0,
+     245,
+     49
+    ],
+    "Cauda_Curiosa|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Curva|base_E": [
+     0,
+     0,
+     0,
+     64
+    ],
+    "Cauda_Curva|ombro_E": [
+     0,
+     0,
+     320,
+     64
+    ],
+    "Cauda_Curva|axila_E": [
+     64,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|peito": [
+     64,
+     0,
+     128,
+     0
+    ],
+    "Cauda_Esticar|base_E": [
+     0,
+     0,
+     0,
+     36
+    ],
+    "Cauda_Esticar|ombro_E": [
+     0,
+     0,
+     180,
+     36
+    ],
+    "Cauda_Esticar|axila_E": [
+     36,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|peito": [
+     36,
+     0,
+     72,
+     0
+    ],
+    "Cauda_Extensao|base_E": [
+     0,
+     0,
+     0,
+     25
+    ],
+    "Cauda_Extensao|ombro_E": [
+     0,
+     0,
+     125,
+     25
+    ],
+    "Cauda_Extensao|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Irritada|base_E": [
+     0,
+     0,
+     0,
+     25
+    ],
+    "Cauda_Irritada|ombro_E": [
+     0,
+     0,
+     125,
+     25
+    ],
+    "Cauda_Irritada|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Medo|base_E": [
+     0,
+     0,
+     0,
+     37
+    ],
+    "Cauda_Medo|ombro_E": [
+     0,
+     0,
+     185,
+     37
+    ],
+    "Cauda_Medo|axila_E": [
+     37,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|peito": [
+     37,
+     0,
+     74,
+     0
+    ],
+    "Cauda_Onda|base_E": [
+     0,
+     0,
+     0,
+     48
+    ],
+    "Cauda_Onda|ombro_E": [
+     0,
+     0,
+     240,
+     48
+    ],
+    "Cauda_Onda|axila_E": [
+     48,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|peito": [
+     48,
+     0,
+     96,
+     0
+    ],
+    "Cauda_Repouso|base_E": [
+     0,
+     0,
+     0,
+     49
+    ],
+    "Cauda_Repouso|ombro_E": [
+     0,
+     0,
+     245,
+     49
+    ],
+    "Cauda_Repouso|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Comemorar|base_E": [
+     44,
+     0,
+     111,
+     46
+    ],
+    "Comemorar|base_D": [
+     356,
+     30,
+     319,
+     3
+    ],
+    "Comemorar|ombro_E": [
+     137,
+     20,
+     227,
+     77
+    ],
+    "Comemorar|axila_E": [
+     305,
+     12,
+     49,
+     10
+    ],
+    "Comemorar|peito": [
+     303,
+     104,
+     34,
+     40
+    ],
+    "Correr|base_E": [
+     13,
+     0,
+     10,
+     12
+    ],
+    "Correr|base_D": [
+     127,
+     1,
+     9,
+     0
+    ],
+    "Correr|ombro_E": [
+     35,
+     0,
+     46,
+     20
+    ],
+    "Correr|axila_E": [
+     24,
+     0,
+     56,
+     34
+    ],
+    "Correr|peito": [
+     109,
+     27,
+     49,
+     36
+    ],
+    "KQ_Andar|base_E": [
+     12,
+     0,
+     13,
+     27
+    ],
+    "KQ_Andar|base_D": [
+     644,
+     8,
+     10,
+     0
+    ],
+    "KQ_Andar|ombro_E": [
+     71,
+     0,
+     106,
+     44
+    ],
+    "KQ_Andar|axila_E": [
+     32,
+     0,
+     174,
+     0
+    ],
+    "KQ_Andar|peito": [
+     85,
+     0,
+     52,
+     7
+    ],
+    "KQ_Conversar|base_E": [
+     188,
+     0,
+     89,
+     147
+    ],
+    "KQ_Conversar|base_D": [
+     2087,
+     142,
+     71,
+     0
+    ],
+    "KQ_Conversar|ombro_E": [
+     416,
+     0,
+     467,
+     262
+    ],
+    "KQ_Conversar|axila_E": [
+     86,
+     0,
+     615,
+     30
+    ],
+    "KQ_Conversar|peito": [
+     114,
+     6,
+     205,
+     93
+    ],
+    "KQ_Dancar|pescoco": [
+     8,
+     0,
+     1,
+     0
+    ],
+    "KQ_Dancar|base_E": [
+     34,
+     0,
+     7,
+     6
+    ],
+    "KQ_Dancar|base_D": [
+     518,
+     0,
+     6,
+     0
+    ],
+    "KQ_Dancar|ombro_E": [
+     20,
+     0,
+     46,
+     9
+    ],
+    "KQ_Dancar|axila_E": [
+     24,
+     0,
+     98,
+     0
+    ],
+    "KQ_Dancar|peito": [
+     128,
+     9,
+     55,
+     38
+    ],
+    "KQ_Levantar|pescoco": [
+     3,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levantar|base_E": [
+     28,
+     0,
+     37,
+     33
+    ],
+    "KQ_Levantar|base_D": [
+     597,
+     32,
+     16,
+     0
+    ],
+    "KQ_Levantar|ombro_E": [
+     83,
+     0,
+     128,
+     54
+    ],
+    "KQ_Levantar|axila_E": [
+     29,
+     0,
+     163,
+     12
+    ],
+    "KQ_Levantar|peito": [
+     35,
+     0,
+     60,
+     36
+    ],
+    "KQ_Levar_Golpe|pescoco": [
+     7,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levar_Golpe|base_E": [
+     0,
+     0,
+     20,
+     3
+    ],
+    "KQ_Levar_Golpe|base_D": [
+     83,
+     0,
+     22,
+     4
+    ],
+    "KQ_Levar_Golpe|ombro_E": [
+     6,
+     0,
+     25,
+     0
+    ],
+    "KQ_Levar_Golpe|axila_E": [
+     11,
+     0,
+     43,
+     0
+    ],
+    "KQ_Levar_Golpe|peito": [
+     25,
+     0,
+     20,
+     22
+    ],
+    "KQ_Mexer|base_E": [
+     303,
+     0,
+     82,
+     68
+    ],
+    "KQ_Mexer|base_D": [
+     196,
+     0,
+     0,
+     0
+    ],
+    "KQ_Mexer|ombro_E": [
+     464,
+     15,
+     303,
+     241
+    ],
+    "KQ_Mexer|axila_E": [
+     157,
+     8,
+     359,
+     47
+    ],
+    "KQ_Mexer|peito": [
+     130,
+     9,
+     161,
+     69
+    ],
+    "KQ_No_Ar|pescoco": [
+     0,
+     0,
+     31,
+     0
+    ],
+    "KQ_No_Ar|base_E": [
+     500,
+     0,
+     61,
+     122
+    ],
+    "KQ_No_Ar|base_D": [
+     1365,
+     0,
+     122,
+     0
+    ],
+    "KQ_No_Ar|ombro_E": [
+     500,
+     0,
+     366,
+     366
+    ],
+    "KQ_No_Ar|axila_E": [
+     244,
+     61,
+     624,
+     403
+    ],
+    "KQ_No_Ar|peito": [
+     815,
+     338,
+     345,
+     178
+    ],
+    "KQ_Parado|base_D": [
+     299,
+     0,
+     0,
+     0
+    ],
+    "KQ_Parado|ombro_E": [
+     13,
+     0,
+     95,
+     0
+    ],
+    "KQ_Parado|axila_E": [
+     61,
+     0,
+     183,
+     0
+    ],
+    "KQ_Parado|peito": [
+     135,
+     0,
+     105,
+     122
+    ],
+    "KQ_Pousar|pescoco": [
+     70,
+     0,
+     11,
+     0
+    ],
+    "KQ_Pousar|base_E": [
+     396,
+     0,
+     101,
+     54
+    ],
+    "KQ_Pousar|base_D": [
+     774,
+     28,
+     58,
+     3
+    ],
+    "KQ_Pousar|ombro_E": [
+     357,
+     0,
+     208,
+     135
+    ],
+    "KQ_Pousar|axila_E": [
+     51,
+     1,
+     265,
+     108
+    ],
+    "KQ_Pousar|peito": [
+     95,
+     26,
+     174,
+     78
+    ],
+    "KQ_Sentado|base_D": [
+     763,
+     0,
+     0,
+     0
+    ],
+    "KQ_Sentado|ombro_E": [
+     22,
+     0,
+     82,
+     0
+    ],
+    "KQ_Sentado|axila_E": [
+     27,
+     0,
+     82,
+     0
+    ],
+    "KQ_Sentado|peito": [
+     23,
+     0,
+     15,
+     0
+    ],
+    "KQ_Sentar|base_E": [
+     6,
+     0,
+     6,
+     19
+    ],
+    "KQ_Sentar|base_D": [
+     665,
+     0,
+     6,
+     0
+    ],
+    "KQ_Sentar|ombro_E": [
+     56,
+     0,
+     105,
+     27
+    ],
+    "KQ_Sentar|axila_E": [
+     27,
+     0,
+     130,
+     0
+    ],
+    "KQ_Sentar|peito": [
+     20,
+     0,
+     32,
+     14
+    ],
+    "KQ_Trotar|pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "KQ_Trotar|base_E": [
+     228,
+     5,
+     95,
+     26
+    ],
+    "KQ_Trotar|base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "KQ_Trotar|ombro_E": [
+     89,
+     0,
+     106,
+     38
+    ],
+    "KQ_Trotar|axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "KQ_Trotar|peito": [
+     154,
+     52,
+     79,
+     58
+    ],
+    "Lingua_Lancar|pescoco": [
+     644,
+     0,
+     224,
+     0
+    ],
+    "Lingua_Lancar|base_E": [
+     532,
+     28,
+     224,
+     28
+    ],
+    "Lingua_Lancar|base_D": [
+     2408,
+     0,
+     504,
+     112
+    ],
+    "Lingua_Lancar|ombro_E": [
+     56,
+     0,
+     84,
+     0
+    ],
+    "Lingua_Lancar|axila_E": [
+     112,
+     0,
+     252,
+     140
+    ],
+    "Lingua_Lancar|peito": [
+     252,
+     84,
+     112,
+     56
+    ],
+    "O_Acenar|base_E": [
+     0,
+     0,
+     98,
+     147
+    ],
+    "O_Acenar|base_D": [
+     393,
+     0,
+     875,
+     98
+    ],
+    "O_Acenar|ombro_E": [
+     245,
+     0,
+     294,
+     196
+    ],
+    "O_Acenar|axila_E": [
+     454,
+     0,
+     49,
+     0
+    ],
+    "O_Acenar|peito": [
+     735,
+     392,
+     68,
+     196
+    ],
+    "O_Agachar|pescoco": [
+     145,
+     0,
+     0,
+     0
+    ],
+    "O_Agachar|base_E": [
+     166,
+     0,
+     79,
+     76
+    ],
+    "O_Agachar|base_D": [
+     973,
+     113,
+     348,
+     116
+    ],
+    "O_Agachar|ombro_E": [
+     233,
+     19,
+     133,
+     134
+    ],
+    "O_Agachar|axila_E": [
+     285,
+     4,
+     64,
+     8
+    ],
+    "O_Agachar|peito": [
+     417,
+     119,
+     125,
+     97
+    ],
+    "O_Andar|base_E": [
+     3,
+     0,
+     0,
+     1
+    ],
+    "O_Andar|base_D": [
+     99,
+     0,
+     0,
+     0
+    ],
+    "O_Andar|ombro_E": [
+     16,
+     0,
+     23,
+     1
+    ],
+    "O_Andar|axila_E": [
+     13,
+     0,
+     34,
+     0
+    ],
+    "O_Andar|peito": [
+     73,
+     0,
+     25,
+     11
+    ],
+    "O_Apontar|base_E": [
+     11,
+     0,
+     74,
+     83
+    ],
+    "O_Apontar|base_D": [
+     452,
+     0,
+     406,
+     79
+    ],
+    "O_Apontar|ombro_E": [
+     189,
+     7,
+     155,
+     136
+    ],
+    "O_Apontar|axila_E": [
+     196,
+     2,
+     90,
+     33
+    ],
+    "O_Apontar|peito": [
+     431,
+     191,
+     57,
+     101
+    ],
+    "O_Correr|base_E": [
+     10,
+     0,
+     20,
+     10
+    ],
+    "O_Correr|base_D": [
+     102,
+     0,
+     2,
+     0
+    ],
+    "O_Correr|ombro_E": [
+     41,
+     0,
+     46,
+     15
+    ],
+    "O_Correr|axila_E": [
+     16,
+     0,
+     55,
+     6
+    ],
+    "O_Correr|peito": [
+     69,
+     15,
+     27,
+     15
+    ],
+    "O_Duvida|pescoco": [
+     36,
+     0,
+     482,
+     0
+    ],
+    "O_Duvida|base_E": [
+     16,
+     0,
+     159,
+     23
+    ],
+    "O_Duvida|base_D": [
+     134,
+     0,
+     144,
+     4
+    ],
+    "O_Duvida|ombro_E": [
+     202,
+     27,
+     137,
+     50
+    ],
+    "O_Duvida|axila_E": [
+     134,
+     4,
+     67,
+     125
+    ],
+    "O_Duvida|peito": [
+     627,
+     215,
+     72,
+     45
+    ],
+    "O_Mostrar|base_E": [
+     79,
+     0,
+     150,
+     73
+    ],
+    "O_Mostrar|base_D": [
+     223,
+     0,
+     204,
+     0
+    ],
+    "O_Mostrar|ombro_E": [
+     249,
+     37,
+     270,
+     77
+    ],
+    "O_Mostrar|axila_E": [
+     436,
+     0,
+     99,
+     52
+    ],
+    "O_Mostrar|peito": [
+     596,
+     264,
+     24,
+     60
+    ],
+    "O_Pensando|pescoco": [
+     0,
+     0,
+     46,
+     0
+    ],
+    "O_Pensando|base_E": [
+     4,
+     0,
+     0,
+     6
+    ],
+    "O_Pensando|base_D": [
+     712,
+     0,
+     795,
+     46
+    ],
+    "O_Pensando|ombro_E": [
+     75,
+     2,
+     15,
+     11
+    ],
+    "O_Pensando|axila_E": [
+     18,
+     0,
+     45,
+     26
+    ],
+    "O_Pensando|peito": [
+     417,
+     73,
+     37,
+     80
+    ],
+    "Parado|base_D": [
+     217,
+     0,
+     0,
+     0
+    ],
+    "Parado|axila_E": [
+     26,
+     0,
+     89,
+     0
+    ],
+    "Parado|peito": [
+     196,
+     0,
+     49,
+     28
+    ],
+    "Piscar|base_D": [
+     28,
+     0,
+     0,
+     0
+    ],
+    "Piscar|axila_E": [
+     7,
+     0,
+     14,
+     0
+    ],
+    "Piscar|peito": [
+     28,
+     0,
+     7,
+     7
+    ],
+    "Pose_Apresentacao|base_E": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|base_D": [
+     13,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|ombro_E": [
+     5,
+     0,
+     5,
+     0
+    ],
+    "Pose_Apresentacao|axila_E": [
+     1,
+     0,
+     5,
+     5
+    ],
+    "Pose_Apresentacao|peito": [
+     8,
+     3,
+     4,
+     3
+    ],
+    "Pular|base_E": [
+     28,
+     0,
+     48,
+     48
+    ],
+    "Pular|base_D": [
+     311,
+     3,
+     158,
+     5
+    ],
+    "Pular|ombro_E": [
+     138,
+     9,
+     135,
+     66
+    ],
+    "Pular|axila_E": [
+     124,
+     5,
+     116,
+     73
+    ],
+    "Pular|peito": [
+     318,
+     111,
+     144,
+     100
+    ]
+   }
+  },
+  "G100": {
+   "43_animacoes": {
+    "pescoco": [
+     1108,
+     0,
+     868,
+     0
+    ],
+    "base_E": [
+     3182,
+     43,
+     1571,
+     2276
+    ],
+    "base_D": [
+     17344,
+     521,
+     6099,
+     597
+    ],
+    "ombro_E": [
+     5665,
+     236,
+     5890,
+     3934
+    ],
+    "axila_E": [
+     3953,
+     117,
+     5865,
+     1262
+    ],
+    "peito": [
+     7450,
+     2209,
+     3092,
+     1684
+    ]
+   },
+   "KQ_Trotar": {
+    "pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "base_E": [
+     231,
+     5,
+     95,
+     37
+    ],
+    "base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "ombro_E": [
+     100,
+     0,
+     100,
+     74
+    ],
+    "axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "peito": [
+     154,
+     52,
+     79,
+     58
+    ]
+   },
+   "pico_num_quadro": {
+    "pescoco": [
+     23,
+     0,
+     22,
+     0
+    ],
+    "base_E": [
+     25,
+     1,
+     8,
+     7
+    ],
+    "base_D": [
+     86,
+     6,
+     23,
+     6
+    ],
+    "ombro_E": [
+     22,
+     4,
+     15,
+     11
+    ],
+    "axila_E": [
+     20,
+     1,
+     11,
+     10
+    ],
+    "peito": [
+     20,
+     9,
+     11,
+     5
+    ]
+   },
+   "poses": {
+    "repouso": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_D60": {
+     "pescoco": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      6,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "frente35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "tras35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      2,
+      0,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      8,
+      1,
+      13,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado150": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      7,
+      0,
+      1,
+      6
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      14,
+      1,
+      11,
+      17
+     ],
+     "axila_E": [
+      21,
+      3,
+      2,
+      1
+     ],
+     "peito": [
+      20,
+      11,
+      2,
+      0
+     ]
+    },
+    "bracoE_frente90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      7,
+      0,
+      2,
+      6
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      18,
+      3,
+      8,
+      10
+     ],
+     "axila_E": [
+      12,
+      0,
+      3,
+      4
+     ],
+     "peito": [
+      13,
+      5,
+      9,
+      4
+     ]
+    },
+    "ombroE_cima15": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90_lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      2,
+      0,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      8,
+      1,
+      13,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      5,
+      0,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      10,
+      1,
+      13,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      4,
+      0,
+      5,
+      4
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      8,
+      1,
+      13,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    }
+   },
+   "por_animacao": {
+    "Acenar|base_D": [
+     762,
+     98,
+     588,
+     49
+    ],
+    "Acenar|axila_E": [
+     49,
+     0,
+     49,
+     0
+    ],
+    "Acenar|peito": [
+     196,
+     0,
+     49,
+     0
+    ],
+    "Apontar|base_D": [
+     299,
+     0,
+     343,
+     22
+    ],
+    "Apontar|ombro_E": [
+     7,
+     0,
+     5,
+     0
+    ],
+    "Apontar|axila_E": [
+     31,
+     0,
+     40,
+     0
+    ],
+    "Apontar|peito": [
+     43,
+     0,
+     9,
+     13
+    ],
+    "Boca_Abrir|base_D": [
+     286,
+     0,
+     390,
+     26
+    ],
+    "Boca_Abrir|axila_E": [
+     26,
+     0,
+     26,
+     0
+    ],
+    "Boca_Abrir|peito": [
+     26,
+     0,
+     0,
+     0
+    ],
+    "Cair|base_E": [
+     72,
+     0,
+     141,
+     79
+    ],
+    "Cair|base_D": [
+     419,
+     66,
+     506,
+     0
+    ],
+    "Cair|ombro_E": [
+     179,
+     34,
+     313,
+     141
+    ],
+    "Cair|axila_E": [
+     440,
+     16,
+     0,
+     9
+    ],
+    "Cair|peito": [
+     309,
+     148,
+     0,
+     25
+    ],
+    "Caminhar|base_E": [
+     15,
+     0,
+     0,
+     18
+    ],
+    "Caminhar|base_D": [
+     138,
+     0,
+     0,
+     0
+    ],
+    "Caminhar|ombro_E": [
+     40,
+     0,
+     46,
+     26
+    ],
+    "Caminhar|axila_E": [
+     25,
+     0,
+     63,
+     32
+    ],
+    "Caminhar|peito": [
+     118,
+     23,
+     57,
+     54
+    ],
+    "Cauda_Alegre|base_E": [
+     25,
+     0,
+     0,
+     50
+    ],
+    "Cauda_Alegre|ombro_E": [
+     50,
+     0,
+     125,
+     75
+    ],
+    "Cauda_Alegre|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Balanco|base_E": [
+     49,
+     0,
+     0,
+     98
+    ],
+    "Cauda_Balanco|ombro_E": [
+     98,
+     0,
+     245,
+     147
+    ],
+    "Cauda_Balanco|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Contracao|base_E": [
+     13,
+     0,
+     0,
+     26
+    ],
+    "Cauda_Contracao|ombro_E": [
+     26,
+     0,
+     65,
+     39
+    ],
+    "Cauda_Contracao|axila_E": [
+     13,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|peito": [
+     13,
+     0,
+     26,
+     0
+    ],
+    "Cauda_Curiosa|base_E": [
+     49,
+     0,
+     0,
+     98
+    ],
+    "Cauda_Curiosa|ombro_E": [
+     98,
+     0,
+     245,
+     147
+    ],
+    "Cauda_Curiosa|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Curva|base_E": [
+     64,
+     0,
+     0,
+     128
+    ],
+    "Cauda_Curva|ombro_E": [
+     128,
+     0,
+     320,
+     192
+    ],
+    "Cauda_Curva|axila_E": [
+     64,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|peito": [
+     64,
+     0,
+     128,
+     0
+    ],
+    "Cauda_Esticar|base_E": [
+     36,
+     0,
+     0,
+     72
+    ],
+    "Cauda_Esticar|ombro_E": [
+     72,
+     0,
+     180,
+     108
+    ],
+    "Cauda_Esticar|axila_E": [
+     36,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|peito": [
+     36,
+     0,
+     72,
+     0
+    ],
+    "Cauda_Extensao|base_E": [
+     25,
+     0,
+     0,
+     50
+    ],
+    "Cauda_Extensao|ombro_E": [
+     50,
+     0,
+     125,
+     75
+    ],
+    "Cauda_Extensao|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Irritada|base_E": [
+     25,
+     0,
+     0,
+     50
+    ],
+    "Cauda_Irritada|ombro_E": [
+     50,
+     0,
+     125,
+     75
+    ],
+    "Cauda_Irritada|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Medo|base_E": [
+     37,
+     0,
+     0,
+     74
+    ],
+    "Cauda_Medo|ombro_E": [
+     74,
+     0,
+     185,
+     111
+    ],
+    "Cauda_Medo|axila_E": [
+     37,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|peito": [
+     37,
+     0,
+     74,
+     0
+    ],
+    "Cauda_Onda|base_E": [
+     48,
+     0,
+     0,
+     96
+    ],
+    "Cauda_Onda|ombro_E": [
+     96,
+     0,
+     240,
+     144
+    ],
+    "Cauda_Onda|axila_E": [
+     48,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|peito": [
+     48,
+     0,
+     96,
+     0
+    ],
+    "Cauda_Repouso|base_E": [
+     49,
+     0,
+     0,
+     98
+    ],
+    "Cauda_Repouso|ombro_E": [
+     98,
+     0,
+     245,
+     147
+    ],
+    "Cauda_Repouso|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Comemorar|base_E": [
+     48,
+     0,
+     100,
+     55
+    ],
+    "Comemorar|base_D": [
+     356,
+     30,
+     319,
+     3
+    ],
+    "Comemorar|ombro_E": [
+     152,
+     22,
+     217,
+     106
+    ],
+    "Comemorar|axila_E": [
+     305,
+     12,
+     49,
+     10
+    ],
+    "Comemorar|peito": [
+     303,
+     104,
+     34,
+     40
+    ],
+    "Correr|base_E": [
+     13,
+     0,
+     12,
+     16
+    ],
+    "Correr|base_D": [
+     127,
+     1,
+     9,
+     0
+    ],
+    "Correr|ombro_E": [
+     49,
+     0,
+     44,
+     30
+    ],
+    "Correr|axila_E": [
+     24,
+     0,
+     56,
+     34
+    ],
+    "Correr|peito": [
+     109,
+     27,
+     49,
+     36
+    ],
+    "KQ_Andar|base_E": [
+     15,
+     0,
+     13,
+     36
+    ],
+    "KQ_Andar|base_D": [
+     644,
+     8,
+     10,
+     0
+    ],
+    "KQ_Andar|ombro_E": [
+     98,
+     0,
+     110,
+     61
+    ],
+    "KQ_Andar|axila_E": [
+     32,
+     0,
+     174,
+     0
+    ],
+    "KQ_Andar|peito": [
+     85,
+     0,
+     52,
+     7
+    ],
+    "KQ_Conversar|base_E": [
+     203,
+     0,
+     80,
+     144
+    ],
+    "KQ_Conversar|base_D": [
+     2087,
+     142,
+     71,
+     0
+    ],
+    "KQ_Conversar|ombro_E": [
+     479,
+     0,
+     442,
+     275
+    ],
+    "KQ_Conversar|axila_E": [
+     86,
+     0,
+     615,
+     30
+    ],
+    "KQ_Conversar|peito": [
+     114,
+     6,
+     205,
+     93
+    ],
+    "KQ_Dancar|pescoco": [
+     8,
+     0,
+     1,
+     0
+    ],
+    "KQ_Dancar|base_E": [
+     39,
+     0,
+     7,
+     16
+    ],
+    "KQ_Dancar|base_D": [
+     518,
+     0,
+     6,
+     0
+    ],
+    "KQ_Dancar|ombro_E": [
+     40,
+     0,
+     41,
+     23
+    ],
+    "KQ_Dancar|axila_E": [
+     24,
+     0,
+     98,
+     0
+    ],
+    "KQ_Dancar|peito": [
+     128,
+     9,
+     55,
+     38
+    ],
+    "KQ_Levantar|pescoco": [
+     3,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levantar|base_E": [
+     34,
+     0,
+     37,
+     44
+    ],
+    "KQ_Levantar|base_D": [
+     597,
+     32,
+     16,
+     0
+    ],
+    "KQ_Levantar|ombro_E": [
+     105,
+     0,
+     120,
+     76
+    ],
+    "KQ_Levantar|axila_E": [
+     29,
+     0,
+     163,
+     12
+    ],
+    "KQ_Levantar|peito": [
+     35,
+     0,
+     60,
+     36
+    ],
+    "KQ_Levar_Golpe|pescoco": [
+     7,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levar_Golpe|base_E": [
+     0,
+     0,
+     20,
+     10
+    ],
+    "KQ_Levar_Golpe|base_D": [
+     83,
+     0,
+     22,
+     4
+    ],
+    "KQ_Levar_Golpe|ombro_E": [
+     13,
+     0,
+     28,
+     10
+    ],
+    "KQ_Levar_Golpe|axila_E": [
+     11,
+     0,
+     43,
+     0
+    ],
+    "KQ_Levar_Golpe|peito": [
+     25,
+     0,
+     20,
+     22
+    ],
+    "KQ_Mexer|base_E": [
+     304,
+     10,
+     59,
+     75
+    ],
+    "KQ_Mexer|base_D": [
+     196,
+     0,
+     0,
+     0
+    ],
+    "KQ_Mexer|ombro_E": [
+     502,
+     33,
+     274,
+     257
+    ],
+    "KQ_Mexer|axila_E": [
+     157,
+     8,
+     359,
+     47
+    ],
+    "KQ_Mexer|peito": [
+     130,
+     9,
+     161,
+     69
+    ],
+    "KQ_No_Ar|pescoco": [
+     0,
+     0,
+     31,
+     0
+    ],
+    "KQ_No_Ar|base_E": [
+     500,
+     0,
+     61,
+     122
+    ],
+    "KQ_No_Ar|base_D": [
+     1365,
+     0,
+     122,
+     0
+    ],
+    "KQ_No_Ar|ombro_E": [
+     561,
+     0,
+     305,
+     366
+    ],
+    "KQ_No_Ar|axila_E": [
+     244,
+     61,
+     624,
+     403
+    ],
+    "KQ_No_Ar|peito": [
+     815,
+     338,
+     345,
+     178
+    ],
+    "KQ_Parado|base_E": [
+     0,
+     0,
+     0,
+     7
+    ],
+    "KQ_Parado|base_D": [
+     299,
+     0,
+     0,
+     0
+    ],
+    "KQ_Parado|ombro_E": [
+     61,
+     0,
+     119,
+     7
+    ],
+    "KQ_Parado|axila_E": [
+     61,
+     0,
+     183,
+     0
+    ],
+    "KQ_Parado|peito": [
+     135,
+     0,
+     105,
+     122
+    ],
+    "KQ_Pousar|pescoco": [
+     70,
+     0,
+     11,
+     0
+    ],
+    "KQ_Pousar|base_E": [
+     392,
+     0,
+     86,
+     58
+    ],
+    "KQ_Pousar|base_D": [
+     774,
+     28,
+     58,
+     3
+    ],
+    "KQ_Pousar|ombro_E": [
+     380,
+     11,
+     178,
+     144
+    ],
+    "KQ_Pousar|axila_E": [
+     51,
+     1,
+     265,
+     108
+    ],
+    "KQ_Pousar|peito": [
+     95,
+     26,
+     174,
+     78
+    ],
+    "KQ_Sentado|base_E": [
+     0,
+     0,
+     0,
+     41
+    ],
+    "KQ_Sentado|base_D": [
+     763,
+     0,
+     0,
+     0
+    ],
+    "KQ_Sentado|ombro_E": [
+     68,
+     0,
+     82,
+     41
+    ],
+    "KQ_Sentado|axila_E": [
+     27,
+     0,
+     82,
+     0
+    ],
+    "KQ_Sentado|peito": [
+     23,
+     0,
+     15,
+     0
+    ],
+    "KQ_Sentar|base_E": [
+     10,
+     0,
+     6,
+     43
+    ],
+    "KQ_Sentar|base_D": [
+     665,
+     0,
+     6,
+     0
+    ],
+    "KQ_Sentar|ombro_E": [
+     97,
+     0,
+     102,
+     66
+    ],
+    "KQ_Sentar|axila_E": [
+     27,
+     0,
+     130,
+     0
+    ],
+    "KQ_Sentar|peito": [
+     20,
+     0,
+     32,
+     14
+    ],
+    "KQ_Trotar|pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "KQ_Trotar|base_E": [
+     231,
+     5,
+     95,
+     37
+    ],
+    "KQ_Trotar|base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "KQ_Trotar|ombro_E": [
+     100,
+     0,
+     100,
+     74
+    ],
+    "KQ_Trotar|axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "KQ_Trotar|peito": [
+     154,
+     52,
+     79,
+     58
+    ],
+    "Lingua_Lancar|pescoco": [
+     644,
+     0,
+     224,
+     0
+    ],
+    "Lingua_Lancar|base_E": [
+     532,
+     28,
+     224,
+     28
+    ],
+    "Lingua_Lancar|base_D": [
+     2408,
+     0,
+     504,
+     112
+    ],
+    "Lingua_Lancar|ombro_E": [
+     56,
+     0,
+     84,
+     56
+    ],
+    "Lingua_Lancar|axila_E": [
+     112,
+     0,
+     252,
+     140
+    ],
+    "Lingua_Lancar|peito": [
+     252,
+     84,
+     112,
+     56
+    ],
+    "O_Acenar|base_E": [
+     0,
+     0,
+     98,
+     196
+    ],
+    "O_Acenar|base_D": [
+     393,
+     0,
+     875,
+     98
+    ],
+    "O_Acenar|ombro_E": [
+     294,
+     0,
+     245,
+     294
+    ],
+    "O_Acenar|axila_E": [
+     454,
+     0,
+     49,
+     0
+    ],
+    "O_Acenar|peito": [
+     735,
+     392,
+     68,
+     196
+    ],
+    "O_Agachar|pescoco": [
+     145,
+     0,
+     0,
+     0
+    ],
+    "O_Agachar|base_E": [
+     166,
+     0,
+     79,
+     106
+    ],
+    "O_Agachar|base_D": [
+     973,
+     113,
+     348,
+     116
+    ],
+    "O_Agachar|ombro_E": [
+     340,
+     27,
+     142,
+     169
+    ],
+    "O_Agachar|axila_E": [
+     285,
+     4,
+     64,
+     8
+    ],
+    "O_Agachar|peito": [
+     417,
+     119,
+     125,
+     97
+    ],
+    "O_Andar|base_E": [
+     3,
+     0,
+     0,
+     12
+    ],
+    "O_Andar|base_D": [
+     99,
+     0,
+     0,
+     0
+    ],
+    "O_Andar|ombro_E": [
+     29,
+     0,
+     23,
+     17
+    ],
+    "O_Andar|axila_E": [
+     13,
+     0,
+     34,
+     0
+    ],
+    "O_Andar|peito": [
+     73,
+     0,
+     25,
+     11
+    ],
+    "O_Apontar|base_E": [
+     31,
+     0,
+     74,
+     88
+    ],
+    "O_Apontar|base_D": [
+     452,
+     0,
+     406,
+     79
+    ],
+    "O_Apontar|ombro_E": [
+     258,
+     12,
+     159,
+     142
+    ],
+    "O_Apontar|axila_E": [
+     196,
+     2,
+     90,
+     33
+    ],
+    "O_Apontar|peito": [
+     431,
+     191,
+     57,
+     101
+    ],
+    "O_Correr|base_E": [
+     10,
+     0,
+     22,
+     11
+    ],
+    "O_Correr|base_D": [
+     102,
+     0,
+     2,
+     0
+    ],
+    "O_Correr|ombro_E": [
+     54,
+     0,
+     50,
+     22
+    ],
+    "O_Correr|axila_E": [
+     16,
+     0,
+     55,
+     6
+    ],
+    "O_Correr|peito": [
+     69,
+     15,
+     27,
+     15
+    ],
+    "O_Duvida|pescoco": [
+     36,
+     0,
+     482,
+     0
+    ],
+    "O_Duvida|base_E": [
+     20,
+     0,
+     159,
+     49
+    ],
+    "O_Duvida|base_D": [
+     134,
+     0,
+     144,
+     4
+    ],
+    "O_Duvida|ombro_E": [
+     225,
+     39,
+     141,
+     81
+    ],
+    "O_Duvida|axila_E": [
+     134,
+     4,
+     67,
+     125
+    ],
+    "O_Duvida|peito": [
+     627,
+     215,
+     72,
+     45
+    ],
+    "O_Mostrar|base_E": [
+     79,
+     0,
+     150,
+     77
+    ],
+    "O_Mostrar|base_D": [
+     223,
+     0,
+     204,
+     0
+    ],
+    "O_Mostrar|ombro_E": [
+     311,
+     38,
+     269,
+     87
+    ],
+    "O_Mostrar|axila_E": [
+     436,
+     0,
+     99,
+     52
+    ],
+    "O_Mostrar|peito": [
+     596,
+     264,
+     24,
+     60
+    ],
+    "O_Pensando|pescoco": [
+     0,
+     0,
+     46,
+     0
+    ],
+    "O_Pensando|base_E": [
+     4,
+     0,
+     0,
+     10
+    ],
+    "O_Pensando|base_D": [
+     712,
+     0,
+     795,
+     46
+    ],
+    "O_Pensando|ombro_E": [
+     126,
+     5,
+     19,
+     21
+    ],
+    "O_Pensando|axila_E": [
+     18,
+     0,
+     45,
+     26
+    ],
+    "O_Pensando|peito": [
+     417,
+     73,
+     37,
+     80
+    ],
+    "Parado|base_D": [
+     217,
+     0,
+     0,
+     0
+    ],
+    "Parado|ombro_E": [
+     9,
+     0,
+     0,
+     0
+    ],
+    "Parado|axila_E": [
+     26,
+     0,
+     89,
+     0
+    ],
+    "Parado|peito": [
+     196,
+     0,
+     49,
+     28
+    ],
+    "Piscar|base_D": [
+     28,
+     0,
+     0,
+     0
+    ],
+    "Piscar|axila_E": [
+     7,
+     0,
+     14,
+     0
+    ],
+    "Piscar|peito": [
+     28,
+     0,
+     7,
+     7
+    ],
+    "Pose_Apresentacao|base_E": [
+     3,
+     0,
+     0,
+     2
+    ],
+    "Pose_Apresentacao|base_D": [
+     13,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|ombro_E": [
+     5,
+     0,
+     5,
+     4
+    ],
+    "Pose_Apresentacao|axila_E": [
+     1,
+     0,
+     5,
+     5
+    ],
+    "Pose_Apresentacao|peito": [
+     8,
+     3,
+     4,
+     3
+    ],
+    "Pular|base_E": [
+     38,
+     0,
+     48,
+     56
+    ],
+    "Pular|base_D": [
+     311,
+     3,
+     158,
+     5
+    ],
+    "Pular|ombro_E": [
+     187,
+     15,
+     127,
+     78
+    ],
+    "Pular|axila_E": [
+     124,
+     5,
+     116,
+     73
+    ],
+    "Pular|peito": [
+     318,
+     111,
+     144,
+     102
+    ]
+   }
+  },
+  "G50c": {
+   "43_animacoes": {
+    "pescoco": [
+     1108,
+     0,
+     868,
+     0
+    ],
+    "base_E": [
+     2738,
+     33,
+     2034,
+     869
+    ],
+    "base_D": [
+     17344,
+     521,
+     6099,
+     597
+    ],
+    "ombro_E": [
+     3042,
+     86,
+     6583,
+     1552
+    ],
+    "axila_E": [
+     3953,
+     117,
+     5865,
+     1262
+    ],
+    "peito": [
+     7450,
+     2209,
+     3092,
+     1679
+    ]
+   },
+   "KQ_Trotar": {
+    "pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "base_E": [
+     221,
+     5,
+     105,
+     19
+    ],
+    "base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "ombro_E": [
+     66,
+     0,
+     115,
+     22
+    ],
+    "axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "peito": [
+     154,
+     52,
+     79,
+     58
+    ]
+   },
+   "pico_num_quadro": {
+    "pescoco": [
+     23,
+     0,
+     22,
+     0
+    ],
+    "base_E": [
+     27,
+     1,
+     8,
+     6
+    ],
+    "base_D": [
+     86,
+     6,
+     23,
+     6
+    ],
+    "ombro_E": [
+     21,
+     2,
+     17,
+     12
+    ],
+    "axila_E": [
+     20,
+     1,
+     11,
+     10
+    ],
+    "peito": [
+     20,
+     9,
+     11,
+     5
+    ]
+   },
+   "poses": {
+    "repouso": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_D60": {
+     "pescoco": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      6,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "frente35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "tras35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      5,
+      0,
+      5,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      8,
+      0,
+      16,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado150": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      11,
+      0,
+      1,
+      5
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      12,
+      0,
+      13,
+      16
+     ],
+     "axila_E": [
+      21,
+      3,
+      2,
+      1
+     ],
+     "peito": [
+      20,
+      11,
+      2,
+      0
+     ]
+    },
+    "bracoE_frente90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      9,
+      0,
+      3,
+      7
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      19,
+      2,
+      11,
+      10
+     ],
+     "axila_E": [
+      12,
+      0,
+      3,
+      4
+     ],
+     "peito": [
+      13,
+      5,
+      9,
+      4
+     ]
+    },
+    "ombroE_cima15": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90_lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      5,
+      0,
+      5,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      8,
+      0,
+      16,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      8,
+      0,
+      5,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      10,
+      0,
+      16,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      7,
+      0,
+      6,
+      4
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      8,
+      0,
+      16,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    }
+   },
+   "por_animacao": {
+    "Acenar|base_D": [
+     762,
+     98,
+     588,
+     49
+    ],
+    "Acenar|axila_E": [
+     49,
+     0,
+     49,
+     0
+    ],
+    "Acenar|peito": [
+     196,
+     0,
+     49,
+     0
+    ],
+    "Apontar|base_D": [
+     299,
+     0,
+     343,
+     22
+    ],
+    "Apontar|axila_E": [
+     31,
+     0,
+     40,
+     0
+    ],
+    "Apontar|peito": [
+     43,
+     0,
+     9,
+     13
+    ],
+    "Boca_Abrir|base_D": [
+     286,
+     0,
+     390,
+     26
+    ],
+    "Boca_Abrir|axila_E": [
+     26,
+     0,
+     26,
+     0
+    ],
+    "Boca_Abrir|peito": [
+     26,
+     0,
+     0,
+     0
+    ],
+    "Cair|base_E": [
+     97,
+     0,
+     166,
+     68
+    ],
+    "Cair|base_D": [
+     419,
+     66,
+     506,
+     0
+    ],
+    "Cair|ombro_E": [
+     172,
+     34,
+     354,
+     105
+    ],
+    "Cair|axila_E": [
+     440,
+     16,
+     0,
+     9
+    ],
+    "Cair|peito": [
+     309,
+     148,
+     0,
+     25
+    ],
+    "Caminhar|base_E": [
+     9,
+     0,
+     3,
+     0
+    ],
+    "Caminhar|base_D": [
+     138,
+     0,
+     0,
+     0
+    ],
+    "Caminhar|ombro_E": [
+     9,
+     0,
+     41,
+     0
+    ],
+    "Caminhar|axila_E": [
+     25,
+     0,
+     63,
+     32
+    ],
+    "Caminhar|peito": [
+     118,
+     23,
+     57,
+     54
+    ],
+    "Cauda_Alegre|ombro_E": [
+     0,
+     0,
+     125,
+     0
+    ],
+    "Cauda_Alegre|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Balanco|ombro_E": [
+     0,
+     0,
+     245,
+     0
+    ],
+    "Cauda_Balanco|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Contracao|ombro_E": [
+     0,
+     0,
+     65,
+     0
+    ],
+    "Cauda_Contracao|axila_E": [
+     13,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|peito": [
+     13,
+     0,
+     26,
+     0
+    ],
+    "Cauda_Curiosa|ombro_E": [
+     0,
+     0,
+     245,
+     0
+    ],
+    "Cauda_Curiosa|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Curva|ombro_E": [
+     0,
+     0,
+     320,
+     0
+    ],
+    "Cauda_Curva|axila_E": [
+     64,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|peito": [
+     64,
+     0,
+     128,
+     0
+    ],
+    "Cauda_Esticar|ombro_E": [
+     0,
+     0,
+     180,
+     0
+    ],
+    "Cauda_Esticar|axila_E": [
+     36,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|peito": [
+     36,
+     0,
+     72,
+     0
+    ],
+    "Cauda_Extensao|ombro_E": [
+     0,
+     0,
+     125,
+     0
+    ],
+    "Cauda_Extensao|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Irritada|ombro_E": [
+     0,
+     0,
+     125,
+     0
+    ],
+    "Cauda_Irritada|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Medo|ombro_E": [
+     0,
+     0,
+     185,
+     0
+    ],
+    "Cauda_Medo|axila_E": [
+     37,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|peito": [
+     37,
+     0,
+     74,
+     0
+    ],
+    "Cauda_Onda|ombro_E": [
+     0,
+     0,
+     240,
+     0
+    ],
+    "Cauda_Onda|axila_E": [
+     48,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|peito": [
+     48,
+     0,
+     96,
+     0
+    ],
+    "Cauda_Repouso|ombro_E": [
+     0,
+     0,
+     245,
+     0
+    ],
+    "Cauda_Repouso|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Comemorar|base_E": [
+     60,
+     0,
+     124,
+     38
+    ],
+    "Comemorar|base_D": [
+     356,
+     30,
+     319,
+     3
+    ],
+    "Comemorar|ombro_E": [
+     132,
+     15,
+     249,
+     65
+    ],
+    "Comemorar|axila_E": [
+     305,
+     12,
+     49,
+     10
+    ],
+    "Comemorar|peito": [
+     303,
+     104,
+     34,
+     40
+    ],
+    "Correr|base_E": [
+     9,
+     0,
+     20,
+     4
+    ],
+    "Correr|base_D": [
+     127,
+     1,
+     9,
+     0
+    ],
+    "Correr|ombro_E": [
+     15,
+     0,
+     54,
+     6
+    ],
+    "Correr|axila_E": [
+     24,
+     0,
+     56,
+     34
+    ],
+    "Correr|peito": [
+     109,
+     27,
+     49,
+     36
+    ],
+    "KQ_Andar|base_E": [
+     5,
+     0,
+     25,
+     11
+    ],
+    "KQ_Andar|base_D": [
+     644,
+     8,
+     10,
+     0
+    ],
+    "KQ_Andar|ombro_E": [
+     38,
+     0,
+     129,
+     17
+    ],
+    "KQ_Andar|axila_E": [
+     32,
+     0,
+     174,
+     0
+    ],
+    "KQ_Andar|peito": [
+     85,
+     0,
+     52,
+     7
+    ],
+    "KQ_Conversar|base_E": [
+     160,
+     0,
+     151,
+     72
+    ],
+    "KQ_Conversar|base_D": [
+     2087,
+     142,
+     71,
+     0
+    ],
+    "KQ_Conversar|ombro_E": [
+     300,
+     0,
+     582,
+     114
+    ],
+    "KQ_Conversar|axila_E": [
+     86,
+     0,
+     615,
+     30
+    ],
+    "KQ_Conversar|peito": [
+     114,
+     6,
+     205,
+     93
+    ],
+    "KQ_Dancar|pescoco": [
+     8,
+     0,
+     1,
+     0
+    ],
+    "KQ_Dancar|base_E": [
+     34,
+     0,
+     8,
+     0
+    ],
+    "KQ_Dancar|base_D": [
+     518,
+     0,
+     6,
+     0
+    ],
+    "KQ_Dancar|ombro_E": [
+     11,
+     0,
+     43,
+     0
+    ],
+    "KQ_Dancar|axila_E": [
+     24,
+     0,
+     98,
+     0
+    ],
+    "KQ_Dancar|peito": [
+     128,
+     9,
+     55,
+     38
+    ],
+    "KQ_Levantar|pescoco": [
+     3,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levantar|base_E": [
+     16,
+     0,
+     51,
+     9
+    ],
+    "KQ_Levantar|base_D": [
+     597,
+     32,
+     16,
+     0
+    ],
+    "KQ_Levantar|ombro_E": [
+     45,
+     0,
+     146,
+     12
+    ],
+    "KQ_Levantar|axila_E": [
+     29,
+     0,
+     163,
+     12
+    ],
+    "KQ_Levantar|peito": [
+     35,
+     0,
+     60,
+     36
+    ],
+    "KQ_Levar_Golpe|pescoco": [
+     7,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levar_Golpe|base_E": [
+     0,
+     0,
+     20,
+     3
+    ],
+    "KQ_Levar_Golpe|base_D": [
+     83,
+     0,
+     22,
+     4
+    ],
+    "KQ_Levar_Golpe|ombro_E": [
+     0,
+     0,
+     19,
+     0
+    ],
+    "KQ_Levar_Golpe|axila_E": [
+     11,
+     0,
+     43,
+     0
+    ],
+    "KQ_Levar_Golpe|peito": [
+     25,
+     0,
+     20,
+     22
+    ],
+    "KQ_Mexer|base_E": [
+     355,
+     0,
+     91,
+     72
+    ],
+    "KQ_Mexer|base_D": [
+     196,
+     0,
+     0,
+     0
+    ],
+    "KQ_Mexer|ombro_E": [
+     427,
+     0,
+     322,
+     236
+    ],
+    "KQ_Mexer|axila_E": [
+     157,
+     8,
+     359,
+     47
+    ],
+    "KQ_Mexer|peito": [
+     130,
+     9,
+     161,
+     69
+    ],
+    "KQ_No_Ar|pescoco": [
+     0,
+     0,
+     31,
+     0
+    ],
+    "KQ_No_Ar|base_E": [
+     439,
+     0,
+     122,
+     122
+    ],
+    "KQ_No_Ar|base_D": [
+     1365,
+     0,
+     122,
+     0
+    ],
+    "KQ_No_Ar|ombro_E": [
+     378,
+     0,
+     488,
+     305
+    ],
+    "KQ_No_Ar|axila_E": [
+     244,
+     61,
+     624,
+     403
+    ],
+    "KQ_No_Ar|peito": [
+     815,
+     338,
+     345,
+     178
+    ],
+    "KQ_Parado|base_D": [
+     299,
+     0,
+     0,
+     0
+    ],
+    "KQ_Parado|ombro_E": [
+     0,
+     0,
+     52,
+     0
+    ],
+    "KQ_Parado|axila_E": [
+     61,
+     0,
+     183,
+     0
+    ],
+    "KQ_Parado|peito": [
+     135,
+     0,
+     105,
+     122
+    ],
+    "KQ_Pousar|pescoco": [
+     70,
+     0,
+     11,
+     0
+    ],
+    "KQ_Pousar|base_E": [
+     420,
+     0,
+     111,
+     46
+    ],
+    "KQ_Pousar|base_D": [
+     774,
+     28,
+     58,
+     3
+    ],
+    "KQ_Pousar|ombro_E": [
+     315,
+     0,
+     227,
+     117
+    ],
+    "KQ_Pousar|axila_E": [
+     51,
+     1,
+     265,
+     108
+    ],
+    "KQ_Pousar|peito": [
+     95,
+     26,
+     174,
+     78
+    ],
+    "KQ_Sentado|base_D": [
+     763,
+     0,
+     0,
+     0
+    ],
+    "KQ_Sentado|ombro_E": [
+     0,
+     0,
+     56,
+     0
+    ],
+    "KQ_Sentado|axila_E": [
+     27,
+     0,
+     82,
+     0
+    ],
+    "KQ_Sentado|peito": [
+     23,
+     0,
+     15,
+     0
+    ],
+    "KQ_Sentar|base_E": [
+     0,
+     0,
+     12,
+     1
+    ],
+    "KQ_Sentar|base_D": [
+     665,
+     0,
+     6,
+     0
+    ],
+    "KQ_Sentar|ombro_E": [
+     22,
+     0,
+     109,
+     1
+    ],
+    "KQ_Sentar|axila_E": [
+     27,
+     0,
+     130,
+     0
+    ],
+    "KQ_Sentar|peito": [
+     20,
+     0,
+     32,
+     14
+    ],
+    "KQ_Trotar|pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "KQ_Trotar|base_E": [
+     221,
+     5,
+     105,
+     19
+    ],
+    "KQ_Trotar|base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "KQ_Trotar|ombro_E": [
+     66,
+     0,
+     115,
+     22
+    ],
+    "KQ_Trotar|axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "KQ_Trotar|peito": [
+     154,
+     52,
+     79,
+     58
+    ],
+    "Lingua_Lancar|pescoco": [
+     644,
+     0,
+     224,
+     0
+    ],
+    "Lingua_Lancar|base_E": [
+     532,
+     28,
+     224,
+     28
+    ],
+    "Lingua_Lancar|base_D": [
+     2408,
+     0,
+     504,
+     112
+    ],
+    "Lingua_Lancar|ombro_E": [
+     28,
+     0,
+     84,
+     0
+    ],
+    "Lingua_Lancar|axila_E": [
+     112,
+     0,
+     252,
+     140
+    ],
+    "Lingua_Lancar|peito": [
+     252,
+     84,
+     112,
+     56
+    ],
+    "O_Acenar|base_E": [
+     0,
+     0,
+     196,
+     147
+    ],
+    "O_Acenar|base_D": [
+     393,
+     0,
+     875,
+     98
+    ],
+    "O_Acenar|ombro_E": [
+     147,
+     0,
+     392,
+     196
+    ],
+    "O_Acenar|axila_E": [
+     454,
+     0,
+     49,
+     0
+    ],
+    "O_Acenar|peito": [
+     735,
+     392,
+     68,
+     196
+    ],
+    "O_Agachar|pescoco": [
+     145,
+     0,
+     0,
+     0
+    ],
+    "O_Agachar|base_E": [
+     166,
+     0,
+     79,
+     78
+    ],
+    "O_Agachar|base_D": [
+     973,
+     113,
+     348,
+     116
+    ],
+    "O_Agachar|ombro_E": [
+     192,
+     0,
+     152,
+     132
+    ],
+    "O_Agachar|axila_E": [
+     285,
+     4,
+     64,
+     8
+    ],
+    "O_Agachar|peito": [
+     417,
+     119,
+     125,
+     97
+    ],
+    "O_Andar|base_E": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "O_Andar|base_D": [
+     99,
+     0,
+     0,
+     0
+    ],
+    "O_Andar|ombro_E": [
+     6,
+     0,
+     21,
+     0
+    ],
+    "O_Andar|axila_E": [
+     13,
+     0,
+     34,
+     0
+    ],
+    "O_Andar|peito": [
+     73,
+     0,
+     25,
+     11
+    ],
+    "O_Apontar|base_E": [
+     19,
+     0,
+     112,
+     59
+    ],
+    "O_Apontar|base_D": [
+     452,
+     0,
+     406,
+     79
+    ],
+    "O_Apontar|ombro_E": [
+     140,
+     0,
+     211,
+     88
+    ],
+    "O_Apontar|axila_E": [
+     196,
+     2,
+     90,
+     33
+    ],
+    "O_Apontar|peito": [
+     431,
+     191,
+     57,
+     101
+    ],
+    "O_Correr|base_E": [
+     6,
+     0,
+     27,
+     0
+    ],
+    "O_Correr|base_D": [
+     102,
+     0,
+     2,
+     0
+    ],
+    "O_Correr|ombro_E": [
+     32,
+     0,
+     53,
+     3
+    ],
+    "O_Correr|axila_E": [
+     16,
+     0,
+     55,
+     6
+    ],
+    "O_Correr|peito": [
+     69,
+     15,
+     27,
+     15
+    ],
+    "O_Duvida|pescoco": [
+     36,
+     0,
+     482,
+     0
+    ],
+    "O_Duvida|base_E": [
+     32,
+     0,
+     167,
+     12
+    ],
+    "O_Duvida|base_D": [
+     134,
+     0,
+     144,
+     4
+    ],
+    "O_Duvida|ombro_E": [
+     139,
+     0,
+     146,
+     36
+    ],
+    "O_Duvida|axila_E": [
+     134,
+     4,
+     67,
+     125
+    ],
+    "O_Duvida|peito": [
+     627,
+     215,
+     72,
+     45
+    ],
+    "O_Mostrar|base_E": [
+     117,
+     0,
+     150,
+     36
+    ],
+    "O_Mostrar|base_D": [
+     223,
+     0,
+     204,
+     0
+    ],
+    "O_Mostrar|ombro_E": [
+     242,
+     37,
+     271,
+     38
+    ],
+    "O_Mostrar|axila_E": [
+     436,
+     0,
+     99,
+     52
+    ],
+    "O_Mostrar|peito": [
+     596,
+     264,
+     24,
+     60
+    ],
+    "O_Pensando|pescoco": [
+     0,
+     0,
+     46,
+     0
+    ],
+    "O_Pensando|base_E": [
+     8,
+     0,
+     1,
+     2
+    ],
+    "O_Pensando|base_D": [
+     712,
+     0,
+     795,
+     46
+    ],
+    "O_Pensando|ombro_E": [
+     71,
+     0,
+     16,
+     5
+    ],
+    "O_Pensando|axila_E": [
+     18,
+     0,
+     45,
+     26
+    ],
+    "O_Pensando|peito": [
+     417,
+     73,
+     37,
+     80
+    ],
+    "Parado|base_D": [
+     217,
+     0,
+     0,
+     0
+    ],
+    "Parado|axila_E": [
+     26,
+     0,
+     89,
+     0
+    ],
+    "Parado|peito": [
+     196,
+     0,
+     49,
+     28
+    ],
+    "Piscar|base_D": [
+     28,
+     0,
+     0,
+     0
+    ],
+    "Piscar|axila_E": [
+     7,
+     0,
+     14,
+     0
+    ],
+    "Piscar|peito": [
+     28,
+     0,
+     7,
+     7
+    ],
+    "Pose_Apresentacao|base_E": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|base_D": [
+     13,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|ombro_E": [
+     4,
+     0,
+     5,
+     0
+    ],
+    "Pose_Apresentacao|axila_E": [
+     1,
+     0,
+     5,
+     5
+    ],
+    "Pose_Apresentacao|peito": [
+     8,
+     3,
+     4,
+     3
+    ],
+    "Pular|base_E": [
+     27,
+     0,
+     69,
+     42
+    ],
+    "Pular|base_D": [
+     311,
+     3,
+     158,
+     5
+    ],
+    "Pular|ombro_E": [
+     111,
+     0,
+     146,
+     54
+    ],
+    "Pular|axila_E": [
+     124,
+     5,
+     116,
+     73
+    ],
+    "Pular|peito": [
+     318,
+     111,
+     144,
+     97
+    ]
+   }
+  },
+  "G100c": {
+   "43_animacoes": {
+    "pescoco": [
+     1108,
+     0,
+     868,
+     0
+    ],
+    "base_E": [
+     3182,
+     43,
+     1571,
+     2276
+    ],
+    "base_D": [
+     17344,
+     521,
+     6099,
+     597
+    ],
+    "ombro_E": [
+     5665,
+     236,
+     5890,
+     3934
+    ],
+    "axila_E": [
+     3953,
+     117,
+     5865,
+     1262
+    ],
+    "peito": [
+     7450,
+     2209,
+     3092,
+     1684
+    ]
+   },
+   "KQ_Trotar": {
+    "pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "base_E": [
+     231,
+     5,
+     95,
+     37
+    ],
+    "base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "ombro_E": [
+     100,
+     0,
+     100,
+     74
+    ],
+    "axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "peito": [
+     154,
+     52,
+     79,
+     58
+    ]
+   },
+   "pico_num_quadro": {
+    "pescoco": [
+     23,
+     0,
+     22,
+     0
+    ],
+    "base_E": [
+     25,
+     1,
+     8,
+     7
+    ],
+    "base_D": [
+     86,
+     6,
+     23,
+     6
+    ],
+    "ombro_E": [
+     22,
+     4,
+     15,
+     11
+    ],
+    "axila_E": [
+     20,
+     1,
+     11,
+     10
+    ],
+    "peito": [
+     20,
+     9,
+     11,
+     5
+    ]
+   },
+   "poses": {
+    "repouso": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_D60": {
+     "pescoco": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      6,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "frente35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "tras35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      2,
+      0,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      8,
+      1,
+      13,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado150": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      7,
+      0,
+      1,
+      6
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      14,
+      1,
+      11,
+      17
+     ],
+     "axila_E": [
+      21,
+      3,
+      2,
+      1
+     ],
+     "peito": [
+      20,
+      11,
+      2,
+      0
+     ]
+    },
+    "bracoE_frente90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      7,
+      0,
+      2,
+      6
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      18,
+      3,
+      8,
+      10
+     ],
+     "axila_E": [
+      12,
+      0,
+      3,
+      4
+     ],
+     "peito": [
+      13,
+      5,
+      9,
+      4
+     ]
+    },
+    "ombroE_cima15": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90_lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      2,
+      0,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      8,
+      1,
+      13,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      5,
+      0,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      10,
+      1,
+      13,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      4,
+      0,
+      5,
+      4
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      8,
+      1,
+      13,
+      9
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    }
+   },
+   "por_animacao": {
+    "Acenar|base_D": [
+     762,
+     98,
+     588,
+     49
+    ],
+    "Acenar|axila_E": [
+     49,
+     0,
+     49,
+     0
+    ],
+    "Acenar|peito": [
+     196,
+     0,
+     49,
+     0
+    ],
+    "Apontar|base_D": [
+     299,
+     0,
+     343,
+     22
+    ],
+    "Apontar|ombro_E": [
+     7,
+     0,
+     5,
+     0
+    ],
+    "Apontar|axila_E": [
+     31,
+     0,
+     40,
+     0
+    ],
+    "Apontar|peito": [
+     43,
+     0,
+     9,
+     13
+    ],
+    "Boca_Abrir|base_D": [
+     286,
+     0,
+     390,
+     26
+    ],
+    "Boca_Abrir|axila_E": [
+     26,
+     0,
+     26,
+     0
+    ],
+    "Boca_Abrir|peito": [
+     26,
+     0,
+     0,
+     0
+    ],
+    "Cair|base_E": [
+     72,
+     0,
+     141,
+     79
+    ],
+    "Cair|base_D": [
+     419,
+     66,
+     506,
+     0
+    ],
+    "Cair|ombro_E": [
+     179,
+     34,
+     313,
+     141
+    ],
+    "Cair|axila_E": [
+     440,
+     16,
+     0,
+     9
+    ],
+    "Cair|peito": [
+     309,
+     148,
+     0,
+     25
+    ],
+    "Caminhar|base_E": [
+     15,
+     0,
+     0,
+     18
+    ],
+    "Caminhar|base_D": [
+     138,
+     0,
+     0,
+     0
+    ],
+    "Caminhar|ombro_E": [
+     40,
+     0,
+     46,
+     26
+    ],
+    "Caminhar|axila_E": [
+     25,
+     0,
+     63,
+     32
+    ],
+    "Caminhar|peito": [
+     118,
+     23,
+     57,
+     54
+    ],
+    "Cauda_Alegre|base_E": [
+     25,
+     0,
+     0,
+     50
+    ],
+    "Cauda_Alegre|ombro_E": [
+     50,
+     0,
+     125,
+     75
+    ],
+    "Cauda_Alegre|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Balanco|base_E": [
+     49,
+     0,
+     0,
+     98
+    ],
+    "Cauda_Balanco|ombro_E": [
+     98,
+     0,
+     245,
+     147
+    ],
+    "Cauda_Balanco|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Contracao|base_E": [
+     13,
+     0,
+     0,
+     26
+    ],
+    "Cauda_Contracao|ombro_E": [
+     26,
+     0,
+     65,
+     39
+    ],
+    "Cauda_Contracao|axila_E": [
+     13,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|peito": [
+     13,
+     0,
+     26,
+     0
+    ],
+    "Cauda_Curiosa|base_E": [
+     49,
+     0,
+     0,
+     98
+    ],
+    "Cauda_Curiosa|ombro_E": [
+     98,
+     0,
+     245,
+     147
+    ],
+    "Cauda_Curiosa|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Curva|base_E": [
+     64,
+     0,
+     0,
+     128
+    ],
+    "Cauda_Curva|ombro_E": [
+     128,
+     0,
+     320,
+     192
+    ],
+    "Cauda_Curva|axila_E": [
+     64,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|peito": [
+     64,
+     0,
+     128,
+     0
+    ],
+    "Cauda_Esticar|base_E": [
+     36,
+     0,
+     0,
+     72
+    ],
+    "Cauda_Esticar|ombro_E": [
+     72,
+     0,
+     180,
+     108
+    ],
+    "Cauda_Esticar|axila_E": [
+     36,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|peito": [
+     36,
+     0,
+     72,
+     0
+    ],
+    "Cauda_Extensao|base_E": [
+     25,
+     0,
+     0,
+     50
+    ],
+    "Cauda_Extensao|ombro_E": [
+     50,
+     0,
+     125,
+     75
+    ],
+    "Cauda_Extensao|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Irritada|base_E": [
+     25,
+     0,
+     0,
+     50
+    ],
+    "Cauda_Irritada|ombro_E": [
+     50,
+     0,
+     125,
+     75
+    ],
+    "Cauda_Irritada|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Medo|base_E": [
+     37,
+     0,
+     0,
+     74
+    ],
+    "Cauda_Medo|ombro_E": [
+     74,
+     0,
+     185,
+     111
+    ],
+    "Cauda_Medo|axila_E": [
+     37,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|peito": [
+     37,
+     0,
+     74,
+     0
+    ],
+    "Cauda_Onda|base_E": [
+     48,
+     0,
+     0,
+     96
+    ],
+    "Cauda_Onda|ombro_E": [
+     96,
+     0,
+     240,
+     144
+    ],
+    "Cauda_Onda|axila_E": [
+     48,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|peito": [
+     48,
+     0,
+     96,
+     0
+    ],
+    "Cauda_Repouso|base_E": [
+     49,
+     0,
+     0,
+     98
+    ],
+    "Cauda_Repouso|ombro_E": [
+     98,
+     0,
+     245,
+     147
+    ],
+    "Cauda_Repouso|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Comemorar|base_E": [
+     48,
+     0,
+     100,
+     55
+    ],
+    "Comemorar|base_D": [
+     356,
+     30,
+     319,
+     3
+    ],
+    "Comemorar|ombro_E": [
+     152,
+     22,
+     217,
+     106
+    ],
+    "Comemorar|axila_E": [
+     305,
+     12,
+     49,
+     10
+    ],
+    "Comemorar|peito": [
+     303,
+     104,
+     34,
+     40
+    ],
+    "Correr|base_E": [
+     13,
+     0,
+     12,
+     16
+    ],
+    "Correr|base_D": [
+     127,
+     1,
+     9,
+     0
+    ],
+    "Correr|ombro_E": [
+     49,
+     0,
+     44,
+     30
+    ],
+    "Correr|axila_E": [
+     24,
+     0,
+     56,
+     34
+    ],
+    "Correr|peito": [
+     109,
+     27,
+     49,
+     36
+    ],
+    "KQ_Andar|base_E": [
+     15,
+     0,
+     13,
+     36
+    ],
+    "KQ_Andar|base_D": [
+     644,
+     8,
+     10,
+     0
+    ],
+    "KQ_Andar|ombro_E": [
+     98,
+     0,
+     110,
+     61
+    ],
+    "KQ_Andar|axila_E": [
+     32,
+     0,
+     174,
+     0
+    ],
+    "KQ_Andar|peito": [
+     85,
+     0,
+     52,
+     7
+    ],
+    "KQ_Conversar|base_E": [
+     203,
+     0,
+     80,
+     144
+    ],
+    "KQ_Conversar|base_D": [
+     2087,
+     142,
+     71,
+     0
+    ],
+    "KQ_Conversar|ombro_E": [
+     479,
+     0,
+     442,
+     275
+    ],
+    "KQ_Conversar|axila_E": [
+     86,
+     0,
+     615,
+     30
+    ],
+    "KQ_Conversar|peito": [
+     114,
+     6,
+     205,
+     93
+    ],
+    "KQ_Dancar|pescoco": [
+     8,
+     0,
+     1,
+     0
+    ],
+    "KQ_Dancar|base_E": [
+     39,
+     0,
+     7,
+     16
+    ],
+    "KQ_Dancar|base_D": [
+     518,
+     0,
+     6,
+     0
+    ],
+    "KQ_Dancar|ombro_E": [
+     40,
+     0,
+     41,
+     23
+    ],
+    "KQ_Dancar|axila_E": [
+     24,
+     0,
+     98,
+     0
+    ],
+    "KQ_Dancar|peito": [
+     128,
+     9,
+     55,
+     38
+    ],
+    "KQ_Levantar|pescoco": [
+     3,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levantar|base_E": [
+     34,
+     0,
+     37,
+     44
+    ],
+    "KQ_Levantar|base_D": [
+     597,
+     32,
+     16,
+     0
+    ],
+    "KQ_Levantar|ombro_E": [
+     105,
+     0,
+     120,
+     76
+    ],
+    "KQ_Levantar|axila_E": [
+     29,
+     0,
+     163,
+     12
+    ],
+    "KQ_Levantar|peito": [
+     35,
+     0,
+     60,
+     36
+    ],
+    "KQ_Levar_Golpe|pescoco": [
+     7,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levar_Golpe|base_E": [
+     0,
+     0,
+     20,
+     10
+    ],
+    "KQ_Levar_Golpe|base_D": [
+     83,
+     0,
+     22,
+     4
+    ],
+    "KQ_Levar_Golpe|ombro_E": [
+     13,
+     0,
+     28,
+     10
+    ],
+    "KQ_Levar_Golpe|axila_E": [
+     11,
+     0,
+     43,
+     0
+    ],
+    "KQ_Levar_Golpe|peito": [
+     25,
+     0,
+     20,
+     22
+    ],
+    "KQ_Mexer|base_E": [
+     304,
+     10,
+     59,
+     75
+    ],
+    "KQ_Mexer|base_D": [
+     196,
+     0,
+     0,
+     0
+    ],
+    "KQ_Mexer|ombro_E": [
+     502,
+     33,
+     274,
+     257
+    ],
+    "KQ_Mexer|axila_E": [
+     157,
+     8,
+     359,
+     47
+    ],
+    "KQ_Mexer|peito": [
+     130,
+     9,
+     161,
+     69
+    ],
+    "KQ_No_Ar|pescoco": [
+     0,
+     0,
+     31,
+     0
+    ],
+    "KQ_No_Ar|base_E": [
+     500,
+     0,
+     61,
+     122
+    ],
+    "KQ_No_Ar|base_D": [
+     1365,
+     0,
+     122,
+     0
+    ],
+    "KQ_No_Ar|ombro_E": [
+     561,
+     0,
+     305,
+     366
+    ],
+    "KQ_No_Ar|axila_E": [
+     244,
+     61,
+     624,
+     403
+    ],
+    "KQ_No_Ar|peito": [
+     815,
+     338,
+     345,
+     178
+    ],
+    "KQ_Parado|base_E": [
+     0,
+     0,
+     0,
+     7
+    ],
+    "KQ_Parado|base_D": [
+     299,
+     0,
+     0,
+     0
+    ],
+    "KQ_Parado|ombro_E": [
+     61,
+     0,
+     119,
+     7
+    ],
+    "KQ_Parado|axila_E": [
+     61,
+     0,
+     183,
+     0
+    ],
+    "KQ_Parado|peito": [
+     135,
+     0,
+     105,
+     122
+    ],
+    "KQ_Pousar|pescoco": [
+     70,
+     0,
+     11,
+     0
+    ],
+    "KQ_Pousar|base_E": [
+     392,
+     0,
+     86,
+     58
+    ],
+    "KQ_Pousar|base_D": [
+     774,
+     28,
+     58,
+     3
+    ],
+    "KQ_Pousar|ombro_E": [
+     380,
+     11,
+     178,
+     144
+    ],
+    "KQ_Pousar|axila_E": [
+     51,
+     1,
+     265,
+     108
+    ],
+    "KQ_Pousar|peito": [
+     95,
+     26,
+     174,
+     78
+    ],
+    "KQ_Sentado|base_E": [
+     0,
+     0,
+     0,
+     41
+    ],
+    "KQ_Sentado|base_D": [
+     763,
+     0,
+     0,
+     0
+    ],
+    "KQ_Sentado|ombro_E": [
+     68,
+     0,
+     82,
+     41
+    ],
+    "KQ_Sentado|axila_E": [
+     27,
+     0,
+     82,
+     0
+    ],
+    "KQ_Sentado|peito": [
+     23,
+     0,
+     15,
+     0
+    ],
+    "KQ_Sentar|base_E": [
+     10,
+     0,
+     6,
+     43
+    ],
+    "KQ_Sentar|base_D": [
+     665,
+     0,
+     6,
+     0
+    ],
+    "KQ_Sentar|ombro_E": [
+     97,
+     0,
+     102,
+     66
+    ],
+    "KQ_Sentar|axila_E": [
+     27,
+     0,
+     130,
+     0
+    ],
+    "KQ_Sentar|peito": [
+     20,
+     0,
+     32,
+     14
+    ],
+    "KQ_Trotar|pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "KQ_Trotar|base_E": [
+     231,
+     5,
+     95,
+     37
+    ],
+    "KQ_Trotar|base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "KQ_Trotar|ombro_E": [
+     100,
+     0,
+     100,
+     74
+    ],
+    "KQ_Trotar|axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "KQ_Trotar|peito": [
+     154,
+     52,
+     79,
+     58
+    ],
+    "Lingua_Lancar|pescoco": [
+     644,
+     0,
+     224,
+     0
+    ],
+    "Lingua_Lancar|base_E": [
+     532,
+     28,
+     224,
+     28
+    ],
+    "Lingua_Lancar|base_D": [
+     2408,
+     0,
+     504,
+     112
+    ],
+    "Lingua_Lancar|ombro_E": [
+     56,
+     0,
+     84,
+     56
+    ],
+    "Lingua_Lancar|axila_E": [
+     112,
+     0,
+     252,
+     140
+    ],
+    "Lingua_Lancar|peito": [
+     252,
+     84,
+     112,
+     56
+    ],
+    "O_Acenar|base_E": [
+     0,
+     0,
+     98,
+     196
+    ],
+    "O_Acenar|base_D": [
+     393,
+     0,
+     875,
+     98
+    ],
+    "O_Acenar|ombro_E": [
+     294,
+     0,
+     245,
+     294
+    ],
+    "O_Acenar|axila_E": [
+     454,
+     0,
+     49,
+     0
+    ],
+    "O_Acenar|peito": [
+     735,
+     392,
+     68,
+     196
+    ],
+    "O_Agachar|pescoco": [
+     145,
+     0,
+     0,
+     0
+    ],
+    "O_Agachar|base_E": [
+     166,
+     0,
+     79,
+     106
+    ],
+    "O_Agachar|base_D": [
+     973,
+     113,
+     348,
+     116
+    ],
+    "O_Agachar|ombro_E": [
+     340,
+     27,
+     142,
+     169
+    ],
+    "O_Agachar|axila_E": [
+     285,
+     4,
+     64,
+     8
+    ],
+    "O_Agachar|peito": [
+     417,
+     119,
+     125,
+     97
+    ],
+    "O_Andar|base_E": [
+     3,
+     0,
+     0,
+     12
+    ],
+    "O_Andar|base_D": [
+     99,
+     0,
+     0,
+     0
+    ],
+    "O_Andar|ombro_E": [
+     29,
+     0,
+     23,
+     17
+    ],
+    "O_Andar|axila_E": [
+     13,
+     0,
+     34,
+     0
+    ],
+    "O_Andar|peito": [
+     73,
+     0,
+     25,
+     11
+    ],
+    "O_Apontar|base_E": [
+     31,
+     0,
+     74,
+     88
+    ],
+    "O_Apontar|base_D": [
+     452,
+     0,
+     406,
+     79
+    ],
+    "O_Apontar|ombro_E": [
+     258,
+     12,
+     159,
+     142
+    ],
+    "O_Apontar|axila_E": [
+     196,
+     2,
+     90,
+     33
+    ],
+    "O_Apontar|peito": [
+     431,
+     191,
+     57,
+     101
+    ],
+    "O_Correr|base_E": [
+     10,
+     0,
+     22,
+     11
+    ],
+    "O_Correr|base_D": [
+     102,
+     0,
+     2,
+     0
+    ],
+    "O_Correr|ombro_E": [
+     54,
+     0,
+     50,
+     22
+    ],
+    "O_Correr|axila_E": [
+     16,
+     0,
+     55,
+     6
+    ],
+    "O_Correr|peito": [
+     69,
+     15,
+     27,
+     15
+    ],
+    "O_Duvida|pescoco": [
+     36,
+     0,
+     482,
+     0
+    ],
+    "O_Duvida|base_E": [
+     20,
+     0,
+     159,
+     49
+    ],
+    "O_Duvida|base_D": [
+     134,
+     0,
+     144,
+     4
+    ],
+    "O_Duvida|ombro_E": [
+     225,
+     39,
+     141,
+     81
+    ],
+    "O_Duvida|axila_E": [
+     134,
+     4,
+     67,
+     125
+    ],
+    "O_Duvida|peito": [
+     627,
+     215,
+     72,
+     45
+    ],
+    "O_Mostrar|base_E": [
+     79,
+     0,
+     150,
+     77
+    ],
+    "O_Mostrar|base_D": [
+     223,
+     0,
+     204,
+     0
+    ],
+    "O_Mostrar|ombro_E": [
+     311,
+     38,
+     269,
+     87
+    ],
+    "O_Mostrar|axila_E": [
+     436,
+     0,
+     99,
+     52
+    ],
+    "O_Mostrar|peito": [
+     596,
+     264,
+     24,
+     60
+    ],
+    "O_Pensando|pescoco": [
+     0,
+     0,
+     46,
+     0
+    ],
+    "O_Pensando|base_E": [
+     4,
+     0,
+     0,
+     10
+    ],
+    "O_Pensando|base_D": [
+     712,
+     0,
+     795,
+     46
+    ],
+    "O_Pensando|ombro_E": [
+     126,
+     5,
+     19,
+     21
+    ],
+    "O_Pensando|axila_E": [
+     18,
+     0,
+     45,
+     26
+    ],
+    "O_Pensando|peito": [
+     417,
+     73,
+     37,
+     80
+    ],
+    "Parado|base_D": [
+     217,
+     0,
+     0,
+     0
+    ],
+    "Parado|ombro_E": [
+     9,
+     0,
+     0,
+     0
+    ],
+    "Parado|axila_E": [
+     26,
+     0,
+     89,
+     0
+    ],
+    "Parado|peito": [
+     196,
+     0,
+     49,
+     28
+    ],
+    "Piscar|base_D": [
+     28,
+     0,
+     0,
+     0
+    ],
+    "Piscar|axila_E": [
+     7,
+     0,
+     14,
+     0
+    ],
+    "Piscar|peito": [
+     28,
+     0,
+     7,
+     7
+    ],
+    "Pose_Apresentacao|base_E": [
+     3,
+     0,
+     0,
+     2
+    ],
+    "Pose_Apresentacao|base_D": [
+     13,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|ombro_E": [
+     5,
+     0,
+     5,
+     4
+    ],
+    "Pose_Apresentacao|axila_E": [
+     1,
+     0,
+     5,
+     5
+    ],
+    "Pose_Apresentacao|peito": [
+     8,
+     3,
+     4,
+     3
+    ],
+    "Pular|base_E": [
+     38,
+     0,
+     48,
+     56
+    ],
+    "Pular|base_D": [
+     311,
+     3,
+     158,
+     5
+    ],
+    "Pular|ombro_E": [
+     187,
+     15,
+     127,
+     78
+    ],
+    "Pular|axila_E": [
+     124,
+     5,
+     116,
+     73
+    ],
+    "Pular|peito": [
+     318,
+     111,
+     144,
+     102
+    ]
+   }
+  },
+  "Gviz": {
+   "43_animacoes": {
+    "pescoco": [
+     1108,
+     0,
+     868,
+     0
+    ],
+    "base_E": [
+     4151,
+     77,
+     2716,
+     1365
+    ],
+    "base_D": [
+     17344,
+     521,
+     6099,
+     597
+    ],
+    "ombro_E": [
+     2905,
+     49,
+     5982,
+     1605
+    ],
+    "axila_E": [
+     3953,
+     117,
+     5865,
+     1262
+    ],
+    "peito": [
+     7450,
+     2209,
+     3092,
+     1675
+    ]
+   },
+   "KQ_Trotar": {
+    "pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "base_E": [
+     258,
+     5,
+     121,
+     15
+    ],
+    "base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "ombro_E": [
+     70,
+     0,
+     106,
+     8
+    ],
+    "axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "peito": [
+     154,
+     52,
+     79,
+     58
+    ]
+   },
+   "pico_num_quadro": {
+    "pescoco": [
+     23,
+     0,
+     22,
+     0
+    ],
+    "base_E": [
+     29,
+     2,
+     10,
+     8
+    ],
+    "base_D": [
+     86,
+     6,
+     23,
+     6
+    ],
+    "ombro_E": [
+     19,
+     2,
+     20,
+     14
+    ],
+    "axila_E": [
+     20,
+     1,
+     11,
+     10
+    ],
+    "peito": [
+     20,
+     9,
+     11,
+     5
+    ]
+   },
+   "poses": {
+    "repouso": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "giro_D60": {
+     "pescoco": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      6,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "frente35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "tras35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      8,
+      1,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      7,
+      1,
+      15,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado150": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      15,
+      3,
+      0,
+      7
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      14,
+      1,
+      17,
+      17
+     ],
+     "axila_E": [
+      21,
+      3,
+      2,
+      1
+     ],
+     "peito": [
+      20,
+      11,
+      2,
+      0
+     ]
+    },
+    "bracoE_frente90": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      13,
+      1,
+      3,
+      9
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      20,
+      2,
+      11,
+      10
+     ],
+     "axila_E": [
+      12,
+      0,
+      3,
+      4
+     ],
+     "peito": [
+      13,
+      5,
+      9,
+      3
+     ]
+    },
+    "ombroE_cima15": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axila_E": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "peito": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    "bracoE_lado90_lado_E35": {
+     "pescoco": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "base_E": [
+      8,
+      1,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ombro_E": [
+      7,
+      1,
+      15,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_lado_D35": {
+     "pescoco": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      11,
+      1,
+      4,
+      4
+     ],
+     "base_D": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ombro_E": [
+      9,
+      1,
+      15,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    },
+    "bracoE_lado90_giro_E60": {
+     "pescoco": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "base_E": [
+      10,
+      1,
+      5,
+      4
+     ],
+     "base_D": [
+      1,
+      0,
+      6,
+      0
+     ],
+     "ombro_E": [
+      7,
+      1,
+      15,
+      7
+     ],
+     "axila_E": [
+      21,
+      1,
+      0,
+      0
+     ],
+     "peito": [
+      17,
+      9,
+      2,
+      1
+     ]
+    }
+   },
+   "por_animacao": {
+    "Acenar|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Acenar|base_D": [
+     762,
+     98,
+     588,
+     49
+    ],
+    "Acenar|ombro_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Acenar|axila_E": [
+     49,
+     0,
+     49,
+     0
+    ],
+    "Acenar|peito": [
+     196,
+     0,
+     49,
+     0
+    ],
+    "Apontar|base_D": [
+     299,
+     0,
+     343,
+     22
+    ],
+    "Apontar|axila_E": [
+     31,
+     0,
+     40,
+     0
+    ],
+    "Apontar|peito": [
+     43,
+     0,
+     9,
+     13
+    ],
+    "Boca_Abrir|base_D": [
+     286,
+     0,
+     390,
+     26
+    ],
+    "Boca_Abrir|axila_E": [
+     26,
+     0,
+     26,
+     0
+    ],
+    "Boca_Abrir|peito": [
+     26,
+     0,
+     0,
+     0
+    ],
+    "Cair|base_E": [
+     165,
+     14,
+     161,
+     86
+    ],
+    "Cair|base_D": [
+     419,
+     66,
+     506,
+     0
+    ],
+    "Cair|ombro_E": [
+     197,
+     23,
+     359,
+     123
+    ],
+    "Cair|axila_E": [
+     440,
+     16,
+     0,
+     9
+    ],
+    "Cair|peito": [
+     309,
+     148,
+     0,
+     25
+    ],
+    "Caminhar|base_E": [
+     23,
+     0,
+     23,
+     0
+    ],
+    "Caminhar|base_D": [
+     138,
+     0,
+     0,
+     0
+    ],
+    "Caminhar|ombro_E": [
+     16,
+     0,
+     43,
+     0
+    ],
+    "Caminhar|axila_E": [
+     25,
+     0,
+     63,
+     32
+    ],
+    "Caminhar|peito": [
+     118,
+     23,
+     57,
+     54
+    ],
+    "Cauda_Alegre|base_E": [
+     0,
+     0,
+     25,
+     0
+    ],
+    "Cauda_Alegre|ombro_E": [
+     0,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Alegre|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Balanco|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Cauda_Balanco|ombro_E": [
+     0,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Balanco|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Contracao|base_E": [
+     0,
+     0,
+     13,
+     0
+    ],
+    "Cauda_Contracao|ombro_E": [
+     0,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|axila_E": [
+     13,
+     0,
+     52,
+     0
+    ],
+    "Cauda_Contracao|peito": [
+     13,
+     0,
+     26,
+     0
+    ],
+    "Cauda_Curiosa|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Cauda_Curiosa|ombro_E": [
+     0,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Curiosa|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Cauda_Curva|base_E": [
+     0,
+     0,
+     64,
+     0
+    ],
+    "Cauda_Curva|ombro_E": [
+     0,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|axila_E": [
+     64,
+     0,
+     256,
+     0
+    ],
+    "Cauda_Curva|peito": [
+     64,
+     0,
+     128,
+     0
+    ],
+    "Cauda_Esticar|base_E": [
+     0,
+     0,
+     36,
+     0
+    ],
+    "Cauda_Esticar|ombro_E": [
+     0,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|axila_E": [
+     36,
+     0,
+     144,
+     0
+    ],
+    "Cauda_Esticar|peito": [
+     36,
+     0,
+     72,
+     0
+    ],
+    "Cauda_Extensao|base_E": [
+     0,
+     0,
+     25,
+     0
+    ],
+    "Cauda_Extensao|ombro_E": [
+     0,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Extensao|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Irritada|base_E": [
+     0,
+     0,
+     25,
+     0
+    ],
+    "Cauda_Irritada|ombro_E": [
+     0,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|axila_E": [
+     25,
+     0,
+     100,
+     0
+    ],
+    "Cauda_Irritada|peito": [
+     25,
+     0,
+     50,
+     0
+    ],
+    "Cauda_Medo|base_E": [
+     0,
+     0,
+     37,
+     0
+    ],
+    "Cauda_Medo|ombro_E": [
+     0,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|axila_E": [
+     37,
+     0,
+     148,
+     0
+    ],
+    "Cauda_Medo|peito": [
+     37,
+     0,
+     74,
+     0
+    ],
+    "Cauda_Onda|base_E": [
+     0,
+     0,
+     48,
+     0
+    ],
+    "Cauda_Onda|ombro_E": [
+     0,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|axila_E": [
+     48,
+     0,
+     192,
+     0
+    ],
+    "Cauda_Onda|peito": [
+     48,
+     0,
+     96,
+     0
+    ],
+    "Cauda_Repouso|base_E": [
+     0,
+     0,
+     49,
+     0
+    ],
+    "Cauda_Repouso|ombro_E": [
+     0,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|axila_E": [
+     49,
+     0,
+     196,
+     0
+    ],
+    "Cauda_Repouso|peito": [
+     49,
+     0,
+     98,
+     0
+    ],
+    "Comemorar|base_E": [
+     113,
+     10,
+     128,
+     50
+    ],
+    "Comemorar|base_D": [
+     356,
+     30,
+     319,
+     3
+    ],
+    "Comemorar|ombro_E": [
+     147,
+     10,
+     249,
+     77
+    ],
+    "Comemorar|axila_E": [
+     305,
+     12,
+     49,
+     10
+    ],
+    "Comemorar|peito": [
+     303,
+     104,
+     34,
+     40
+    ],
+    "Correr|base_E": [
+     32,
+     0,
+     24,
+     1
+    ],
+    "Correr|base_D": [
+     127,
+     1,
+     9,
+     0
+    ],
+    "Correr|ombro_E": [
+     24,
+     0,
+     44,
+     1
+    ],
+    "Correr|axila_E": [
+     24,
+     0,
+     56,
+     34
+    ],
+    "Correr|peito": [
+     109,
+     27,
+     49,
+     36
+    ],
+    "KQ_Andar|base_E": [
+     28,
+     0,
+     33,
+     3
+    ],
+    "KQ_Andar|base_D": [
+     644,
+     8,
+     10,
+     0
+    ],
+    "KQ_Andar|ombro_E": [
+     26,
+     0,
+     116,
+     3
+    ],
+    "KQ_Andar|axila_E": [
+     32,
+     0,
+     174,
+     0
+    ],
+    "KQ_Andar|peito": [
+     85,
+     0,
+     52,
+     7
+    ],
+    "KQ_Conversar|base_E": [
+     305,
+     0,
+     151,
+     65
+    ],
+    "KQ_Conversar|base_D": [
+     2087,
+     142,
+     71,
+     0
+    ],
+    "KQ_Conversar|ombro_E": [
+     229,
+     0,
+     519,
+     65
+    ],
+    "KQ_Conversar|axila_E": [
+     86,
+     0,
+     615,
+     30
+    ],
+    "KQ_Conversar|peito": [
+     114,
+     6,
+     205,
+     93
+    ],
+    "KQ_Dancar|pescoco": [
+     8,
+     0,
+     1,
+     0
+    ],
+    "KQ_Dancar|base_E": [
+     34,
+     0,
+     28,
+     0
+    ],
+    "KQ_Dancar|base_D": [
+     518,
+     0,
+     6,
+     0
+    ],
+    "KQ_Dancar|ombro_E": [
+     11,
+     0,
+     47,
+     0
+    ],
+    "KQ_Dancar|axila_E": [
+     24,
+     0,
+     98,
+     0
+    ],
+    "KQ_Dancar|peito": [
+     128,
+     9,
+     55,
+     38
+    ],
+    "KQ_Levantar|pescoco": [
+     3,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levantar|base_E": [
+     58,
+     0,
+     60,
+     1
+    ],
+    "KQ_Levantar|base_D": [
+     597,
+     32,
+     16,
+     0
+    ],
+    "KQ_Levantar|ombro_E": [
+     35,
+     0,
+     124,
+     1
+    ],
+    "KQ_Levantar|axila_E": [
+     29,
+     0,
+     163,
+     12
+    ],
+    "KQ_Levantar|peito": [
+     35,
+     0,
+     60,
+     36
+    ],
+    "KQ_Levar_Golpe|pescoco": [
+     7,
+     0,
+     2,
+     0
+    ],
+    "KQ_Levar_Golpe|base_E": [
+     6,
+     0,
+     27,
+     3
+    ],
+    "KQ_Levar_Golpe|base_D": [
+     83,
+     0,
+     22,
+     4
+    ],
+    "KQ_Levar_Golpe|ombro_E": [
+     0,
+     0,
+     17,
+     0
+    ],
+    "KQ_Levar_Golpe|axila_E": [
+     11,
+     0,
+     43,
+     0
+    ],
+    "KQ_Levar_Golpe|peito": [
+     25,
+     0,
+     20,
+     22
+    ],
+    "KQ_Mexer|base_E": [
+     417,
+     13,
+     86,
+     118
+    ],
+    "KQ_Mexer|base_D": [
+     196,
+     0,
+     0,
+     0
+    ],
+    "KQ_Mexer|ombro_E": [
+     339,
+     13,
+     347,
+     247
+    ],
+    "KQ_Mexer|axila_E": [
+     157,
+     8,
+     359,
+     47
+    ],
+    "KQ_Mexer|peito": [
+     130,
+     9,
+     161,
+     69
+    ],
+    "KQ_No_Ar|pescoco": [
+     0,
+     0,
+     31,
+     0
+    ],
+    "KQ_No_Ar|base_E": [
+     622,
+     0,
+     122,
+     305
+    ],
+    "KQ_No_Ar|base_D": [
+     1365,
+     0,
+     122,
+     0
+    ],
+    "KQ_No_Ar|ombro_E": [
+     439,
+     0,
+     427,
+     366
+    ],
+    "KQ_No_Ar|axila_E": [
+     244,
+     61,
+     624,
+     403
+    ],
+    "KQ_No_Ar|peito": [
+     815,
+     338,
+     345,
+     178
+    ],
+    "KQ_Parado|base_E": [
+     26,
+     0,
+     31,
+     0
+    ],
+    "KQ_Parado|base_D": [
+     299,
+     0,
+     0,
+     0
+    ],
+    "KQ_Parado|ombro_E": [
+     0,
+     0,
+     59,
+     0
+    ],
+    "KQ_Parado|axila_E": [
+     61,
+     0,
+     183,
+     0
+    ],
+    "KQ_Parado|peito": [
+     135,
+     0,
+     105,
+     122
+    ],
+    "KQ_Pousar|pescoco": [
+     70,
+     0,
+     11,
+     0
+    ],
+    "KQ_Pousar|base_E": [
+     461,
+     0,
+     117,
+     77
+    ],
+    "KQ_Pousar|base_D": [
+     774,
+     28,
+     58,
+     3
+    ],
+    "KQ_Pousar|ombro_E": [
+     307,
+     0,
+     228,
+     94
+    ],
+    "KQ_Pousar|axila_E": [
+     51,
+     1,
+     265,
+     108
+    ],
+    "KQ_Pousar|peito": [
+     95,
+     26,
+     174,
+     78
+    ],
+    "KQ_Sentado|base_E": [
+     0,
+     0,
+     4,
+     0
+    ],
+    "KQ_Sentado|base_D": [
+     763,
+     0,
+     0,
+     0
+    ],
+    "KQ_Sentado|ombro_E": [
+     0,
+     0,
+     45,
+     0
+    ],
+    "KQ_Sentado|axila_E": [
+     27,
+     0,
+     82,
+     0
+    ],
+    "KQ_Sentado|peito": [
+     23,
+     0,
+     15,
+     0
+    ],
+    "KQ_Sentar|base_E": [
+     32,
+     0,
+     25,
+     0
+    ],
+    "KQ_Sentar|base_D": [
+     665,
+     0,
+     6,
+     0
+    ],
+    "KQ_Sentar|ombro_E": [
+     16,
+     0,
+     93,
+     0
+    ],
+    "KQ_Sentar|axila_E": [
+     27,
+     0,
+     130,
+     0
+    ],
+    "KQ_Sentar|peito": [
+     20,
+     0,
+     32,
+     14
+    ],
+    "KQ_Trotar|pescoco": [
+     195,
+     0,
+     69,
+     0
+    ],
+    "KQ_Trotar|base_E": [
+     258,
+     5,
+     121,
+     15
+    ],
+    "KQ_Trotar|base_D": [
+     901,
+     0,
+     197,
+     30
+    ],
+    "KQ_Trotar|ombro_E": [
+     70,
+     0,
+     106,
+     8
+    ],
+    "KQ_Trotar|axila_E": [
+     62,
+     4,
+     187,
+     109
+    ],
+    "KQ_Trotar|peito": [
+     154,
+     52,
+     79,
+     58
+    ],
+    "Lingua_Lancar|pescoco": [
+     644,
+     0,
+     224,
+     0
+    ],
+    "Lingua_Lancar|base_E": [
+     588,
+     28,
+     280,
+     28
+    ],
+    "Lingua_Lancar|base_D": [
+     2408,
+     0,
+     504,
+     112
+    ],
+    "Lingua_Lancar|ombro_E": [
+     56,
+     0,
+     112,
+     0
+    ],
+    "Lingua_Lancar|axila_E": [
+     112,
+     0,
+     252,
+     140
+    ],
+    "Lingua_Lancar|peito": [
+     252,
+     84,
+     112,
+     56
+    ],
+    "O_Acenar|base_E": [
+     147,
+     0,
+     196,
+     245
+    ],
+    "O_Acenar|base_D": [
+     393,
+     0,
+     875,
+     98
+    ],
+    "O_Acenar|ombro_E": [
+     147,
+     0,
+     343,
+     245
+    ],
+    "O_Acenar|axila_E": [
+     454,
+     0,
+     49,
+     0
+    ],
+    "O_Acenar|peito": [
+     735,
+     392,
+     68,
+     196
+    ],
+    "O_Agachar|pescoco": [
+     145,
+     0,
+     0,
+     0
+    ],
+    "O_Agachar|base_E": [
+     271,
+     0,
+     79,
+     135
+    ],
+    "O_Agachar|base_D": [
+     973,
+     113,
+     348,
+     116
+    ],
+    "O_Agachar|ombro_E": [
+     191,
+     0,
+     150,
+     111
+    ],
+    "O_Agachar|axila_E": [
+     285,
+     4,
+     64,
+     8
+    ],
+    "O_Agachar|peito": [
+     417,
+     119,
+     125,
+     97
+    ],
+    "O_Andar|base_E": [
+     13,
+     0,
+     18,
+     0
+    ],
+    "O_Andar|base_D": [
+     99,
+     0,
+     0,
+     0
+    ],
+    "O_Andar|ombro_E": [
+     6,
+     0,
+     32,
+     0
+    ],
+    "O_Andar|axila_E": [
+     13,
+     0,
+     34,
+     0
+    ],
+    "O_Andar|peito": [
+     73,
+     0,
+     25,
+     11
+    ],
+    "O_Apontar|base_E": [
+     97,
+     2,
+     116,
+     97
+    ],
+    "O_Apontar|base_D": [
+     452,
+     0,
+     406,
+     79
+    ],
+    "O_Apontar|ombro_E": [
+     113,
+     0,
+     196,
+     106
+    ],
+    "O_Apontar|axila_E": [
+     196,
+     2,
+     90,
+     33
+    ],
+    "O_Apontar|peito": [
+     431,
+     191,
+     57,
+     101
+    ],
+    "O_Correr|base_E": [
+     30,
+     0,
+     33,
+     1
+    ],
+    "O_Correr|base_D": [
+     102,
+     0,
+     2,
+     0
+    ],
+    "O_Correr|ombro_E": [
+     26,
+     0,
+     54,
+     1
+    ],
+    "O_Correr|axila_E": [
+     16,
+     0,
+     55,
+     6
+    ],
+    "O_Correr|peito": [
+     69,
+     15,
+     27,
+     15
+    ],
+    "O_Duvida|pescoco": [
+     36,
+     0,
+     482,
+     0
+    ],
+    "O_Duvida|base_E": [
+     92,
+     2,
+     162,
+     22
+    ],
+    "O_Duvida|base_D": [
+     134,
+     0,
+     144,
+     4
+    ],
+    "O_Duvida|ombro_E": [
+     93,
+     0,
+     139,
+     42
+    ],
+    "O_Duvida|axila_E": [
+     134,
+     4,
+     67,
+     125
+    ],
+    "O_Duvida|peito": [
+     627,
+     215,
+     72,
+     45
+    ],
+    "O_Mostrar|base_E": [
+     165,
+     3,
+     153,
+     37
+    ],
+    "O_Mostrar|base_D": [
+     223,
+     0,
+     204,
+     0
+    ],
+    "O_Mostrar|ombro_E": [
+     234,
+     3,
+     266,
+     39
+    ],
+    "O_Mostrar|axila_E": [
+     436,
+     0,
+     99,
+     52
+    ],
+    "O_Mostrar|peito": [
+     596,
+     264,
+     24,
+     60
+    ],
+    "O_Pensando|pescoco": [
+     0,
+     0,
+     46,
+     0
+    ],
+    "O_Pensando|base_E": [
+     65,
+     0,
+     4,
+     2
+    ],
+    "O_Pensando|base_D": [
+     712,
+     0,
+     795,
+     46
+    ],
+    "O_Pensando|ombro_E": [
+     60,
+     0,
+     12,
+     5
+    ],
+    "O_Pensando|axila_E": [
+     18,
+     0,
+     45,
+     26
+    ],
+    "O_Pensando|peito": [
+     417,
+     73,
+     37,
+     80
+    ],
+    "Parado|base_D": [
+     217,
+     0,
+     0,
+     0
+    ],
+    "Parado|axila_E": [
+     26,
+     0,
+     89,
+     0
+    ],
+    "Parado|peito": [
+     196,
+     0,
+     49,
+     28
+    ],
+    "Piscar|base_D": [
+     28,
+     0,
+     0,
+     0
+    ],
+    "Piscar|axila_E": [
+     7,
+     0,
+     14,
+     0
+    ],
+    "Piscar|peito": [
+     28,
+     0,
+     7,
+     7
+    ],
+    "Pose_Apresentacao|base_E": [
+     6,
+     0,
+     1,
+     0
+    ],
+    "Pose_Apresentacao|base_D": [
+     13,
+     0,
+     0,
+     0
+    ],
+    "Pose_Apresentacao|ombro_E": [
+     5,
+     0,
+     4,
+     0
+    ],
+    "Pose_Apresentacao|axila_E": [
+     1,
+     0,
+     5,
+     5
+    ],
+    "Pose_Apresentacao|peito": [
+     8,
+     3,
+     4,
+     3
+    ],
+    "Pular|base_E": [
+     97,
+     0,
+     64,
+     74
+    ],
+    "Pular|base_D": [
+     311,
+     3,
+     158,
+     5
+    ],
+    "Pular|ombro_E": [
+     118,
+     0,
+     122,
+     71
+    ],
+    "Pular|axila_E": [
+     124,
+     5,
+     116,
+     73
+    ],
+    "Pular|peito": [
+     318,
+     111,
+     144,
+     93
+    ]
+   }
+  }
+ }
+}

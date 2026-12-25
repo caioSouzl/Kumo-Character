@@ -1,0 +1,118 @@
+{
+ "fora das animacoes": {
+  "comparados": 26,
+  "diferentes": []
+ },
+ "animacoes": {
+  "canais comparados": 14362,
+  "acoes": 43,
+  "canais que mudam": [
+   {
+    "osso": "forearm.L",
+    "canal": "rotation",
+    "acoes": 29,
+    "maior_diferenca": 41.7501
+   },
+   {
+    "osso": "forearm.R",
+    "canal": "rotation",
+    "acoes": 29,
+    "maior_diferenca": 52.304
+   },
+   {
+    "osso": "hand.L",
+    "canal": "rotation",
+    "acoes": 29,
+    "maior_diferenca": 14.3649
+   },
+   {
+    "osso": "hand.R",
+    "canal": "rotation",
+    "acoes": 29,
+    "maior_diferenca": 32.1137
+   },
+   {
+    "osso": "shoulder.L",
+    "canal": "rotation",
+    "acoes": 29,
+    "maior_diferenca": 1.787
+   },
+   {
+    "osso": "shoulder.R",
+    "canal": "rotation",
+    "acoes": 29,
+    "maior_diferenca": 16.0404
+   },
+   {
+    "osso": "upper_arm.L",
+    "canal": "rotation",
+    "acoes": 29,
+    "maior_diferenca": 29.1361
+   },
+   {
+    "osso": "upper_arm.R",
+    "canal": "rotation",
+    "acoes": 29,
+    "maior_diferenca": 42.8302
+   }
+  ],
+  "nomes das acoes que mudam": [
+   "Acenar",
+   "Apontar",
+   "Cair",
+   "Caminhar",
+   "Comemorar",
+   "Correr",
+   "KQ_Andar",
+   "KQ_Conversar",
+   "KQ_Dancar",
+   "KQ_Levantar",
+   "KQ_Levar_Golpe",
+   "KQ_Mexer",
+   "KQ_No_Ar",
+   "KQ_Parado",
+   "KQ_Pousar",
+   "KQ_Sentado",
+   "KQ_Sentar",
+   "KQ_Trotar",
+   "O_Acenar",
+   "O_Agachar",
+   "O_Andar",
+   "O_Apontar",
+   "O_Correr",
+   "O_Duvida",
+   "O_Mostrar",
+   "O_Pensando",
+   "Parado",
+   "Pose_Apresentacao",
+   "Pular"
+  ],
+  "problemas": [
+   [
+    "interpolação",
+    "Cair",
+    "shoulder.L",
+    "rotation"
+   ],
+   [
+    "interpolação",
+    "O_Acenar",
+    "shoulder.R",
+    "rotation"
+   ],
+   [
+    "interpolação",
+    "O_Andar",
+    "upper_arm.L",
+    "translation"
+   ],
+   [
+    "interpolação",
+    "O_Correr",
+    "upper_arm.R",
+    "translation"
+   ]
+  ],
+  "numero de chaves diferente": []
+ }
+}

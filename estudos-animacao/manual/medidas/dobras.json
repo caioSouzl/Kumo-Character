@@ -1,0 +1,224 @@
+{
+ "joelho dobra .E": {
+  "vol_85": 45,
+  "vol_70": 70,
+  "dentro_15": 75,
+  "dentro_40": 85
+ },
+ "quadril à frente .E": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 65,
+  "dentro_40": 90
+ },
+ "quadril à frente, joelho junto .E": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 65,
+  "dentro_40": 85
+ },
+ "quadril atrás .E": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 40,
+  "dentro_40": null
+ },
+ "quadril abre .E": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "tornozelo ponta sobe .E": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "tornozelo ponta desce .E": {
+  "vol_85": 25,
+  "vol_70": 50,
+  "dentro_15": 35,
+  "dentro_40": null
+ },
+ "braço para o lado .E": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 105,
+  "dentro_40": 110
+ },
+ "braço à frente .E": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 110,
+  "dentro_40": 115
+ },
+ "braço atrás .E": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 40,
+  "dentro_40": null
+ },
+ "braço contra o corpo .E": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 15,
+  "dentro_40": 20
+ },
+ "cotovelo dobra .E": {
+  "vol_85": 55,
+  "vol_70": 85,
+  "dentro_15": 100,
+  "dentro_40": 110
+ },
+ "antebraço torce .E": {
+  "vol_85": 55,
+  "vol_70": 80,
+  "dentro_15": 50,
+  "dentro_40": 70
+ },
+ "joelho dobra .D": {
+  "vol_85": 25,
+  "vol_70": 45,
+  "dentro_15": 65,
+  "dentro_40": 75
+ },
+ "quadril à frente .D": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 80,
+  "dentro_40": 90
+ },
+ "quadril à frente, joelho junto .D": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 65,
+  "dentro_40": 75
+ },
+ "quadril atrás .D": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "quadril abre .D": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 60,
+  "dentro_40": null
+ },
+ "tornozelo ponta sobe .D": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "tornozelo ponta desce .D": {
+  "vol_85": 20,
+  "vol_70": 40,
+  "dentro_15": 30,
+  "dentro_40": null
+ },
+ "braço para o lado .D": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 95,
+  "dentro_40": 95
+ },
+ "braço à frente .D": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 85,
+  "dentro_40": 125
+ },
+ "braço atrás .D": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "braço contra o corpo .D": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 15,
+  "dentro_40": 15
+ },
+ "cotovelo dobra .D": {
+  "vol_85": 65,
+  "vol_70": 90,
+  "dentro_15": 100,
+  "dentro_40": 130
+ },
+ "antebraço torce .D": {
+  "vol_85": 55,
+  "vol_70": 80,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "tronco à frente": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "tronco atrás": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "tronco para o lado": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 30,
+  "dentro_40": 35
+ },
+ "tronco gira": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "cabeça à frente": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "cabeça atrás": {
+  "vol_85": 25,
+  "vol_70": 45,
+  "dentro_15": 25,
+  "dentro_40": 35
+ },
+ "cabeça para o lado": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 35,
+  "dentro_40": 40
+ },
+ "cabeça gira": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "cauda sobe": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 55,
+  "dentro_40": 60
+ },
+ "cauda desce": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": null,
+  "dentro_40": null
+ },
+ "cauda para o lado": {
+  "vol_85": null,
+  "vol_70": null,
+  "dentro_15": 65,
+  "dentro_40": 90
+ }
+}

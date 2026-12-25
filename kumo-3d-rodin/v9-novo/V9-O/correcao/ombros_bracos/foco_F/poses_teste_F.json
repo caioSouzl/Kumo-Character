@@ -1,0 +1,290 @@
+{
+ "descricao": "cruzamentos totais nas poses de teste (investigar_cruzamentos)",
+ "casos": {
+  "cotovelo_mundo.L 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_mundo.L 90": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_mundo.L 120": {
+   "C_r20": 42,
+   "F25c": 42,
+   "F50": 42
+  },
+  "cotovelo_eixo_do_osso.L 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_eixo_do_osso.L 90": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_eixo_do_osso.L 120": {
+   "C_r20": 48,
+   "F25c": 48,
+   "F50": 48
+  },
+  "ombro.L 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "ombro.L 90": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "ombro.L 120": {
+   "C_r20": 97,
+   "F25c": 97,
+   "F50": 97
+  },
+  "cotovelo_mundo.R 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_mundo.R 90": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_mundo.R 120": {
+   "C_r20": 77,
+   "F25c": 77,
+   "F50": 77
+  },
+  "cotovelo_eixo_do_osso.R 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_eixo_do_osso.R 90": {
+   "C_r20": 35,
+   "F25c": 35,
+   "F50": 35
+  },
+  "cotovelo_eixo_do_osso.R 120": {
+   "C_r20": 191,
+   "F25c": 191,
+   "F50": 191
+  },
+  "ombro.R 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "ombro.R 90": {
+   "C_r20": 3,
+   "F25c": 3,
+   "F50": 3
+  },
+  "ombro.R 120": {
+   "C_r20": 164,
+   "F25c": 164,
+   "F50": 164
+  },
+  "ombro_automatico.L 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "ombro_automatico.L 90": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "ombro_automatico.L 120": {
+   "C_r20": 221,
+   "F25c": 221,
+   "F50": 221
+  },
+  "ombro_automatico.R 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "ombro_automatico.R 90": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "ombro_automatico.R 120": {
+   "C_r20": 253,
+   "F25c": 233,
+   "F50": 233
+  },
+  "cotovelo_braco_erguido.L 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_braco_erguido.L 90": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_braco_erguido.L 120": {
+   "C_r20": 48,
+   "F25c": 48,
+   "F50": 48
+  },
+  "cotovelo_braco_erguido.R 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_braco_erguido.R 90": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "cotovelo_braco_erguido.R 120": {
+   "C_r20": 77,
+   "F25c": 77,
+   "F50": 77
+  },
+  "antebraco_torcao.L 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "antebraco_torcao.L 90": {
+   "C_r20": 65,
+   "F25c": 65,
+   "F50": 65
+  },
+  "antebraco_torcao.L 120": {
+   "C_r20": 56,
+   "F25c": 56,
+   "F50": 56
+  },
+  "antebraco_torcao.R 45": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "antebraco_torcao.R 90": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "antebraco_torcao.R 120": {
+   "C_r20": 0,
+   "F25c": 0,
+   "F50": 0
+  },
+  "pescoco 45": {
+   "C_r20": 29,
+   "F25c": 29,
+   "F50": 29
+  },
+  "pescoco 90": {
+   "C_r20": 32,
+   "F25c": 32,
+   "F50": 32
+  },
+  "pescoco 120": {
+   "C_r20": 34,
+   "F25c": 34,
+   "F50": 34
+  },
+  "pescoco_tras 45": {
+   "C_r20": 37,
+   "F25c": 37,
+   "F50": 37
+  },
+  "pescoco_tras 90": {
+   "C_r20": 86,
+   "F25c": 86,
+   "F50": 86
+  },
+  "pescoco_tras 120": {
+   "C_r20": 134,
+   "F25c": 134,
+   "F50": 127
+  },
+  "cabeca_frente 45": {
+   "C_r20": 24,
+   "F25c": 24,
+   "F50": 24
+  },
+  "cabeca_frente 90": {
+   "C_r20": 31,
+   "F25c": 31,
+   "F50": 31
+  },
+  "cabeca_frente 120": {
+   "C_r20": 32,
+   "F25c": 32,
+   "F50": 32
+  },
+  "cabeca_tras 45": {
+   "C_r20": 39,
+   "F25c": 39,
+   "F50": 39
+  },
+  "cabeca_tras 90": {
+   "C_r20": 89,
+   "F25c": 89,
+   "F50": 89
+  },
+  "cabeca_tras 120": {
+   "C_r20": 140,
+   "F25c": 140,
+   "F50": 140
+  },
+  "cabeca_giro 45": {
+   "C_r20": 23,
+   "F25c": 23,
+   "F50": 23
+  },
+  "cabeca_giro 90": {
+   "C_r20": 29,
+   "F25c": 29,
+   "F50": 29
+  },
+  "cabeca_giro 120": {
+   "C_r20": 28,
+   "F25c": 28,
+   "F50": 28
+  },
+  "tronco_frente 45": {
+   "C_r20": 20,
+   "F25c": 20,
+   "F50": 20
+  },
+  "tronco_frente 90": {
+   "C_r20": 24,
+   "F25c": 24,
+   "F50": 24
+  },
+  "tronco_frente 120": {
+   "C_r20": 20,
+   "F25c": 20,
+   "F50": 20
+  },
+  "tronco_torcao 45": {
+   "C_r20": 25,
+   "F25c": 25,
+   "F50": 25
+  },
+  "tronco_torcao 90": {
+   "C_r20": 24,
+   "F25c": 24,
+   "F50": 24
+  },
+  "tronco_torcao 120": {
+   "C_r20": 59,
+   "F25c": 59,
+   "F50": 59
+  }
+ }
+}

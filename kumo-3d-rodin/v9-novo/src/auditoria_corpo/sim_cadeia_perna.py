@@ -1,0 +1,13 @@
+"""SIMULAÇÃO: pivôs da perna refeitos em conjunto (nada é gravado em .blend). Quadril e tornozelo vão para o centro do membro; o joelho vai para trás só até
+  10 mm à frente da linha quadril → tornozelo. No centro exato ele ficaria ATRÁS dessa linha (a perna do Kumo é curva para trás) e o IK inverteria a dobra.
+  python3 src/auditoria_corpo/sim_cadeia_perna.py <m.npz> <c.npz> <estrutura.json> <saida m.npz> <saida c.npz>"""
+import sys, json; from corpo import *
+from scipy.spatial.transform import Rotation as Ro
+m, cf, es, om, oc = sys.argv[1:6]; B = dict(np.load(m)); C = dict(np.load(cf)); c = Corpo(cf); nm = [str(x) for x in B['nomes']]; M = B['M'].astype(float); os_ = [str(x) for x in C['ossos']]; e = json.load(open(es))['G25']; cab = C['cab'].copy(); err = []
+for l, x in (('L', 'E'), ('R', 'D')):
+    t, s, f = (nm.index(f'{b}.{l}') for b in ('thigh', 'shin', 'foot')); h0, k0, a0 = c.cab[f'thigh.{l}'], c.cab[f'shin.{l}'], c.cab[f'foot.{l}']; ce = lambda q, y: y - np.array(e[f'{q}.{x}']['pivo_dir']) / 1000; hv, av, kc = ce('quadril', h0), ce('tornozelo', a0), ce('joelho', k0); li = hv + (av - hv) * (hv[2] - kc[2]) / (hv[2] - av[2]); print(l, 'centro do joelho atrás da linha:', round((kc[1] - li[1]) * 1000), 'mm'); k1 = np.array([kc[0], min(kc[1], li[1] - .010), kc[2]]); H0 = h0; h0, a0 = hv, av; [cab.__setitem__(os_.index(f'{b}.{l}'), q) for b, q in (('thigh', hv), ('shin', k1), ('foot', av))]; ih = nm.index('hips')
+    for j in range(len(M)):
+        Rt, Rs, Rf = M[j, t, :3, :3], M[j, s, :3, :3], M[j, f, :3, :3]; h = M[j, ih, :3, :3] @ h0 + M[j, ih, :3, 3]; a = Rf @ a0 + M[j, f, :3, 3]; n = Rt @ np.array([1., 0, 0]); u1, u2, v = Rt @ (k1 - h0), Rs @ (a0 - k1), a - h; p = lambda w: w - (w @ n) * n; b1 = p(v) / np.linalg.norm(p(v)); b2 = np.cross(n, b1); an = lambda w: np.arctan2(w @ b2, w @ b1); q1, q2, d = np.linalg.norm(p(u1)), np.linalg.norm(p(u2)), np.linalg.norm(p(v)); d = min(max(d, abs(q1 - q2) + 1e-6), q1 + q2 - 1e-6)
+        A1 = np.arccos(np.clip((q1 * q1 + d * d - q2 * q2) / (2 * q1 * d), -1, 1)); A2 = np.arccos(np.clip((q2 * q2 + d * d - q1 * q1) / (2 * q2 * d), -1, 1)); Rt2 = Ro.from_rotvec(n * (-A1 - an(u1))).as_matrix() @ Rt; Rs2 = Ro.from_rotvec(n * (A2 - an(u2))).as_matrix() @ Rs   # joelho para a frente
+        M[j, t, :3, :3] = Rt2; M[j, t, :3, 3] = h - Rt2 @ h0; k = Rt2 @ k1 + M[j, t, :3, 3]; M[j, s, :3, :3] = Rs2; M[j, s, :3, 3] = k - Rs2 @ k1; an_ = Rs2 @ a0 + M[j, s, :3, 3]; M[j, f, :3, 3] = an_ - Rf @ a0; err.append(np.linalg.norm(an_ - a) * 1000)
+B['M'] = M.astype(np.float32); np.savez_compressed(om, **B); C['cab'] = cab; np.savez_compressed(oc, **C); print('JOELHO_OK erro do tornozelo mm: mediana, p95, max', np.round(np.percentile(err, [50, 95, 100]), 1))

@@ -1,0 +1,9 @@
+{
+ "drivers_expressao_simples": true,
+ "sha_malha_cabeca_original": "04fb47086d7f28a05a394166253e0c128817f6af8d5a112d9b5b3f52ece910ad",
+ "sha_malha_cabeca_experimento": "04fb47086d7f28a05a394166253e0c128817f6af8d5a112d9b5b3f52ece910ad",
+ "malha_cabeca_identica": true,
+ "modificadores_cabeca_identicos": true,
+ "varredura": {},
+ "cabeca_dif_max_entre_estados_de_olho_m": 0.0
+}

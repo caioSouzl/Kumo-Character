@@ -1,0 +1,3442 @@
+{
+ "KQ_No_Ar": {
+  "G25": {
+   "desl15_max_mm": 99,
+   "cauda_z_min_mm": 113,
+   "joelho_atras_L": "61/61",
+   "joelho_max_L": 107,
+   "coxa_flexao_max_L": -71,
+   "joelho_atras_R": "61/61",
+   "joelho_max_R": 69,
+   "coxa_flexao_max_R": -2,
+   "travados": {
+    ">30%": 1476,
+    ">100%": 362,
+    "max%": 226,
+    "dobras": 0,
+    "pior_q": 52
+   },
+   "cauda": {
+    ">30%": 2618,
+    ">100%": 484,
+    "max%": 226,
+    "dobras": 122,
+    "pior_q": 52
+   },
+   "virilha E": {
+    ">30%": 4381,
+    ">100%": 572,
+    "max%": 344,
+    "dobras": 1590,
+    "pior_q": 51
+   },
+   "virilha D": {
+    ">30%": 825,
+    ">100%": 122,
+    "max%": 167,
+    "dobras": 470,
+    "pior_q": 52
+   },
+   "passo_max_mm": [
+    3,
+    36
+   ],
+   "tranco_max_mm": [
+    0,
+    59
+   ]
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 27,
+   "cauda_z_min_mm": 113,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 107,
+   "coxa_flexao_max_L": -7,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 69,
+   "coxa_flexao_max_R": 47,
+   "travados": {
+    ">30%": 79,
+    ">100%": 0,
+    "max%": 46,
+    "dobras": 0,
+    "pior_q": 4
+   },
+   "cauda": {
+    ">30%": 103,
+    ">100%": 0,
+    "max%": 46,
+    "dobras": 0,
+    "pior_q": 4
+   },
+   "virilha E": {
+    ">30%": 136,
+    ">100%": 0,
+    "max%": 40,
+    "dobras": 0,
+    "pior_q": 31
+   },
+   "virilha D": {
+    ">30%": 657,
+    ">100%": 0,
+    "max%": 49,
+    "dobras": 0,
+    "pior_q": 13
+   },
+   "passo_max_mm": [
+    3,
+    10
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 27,
+   "cauda_z_min_mm": 113,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 107,
+   "coxa_flexao_max_L": -7,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 69,
+   "coxa_flexao_max_R": 47,
+   "travados": {
+    ">30%": 201,
+    ">100%": 0,
+    "max%": 78,
+    "dobras": 19,
+    "pior_q": 20
+   },
+   "cauda": {
+    ">30%": 235,
+    ">100%": 0,
+    "max%": 78,
+    "dobras": 19,
+    "pior_q": 20
+   },
+   "virilha E": {
+    ">30%": 136,
+    ">100%": 0,
+    "max%": 40,
+    "dobras": 0,
+    "pior_q": 31
+   },
+   "virilha D": {
+    ">30%": 657,
+    ">100%": 0,
+    "max%": 49,
+    "dobras": 0,
+    "pior_q": 13
+   },
+   "passo_max_mm": [
+    3,
+    10
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 18,
+   "cauda_z_min_mm": 113,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 107,
+   "coxa_flexao_max_L": -7,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 69,
+   "coxa_flexao_max_R": 47,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 18,
+    "dobras": 0,
+    "pior_q": 48
+   },
+   "cauda": {
+    ">30%": 34,
+    ">100%": 0,
+    "max%": 34,
+    "dobras": 0,
+    "pior_q": 23
+   },
+   "virilha E": {
+    ">30%": 136,
+    ">100%": 0,
+    "max%": 40,
+    "dobras": 0,
+    "pior_q": 31
+   },
+   "virilha D": {
+    ">30%": 657,
+    ">100%": 0,
+    "max%": 49,
+    "dobras": 0,
+    "pior_q": 13
+   },
+   "passo_max_mm": [
+    3,
+    10
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  },
+  "etapa1": {
+   "desl15_max_mm": 27,
+   "cauda_z_min_mm": 113,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 107,
+   "coxa_flexao_max_L": -7,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 69,
+   "coxa_flexao_max_R": 47,
+   "travados": {
+    ">30%": 79,
+    ">100%": 0,
+    "max%": 46,
+    "dobras": 0,
+    "pior_q": 4
+   },
+   "cauda": {
+    ">30%": 103,
+    ">100%": 0,
+    "max%": 46,
+    "dobras": 25,
+    "pior_q": 4
+   },
+   "virilha E": {
+    ">30%": 128,
+    ">100%": 0,
+    "max%": 61,
+    "dobras": 14,
+    "pior_q": 20
+   },
+   "virilha D": {
+    ">30%": 820,
+    ">100%": 0,
+    "max%": 49,
+    "dobras": 14,
+    "pior_q": 13
+   },
+   "passo_max_mm": [
+    3,
+    10
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 27,
+   "cauda_z_min_mm": 113,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 107,
+   "coxa_flexao_max_L": -7,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 69,
+   "coxa_flexao_max_R": 47,
+   "travados": {
+    ">30%": 79,
+    ">100%": 0,
+    "max%": 46,
+    "dobras": 0,
+    "pior_q": 4
+   },
+   "cauda": {
+    ">30%": 103,
+    ">100%": 0,
+    "max%": 46,
+    "dobras": 25,
+    "pior_q": 4
+   },
+   "virilha E": {
+    ">30%": 128,
+    ">100%": 0,
+    "max%": 61,
+    "dobras": 14,
+    "pior_q": 20
+   },
+   "virilha D": {
+    ">30%": 820,
+    ">100%": 0,
+    "max%": 49,
+    "dobras": 14,
+    "pior_q": 13
+   },
+   "passo_max_mm": [
+    3,
+    10
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  }
+ },
+ "KQ_Sentado": {
+  "G25": {
+   "desl15_max_mm": 11,
+   "cauda_z_min_mm": 74,
+   "joelho_atras_L": "41/41",
+   "joelho_max_L": 85,
+   "coxa_flexao_max_L": 14,
+   "joelho_atras_R": "0/41",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 78,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 24,
+    "dobras": 0,
+    "pior_q": 16
+   },
+   "cauda": {
+    ">30%": 82,
+    ">100%": 0,
+    "max%": 36,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "virilha E": {
+    ">30%": 533,
+    ">100%": 0,
+    "max%": 46,
+    "dobras": 41,
+    "pior_q": 0
+   },
+   "virilha D": {
+    ">30%": 1675,
+    ">100%": 0,
+    "max%": 74,
+    "dobras": 492,
+    "pior_q": 0
+   },
+   "passo_max_mm": [
+    0,
+    31
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 75,
+   "cauda_z_min_mm": 74,
+   "joelho_atras_L": "0/41",
+   "joelho_max_L": 85,
+   "coxa_flexao_max_L": 76,
+   "joelho_atras_R": "0/41",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 78,
+   "travados": {
+    ">30%": 656,
+    ">100%": 41,
+    "max%": 106,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "cauda": {
+    ">30%": 902,
+    ">100%": 41,
+    "max%": 106,
+    "dobras": 41,
+    "pior_q": 0
+   },
+   "virilha E": {
+    ">30%": 1804,
+    ">100%": 0,
+    "max%": 72,
+    "dobras": 328,
+    "pior_q": 0
+   },
+   "virilha D": {
+    ">30%": 1446,
+    ">100%": 0,
+    "max%": 73,
+    "dobras": 492,
+    "pior_q": 0
+   },
+   "passo_max_mm": [
+    0,
+    31
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 75,
+   "cauda_z_min_mm": 74,
+   "joelho_atras_L": "0/41",
+   "joelho_max_L": 85,
+   "coxa_flexao_max_L": 76,
+   "joelho_atras_R": "0/41",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 78,
+   "travados": {
+    ">30%": 943,
+    ">100%": 123,
+    "max%": 137,
+    "dobras": 492,
+    "pior_q": 0
+   },
+   "cauda": {
+    ">30%": 1148,
+    ">100%": 123,
+    "max%": 137,
+    "dobras": 697,
+    "pior_q": 0
+   },
+   "virilha E": {
+    ">30%": 1804,
+    ">100%": 0,
+    "max%": 72,
+    "dobras": 328,
+    "pior_q": 0
+   },
+   "virilha D": {
+    ">30%": 1446,
+    ">100%": 0,
+    "max%": 73,
+    "dobras": 492,
+    "pior_q": 0
+   },
+   "passo_max_mm": [
+    0,
+    31
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 2,
+   "cauda_z_min_mm": 74,
+   "joelho_atras_L": "0/41",
+   "joelho_max_L": 85,
+   "coxa_flexao_max_L": 76,
+   "joelho_atras_R": "0/41",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 78,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 2,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "cauda": {
+    ">30%": 205,
+    ">100%": 0,
+    "max%": 59,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "virilha E": {
+    ">30%": 1804,
+    ">100%": 0,
+    "max%": 72,
+    "dobras": 328,
+    "pior_q": 0
+   },
+   "virilha D": {
+    ">30%": 1446,
+    ">100%": 0,
+    "max%": 73,
+    "dobras": 492,
+    "pior_q": 0
+   },
+   "passo_max_mm": [
+    0,
+    31
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  },
+  "etapa1": {
+   "desl15_max_mm": 75,
+   "cauda_z_min_mm": 74,
+   "joelho_atras_L": "0/41",
+   "joelho_max_L": 85,
+   "coxa_flexao_max_L": 76,
+   "joelho_atras_R": "0/41",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 78,
+   "travados": {
+    ">30%": 656,
+    ">100%": 41,
+    "max%": 106,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "cauda": {
+    ">30%": 861,
+    ">100%": 41,
+    "max%": 106,
+    "dobras": 41,
+    "pior_q": 0
+   },
+   "virilha E": {
+    ">30%": 2337,
+    ">100%": 246,
+    "max%": 240,
+    "dobras": 738,
+    "pior_q": 18
+   },
+   "virilha D": {
+    ">30%": 1692,
+    ">100%": 0,
+    "max%": 95,
+    "dobras": 574,
+    "pior_q": 0
+   },
+   "passo_max_mm": [
+    0,
+    31
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 43,
+   "cauda_z_min_mm": -198,
+   "joelho_atras_L": "0/41",
+   "joelho_max_L": 91,
+   "coxa_flexao_max_L": 45,
+   "joelho_atras_R": "0/41",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 50,
+   "travados": {
+    ">30%": 280,
+    ">100%": 0,
+    "max%": 68,
+    "dobras": 0,
+    "pior_q": 8
+   },
+   "cauda": {
+    ">30%": 1639,
+    ">100%": 0,
+    "max%": 84,
+    "dobras": 0,
+    "pior_q": 22
+   },
+   "virilha E": {
+    ">30%": 1587,
+    ">100%": 123,
+    "max%": 150,
+    "dobras": 246,
+    "pior_q": 15
+   },
+   "virilha D": {
+    ">30%": 1972,
+    ">100%": 41,
+    "max%": 111,
+    "dobras": 41,
+    "pior_q": 18
+   },
+   "passo_max_mm": [
+    0,
+    31
+   ],
+   "tranco_max_mm": [
+    0,
+    24
+   ]
+  }
+ },
+ "KQ_Sentar": {
+  "G25": {
+   "desl15_max_mm": 33,
+   "cauda_z_min_mm": 58,
+   "joelho_atras_L": "23/32",
+   "joelho_max_L": 103,
+   "coxa_flexao_max_L": 35,
+   "joelho_atras_R": "5/32",
+   "joelho_max_R": 45,
+   "coxa_flexao_max_R": 78,
+   "travados": {
+    ">30%": 7,
+    ">100%": 0,
+    "max%": 53,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "cauda": {
+    ">30%": 34,
+    ">100%": 0,
+    "max%": 53,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "virilha E": {
+    ">30%": 397,
+    ">100%": 0,
+    "max%": 84,
+    "dobras": 13,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 792,
+    ">100%": 0,
+    "max%": 81,
+    "dobras": 183,
+    "pior_q": 31
+   },
+   "passo_max_mm": [
+    91,
+    5
+   ],
+   "tranco_max_mm": [
+    66,
+    5
+   ]
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 90,
+   "cauda_z_min_mm": 58,
+   "joelho_atras_L": "0/32",
+   "joelho_max_L": 103,
+   "coxa_flexao_max_L": 90,
+   "joelho_atras_R": "0/32",
+   "joelho_max_R": 45,
+   "coxa_flexao_max_R": 91,
+   "travados": {
+    ">30%": 365,
+    ">100%": 47,
+    "max%": 131,
+    "dobras": 0,
+    "pior_q": 19
+   },
+   "cauda": {
+    ">30%": 603,
+    ">100%": 48,
+    "max%": 131,
+    "dobras": 17,
+    "pior_q": 19
+   },
+   "virilha E": {
+    ">30%": 957,
+    ">100%": 0,
+    "max%": 95,
+    "dobras": 172,
+    "pior_q": 18
+   },
+   "virilha D": {
+    ">30%": 796,
+    ">100%": 0,
+    "max%": 90,
+    "dobras": 277,
+    "pior_q": 19
+   },
+   "passo_max_mm": [
+    91,
+    5
+   ],
+   "tranco_max_mm": [
+    59,
+    23
+   ]
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 90,
+   "cauda_z_min_mm": 58,
+   "joelho_atras_L": "0/32",
+   "joelho_max_L": 103,
+   "coxa_flexao_max_L": 90,
+   "joelho_atras_R": "0/32",
+   "joelho_max_R": 45,
+   "coxa_flexao_max_R": 91,
+   "travados": {
+    ">30%": 537,
+    ">100%": 89,
+    "max%": 177,
+    "dobras": 292,
+    "pior_q": 19
+   },
+   "cauda": {
+    ">30%": 754,
+    ">100%": 89,
+    "max%": 177,
+    "dobras": 454,
+    "pior_q": 19
+   },
+   "virilha E": {
+    ">30%": 956,
+    ">100%": 0,
+    "max%": 95,
+    "dobras": 172,
+    "pior_q": 18
+   },
+   "virilha D": {
+    ">30%": 795,
+    ">100%": 0,
+    "max%": 90,
+    "dobras": 277,
+    "pior_q": 19
+   },
+   "passo_max_mm": [
+    91,
+    5
+   ],
+   "tranco_max_mm": [
+    59,
+    23
+   ]
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 10,
+   "cauda_z_min_mm": 58,
+   "joelho_atras_L": "0/32",
+   "joelho_max_L": 103,
+   "coxa_flexao_max_L": 90,
+   "joelho_atras_R": "0/32",
+   "joelho_max_R": 45,
+   "coxa_flexao_max_R": 91,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 10,
+    "dobras": 0,
+    "pior_q": 17
+   },
+   "cauda": {
+    ">30%": 217,
+    ">100%": 0,
+    "max%": 88,
+    "dobras": 24,
+    "pior_q": 19
+   },
+   "virilha E": {
+    ">30%": 956,
+    ">100%": 0,
+    "max%": 95,
+    "dobras": 172,
+    "pior_q": 18
+   },
+   "virilha D": {
+    ">30%": 795,
+    ">100%": 0,
+    "max%": 90,
+    "dobras": 277,
+    "pior_q": 19
+   },
+   "passo_max_mm": [
+    91,
+    5
+   ],
+   "tranco_max_mm": [
+    59,
+    23
+   ]
+  },
+  "etapa1": {
+   "desl15_max_mm": 90,
+   "cauda_z_min_mm": 58,
+   "joelho_atras_L": "0/32",
+   "joelho_max_L": 103,
+   "coxa_flexao_max_L": 90,
+   "joelho_atras_R": "0/32",
+   "joelho_max_R": 45,
+   "coxa_flexao_max_R": 91,
+   "travados": {
+    ">30%": 365,
+    ">100%": 47,
+    "max%": 131,
+    "dobras": 0,
+    "pior_q": 19
+   },
+   "cauda": {
+    ">30%": 563,
+    ">100%": 48,
+    "max%": 131,
+    "dobras": 33,
+    "pior_q": 19
+   },
+   "virilha E": {
+    ">30%": 1509,
+    ">100%": 205,
+    "max%": 320,
+    "dobras": 422,
+    "pior_q": 19
+   },
+   "virilha D": {
+    ">30%": 977,
+    ">100%": 27,
+    "max%": 167,
+    "dobras": 324,
+    "pior_q": 18
+   },
+   "passo_max_mm": [
+    91,
+    5
+   ],
+   "tranco_max_mm": [
+    59,
+    23
+   ]
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 61,
+   "cauda_z_min_mm": -217,
+   "joelho_atras_L": "0/32",
+   "joelho_max_L": 108,
+   "coxa_flexao_max_L": 59,
+   "joelho_atras_R": "0/32",
+   "joelho_max_R": 53,
+   "coxa_flexao_max_R": 74,
+   "travados": {
+    ">30%": 270,
+    ">100%": 0,
+    "max%": 100,
+    "dobras": 0,
+    "pior_q": 19
+   },
+   "cauda": {
+    ">30%": 1089,
+    ">100%": 0,
+    "max%": 100,
+    "dobras": 0,
+    "pior_q": 19
+   },
+   "virilha E": {
+    ">30%": 1202,
+    ">100%": 89,
+    "max%": 240,
+    "dobras": 147,
+    "pior_q": 19
+   },
+   "virilha D": {
+    ">30%": 1280,
+    ">100%": 24,
+    "max%": 131,
+    "dobras": 71,
+    "pior_q": 18
+   },
+   "passo_max_mm": [
+    91,
+    5
+   ],
+   "tranco_max_mm": [
+    72,
+    12
+   ]
+  }
+ },
+ "KQ_Levantar": {
+  "G25": {
+   "desl15_max_mm": 37,
+   "cauda_z_min_mm": 74,
+   "joelho_atras_L": "17/26",
+   "joelho_max_L": 85,
+   "coxa_flexao_max_L": 40,
+   "joelho_atras_R": "3/26",
+   "joelho_max_R": 44,
+   "coxa_flexao_max_R": 96,
+   "travados": {
+    ">30%": 34,
+    ">100%": 0,
+    "max%": 61,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "cauda": {
+    ">30%": 139,
+    ">100%": 0,
+    "max%": 61,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "virilha E": {
+    ">30%": 480,
+    ">100%": 2,
+    "max%": 103,
+    "dobras": 40,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 944,
+    ">100%": 0,
+    "max%": 94,
+    "dobras": 209,
+    "pior_q": 7
+   },
+   "passo_max_mm": [
+    87,
+    19
+   ],
+   "tranco_max_mm": [
+    101,
+    23
+   ]
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 92,
+   "cauda_z_min_mm": 74,
+   "joelho_atras_L": "0/26",
+   "joelho_max_L": 85,
+   "coxa_flexao_max_L": 94,
+   "joelho_atras_R": "0/26",
+   "joelho_max_R": 44,
+   "coxa_flexao_max_R": 96,
+   "travados": {
+    ">30%": 266,
+    ">100%": 38,
+    "max%": 126,
+    "dobras": 0,
+    "pior_q": 6
+   },
+   "cauda": {
+    ">30%": 503,
+    ">100%": 38,
+    "max%": 126,
+    "dobras": 12,
+    "pior_q": 6
+   },
+   "virilha E": {
+    ">30%": 694,
+    ">100%": 0,
+    "max%": 88,
+    "dobras": 143,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 837,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 215,
+    "pior_q": 8
+   },
+   "passo_max_mm": [
+    99,
+    19
+   ],
+   "tranco_max_mm": [
+    82,
+    19
+   ]
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 92,
+   "cauda_z_min_mm": 74,
+   "joelho_atras_L": "0/26",
+   "joelho_max_L": 85,
+   "coxa_flexao_max_L": 94,
+   "joelho_atras_R": "0/26",
+   "joelho_max_R": 44,
+   "coxa_flexao_max_R": 96,
+   "travados": {
+    ">30%": 393,
+    ">100%": 72,
+    "max%": 176,
+    "dobras": 205,
+    "pior_q": 6
+   },
+   "cauda": {
+    ">30%": 555,
+    ">100%": 74,
+    "max%": 176,
+    "dobras": 300,
+    "pior_q": 6
+   },
+   "virilha E": {
+    ">30%": 694,
+    ">100%": 0,
+    "max%": 88,
+    "dobras": 143,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 837,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 215,
+    "pior_q": 8
+   },
+   "passo_max_mm": [
+    99,
+    19
+   ],
+   "tranco_max_mm": [
+    82,
+    19
+   ]
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 24,
+   "cauda_z_min_mm": 74,
+   "joelho_atras_L": "0/26",
+   "joelho_max_L": 85,
+   "coxa_flexao_max_L": 94,
+   "joelho_atras_R": "0/26",
+   "joelho_max_R": 44,
+   "coxa_flexao_max_R": 96,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 25,
+    "dobras": 0,
+    "pior_q": 9
+   },
+   "cauda": {
+    ">30%": 162,
+    ">100%": 2,
+    "max%": 101,
+    "dobras": 6,
+    "pior_q": 7
+   },
+   "virilha E": {
+    ">30%": 694,
+    ">100%": 0,
+    "max%": 88,
+    "dobras": 143,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 837,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 215,
+    "pior_q": 8
+   },
+   "passo_max_mm": [
+    99,
+    19
+   ],
+   "tranco_max_mm": [
+    82,
+    19
+   ]
+  },
+  "etapa1": {
+   "desl15_max_mm": 92,
+   "cauda_z_min_mm": 74,
+   "joelho_atras_L": "0/26",
+   "joelho_max_L": 85,
+   "coxa_flexao_max_L": 94,
+   "joelho_atras_R": "0/26",
+   "joelho_max_R": 44,
+   "coxa_flexao_max_R": 96,
+   "travados": {
+    ">30%": 266,
+    ">100%": 38,
+    "max%": 126,
+    "dobras": 0,
+    "pior_q": 6
+   },
+   "cauda": {
+    ">30%": 465,
+    ">100%": 38,
+    "max%": 126,
+    "dobras": 20,
+    "pior_q": 6
+   },
+   "virilha E": {
+    ">30%": 1052,
+    ">100%": 141,
+    "max%": 327,
+    "dobras": 333,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 973,
+    ">100%": 11,
+    "max%": 122,
+    "dobras": 241,
+    "pior_q": 7
+   },
+   "passo_max_mm": [
+    99,
+    19
+   ],
+   "tranco_max_mm": [
+    82,
+    19
+   ]
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 65,
+   "cauda_z_min_mm": -198,
+   "joelho_atras_L": "0/26",
+   "joelho_max_L": 91,
+   "coxa_flexao_max_L": 65,
+   "joelho_atras_R": "0/26",
+   "joelho_max_R": 50,
+   "coxa_flexao_max_R": 69,
+   "travados": {
+    ">30%": 204,
+    ">100%": 5,
+    "max%": 110,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "cauda": {
+    ">30%": 931,
+    ">100%": 14,
+    "max%": 126,
+    "dobras": 0,
+    "pior_q": 9
+   },
+   "virilha E": {
+    ">30%": 772,
+    ">100%": 66,
+    "max%": 259,
+    "dobras": 98,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 1089,
+    ">100%": 73,
+    "max%": 170,
+    "dobras": 27,
+    "pior_q": 7
+   },
+   "passo_max_mm": [
+    124,
+    19
+   ],
+   "tranco_max_mm": [
+    105,
+    19
+   ]
+  }
+ },
+ "KQ_Pousar": {
+  "G25": {
+   "desl15_max_mm": 33,
+   "cauda_z_min_mm": 68,
+   "joelho_atras_L": "16/31",
+   "joelho_max_L": 152,
+   "coxa_flexao_max_L": 34,
+   "joelho_atras_R": "17/31",
+   "joelho_max_R": 131,
+   "coxa_flexao_max_R": 28,
+   "travados": {
+    ">30%": 18,
+    ">100%": 0,
+    "max%": 52,
+    "dobras": 0,
+    "pior_q": 17
+   },
+   "cauda": {
+    ">30%": 83,
+    ">100%": 0,
+    "max%": 52,
+    "dobras": 1,
+    "pior_q": 17
+   },
+   "virilha E": {
+    ">30%": 270,
+    ">100%": 0,
+    "max%": 92,
+    "dobras": 15,
+    "pior_q": 17
+   },
+   "virilha D": {
+    ">30%": 265,
+    ">100%": 0,
+    "max%": 72,
+    "dobras": 0,
+    "pior_q": 11
+   },
+   "passo_max_mm": [
+    211,
+    0
+   ],
+   "tranco_max_mm": [
+    162,
+    1
+   ]
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 94,
+   "cauda_z_min_mm": 68,
+   "joelho_atras_L": "0/31",
+   "joelho_max_L": 152,
+   "coxa_flexao_max_L": 88,
+   "joelho_atras_R": "0/31",
+   "joelho_max_R": 131,
+   "coxa_flexao_max_R": 105,
+   "travados": {
+    ">30%": 254,
+    ">100%": 22,
+    "max%": 130,
+    "dobras": 0,
+    "pior_q": 6
+   },
+   "cauda": {
+    ">30%": 658,
+    ">100%": 32,
+    "max%": 130,
+    "dobras": 10,
+    "pior_q": 6
+   },
+   "virilha E": {
+    ">30%": 741,
+    ">100%": 31,
+    "max%": 126,
+    "dobras": 108,
+    "pior_q": 5
+   },
+   "virilha D": {
+    ">30%": 781,
+    ">100%": 7,
+    "max%": 126,
+    "dobras": 164,
+    "pior_q": 5
+   },
+   "passo_max_mm": [
+    149,
+    0
+   ],
+   "tranco_max_mm": [
+    74,
+    1
+   ]
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 94,
+   "cauda_z_min_mm": 68,
+   "joelho_atras_L": "0/31",
+   "joelho_max_L": 152,
+   "coxa_flexao_max_L": 88,
+   "joelho_atras_R": "0/31",
+   "joelho_max_R": 131,
+   "coxa_flexao_max_R": 105,
+   "travados": {
+    ">30%": 382,
+    ">100%": 51,
+    "max%": 173,
+    "dobras": 170,
+    "pior_q": 6
+   },
+   "cauda": {
+    ">30%": 647,
+    ">100%": 58,
+    "max%": 173,
+    "dobras": 284,
+    "pior_q": 6
+   },
+   "virilha E": {
+    ">30%": 741,
+    ">100%": 31,
+    "max%": 126,
+    "dobras": 108,
+    "pior_q": 5
+   },
+   "virilha D": {
+    ">30%": 781,
+    ">100%": 7,
+    "max%": 126,
+    "dobras": 164,
+    "pior_q": 5
+   },
+   "passo_max_mm": [
+    149,
+    0
+   ],
+   "tranco_max_mm": [
+    74,
+    1
+   ]
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 28,
+   "cauda_z_min_mm": 68,
+   "joelho_atras_L": "0/31",
+   "joelho_max_L": 152,
+   "coxa_flexao_max_L": 88,
+   "joelho_atras_R": "0/31",
+   "joelho_max_R": 131,
+   "coxa_flexao_max_R": 105,
+   "travados": {
+    ">30%": 2,
+    ">100%": 0,
+    "max%": 31,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "cauda": {
+    ">30%": 267,
+    ">100%": 7,
+    "max%": 120,
+    "dobras": 38,
+    "pior_q": 5
+   },
+   "virilha E": {
+    ">30%": 741,
+    ">100%": 31,
+    "max%": 126,
+    "dobras": 108,
+    "pior_q": 5
+   },
+   "virilha D": {
+    ">30%": 781,
+    ">100%": 7,
+    "max%": 126,
+    "dobras": 164,
+    "pior_q": 5
+   },
+   "passo_max_mm": [
+    149,
+    0
+   ],
+   "tranco_max_mm": [
+    74,
+    1
+   ]
+  },
+  "etapa1": {
+   "desl15_max_mm": 94,
+   "cauda_z_min_mm": 68,
+   "joelho_atras_L": "0/31",
+   "joelho_max_L": 152,
+   "coxa_flexao_max_L": 88,
+   "joelho_atras_R": "0/31",
+   "joelho_max_R": 131,
+   "coxa_flexao_max_R": 105,
+   "travados": {
+    ">30%": 254,
+    ">100%": 22,
+    "max%": 130,
+    "dobras": 0,
+    "pior_q": 6
+   },
+   "cauda": {
+    ">30%": 566,
+    ">100%": 25,
+    "max%": 130,
+    "dobras": 19,
+    "pior_q": 6
+   },
+   "virilha E": {
+    ">30%": 1167,
+    ">100%": 207,
+    "max%": 334,
+    "dobras": 235,
+    "pior_q": 6
+   },
+   "virilha D": {
+    ">30%": 889,
+    ">100%": 59,
+    "max%": 225,
+    "dobras": 178,
+    "pior_q": 5
+   },
+   "passo_max_mm": [
+    149,
+    0
+   ],
+   "tranco_max_mm": [
+    74,
+    1
+   ]
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 58,
+   "cauda_z_min_mm": -219,
+   "joelho_atras_L": "0/31",
+   "joelho_max_L": 157,
+   "coxa_flexao_max_L": 50,
+   "joelho_atras_R": "0/31",
+   "joelho_max_R": 141,
+   "coxa_flexao_max_R": 79,
+   "travados": {
+    ">30%": 157,
+    ">100%": 0,
+    "max%": 97,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "cauda": {
+    ">30%": 835,
+    ">100%": 18,
+    "max%": 129,
+    "dobras": 0,
+    "pior_q": 6
+   },
+   "virilha E": {
+    ">30%": 980,
+    ">100%": 103,
+    "max%": 219,
+    "dobras": 91,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 1100,
+    ">100%": 91,
+    "max%": 172,
+    "dobras": 87,
+    "pior_q": 5
+   },
+   "passo_max_mm": [
+    162,
+    0
+   ],
+   "tranco_max_mm": [
+    101,
+    2
+   ]
+  }
+ },
+ "KQ_Trotar": {
+  "G25": {
+   "desl15_max_mm": 94,
+   "cauda_z_min_mm": 171,
+   "joelho_atras_L": "9/22",
+   "joelho_max_L": 119,
+   "coxa_flexao_max_L": 46,
+   "joelho_atras_R": "12/22",
+   "joelho_max_R": 127,
+   "coxa_flexao_max_R": 75,
+   "travados": {
+    ">30%": 239,
+    ">100%": 21,
+    "max%": 213,
+    "dobras": 0,
+    "pior_q": 11
+   },
+   "cauda": {
+    ">30%": 584,
+    ">100%": 24,
+    "max%": 213,
+    "dobras": 39,
+    "pior_q": 11
+   },
+   "virilha E": {
+    ">30%": 745,
+    ">100%": 51,
+    "max%": 314,
+    "dobras": 226,
+    "pior_q": 11
+   },
+   "virilha D": {
+    ">30%": 927,
+    ">100%": 10,
+    "max%": 172,
+    "dobras": 182,
+    "pior_q": 12
+   },
+   "passo_max_mm": [
+    318,
+    1
+   ],
+   "tranco_max_mm": [
+    237,
+    1
+   ]
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 78,
+   "cauda_z_min_mm": 171,
+   "joelho_atras_L": "0/22",
+   "joelho_max_L": 119,
+   "coxa_flexao_max_L": 59,
+   "joelho_atras_R": "0/22",
+   "joelho_max_R": 127,
+   "coxa_flexao_max_R": 102,
+   "travados": {
+    ">30%": 160,
+    ">100%": 8,
+    "max%": 171,
+    "dobras": 0,
+    "pior_q": 9
+   },
+   "cauda": {
+    ">30%": 329,
+    ">100%": 9,
+    "max%": 171,
+    "dobras": 1,
+    "pior_q": 9
+   },
+   "virilha E": {
+    ">30%": 264,
+    ">100%": 0,
+    "max%": 81,
+    "dobras": 89,
+    "pior_q": 9
+   },
+   "virilha D": {
+    ">30%": 464,
+    ">100%": 0,
+    "max%": 83,
+    "dobras": 92,
+    "pior_q": 4
+   },
+   "passo_max_mm": [
+    262,
+    2
+   ],
+   "tranco_max_mm": [
+    200,
+    3
+   ]
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 78,
+   "cauda_z_min_mm": 171,
+   "joelho_atras_L": "0/22",
+   "joelho_max_L": 119,
+   "coxa_flexao_max_L": 59,
+   "joelho_atras_R": "0/22",
+   "joelho_max_R": 127,
+   "coxa_flexao_max_R": 102,
+   "travados": {
+    ">30%": 236,
+    ">100%": 22,
+    "max%": 236,
+    "dobras": 117,
+    "pior_q": 9
+   },
+   "cauda": {
+    ">30%": 411,
+    ">100%": 23,
+    "max%": 236,
+    "dobras": 154,
+    "pior_q": 9
+   },
+   "virilha E": {
+    ">30%": 264,
+    ">100%": 0,
+    "max%": 81,
+    "dobras": 89,
+    "pior_q": 9
+   },
+   "virilha D": {
+    ">30%": 464,
+    ">100%": 0,
+    "max%": 83,
+    "dobras": 92,
+    "pior_q": 4
+   },
+   "passo_max_mm": [
+    262,
+    2
+   ],
+   "tranco_max_mm": [
+    200,
+    3
+   ]
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 25,
+   "cauda_z_min_mm": 171,
+   "joelho_atras_L": "0/22",
+   "joelho_max_L": 119,
+   "coxa_flexao_max_L": 59,
+   "joelho_atras_R": "0/22",
+   "joelho_max_R": 127,
+   "coxa_flexao_max_R": 102,
+   "travados": {
+    ">30%": 3,
+    ">100%": 0,
+    "max%": 33,
+    "dobras": 0,
+    "pior_q": 6
+   },
+   "cauda": {
+    ">30%": 178,
+    ">100%": 1,
+    "max%": 112,
+    "dobras": 1,
+    "pior_q": 4
+   },
+   "virilha E": {
+    ">30%": 264,
+    ">100%": 0,
+    "max%": 81,
+    "dobras": 89,
+    "pior_q": 9
+   },
+   "virilha D": {
+    ">30%": 464,
+    ">100%": 0,
+    "max%": 83,
+    "dobras": 92,
+    "pior_q": 4
+   },
+   "passo_max_mm": [
+    262,
+    2
+   ],
+   "tranco_max_mm": [
+    200,
+    3
+   ]
+  },
+  "etapa1": {
+   "desl15_max_mm": 78,
+   "cauda_z_min_mm": 171,
+   "joelho_atras_L": "0/22",
+   "joelho_max_L": 119,
+   "coxa_flexao_max_L": 59,
+   "joelho_atras_R": "0/22",
+   "joelho_max_R": 127,
+   "coxa_flexao_max_R": 102,
+   "travados": {
+    ">30%": 160,
+    ">100%": 8,
+    "max%": 171,
+    "dobras": 0,
+    "pior_q": 9
+   },
+   "cauda": {
+    ">30%": 328,
+    ">100%": 9,
+    "max%": 171,
+    "dobras": 17,
+    "pior_q": 9
+   },
+   "virilha E": {
+    ">30%": 567,
+    ">100%": 30,
+    "max%": 239,
+    "dobras": 155,
+    "pior_q": 9
+   },
+   "virilha D": {
+    ">30%": 596,
+    ">100%": 0,
+    "max%": 95,
+    "dobras": 123,
+    "pior_q": 4
+   },
+   "passo_max_mm": [
+    262,
+    2
+   ],
+   "tranco_max_mm": [
+    200,
+    3
+   ]
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 78,
+   "cauda_z_min_mm": 171,
+   "joelho_atras_L": "0/22",
+   "joelho_max_L": 119,
+   "coxa_flexao_max_L": 59,
+   "joelho_atras_R": "0/22",
+   "joelho_max_R": 127,
+   "coxa_flexao_max_R": 102,
+   "travados": {
+    ">30%": 160,
+    ">100%": 8,
+    "max%": 171,
+    "dobras": 0,
+    "pior_q": 9
+   },
+   "cauda": {
+    ">30%": 328,
+    ">100%": 9,
+    "max%": 171,
+    "dobras": 17,
+    "pior_q": 9
+   },
+   "virilha E": {
+    ">30%": 567,
+    ">100%": 30,
+    "max%": 239,
+    "dobras": 155,
+    "pior_q": 9
+   },
+   "virilha D": {
+    ">30%": 596,
+    ">100%": 0,
+    "max%": 95,
+    "dobras": 123,
+    "pior_q": 4
+   },
+   "passo_max_mm": [
+    262,
+    2
+   ],
+   "tranco_max_mm": [
+    200,
+    3
+   ]
+  }
+ },
+ "KQ_Andar": {
+  "G25": {
+   "desl15_max_mm": 67,
+   "cauda_z_min_mm": 234,
+   "joelho_atras_L": "7/32",
+   "joelho_max_L": 68,
+   "coxa_flexao_max_L": 20,
+   "joelho_atras_R": "8/32",
+   "joelho_max_R": 91,
+   "coxa_flexao_max_R": 56,
+   "travados": {
+    ">30%": 135,
+    ">100%": 6,
+    "max%": 133,
+    "dobras": 0,
+    "pior_q": 23
+   },
+   "cauda": {
+    ">30%": 208,
+    ">100%": 6,
+    "max%": 133,
+    "dobras": 24,
+    "pior_q": 23
+   },
+   "virilha E": {
+    ">30%": 329,
+    ">100%": 21,
+    "max%": 206,
+    "dobras": 146,
+    "pior_q": 23
+   },
+   "virilha D": {
+    ">30%": 315,
+    ">100%": 0,
+    "max%": 80,
+    "dobras": 56,
+    "pior_q": 23
+   },
+   "passo_max_mm": [
+    158,
+    3
+   ],
+   "tranco_max_mm": [
+    196,
+    3
+   ]
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 57,
+   "cauda_z_min_mm": 234,
+   "joelho_atras_L": "0/32",
+   "joelho_max_L": 68,
+   "coxa_flexao_max_L": 27,
+   "joelho_atras_R": "0/32",
+   "joelho_max_R": 91,
+   "coxa_flexao_max_R": 67,
+   "travados": {
+    ">30%": 91,
+    ">100%": 3,
+    "max%": 109,
+    "dobras": 0,
+    "pior_q": 20
+   },
+   "cauda": {
+    ">30%": 113,
+    ">100%": 3,
+    "max%": 109,
+    "dobras": 0,
+    "pior_q": 20
+   },
+   "virilha E": {
+    ">30%": 82,
+    ">100%": 0,
+    "max%": 52,
+    "dobras": 20,
+    "pior_q": 20
+   },
+   "virilha D": {
+    ">30%": 103,
+    ">100%": 0,
+    "max%": 55,
+    "dobras": 27,
+    "pior_q": 9
+   },
+   "passo_max_mm": [
+    131,
+    24
+   ],
+   "tranco_max_mm": [
+    89,
+    12
+   ]
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 57,
+   "cauda_z_min_mm": 234,
+   "joelho_atras_L": "0/32",
+   "joelho_max_L": 68,
+   "coxa_flexao_max_L": 27,
+   "joelho_atras_R": "0/32",
+   "joelho_max_R": 91,
+   "coxa_flexao_max_R": 67,
+   "travados": {
+    ">30%": 133,
+    ">100%": 15,
+    "max%": 168,
+    "dobras": 83,
+    "pior_q": 20
+   },
+   "cauda": {
+    ">30%": 189,
+    ">100%": 15,
+    "max%": 168,
+    "dobras": 97,
+    "pior_q": 20
+   },
+   "virilha E": {
+    ">30%": 82,
+    ">100%": 0,
+    "max%": 52,
+    "dobras": 20,
+    "pior_q": 20
+   },
+   "virilha D": {
+    ">30%": 103,
+    ">100%": 0,
+    "max%": 55,
+    "dobras": 27,
+    "pior_q": 9
+   },
+   "passo_max_mm": [
+    131,
+    24
+   ],
+   "tranco_max_mm": [
+    89,
+    12
+   ]
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 4,
+   "cauda_z_min_mm": 234,
+   "joelho_atras_L": "0/32",
+   "joelho_max_L": 68,
+   "coxa_flexao_max_L": 27,
+   "joelho_atras_R": "0/32",
+   "joelho_max_R": 91,
+   "coxa_flexao_max_R": 67,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 12,
+    "dobras": 0,
+    "pior_q": 19
+   },
+   "cauda": {
+    ">30%": 56,
+    ">100%": 0,
+    "max%": 57,
+    "dobras": 0,
+    "pior_q": 20
+   },
+   "virilha E": {
+    ">30%": 82,
+    ">100%": 0,
+    "max%": 52,
+    "dobras": 20,
+    "pior_q": 20
+   },
+   "virilha D": {
+    ">30%": 103,
+    ">100%": 0,
+    "max%": 55,
+    "dobras": 27,
+    "pior_q": 9
+   },
+   "passo_max_mm": [
+    131,
+    24
+   ],
+   "tranco_max_mm": [
+    89,
+    12
+   ]
+  },
+  "etapa1": {
+   "desl15_max_mm": 57,
+   "cauda_z_min_mm": 234,
+   "joelho_atras_L": "0/32",
+   "joelho_max_L": 68,
+   "coxa_flexao_max_L": 27,
+   "joelho_atras_R": "0/32",
+   "joelho_max_R": 91,
+   "coxa_flexao_max_R": 67,
+   "travados": {
+    ">30%": 91,
+    ">100%": 3,
+    "max%": 109,
+    "dobras": 0,
+    "pior_q": 20
+   },
+   "cauda": {
+    ">30%": 113,
+    ">100%": 3,
+    "max%": 109,
+    "dobras": 13,
+    "pior_q": 20
+   },
+   "virilha E": {
+    ">30%": 219,
+    ">100%": 13,
+    "max%": 166,
+    "dobras": 105,
+    "pior_q": 20
+   },
+   "virilha D": {
+    ">30%": 202,
+    ">100%": 0,
+    "max%": 60,
+    "dobras": 72,
+    "pior_q": 16
+   },
+   "passo_max_mm": [
+    131,
+    24
+   ],
+   "tranco_max_mm": [
+    89,
+    12
+   ]
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 57,
+   "cauda_z_min_mm": 234,
+   "joelho_atras_L": "0/32",
+   "joelho_max_L": 68,
+   "coxa_flexao_max_L": 27,
+   "joelho_atras_R": "0/32",
+   "joelho_max_R": 91,
+   "coxa_flexao_max_R": 67,
+   "travados": {
+    ">30%": 91,
+    ">100%": 3,
+    "max%": 109,
+    "dobras": 0,
+    "pior_q": 20
+   },
+   "cauda": {
+    ">30%": 113,
+    ">100%": 3,
+    "max%": 109,
+    "dobras": 13,
+    "pior_q": 20
+   },
+   "virilha E": {
+    ">30%": 219,
+    ">100%": 13,
+    "max%": 166,
+    "dobras": 105,
+    "pior_q": 20
+   },
+   "virilha D": {
+    ">30%": 202,
+    ">100%": 0,
+    "max%": 60,
+    "dobras": 72,
+    "pior_q": 16
+   },
+   "passo_max_mm": [
+    131,
+    24
+   ],
+   "tranco_max_mm": [
+    89,
+    12
+   ]
+  }
+ },
+ "KQ_Dancar": {
+  "G25": {
+   "desl15_max_mm": 40,
+   "cauda_z_min_mm": 235,
+   "joelho_atras_L": "4/25",
+   "joelho_max_L": 39,
+   "coxa_flexao_max_L": 11,
+   "joelho_atras_R": "0/25",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 61,
+   "travados": {
+    ">30%": 19,
+    ">100%": 0,
+    "max%": 58,
+    "dobras": 0,
+    "pior_q": 5
+   },
+   "cauda": {
+    ">30%": 64,
+    ">100%": 0,
+    "max%": 58,
+    "dobras": 5,
+    "pior_q": 5
+   },
+   "virilha E": {
+    ">30%": 100,
+    ">100%": 0,
+    "max%": 62,
+    "dobras": 10,
+    "pior_q": 12
+   },
+   "virilha D": {
+    ">30%": 292,
+    ">100%": 0,
+    "max%": 98,
+    "dobras": 50,
+    "pior_q": 12
+   },
+   "passo_max_mm": [
+    70,
+    3
+   ],
+   "tranco_max_mm": [
+    65,
+    3
+   ]
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 40,
+   "cauda_z_min_mm": 235,
+   "joelho_atras_L": "0/25",
+   "joelho_max_L": 39,
+   "coxa_flexao_max_L": 14,
+   "joelho_atras_R": "0/25",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 61,
+   "travados": {
+    ">30%": 18,
+    ">100%": 0,
+    "max%": 49,
+    "dobras": 0,
+    "pior_q": 24
+   },
+   "cauda": {
+    ">30%": 66,
+    ">100%": 0,
+    "max%": 56,
+    "dobras": 0,
+    "pior_q": 12
+   },
+   "virilha E": {
+    ">30%": 19,
+    ">100%": 0,
+    "max%": 50,
+    "dobras": 0,
+    "pior_q": 12
+   },
+   "virilha D": {
+    ">30%": 218,
+    ">100%": 0,
+    "max%": 98,
+    "dobras": 42,
+    "pior_q": 12
+   },
+   "passo_max_mm": [
+    32,
+    7
+   ],
+   "tranco_max_mm": [
+    24,
+    8
+   ]
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 40,
+   "cauda_z_min_mm": 235,
+   "joelho_atras_L": "0/25",
+   "joelho_max_L": 39,
+   "coxa_flexao_max_L": 14,
+   "joelho_atras_R": "0/25",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 61,
+   "travados": {
+    ">30%": 37,
+    ">100%": 0,
+    "max%": 56,
+    "dobras": 0,
+    "pior_q": 13
+   },
+   "cauda": {
+    ">30%": 83,
+    ">100%": 0,
+    "max%": 56,
+    "dobras": 0,
+    "pior_q": 12
+   },
+   "virilha E": {
+    ">30%": 19,
+    ">100%": 0,
+    "max%": 50,
+    "dobras": 0,
+    "pior_q": 12
+   },
+   "virilha D": {
+    ">30%": 218,
+    ">100%": 0,
+    "max%": 98,
+    "dobras": 42,
+    "pior_q": 12
+   },
+   "passo_max_mm": [
+    32,
+    7
+   ],
+   "tranco_max_mm": [
+    24,
+    8
+   ]
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 44,
+   "cauda_z_min_mm": 235,
+   "joelho_atras_L": "0/25",
+   "joelho_max_L": 39,
+   "coxa_flexao_max_L": 14,
+   "joelho_atras_R": "0/25",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 61,
+   "travados": {
+    ">30%": 18,
+    ">100%": 0,
+    "max%": 49,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "cauda": {
+    ">30%": 64,
+    ">100%": 0,
+    "max%": 56,
+    "dobras": 0,
+    "pior_q": 12
+   },
+   "virilha E": {
+    ">30%": 19,
+    ">100%": 0,
+    "max%": 50,
+    "dobras": 0,
+    "pior_q": 12
+   },
+   "virilha D": {
+    ">30%": 218,
+    ">100%": 0,
+    "max%": 98,
+    "dobras": 42,
+    "pior_q": 12
+   },
+   "passo_max_mm": [
+    32,
+    7
+   ],
+   "tranco_max_mm": [
+    24,
+    8
+   ]
+  },
+  "etapa1": {
+   "desl15_max_mm": 40,
+   "cauda_z_min_mm": 235,
+   "joelho_atras_L": "0/25",
+   "joelho_max_L": 39,
+   "coxa_flexao_max_L": 14,
+   "joelho_atras_R": "0/25",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 61,
+   "travados": {
+    ">30%": 18,
+    ">100%": 0,
+    "max%": 49,
+    "dobras": 0,
+    "pior_q": 24
+   },
+   "cauda": {
+    ">30%": 63,
+    ">100%": 0,
+    "max%": 56,
+    "dobras": 5,
+    "pior_q": 12
+   },
+   "virilha E": {
+    ">30%": 81,
+    ">100%": 0,
+    "max%": 62,
+    "dobras": 8,
+    "pior_q": 12
+   },
+   "virilha D": {
+    ">30%": 293,
+    ">100%": 0,
+    "max%": 98,
+    "dobras": 50,
+    "pior_q": 12
+   },
+   "passo_max_mm": [
+    32,
+    7
+   ],
+   "tranco_max_mm": [
+    24,
+    8
+   ]
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 40,
+   "cauda_z_min_mm": 235,
+   "joelho_atras_L": "0/25",
+   "joelho_max_L": 39,
+   "coxa_flexao_max_L": 14,
+   "joelho_atras_R": "0/25",
+   "joelho_max_R": 0,
+   "coxa_flexao_max_R": 61,
+   "travados": {
+    ">30%": 18,
+    ">100%": 0,
+    "max%": 49,
+    "dobras": 0,
+    "pior_q": 24
+   },
+   "cauda": {
+    ">30%": 63,
+    ">100%": 0,
+    "max%": 56,
+    "dobras": 5,
+    "pior_q": 12
+   },
+   "virilha E": {
+    ">30%": 81,
+    ">100%": 0,
+    "max%": 62,
+    "dobras": 8,
+    "pior_q": 12
+   },
+   "virilha D": {
+    ">30%": 293,
+    ">100%": 0,
+    "max%": 98,
+    "dobras": 50,
+    "pior_q": 12
+   },
+   "passo_max_mm": [
+    32,
+    7
+   ],
+   "tranco_max_mm": [
+    24,
+    8
+   ]
+  }
+ },
+ "O_Agachar": {
+  "G25": {
+   "desl15_max_mm": 63,
+   "cauda_z_min_mm": 4,
+   "joelho_atras_L": "0/49",
+   "joelho_max_L": 135,
+   "coxa_flexao_max_L": 60,
+   "joelho_atras_R": "0/49",
+   "joelho_max_R": 119,
+   "coxa_flexao_max_R": 77,
+   "travados": {
+    ">30%": 365,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "cauda": {
+    ">30%": 744,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "virilha E": {
+    ">30%": 1755,
+    ">100%": 214,
+    "max%": 222,
+    "dobras": 255,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 1383,
+    ">100%": 92,
+    "max%": 170,
+    "dobras": 305,
+    "pior_q": 14
+   }
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 63,
+   "cauda_z_min_mm": 4,
+   "joelho_atras_L": "0/49",
+   "joelho_max_L": 135,
+   "coxa_flexao_max_L": 60,
+   "joelho_atras_R": "0/49",
+   "joelho_max_R": 119,
+   "coxa_flexao_max_R": 77,
+   "travados": {
+    ">30%": 365,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "cauda": {
+    ">30%": 849,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "virilha E": {
+    ">30%": 1052,
+    ">100%": 0,
+    "max%": 89,
+    "dobras": 62,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 1233,
+    ">100%": 0,
+    "max%": 88,
+    "dobras": 276,
+    "pior_q": 14
+   }
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 63,
+   "cauda_z_min_mm": 4,
+   "joelho_atras_L": "0/49",
+   "joelho_max_L": 135,
+   "coxa_flexao_max_L": 60,
+   "joelho_atras_R": "0/49",
+   "joelho_max_R": 119,
+   "coxa_flexao_max_R": 77,
+   "travados": {
+    ">30%": 544,
+    ">100%": 23,
+    "max%": 120,
+    "dobras": 231,
+    "pior_q": 14
+   },
+   "cauda": {
+    ">30%": 730,
+    ">100%": 23,
+    "max%": 120,
+    "dobras": 320,
+    "pior_q": 14
+   },
+   "virilha E": {
+    ">30%": 1052,
+    ">100%": 0,
+    "max%": 89,
+    "dobras": 62,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 1233,
+    ">100%": 0,
+    "max%": 88,
+    "dobras": 276,
+    "pior_q": 14
+   }
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 24,
+   "cauda_z_min_mm": 4,
+   "joelho_atras_L": "0/49",
+   "joelho_max_L": 135,
+   "coxa_flexao_max_L": 60,
+   "joelho_atras_R": "0/49",
+   "joelho_max_R": 119,
+   "coxa_flexao_max_R": 77,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 27,
+    "dobras": 0,
+    "pior_q": 13
+   },
+   "cauda": {
+    ">30%": 186,
+    ">100%": 0,
+    "max%": 81,
+    "dobras": 39,
+    "pior_q": 14
+   },
+   "virilha E": {
+    ">30%": 1052,
+    ">100%": 0,
+    "max%": 89,
+    "dobras": 62,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 1233,
+    ">100%": 0,
+    "max%": 88,
+    "dobras": 276,
+    "pior_q": 14
+   }
+  },
+  "etapa1": {
+   "desl15_max_mm": 63,
+   "cauda_z_min_mm": 4,
+   "joelho_atras_L": "0/49",
+   "joelho_max_L": 135,
+   "coxa_flexao_max_L": 60,
+   "joelho_atras_R": "0/49",
+   "joelho_max_R": 119,
+   "coxa_flexao_max_R": 77,
+   "travados": {
+    ">30%": 365,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "cauda": {
+    ">30%": 744,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "virilha E": {
+    ">30%": 1755,
+    ">100%": 214,
+    "max%": 222,
+    "dobras": 255,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 1383,
+    ">100%": 92,
+    "max%": 170,
+    "dobras": 305,
+    "pior_q": 14
+   }
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 63,
+   "cauda_z_min_mm": 4,
+   "joelho_atras_L": "0/49",
+   "joelho_max_L": 135,
+   "coxa_flexao_max_L": 60,
+   "joelho_atras_R": "0/49",
+   "joelho_max_R": 119,
+   "coxa_flexao_max_R": 77,
+   "travados": {
+    ">30%": 365,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "cauda": {
+    ">30%": 744,
+    ">100%": 0,
+    "max%": 93,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "virilha E": {
+    ">30%": 1755,
+    ">100%": 214,
+    "max%": 222,
+    "dobras": 255,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 1383,
+    ">100%": 92,
+    "max%": 170,
+    "dobras": 305,
+    "pior_q": 14
+   }
+  }
+ },
+ "Correr": {
+  "G25": {
+   "desl15_max_mm": 61,
+   "cauda_z_min_mm": 61,
+   "joelho_atras_L": "0/17",
+   "joelho_max_L": 95,
+   "coxa_flexao_max_L": 55,
+   "joelho_atras_R": "0/17",
+   "joelho_max_R": 94,
+   "coxa_flexao_max_R": 54,
+   "travados": {
+    ">30%": 58,
+    ">100%": 0,
+    "max%": 86,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "cauda": {
+    ">30%": 91,
+    ">100%": 0,
+    "max%": 86,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "virilha E": {
+    ">30%": 400,
+    ">100%": 22,
+    "max%": 196,
+    "dobras": 56,
+    "pior_q": 15
+   },
+   "virilha D": {
+    ">30%": 123,
+    ">100%": 0,
+    "max%": 73,
+    "dobras": 21,
+    "pior_q": 1
+   }
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 61,
+   "cauda_z_min_mm": 61,
+   "joelho_atras_L": "0/17",
+   "joelho_max_L": 95,
+   "coxa_flexao_max_L": 55,
+   "joelho_atras_R": "0/17",
+   "joelho_max_R": 94,
+   "coxa_flexao_max_R": 54,
+   "travados": {
+    ">30%": 58,
+    ">100%": 0,
+    "max%": 86,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "cauda": {
+    ">30%": 98,
+    ">100%": 0,
+    "max%": 86,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "virilha E": {
+    ">30%": 157,
+    ">100%": 0,
+    "max%": 82,
+    "dobras": 6,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 48,
+    ">100%": 0,
+    "max%": 63,
+    "dobras": 11,
+    "pior_q": 6
+   }
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 61,
+   "cauda_z_min_mm": 61,
+   "joelho_atras_L": "0/17",
+   "joelho_max_L": 95,
+   "coxa_flexao_max_L": 55,
+   "joelho_atras_R": "0/17",
+   "joelho_max_R": 94,
+   "coxa_flexao_max_R": 54,
+   "travados": {
+    ">30%": 110,
+    ">100%": 4,
+    "max%": 111,
+    "dobras": 39,
+    "pior_q": 15
+   },
+   "cauda": {
+    ">30%": 142,
+    ">100%": 4,
+    "max%": 111,
+    "dobras": 47,
+    "pior_q": 15
+   },
+   "virilha E": {
+    ">30%": 157,
+    ">100%": 0,
+    "max%": 82,
+    "dobras": 6,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 48,
+    ">100%": 0,
+    "max%": 63,
+    "dobras": 11,
+    "pior_q": 6
+   }
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 17,
+   "cauda_z_min_mm": 61,
+   "joelho_atras_L": "0/17",
+   "joelho_max_L": 95,
+   "coxa_flexao_max_L": 55,
+   "joelho_atras_R": "0/17",
+   "joelho_max_R": 94,
+   "coxa_flexao_max_R": 54,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 19,
+    "dobras": 0,
+    "pior_q": 5
+   },
+   "cauda": {
+    ">30%": 32,
+    ">100%": 0,
+    "max%": 41,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "virilha E": {
+    ">30%": 157,
+    ">100%": 0,
+    "max%": 82,
+    "dobras": 6,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 48,
+    ">100%": 0,
+    "max%": 63,
+    "dobras": 11,
+    "pior_q": 6
+   }
+  },
+  "etapa1": {
+   "desl15_max_mm": 61,
+   "cauda_z_min_mm": 61,
+   "joelho_atras_L": "0/17",
+   "joelho_max_L": 95,
+   "coxa_flexao_max_L": 55,
+   "joelho_atras_R": "0/17",
+   "joelho_max_R": 94,
+   "coxa_flexao_max_R": 54,
+   "travados": {
+    ">30%": 58,
+    ">100%": 0,
+    "max%": 86,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "cauda": {
+    ">30%": 91,
+    ">100%": 0,
+    "max%": 86,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "virilha E": {
+    ">30%": 400,
+    ">100%": 22,
+    "max%": 196,
+    "dobras": 56,
+    "pior_q": 15
+   },
+   "virilha D": {
+    ">30%": 123,
+    ">100%": 0,
+    "max%": 73,
+    "dobras": 21,
+    "pior_q": 1
+   }
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 61,
+   "cauda_z_min_mm": 61,
+   "joelho_atras_L": "0/17",
+   "joelho_max_L": 95,
+   "coxa_flexao_max_L": 55,
+   "joelho_atras_R": "0/17",
+   "joelho_max_R": 94,
+   "coxa_flexao_max_R": 54,
+   "travados": {
+    ">30%": 58,
+    ">100%": 0,
+    "max%": 86,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "cauda": {
+    ">30%": 91,
+    ">100%": 0,
+    "max%": 86,
+    "dobras": 0,
+    "pior_q": 0
+   },
+   "virilha E": {
+    ">30%": 400,
+    ">100%": 22,
+    "max%": 196,
+    "dobras": 56,
+    "pior_q": 15
+   },
+   "virilha D": {
+    ">30%": 123,
+    ">100%": 0,
+    "max%": 73,
+    "dobras": 21,
+    "pior_q": 1
+   }
+  }
+ },
+ "Pular": {
+  "G25": {
+   "desl15_max_mm": 55,
+   "cauda_z_min_mm": -36,
+   "joelho_atras_L": "0/37",
+   "joelho_max_L": 100,
+   "coxa_flexao_max_L": 40,
+   "joelho_atras_R": "0/37",
+   "joelho_max_R": 93,
+   "coxa_flexao_max_R": 52,
+   "travados": {
+    ">30%": 36,
+    ">100%": 0,
+    "max%": 60,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "cauda": {
+    ">30%": 77,
+    ">100%": 0,
+    "max%": 66,
+    "dobras": 0,
+    "pior_q": 30
+   },
+   "virilha E": {
+    ">30%": 361,
+    ">100%": 3,
+    "max%": 113,
+    "dobras": 43,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 200,
+    ">100%": 0,
+    "max%": 100,
+    "dobras": 2,
+    "pior_q": 7
+   }
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 55,
+   "cauda_z_min_mm": -36,
+   "joelho_atras_L": "0/37",
+   "joelho_max_L": 100,
+   "coxa_flexao_max_L": 40,
+   "joelho_atras_R": "0/37",
+   "joelho_max_R": 93,
+   "coxa_flexao_max_R": 52,
+   "travados": {
+    ">30%": 36,
+    ">100%": 0,
+    "max%": 60,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "cauda": {
+    ">30%": 88,
+    ">100%": 0,
+    "max%": 66,
+    "dobras": 0,
+    "pior_q": 30
+   },
+   "virilha E": {
+    ">30%": 118,
+    ">100%": 0,
+    "max%": 62,
+    "dobras": 0,
+    "pior_q": 8
+   },
+   "virilha D": {
+    ">30%": 96,
+    ">100%": 0,
+    "max%": 45,
+    "dobras": 0,
+    "pior_q": 8
+   }
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 55,
+   "cauda_z_min_mm": -36,
+   "joelho_atras_L": "0/37",
+   "joelho_max_L": 100,
+   "coxa_flexao_max_L": 40,
+   "joelho_atras_R": "0/37",
+   "joelho_max_R": 93,
+   "coxa_flexao_max_R": 52,
+   "travados": {
+    ">30%": 101,
+    ">100%": 0,
+    "max%": 79,
+    "dobras": 32,
+    "pior_q": 8
+   },
+   "cauda": {
+    ">30%": 144,
+    ">100%": 0,
+    "max%": 79,
+    "dobras": 38,
+    "pior_q": 8
+   },
+   "virilha E": {
+    ">30%": 118,
+    ">100%": 0,
+    "max%": 62,
+    "dobras": 0,
+    "pior_q": 8
+   },
+   "virilha D": {
+    ">30%": 96,
+    ">100%": 0,
+    "max%": 45,
+    "dobras": 0,
+    "pior_q": 8
+   }
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 32,
+   "cauda_z_min_mm": -36,
+   "joelho_atras_L": "0/37",
+   "joelho_max_L": 100,
+   "coxa_flexao_max_L": 40,
+   "joelho_atras_R": "0/37",
+   "joelho_max_R": 93,
+   "coxa_flexao_max_R": 52,
+   "travados": {
+    ">30%": 11,
+    ">100%": 0,
+    "max%": 37,
+    "dobras": 0,
+    "pior_q": 10
+   },
+   "cauda": {
+    ">30%": 54,
+    ">100%": 0,
+    "max%": 66,
+    "dobras": 0,
+    "pior_q": 30
+   },
+   "virilha E": {
+    ">30%": 118,
+    ">100%": 0,
+    "max%": 62,
+    "dobras": 0,
+    "pior_q": 8
+   },
+   "virilha D": {
+    ">30%": 96,
+    ">100%": 0,
+    "max%": 45,
+    "dobras": 0,
+    "pior_q": 8
+   }
+  },
+  "etapa1": {
+   "desl15_max_mm": 55,
+   "cauda_z_min_mm": -36,
+   "joelho_atras_L": "0/37",
+   "joelho_max_L": 100,
+   "coxa_flexao_max_L": 40,
+   "joelho_atras_R": "0/37",
+   "joelho_max_R": 93,
+   "coxa_flexao_max_R": 52,
+   "travados": {
+    ">30%": 36,
+    ">100%": 0,
+    "max%": 60,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "cauda": {
+    ">30%": 77,
+    ">100%": 0,
+    "max%": 66,
+    "dobras": 0,
+    "pior_q": 30
+   },
+   "virilha E": {
+    ">30%": 361,
+    ">100%": 3,
+    "max%": 113,
+    "dobras": 43,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 200,
+    ">100%": 0,
+    "max%": 100,
+    "dobras": 2,
+    "pior_q": 7
+   }
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 55,
+   "cauda_z_min_mm": -36,
+   "joelho_atras_L": "0/37",
+   "joelho_max_L": 100,
+   "coxa_flexao_max_L": 40,
+   "joelho_atras_R": "0/37",
+   "joelho_max_R": 93,
+   "coxa_flexao_max_R": 52,
+   "travados": {
+    ">30%": 36,
+    ">100%": 0,
+    "max%": 60,
+    "dobras": 0,
+    "pior_q": 7
+   },
+   "cauda": {
+    ">30%": 77,
+    ">100%": 0,
+    "max%": 66,
+    "dobras": 0,
+    "pior_q": 30
+   },
+   "virilha E": {
+    ">30%": 361,
+    ">100%": 3,
+    "max%": 113,
+    "dobras": 43,
+    "pior_q": 7
+   },
+   "virilha D": {
+    ">30%": 200,
+    ">100%": 0,
+    "max%": 100,
+    "dobras": 2,
+    "pior_q": 7
+   }
+  }
+ },
+ "KQ_Parado": {
+  "G25": {
+   "desl15_max_mm": 7,
+   "cauda_z_min_mm": 198,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 25,
+   "coxa_flexao_max_L": 12,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 22,
+   "coxa_flexao_max_R": 20,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "cauda": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "virilha E": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 14,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "virilha D": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 14
+   }
+  },
+  "sim_so_virilha": {
+   "desl15_max_mm": 7,
+   "cauda_z_min_mm": 198,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 25,
+   "coxa_flexao_max_L": 12,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 22,
+   "coxa_flexao_max_R": 20,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "cauda": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "virilha E": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 7,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 6,
+    "dobras": 0,
+    "pior_q": 13
+   }
+  },
+  "sim_pesos_15_travados": {
+   "desl15_max_mm": 7,
+   "cauda_z_min_mm": 198,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 25,
+   "coxa_flexao_max_L": 12,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 22,
+   "coxa_flexao_max_R": 20,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 12,
+    "dobras": 0,
+    "pior_q": 47
+   },
+   "cauda": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 12,
+    "dobras": 0,
+    "pior_q": 47
+   },
+   "virilha E": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 7,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 6,
+    "dobras": 0,
+    "pior_q": 13
+   }
+  },
+  "sim_pesos_15_livres": {
+   "desl15_max_mm": 1,
+   "cauda_z_min_mm": 198,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 25,
+   "coxa_flexao_max_L": 12,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 22,
+   "coxa_flexao_max_R": 20,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 1,
+    "dobras": 0,
+    "pior_q": 4
+   },
+   "cauda": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 4,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "virilha E": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 7,
+    "dobras": 0,
+    "pior_q": 14
+   },
+   "virilha D": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 6,
+    "dobras": 0,
+    "pior_q": 13
+   }
+  },
+  "etapa1": {
+   "desl15_max_mm": 7,
+   "cauda_z_min_mm": 198,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 25,
+   "coxa_flexao_max_L": 12,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 22,
+   "coxa_flexao_max_R": 20,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "cauda": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "virilha E": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 14,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "virilha D": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 14
+   }
+  },
+  "sim_bacia_para_tras": {
+   "desl15_max_mm": 7,
+   "cauda_z_min_mm": 198,
+   "joelho_atras_L": "0/61",
+   "joelho_max_L": 25,
+   "coxa_flexao_max_L": 12,
+   "joelho_atras_R": "0/61",
+   "joelho_max_R": 22,
+   "coxa_flexao_max_R": 20,
+   "travados": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "cauda": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "virilha E": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 14,
+    "dobras": 0,
+    "pior_q": 15
+   },
+   "virilha D": {
+    ">30%": 0,
+    ">100%": 0,
+    "max%": 11,
+    "dobras": 0,
+    "pior_q": 14
+   }
+  }
+ },
+ "transicoes_mm (fim -> começo, pernas / corpo todo)": {
+  "KQ_Parado -> KQ_Sentar": {
+   "G25": [
+    0,
+    75
+   ],
+   "e1": [
+    0,
+    75
+   ],
+   "C": [
+    0,
+    75
+   ],
+   "CDt": [
+    0,
+    75
+   ],
+   "CDl": [
+    0,
+    75
+   ]
+  },
+  "KQ_Sentar -> KQ_Sentado": {
+   "G25": [
+    146,
+    196
+   ],
+   "e1": [
+    147,
+    196
+   ],
+   "C": [
+    147,
+    196
+   ],
+   "CDt": [
+    147,
+    196
+   ],
+   "CDl": [
+    147,
+    196
+   ]
+  },
+  "KQ_Sentado -> KQ_Sentado": {
+   "G25": [
+    0,
+    0
+   ],
+   "e1": [
+    0,
+    0
+   ],
+   "C": [
+    0,
+    0
+   ],
+   "CDt": [
+    0,
+    0
+   ],
+   "CDl": [
+    0,
+    0
+   ]
+  },
+  "KQ_Sentado -> KQ_Levantar": {
+   "G25": [
+    2,
+    25
+   ],
+   "e1": [
+    2,
+    25
+   ],
+   "C": [
+    2,
+    25
+   ],
+   "CDt": [
+    2,
+    25
+   ],
+   "CDl": [
+    2,
+    25
+   ]
+  },
+  "KQ_Levantar -> KQ_Parado": {
+   "G25": [
+    139,
+    196
+   ],
+   "e1": [
+    139,
+    196
+   ],
+   "C": [
+    139,
+    196
+   ],
+   "CDt": [
+    139,
+    196
+   ],
+   "CDl": [
+    139,
+    196
+   ]
+  },
+  "KQ_No_Ar -> KQ_No_Ar": {
+   "G25": [
+    0,
+    6
+   ],
+   "e1": [
+    0,
+    6
+   ],
+   "C": [
+    0,
+    6
+   ],
+   "CDt": [
+    0,
+    6
+   ],
+   "CDl": [
+    0,
+    6
+   ]
+  },
+  "KQ_No_Ar -> KQ_Pousar": {
+   "G25": [
+    314,
+    314
+   ],
+   "e1": [
+    298,
+    298
+   ],
+   "C": [
+    298,
+    298
+   ],
+   "CDt": [
+    298,
+    298
+   ],
+   "CDl": [
+    298,
+    298
+   ]
+  },
+  "KQ_Pousar -> KQ_Parado": {
+   "G25": [
+    30,
+    84
+   ],
+   "e1": [
+    30,
+    84
+   ],
+   "C": [
+    30,
+    84
+   ],
+   "CDt": [
+    30,
+    84
+   ],
+   "CDl": [
+    30,
+    84
+   ]
+  },
+  "KQ_Andar -> KQ_Andar": {
+   "G25": [
+    20,
+    20
+   ],
+   "e1": [
+    20,
+    20
+   ],
+   "C": [
+    20,
+    20
+   ],
+   "CDt": [
+    20,
+    20
+   ],
+   "CDl": [
+    20,
+    20
+   ]
+  },
+  "KQ_Trotar -> KQ_Trotar": {
+   "G25": [
+    20,
+    20
+   ],
+   "e1": [
+    19,
+    19
+   ],
+   "C": [
+    19,
+    19
+   ],
+   "CDt": [
+    19,
+    19
+   ],
+   "CDl": [
+    19,
+    19
+   ]
+  },
+  "KQ_Dancar -> KQ_Dancar": {
+   "G25": [
+    61,
+    61
+   ],
+   "e1": [
+    47,
+    47
+   ],
+   "C": [
+    47,
+    47
+   ],
+   "CDt": [
+    47,
+    47
+   ],
+   "CDl": [
+    47,
+    47
+   ]
+  },
+  "KQ_Parado -> KQ_Andar": {
+   "G25": [
+    196,
+    196
+   ],
+   "e1": [
+    196,
+    196
+   ],
+   "C": [
+    196,
+    196
+   ],
+   "CDt": [
+    196,
+    196
+   ],
+   "CDl": [
+    196,
+    196
+   ]
+  },
+  "KQ_Andar -> KQ_Trotar": {
+   "G25": [
+    484,
+    546
+   ],
+   "e1": [
+    484,
+    546
+   ],
+   "C": [
+    484,
+    546
+   ],
+   "CDt": [
+    484,
+    546
+   ],
+   "CDl": [
+    484,
+    546
+   ]
+  }
+ },
+ "maior diferença de osso nas outras 35 ações": {
+  "G25": 0.0,
+  "sim_so_virilha": 0.0,
+  "sim_pesos_15_travados": 0.0,
+  "sim_pesos_15_livres": 0.0,
+  "etapa1": 0.0,
+  "sim_bacia_para_tras": 0.0
+ }
+}

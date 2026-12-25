@@ -1,0 +1,32 @@
+{
+ "vertices_corrigidos": 247,
+ "RF": 0.24,
+ "LAMBDA": 0.2,
+ "calibrada_a_graus": 40,
+ "deslocamento_shape_key_100%": {
+  "frente": {
+   "max_mm": 17.6,
+   "p95_mm": 13.1
+  },
+  "tras": {
+   "max_mm": 15.9,
+   "p95_mm": 10.3
+  },
+  "lado_E": {
+   "max_mm": 13.7,
+   "p95_mm": 8.7
+  },
+  "lado_D": {
+   "max_mm": 10.7,
+   "p95_mm": 7.3
+  },
+  "giro_E": {
+   "max_mm": 23.3,
+   "p95_mm": 20.3
+  },
+  "giro_D": {
+   "max_mm": 24.1,
+   "p95_mm": 21.1
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "sha256_novo": "75f434b5b959abb9789e986afee46b559567147b9eaa80d76d1a12fe3fb2bfec",
+ "sha256_antigo": "87a9e26dceb6f133e90544cad0dcd3cb3b23e53c6f1441504c6e27bc7329ca7e",
+ "nos_iguais": true,
+ "repouso_igual": true,
+ "ossos": 111,
+ "inverse_bind_igual": true,
+ "shape_keys": [
+  "Corr_cabeca_frente",
+  "Corr_cabeca_tras",
+  "Corr_cabeca_lado_E",
+  "Corr_cabeca_lado_D",
+  "Corr_cabeca_giro_E",
+  "Corr_cabeca_giro_D"
+ ],
+ "alvos_por_primitiva": [
+  6
+ ],
+ "pesos_iniciais": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "POSITION_igual": true,
+ "NORMAL_igual": true,
+ "TEXCOORD_0_igual": true,
+ "JOINTS_0_igual": true,
+ "WEIGHTS_0_igual": true,
+ "triangulos_iguais": true,
+ "materiais_iguais": true,
+ "deslocamento_max_mm_por_shape_key": {
+  "Corr_cabeca_frente": 13.17,
+  "Corr_cabeca_tras": 11.92,
+  "Corr_cabeca_lado_E": 10.31,
+  "Corr_cabeca_lado_D": 8.06,
+  "Corr_cabeca_giro_E": 17.47,
+  "Corr_cabeca_giro_D": 18.07
+ },
+ "animacoes": 43,
+ "mesmas_animacoes": true,
+ "canais_de_ossos_comparados": 14319,
+ "canais_de_ossos_diferentes": 0,
+ "trilhas_de_shape_keys": 43,
+ "trilhas_x_blender_erro_max": 1.3786527852666097e-07,
+ "trilhas_pior": "O_Agachar"
+}

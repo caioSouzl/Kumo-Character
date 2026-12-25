@@ -1,0 +1,37 @@
+{
+ "modo": "B",
+ "vertices_mudados": 60,
+ "so_chest_neck_head_mudaram": true,
+ "cauda_igual": true,
+ "soma_min_max": [
+  0.9999,
+  1.0007
+ ],
+ "max_ossos": 4,
+ "vazamento_head": {
+  "abaixo_do_pescoco_z<1.06": {
+   "original": 28,
+   "e1e4a": 0,
+   "depois": 0
+  },
+  "no_tronco_z<1.00": 0,
+  "em_vertices_com_ombro": 200
+ },
+ "garganta_14": {
+  "chest": {
+   "original": 0.337,
+   "e1e4a": 0.461,
+   "depois": 0.36
+  },
+  "neck": {
+   "original": 0.349,
+   "e1e4a": 0.355,
+   "depois": 0.456
+  },
+  "head": {
+   "original": 0.154,
+   "e1e4a": 0.024,
+   "depois": 0.024
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "casos": {
+  "uso_normal": {
+   "esperado": "grava",
+   "passou": true,
+   "mensagem": "PILOTO_OK 147",
+   "o que mudou na pasta": [
+    "nova.blend",
+    "novo.json"
+   ]
+  },
+  "uso_normal_com_desvio": {
+   "esperado": "grava",
+   "passou": true,
+   "mensagem": "PILOTO_OK 147",
+   "o que mudou na pasta": [
+    "nova.blend",
+    "novo.json"
+   ]
+  },
+  "saida_e_a_base": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: base.blend já existe; este script nunca grava por cima",
+   "o que mudou na pasta": []
+  },
+  "saida_ja_existe": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: vizinho.blend já existe; este script nunca grava por cima",
+   "o que mudou na pasta": []
+  },
+  "saida_e_atalho_da_base": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: atalho.blend já existe; este script nunca grava por cima",
+   "o que mudou na pasta": []
+  },
+  "saida_e_atalho_quebrado": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: quebrado.blend já existe; este script nunca grava por cima",
+   "o que mudou na pasta": []
+  },
+  "saida_desvia_por_pasta_que_nao_existe": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: nada/../base.blend já existe; este script nunca grava por cima",
+   "o que mudou na pasta": []
+  },
+  "saida_desvia_por_pasta_com_atalho": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: pasta_atalho/base.blend já existe; este script nunca grava por cima",
+   "o que mudou na pasta": []
+  },
+  "saida_com_barra_dupla": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: /base.blend já existe; este script nunca grava por cima",
+   "o que mudou na pasta": []
+  },
+  "saida_em_pasta_que_nao_existe": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: a pasta de nada/nova.blend não existe",
+   "o que mudou na pasta": []
+  },
+  "registro_json_ja_existe": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: registro.json já existe; este script nunca grava por cima",
+   "o que mudou na pasta": []
+  },
+  "registro_desvia_para_json_que_existe": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: nada/../registro.json já existe; este script nunca grava por cima",
+   "o que mudou na pasta": []
+  },
+  "registro_e_um_blend": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: vizinho.blend precisa terminar em .json",
+   "o que mudou na pasta": []
+  },
+  "osso_extra_em_antes": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: osso não autorizado na pose: ['upper_arm.L']",
+   "o que mudou na pasta": []
+  },
+  "osso_extra_em_depois": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: osso não autorizado na pose: ['head']",
+   "o que mudou na pasta": []
+  },
+  "curva_de_outra_acao_muda": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: mudou curva fora do autorizado: [('Parado', 'OBKumo_Rig', 'pose.bones[\"root\"].location', 0)]",
+   "o que mudou na pasta": []
+  },
+  "base_muda_no_disco": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: o arquivo de base mudou no disco",
+   "o que mudou na pasta": [
+    "base.blend"
+   ]
+  },
+  "saida_aparece_no_meio": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: nova.blend já existe; este script nunca grava por cima",
+   "o que mudou na pasta": [
+    "nova.blend"
+   ]
+  }
+ },
+ "passaram": 18,
+ "total": 18,
+ "base de verdade intacta": true
+}

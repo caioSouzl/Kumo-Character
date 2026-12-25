@@ -1,0 +1,163 @@
+{
+ "sobre": "livre_abaixo = primeiro teste (5 em 5 graus) com menos de 85% do volume ou mais de 15 mm para dentro; defeito_em = menos de 70% ou mais de 40 mm; null = não aconteceu até o fim do teste",
+ "limites": {
+  "joelho.E|coxa à frente 0": {
+   "livre_abaixo": 45,
+   "defeito_em": 70
+  },
+  "joelho.E|coxa à frente 30": {
+   "livre_abaixo": 45,
+   "defeito_em": 70
+  },
+  "joelho.E|coxa à frente 60": {
+   "livre_abaixo": 45,
+   "defeito_em": 70
+  },
+  "joelho.E|coxa à frente 80": {
+   "livre_abaixo": 0,
+   "defeito_em": 70
+  },
+  "coxa à frente.E|tronco à frente 0": {
+   "livre_abaixo": 65,
+   "defeito_em": 90
+  },
+  "coxa à frente.E|tronco à frente 15": {
+   "livre_abaixo": 70,
+   "defeito_em": 90
+  },
+  "coxa à frente.E|tronco à frente 30": {
+   "livre_abaixo": 70,
+   "defeito_em": 85
+  },
+  "cotovelo.E|braço caído": {
+   "livre_abaixo": 55,
+   "defeito_em": 85
+  },
+  "cotovelo.E|braço 45 para o lado": {
+   "livre_abaixo": 55,
+   "defeito_em": 85
+  },
+  "cotovelo.E|braço 90 para o lado": {
+   "livre_abaixo": 55,
+   "defeito_em": 85
+  },
+  "cotovelo.E|braço 45 à frente": {
+   "livre_abaixo": 55,
+   "defeito_em": 85
+  },
+  "cotovelo.E|braço 90 à frente": {
+   "livre_abaixo": 45,
+   "defeito_em": 50
+  },
+  "joelho.D|coxa à frente 0": {
+   "livre_abaixo": 25,
+   "defeito_em": 45
+  },
+  "joelho.D|coxa à frente 30": {
+   "livre_abaixo": 25,
+   "defeito_em": 45
+  },
+  "joelho.D|coxa à frente 60": {
+   "livre_abaixo": 25,
+   "defeito_em": 45
+  },
+  "joelho.D|coxa à frente 80": {
+   "livre_abaixo": 0,
+   "defeito_em": 45
+  },
+  "coxa à frente.D|tronco à frente 0": {
+   "livre_abaixo": 80,
+   "defeito_em": 90
+  },
+  "coxa à frente.D|tronco à frente 15": {
+   "livre_abaixo": 80,
+   "defeito_em": 100
+  },
+  "coxa à frente.D|tronco à frente 30": {
+   "livre_abaixo": 85,
+   "defeito_em": 105
+  },
+  "cotovelo.D|braço caído": {
+   "livre_abaixo": 65,
+   "defeito_em": 90
+  },
+  "cotovelo.D|braço 45 para o lado": {
+   "livre_abaixo": 65,
+   "defeito_em": 90
+  },
+  "cotovelo.D|braço 90 para o lado": {
+   "livre_abaixo": 55,
+   "defeito_em": 70
+  },
+  "cotovelo.D|braço 45 à frente": {
+   "livre_abaixo": 65,
+   "defeito_em": 90
+  },
+  "cotovelo.D|braço 90 à frente": {
+   "livre_abaixo": 60,
+   "defeito_em": 80
+  }
+ },
+ "puxa_a_vizinha_60_graus": {
+  "ombro.E": {
+   "vizinha": "tronco",
+   "area_que_se_move_pct": 3,
+   "alcance_cm": 13,
+   "maior_mm": 37
+  },
+  "cotovelo.E": {
+   "vizinha": "braco.E",
+   "area_que_se_move_pct": 37,
+   "alcance_cm": 10,
+   "maior_mm": 36
+  },
+  "quadril.E": {
+   "vizinha": "tronco",
+   "area_que_se_move_pct": 15,
+   "alcance_cm": 31,
+   "maior_mm": 61
+  },
+  "joelho.E": {
+   "vizinha": "coxa.E",
+   "area_que_se_move_pct": 74,
+   "alcance_cm": 18,
+   "maior_mm": 51
+  },
+  "tornozelo.E": {
+   "vizinha": "canela.E",
+   "area_que_se_move_pct": 41,
+   "alcance_cm": 19,
+   "maior_mm": 59
+  },
+  "ombro.D": {
+   "vizinha": "tronco",
+   "area_que_se_move_pct": 4,
+   "alcance_cm": 22,
+   "maior_mm": 52
+  },
+  "cotovelo.D": {
+   "vizinha": "braco.D",
+   "area_que_se_move_pct": 38,
+   "alcance_cm": 17,
+   "maior_mm": 41
+  },
+  "quadril.D": {
+   "vizinha": "tronco",
+   "area_que_se_move_pct": 8,
+   "alcance_cm": 25,
+   "maior_mm": 48
+  },
+  "joelho.D": {
+   "vizinha": "coxa.D",
+   "area_que_se_move_pct": 69,
+   "alcance_cm": 21,
+   "maior_mm": 64
+  },
+  "tornozelo.D": {
+   "vizinha": "canela.D",
+   "area_que_se_move_pct": 49,
+   "alcance_cm": 21,
+   "maior_mm": 84
+  }
+ }
+}

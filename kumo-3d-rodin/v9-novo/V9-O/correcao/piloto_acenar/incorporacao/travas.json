@@ -1,0 +1,47 @@
+{
+ "casos": {
+  "uso_normal": {
+   "esperado": "grava",
+   "passou": true,
+   "mensagem": "INCORPORAR_OK 32 curvas 6eb22982257fb59bd491c80fd5915682"
+  },
+  "saida_e_o_oficial": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: base.blend já existe; este script nunca grava por cima"
+  },
+  "saida_desvia_para_o_oficial": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: nada/../base.blend já existe; este script nunca grava por cima"
+  },
+  "registro_ja_existe": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: existe.json já existe; este script nunca grava por cima"
+  },
+  "muda_a_coluna": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: a diferença passa dos ossos dos braços: ['pose.bones[\"spine\"].rotation_quaternion|0']"
+  },
+  "muda_o_tempo": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: tempos ou tipo das chaves diferentes em pose.bones[\"hand.R\"].rotation_quaternion|0"
+  },
+  "falta_uma_curva": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: a ação não tem as mesmas curvas nos dois arquivos"
+  },
+  "outro_repouso": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: o repouso dos ossos não é igual nos dois arquivos"
+  }
+ },
+ "passaram": 8,
+ "total": 8,
+ "oficial intacto": true
+}

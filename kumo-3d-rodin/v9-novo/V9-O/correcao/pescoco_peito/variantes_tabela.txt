@@ -1,0 +1,102 @@
+--- 16° livre: arestas >30% por região (soma das 6 poses) | max estica % | vazamento z<1.02 mm
+orig        base_fr=  0 base_tr=  4 base_la=  1 gargant=  0 nuca=  2 costas_=  0 | tot=  7 max= 42.9 | vaz1.02=  5.5 vaz0.96= 0.0
+e1e5        base_fr=  1 base_tr=  5 base_la=  1 gargant=  3 nuca= 28 costas_=  0 | tot= 38 max= 70.3 | vaz1.02=  0.6 vaz0.96= 0.0
+w_a_1.02    base_fr=  2 base_tr= 36 base_la=  2 gargant=  2 nuca=  1 costas_=  0 | tot= 43 max= 51.9 | vaz1.02=  0.6 vaz0.96= 0.0
+w_a_0.98    base_fr=  2 base_tr= 32 base_la=  1 gargant=  2 nuca=  0 costas_=  0 | tot= 37 max=105.5 | vaz1.02=  6.9 vaz0.96= 0.0
+w_a_0.94    base_fr=  2 base_tr= 39 base_la=  1 gargant=  2 nuca=  0 costas_=  0 | tot= 44 max=190.9 | vaz1.02= 18.5 vaz0.96= 0.2
+w_b_1.02    base_fr=  2 base_tr= 53 base_la= 21 gargant=  3 nuca=  2 costas_=  0 | tot= 81 max= 62.9 | vaz1.02=  0.6 vaz0.96= 0.0
+w_b_0.98    base_fr=  2 base_tr= 51 base_la= 25 gargant=  2 nuca=  0 costas_=  0 | tot= 80 max=105.5 | vaz1.02=  6.9 vaz0.96= 0.0
+w_b_0.94    base_fr=  2 base_tr= 64 base_la= 35 gargant=  2 nuca=  0 costas_=  0 | tot=103 max=190.9 | vaz1.02= 18.5 vaz0.96= 0.2
+h_1.03_0.20 base_fr=  0 base_tr=  1 base_la=  1 gargant=  0 nuca=  3 costas_=  0 | tot=  5 max= 42.6 | vaz1.02=  0.6 vaz0.96= 0.0
+hc_1.06_0.20 base_fr=  0 base_tr=  1 base_la=  1 gargant=  0 nuca=  4 costas_=  0 | tot=  6 max= 43.6 | vaz1.02=  0.6 vaz0.96= 0.0
+hc_1.03_0.20 base_fr=  0 base_tr=  1 base_la=  1 gargant=  0 nuca=  3 costas_=  0 | tot=  5 max= 42.6 | vaz1.02=  0.6 vaz0.96= 0.0
+hc_1.00_0.20 base_fr=  0 base_tr=  1 base_la=  0 gargant=  0 nuca=  3 costas_=  0 | tot=  4 max= 42.3 | vaz1.02=  1.2 vaz0.96= 0.0
+p_0.05_0    base_fr= 10 base_tr=  0 base_la=  0 gargant= 26 nuca= 14 costas_=  0 | tot= 50 max= 70.3 | vaz1.02=  0.8 vaz0.96= 0.0
+p_0.08_0    base_fr= 12 base_tr=  0 base_la=  0 gargant= 35 nuca=  4 costas_=  0 | tot= 51 max= 70.3 | vaz1.02=  0.9 vaz0.96= 0.0
+p_0_-0.04   base_fr=  3 base_tr=  6 base_la=  1 gargant=  7 nuca= 36 costas_=  0 | tot= 53 max= 91.1 | vaz1.02=  0.6 vaz0.96= 0.0
+p_0_0.03    base_fr=  1 base_tr=  5 base_la=  1 gargant=  2 nuca= 22 costas_=  0 | tot= 31 max= 63.5 | vaz1.02=  0.6 vaz0.96= 0.0
+--- 16° estabilizada: arestas >30% por região (soma das 6 poses) | max estica % | vazamento z<1.02 mm
+orig        base_fr=  0 base_tr=  0 base_la=  0 gargant=  0 nuca=  0 costas_=  0 | tot=  0 max= 28.4 | vaz1.02=  2.1 vaz0.96= 0.0
+e1e5        base_fr=  0 base_tr=  5 base_la=  1 gargant=  1 nuca= 20 costas_=  0 | tot= 27 max= 67.2 | vaz1.02=  0.6 vaz0.96= 0.0
+w_a_1.02    base_fr=  1 base_tr= 33 base_la=  1 gargant=  1 nuca=  0 costas_=  0 | tot= 36 max= 51.1 | vaz1.02=  0.6 vaz0.96= 0.0
+w_a_0.98    base_fr=  1 base_tr= 31 base_la=  0 gargant=  1 nuca=  0 costas_=  0 | tot= 33 max=105.5 | vaz1.02=  6.9 vaz0.96= 0.0
+w_a_0.94    base_fr=  1 base_tr= 39 base_la=  0 gargant=  1 nuca=  0 costas_=  0 | tot= 41 max=190.9 | vaz1.02= 18.5 vaz0.96= 0.2
+w_b_1.02    base_fr=  1 base_tr= 51 base_la= 21 gargant=  1 nuca=  1 costas_=  0 | tot= 75 max= 62.7 | vaz1.02=  0.6 vaz0.96= 0.0
+w_b_0.98    base_fr=  1 base_tr= 49 base_la= 25 gargant=  1 nuca=  0 costas_=  0 | tot= 76 max=105.5 | vaz1.02=  6.9 vaz0.96= 0.0
+w_b_0.94    base_fr=  1 base_tr= 64 base_la= 34 gargant=  1 nuca=  0 costas_=  0 | tot=100 max=190.9 | vaz1.02= 18.5 vaz0.96= 0.2
+h_1.03_0.20 base_fr=  0 base_tr=  1 base_la=  0 gargant=  0 nuca=  1 costas_=  0 | tot=  2 max= 31.4 | vaz1.02=  0.6 vaz0.96= 0.0
+hc_1.06_0.20 base_fr=  0 base_tr=  1 base_la=  0 gargant=  0 nuca=  1 costas_=  0 | tot=  2 max= 32.1 | vaz1.02=  0.6 vaz0.96= 0.0
+hc_1.03_0.20 base_fr=  0 base_tr=  1 base_la=  0 gargant=  0 nuca=  1 costas_=  0 | tot=  2 max= 31.4 | vaz1.02=  0.6 vaz0.96= 0.0
+hc_1.00_0.20 base_fr=  0 base_tr=  1 base_la=  0 gargant=  0 nuca=  1 costas_=  0 | tot=  2 max= 31.2 | vaz1.02=  1.2 vaz0.96= 0.0
+p_0.05_0    base_fr=  8 base_tr=  0 base_la=  0 gargant= 18 nuca= 11 costas_=  0 | tot= 37 max= 67.2 | vaz1.02=  0.8 vaz0.96= 0.0
+p_0.08_0    base_fr= 11 base_tr=  0 base_la=  0 gargant= 28 nuca=  3 costas_=  0 | tot= 42 max= 67.2 | vaz1.02=  0.9 vaz0.96= 0.0
+p_0_-0.04   base_fr=  2 base_tr=  6 base_la=  1 gargant=  5 nuca= 28 costas_=  0 | tot= 42 max= 88.5 | vaz1.02=  0.6 vaz0.96= 0.0
+p_0_0.03    base_fr=  0 base_tr=  5 base_la=  1 gargant=  1 nuca= 13 costas_=  0 | tot= 20 max= 57.5 | vaz1.02=  0.6 vaz0.96= 0.0
+--- 24° livre: arestas >30% por região (soma das 6 poses) | max estica % | vazamento z<1.02 mm
+orig        base_fr=  1 base_tr= 11 base_la=  1 gargant=  1 nuca= 14 costas_=  0 | tot= 28 max= 64.4 | vaz1.02=  8.2 vaz0.96= 0.0
+e1e5        base_fr=  6 base_tr= 14 base_la=  2 gargant= 15 nuca= 55 costas_=  0 | tot= 92 max=104.3 | vaz1.02=  0.9 vaz0.96= 0.0
+w_a_1.02    base_fr=  9 base_tr= 68 base_la=  3 gargant= 12 nuca=  8 costas_=  0 | tot=100 max= 78.3 | vaz1.02=  0.9 vaz0.96= 0.0
+w_a_0.98    base_fr=  8 base_tr= 88 base_la=  3 gargant= 10 nuca=  5 costas_=  0 | tot=114 max=158.3 | vaz1.02= 10.3 vaz0.96= 0.0
+w_a_0.94    base_fr=  8 base_tr= 70 base_la=  3 gargant=  7 nuca=  5 costas_=  0 | tot= 93 max=286.1 | vaz1.02= 27.6 vaz0.96= 0.3
+w_b_1.02    base_fr= 10 base_tr=105 base_la= 53 gargant= 14 nuca= 11 costas_=  0 | tot=193 max= 96.0 | vaz1.02=  0.9 vaz0.96= 0.0
+w_b_0.98    base_fr= 10 base_tr=137 base_la= 62 gargant= 12 nuca=  1 costas_=  0 | tot=222 max=158.3 | vaz1.02= 10.3 vaz0.96= 0.0
+w_b_0.94    base_fr= 10 base_tr=117 base_la= 81 gargant=  8 nuca=  0 costas_=  0 | tot=216 max=286.1 | vaz1.02= 27.6 vaz0.96= 0.3
+h_1.03_0.20 base_fr=  4 base_tr= 13 base_la=  1 gargant=  7 nuca= 19 costas_=  0 | tot= 44 max= 64.9 | vaz1.02=  0.9 vaz0.96= 0.0
+hc_1.06_0.20 base_fr=  4 base_tr= 12 base_la=  1 gargant=  7 nuca= 24 costas_=  0 | tot= 48 max= 66.5 | vaz1.02=  0.9 vaz0.96= 0.0
+hc_1.03_0.20 base_fr=  4 base_tr= 13 base_la=  1 gargant=  7 nuca= 19 costas_=  0 | tot= 44 max= 64.9 | vaz1.02=  0.9 vaz0.96= 0.0
+hc_1.00_0.20 base_fr=  4 base_tr= 11 base_la=  1 gargant=  7 nuca= 18 costas_=  0 | tot= 41 max= 64.4 | vaz1.02=  1.8 vaz0.96= 0.0
+p_0.05_0    base_fr= 15 base_tr=  6 base_la=  0 gargant= 48 nuca= 42 costas_=  0 | tot=111 max=104.3 | vaz1.02=  1.1 vaz0.96= 0.0
+p_0.08_0    base_fr= 16 base_tr=  2 base_la=  0 gargant= 65 nuca= 21 costas_=  0 | tot=104 max=104.3 | vaz1.02=  1.3 vaz0.96= 0.0
+p_0_-0.04   base_fr=  9 base_tr= 18 base_la=  2 gargant= 26 nuca= 68 costas_=  0 | tot=123 max=135.8 | vaz1.02=  0.9 vaz0.96= 0.0
+p_0_0.03    base_fr=  5 base_tr= 12 base_la=  2 gargant= 13 nuca= 52 costas_=  0 | tot= 84 max= 94.6 | vaz1.02=  0.9 vaz0.96= 0.0
+--- 24° estabilizada: arestas >30% por região (soma das 6 poses) | max estica % | vazamento z<1.02 mm
+orig        base_fr=  0 base_tr=  4 base_la=  1 gargant=  0 nuca=  2 costas_=  0 | tot=  7 max= 42.0 | vaz1.02=  3.1 vaz0.96= 0.0
+e1e5        base_fr=  4 base_tr= 11 base_la=  2 gargant=  9 nuca= 42 costas_=  0 | tot= 68 max= 99.2 | vaz1.02=  0.9 vaz0.96= 0.0
+w_a_1.02    base_fr=  8 base_tr= 64 base_la=  3 gargant=  7 nuca=  7 costas_=  0 | tot= 89 max= 76.9 | vaz1.02=  0.9 vaz0.96= 0.0
+w_a_0.98    base_fr=  6 base_tr= 85 base_la=  3 gargant=  5 nuca=  4 costas_=  0 | tot=103 max=158.3 | vaz1.02= 10.3 vaz0.96= 0.0
+w_a_0.94    base_fr=  7 base_tr= 70 base_la=  3 gargant=  4 nuca=  4 costas_=  0 | tot= 88 max=286.1 | vaz1.02= 27.6 vaz0.96= 0.3
+w_b_1.02    base_fr=  8 base_tr=100 base_la= 51 gargant=  8 nuca= 10 costas_=  0 | tot=177 max= 95.7 | vaz1.02=  0.9 vaz0.96= 0.0
+w_b_0.98    base_fr=  7 base_tr=132 base_la= 58 gargant=  5 nuca=  3 costas_=  0 | tot=205 max=158.3 | vaz1.02= 10.3 vaz0.96= 0.0
+w_b_0.94    base_fr=  9 base_tr=116 base_la= 80 gargant=  5 nuca=  2 costas_=  0 | tot=212 max=286.1 | vaz1.02= 27.6 vaz0.96= 0.3
+h_1.03_0.20 base_fr=  3 base_tr= 10 base_la=  1 gargant=  3 nuca=  5 costas_=  0 | tot= 22 max= 47.1 | vaz1.02=  0.9 vaz0.96= 0.0
+hc_1.06_0.20 base_fr=  3 base_tr= 12 base_la=  1 gargant=  3 nuca=  8 costas_=  0 | tot= 27 max= 47.0 | vaz1.02=  0.9 vaz0.96= 0.0
+hc_1.03_0.20 base_fr=  3 base_tr= 10 base_la=  1 gargant=  3 nuca=  5 costas_=  0 | tot= 22 max= 47.1 | vaz1.02=  0.9 vaz0.96= 0.0
+hc_1.00_0.20 base_fr=  3 base_tr= 10 base_la=  1 gargant=  3 nuca=  5 costas_=  0 | tot= 22 max= 47.2 | vaz1.02=  1.8 vaz0.96= 0.0
+p_0.05_0    base_fr= 14 base_tr=  6 base_la=  0 gargant= 44 nuca= 36 costas_=  0 | tot=100 max= 99.2 | vaz1.02=  1.1 vaz0.96= 0.0
+p_0.08_0    base_fr= 16 base_tr=  0 base_la=  0 gargant= 61 nuca= 23 costas_=  0 | tot=100 max= 99.2 | vaz1.02=  1.3 vaz0.96= 0.0
+p_0_-0.04   base_fr=  5 base_tr= 16 base_la=  2 gargant= 18 nuca= 53 costas_=  0 | tot= 94 max=131.4 | vaz1.02=  0.9 vaz0.96= 0.0
+p_0_0.03    base_fr=  2 base_tr= 11 base_la=  2 gargant=  5 nuca= 33 costas_=  0 | tot= 53 max= 85.2 | vaz1.02=  0.9 vaz0.96= 0.0
+--- 42° livre: arestas >30% por região (soma das 6 poses) | max estica % | vazamento z<1.02 mm
+orig        base_fr= 13 base_tr= 45 base_la=  8 gargant= 20 nuca= 50 costas_=  0 | tot=136 max=110.9 | vaz1.02= 14.2 vaz0.96= 0.0
+e1e5        base_fr= 16 base_tr= 49 base_la=  3 gargant= 42 nuca=110 costas_=  0 | tot=220 max=177.0 | vaz1.02=  1.6 vaz0.96= 0.0
+w_a_1.02    base_fr= 22 base_tr=156 base_la= 28 gargant= 34 nuca= 43 costas_=  0 | tot=283 max=135.9 | vaz1.02=  1.6 vaz0.96= 0.0
+w_a_0.98    base_fr= 27 base_tr=168 base_la= 26 gargant= 30 nuca= 35 costas_=  0 | tot=286 max=273.0 | vaz1.02= 17.7 vaz0.96= 0.0
+w_a_0.94    base_fr= 30 base_tr=160 base_la= 26 gargant= 29 nuca= 33 costas_=  0 | tot=278 max=493.4 | vaz1.02= 47.5 vaz0.96= 0.5
+w_b_1.02    base_fr= 26 base_tr=194 base_la= 88 gargant= 40 nuca= 34 costas_=  0 | tot=382 max=169.1 | vaz1.02=  1.6 vaz0.96= 0.0
+w_b_0.98    base_fr= 36 base_tr=240 base_la=134 gargant= 36 nuca= 11 costas_=  0 | tot=457 max=273.0 | vaz1.02= 17.7 vaz0.96= 0.0
+w_b_0.94    base_fr= 35 base_tr=245 base_la=162 gargant= 33 nuca=  2 costas_=  0 | tot=477 max=493.4 | vaz1.02= 47.5 vaz0.96= 0.6
+h_1.03_0.20 base_fr= 12 base_tr= 47 base_la=  8 gargant= 33 nuca= 87 costas_=  0 | tot=187 max=114.2 | vaz1.02=  1.6 vaz0.96= 0.0
+hc_1.06_0.20 base_fr= 13 base_tr= 51 base_la=  7 gargant= 33 nuca= 92 costas_=  0 | tot=196 max=117.0 | vaz1.02=  1.6 vaz0.96= 0.0
+hc_1.03_0.20 base_fr= 12 base_tr= 47 base_la=  8 gargant= 33 nuca= 87 costas_=  0 | tot=187 max=114.2 | vaz1.02=  1.6 vaz0.96= 0.0
+hc_1.00_0.20 base_fr= 12 base_tr= 43 base_la=  9 gargant= 33 nuca= 84 costas_=  0 | tot=181 max=113.4 | vaz1.02=  3.0 vaz0.96= 0.0
+p_0.05_0    base_fr= 27 base_tr= 27 base_la=  0 gargant=102 nuca=109 costas_=  0 | tot=265 max=177.0 | vaz1.02=  2.0 vaz0.96= 0.0
+p_0.08_0    base_fr= 35 base_tr= 12 base_la=  0 gargant=119 nuca= 66 costas_=  0 | tot=232 max=177.0 | vaz1.02=  2.2 vaz0.96= 0.0
+p_0_-0.04   base_fr= 20 base_tr= 51 base_la=  3 gargant= 67 nuca=139 costas_=  0 | tot=280 max=232.0 | vaz1.02=  1.6 vaz0.96= 0.0
+p_0_0.03    base_fr= 16 base_tr= 49 base_la=  3 gargant= 33 nuca=101 costas_=  0 | tot=202 max=161.3 | vaz1.02=  1.6 vaz0.96= 0.0
+--- 42° estabilizada: arestas >30% por região (soma das 6 poses) | max estica % | vazamento z<1.02 mm
+orig        base_fr=  4 base_tr= 14 base_la=  1 gargant= 12 nuca= 10 costas_=  0 | tot= 41 max= 70.4 | vaz1.02=  5.4 vaz0.96= 0.0
+e1e5        base_fr= 14 base_tr= 45 base_la=  3 gargant= 44 nuca= 96 costas_=  0 | tot=202 max=165.9 | vaz1.02=  1.6 vaz0.96= 0.0
+w_a_1.02    base_fr= 21 base_tr=156 base_la= 26 gargant= 34 nuca= 48 costas_=  0 | tot=285 max=133.0 | vaz1.02=  1.6 vaz0.96= 0.0
+w_a_0.98    base_fr= 25 base_tr=167 base_la= 24 gargant= 30 nuca= 42 costas_=  0 | tot=288 max=273.0 | vaz1.02= 17.7 vaz0.96= 0.0
+w_a_0.94    base_fr= 27 base_tr=159 base_la= 24 gargant= 29 nuca= 40 costas_=  0 | tot=279 max=493.4 | vaz1.02= 47.5 vaz0.96= 0.5
+w_b_1.02    base_fr= 25 base_tr=192 base_la= 87 gargant= 38 nuca= 55 costas_=  0 | tot=397 max=168.6 | vaz1.02=  1.6 vaz0.96= 0.0
+w_b_0.98    base_fr= 33 base_tr=233 base_la=132 gargant= 33 nuca= 38 costas_=  0 | tot=469 max=273.0 | vaz1.02= 17.7 vaz0.96= 0.0
+w_b_0.94    base_fr= 33 base_tr=241 base_la=160 gargant= 33 nuca= 34 costas_=  0 | tot=501 max=493.4 | vaz1.02= 47.5 vaz0.96= 0.6
+h_1.03_0.20 base_fr= 11 base_tr= 39 base_la=  6 gargant= 28 nuca= 42 costas_=  0 | tot=126 max= 83.8 | vaz1.02=  1.6 vaz0.96= 0.0
+hc_1.06_0.20 base_fr= 13 base_tr= 47 base_la=  6 gargant= 29 nuca= 45 costas_=  0 | tot=140 max= 80.2 | vaz1.02=  1.6 vaz0.96= 0.0
+hc_1.03_0.20 base_fr= 11 base_tr= 39 base_la=  6 gargant= 28 nuca= 42 costas_=  0 | tot=126 max= 83.8 | vaz1.02=  1.6 vaz0.96= 0.0
+hc_1.00_0.20 base_fr= 10 base_tr= 38 base_la=  6 gargant= 27 nuca= 42 costas_=  0 | tot=123 max= 83.9 | vaz1.02=  3.0 vaz0.96= 0.0
+p_0.05_0    base_fr= 24 base_tr= 22 base_la=  0 gargant=101 nuca=143 costas_=  0 | tot=290 max=165.9 | vaz1.02=  2.0 vaz0.96= 0.0
+p_0.08_0    base_fr= 34 base_tr= 10 base_la=  0 gargant=118 nuca=115 costas_=  0 | tot=277 max=165.9 | vaz1.02=  2.2 vaz0.96= 0.0
+p_0_-0.04   base_fr= 18 base_tr= 48 base_la=  3 gargant= 64 nuca=131 costas_=  0 | tot=264 max=222.5 | vaz1.02=  1.6 vaz0.96= 0.0
+p_0_0.03    base_fr= 15 base_tr= 45 base_la=  3 gargant= 35 nuca= 82 costas_=  0 | tot=180 max=143.5 | vaz1.02=  1.6 vaz0.96= 0.0

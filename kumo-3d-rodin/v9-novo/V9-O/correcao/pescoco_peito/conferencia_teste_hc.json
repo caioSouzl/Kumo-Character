@@ -1,0 +1,996 @@
+{
+ "malha_igual": true,
+ "uv_igual": true,
+ "shape_keys_iguais": true,
+ "grupos_mudados": {
+  "chest": {
+   "vertices": 124,
+   "max": 0.221
+  },
+  "neck": {
+   "vertices": 124,
+   "max": 0.221
+  }
+ },
+ "cauda_igual": true,
+ "head_igual": true,
+ "max_ossos": 4,
+ "soma": [
+  0.9999,
+  1.0007
+ ],
+ "poses": {
+  "braco_lado_90_L": {
+   "dif_max_mm": 0.0,
+   "esticadas_>30%_e1e5": {
+    "pescoco_e_base": 13,
+    "ombros": 69
+   },
+   "esticadas_>30%_variante": {
+    "pescoco_e_base": 13,
+    "ombros": 69
+   }
+  },
+  "braco_lado_150_L": {
+   "dif_max_mm": 0.0,
+   "esticadas_>30%_e1e5": {
+    "pescoco_e_base": 22,
+    "ombros": 82
+   },
+   "esticadas_>30%_variante": {
+    "pescoco_e_base": 22,
+    "ombros": 82
+   }
+  },
+  "braco_frente_90_L": {
+   "dif_max_mm": 0.0,
+   "esticadas_>30%_e1e5": {
+    "pescoco_e_base": 18,
+    "ombros": 66
+   },
+   "esticadas_>30%_variante": {
+    "pescoco_e_base": 18,
+    "ombros": 66
+   }
+  },
+  "ombro_cima_15_L": {
+   "dif_max_mm": 0.0,
+   "esticadas_>30%_e1e5": {
+    "pescoco_e_base": 0,
+    "ombros": 2
+   },
+   "esticadas_>30%_variante": {
+    "pescoco_e_base": 0,
+    "ombros": 2
+   }
+  },
+  "braco_lado_90_R": {
+   "dif_max_mm": 0.0,
+   "esticadas_>30%_e1e5": {
+    "pescoco_e_base": 9,
+    "ombros": 59
+   },
+   "esticadas_>30%_variante": {
+    "pescoco_e_base": 9,
+    "ombros": 59
+   }
+  },
+  "braco_lado_150_R": {
+   "dif_max_mm": 0.0,
+   "esticadas_>30%_e1e5": {
+    "pescoco_e_base": 14,
+    "ombros": 80
+   },
+   "esticadas_>30%_variante": {
+    "pescoco_e_base": 14,
+    "ombros": 80
+   }
+  },
+  "braco_frente_90_R": {
+   "dif_max_mm": 0.0,
+   "esticadas_>30%_e1e5": {
+    "pescoco_e_base": 12,
+    "ombros": 72
+   },
+   "esticadas_>30%_variante": {
+    "pescoco_e_base": 12,
+    "ombros": 72
+   }
+  },
+  "ombro_cima_15_R": {
+   "dif_max_mm": 0.0,
+   "esticadas_>30%_e1e5": {
+    "pescoco_e_base": 0,
+    "ombros": 14
+   },
+   "esticadas_>30%_variante": {
+    "pescoco_e_base": 0,
+    "ombros": 14
+   }
+  },
+  "peito_frente_20": {
+   "dif_max_mm": 0.0,
+   "esticadas_>30%_e1e5": {
+    "pescoco_e_base": 2,
+    "ombros": 11
+   },
+   "esticadas_>30%_variante": {
+    "pescoco_e_base": 2,
+    "ombros": 11
+   }
+  },
+  "peito_giro_20": {
+   "dif_max_mm": 0.0,
+   "esticadas_>30%_e1e5": {
+    "pescoco_e_base": 0,
+    "ombros": 8
+   },
+   "esticadas_>30%_variante": {
+    "pescoco_e_base": 0,
+    "ombros": 8
+   }
+  }
+ },
+ "animacoes": {
+  "Acenar": {
+   "quadros": 49,
+   "dif_max_mm": 3.49,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 77
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 5,
+    "ombros": 75
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 311,
+    "ombros": 3672
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 245,
+    "ombros": 3653
+   }
+  },
+  "Apontar": {
+   "quadros": 31,
+   "dif_max_mm": 3.29,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 13,
+    "ombros": 75
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 12,
+    "ombros": 74
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 356,
+    "ombros": 2156
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 353,
+    "ombros": 2153
+   }
+  },
+  "Boca_Abrir": {
+   "quadros": 26,
+   "dif_max_mm": 3.04,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 12,
+    "ombros": 71
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 12,
+    "ombros": 71
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 312,
+    "ombros": 1846
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 312,
+    "ombros": 1846
+   }
+  },
+  "Cair": {
+   "quadros": 25,
+   "dif_max_mm": 2.93,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 19,
+    "ombros": 133
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 17,
+    "ombros": 132
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 396,
+    "ombros": 3095
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 352,
+    "ombros": 3075
+   }
+  },
+  "Caminhar": {
+   "quadros": 25,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 14,
+    "ombros": 79
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 14,
+    "ombros": 79
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 262,
+    "ombros": 1559
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 262,
+    "ombros": 1559
+   }
+  },
+  "Cauda_Alegre": {
+   "quadros": 25,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 250,
+    "ombros": 1275
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 250,
+    "ombros": 1275
+   }
+  },
+  "Cauda_Balanco": {
+   "quadros": 49,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 490,
+    "ombros": 2499
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 490,
+    "ombros": 2499
+   }
+  },
+  "Cauda_Contracao": {
+   "quadros": 13,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 130,
+    "ombros": 663
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 130,
+    "ombros": 663
+   }
+  },
+  "Cauda_Curiosa": {
+   "quadros": 49,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 490,
+    "ombros": 2499
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 490,
+    "ombros": 2499
+   }
+  },
+  "Cauda_Curva": {
+   "quadros": 64,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 640,
+    "ombros": 3264
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 640,
+    "ombros": 3264
+   }
+  },
+  "Cauda_Esticar": {
+   "quadros": 36,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 360,
+    "ombros": 1836
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 360,
+    "ombros": 1836
+   }
+  },
+  "Cauda_Extensao": {
+   "quadros": 25,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 250,
+    "ombros": 1275
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 250,
+    "ombros": 1275
+   }
+  },
+  "Cauda_Irritada": {
+   "quadros": 25,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 250,
+    "ombros": 1275
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 250,
+    "ombros": 1275
+   }
+  },
+  "Cauda_Medo": {
+   "quadros": 37,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 370,
+    "ombros": 1887
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 370,
+    "ombros": 1887
+   }
+  },
+  "Cauda_Onda": {
+   "quadros": 48,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 480,
+    "ombros": 2448
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 480,
+    "ombros": 2448
+   }
+  },
+  "Cauda_Repouso": {
+   "quadros": 49,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 51
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 490,
+    "ombros": 2499
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 490,
+    "ombros": 2499
+   }
+  },
+  "Comemorar": {
+   "quadros": 37,
+   "dif_max_mm": 3.89,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 14,
+    "ombros": 128
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 14,
+    "ombros": 128
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 413,
+    "ombros": 3445
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 412,
+    "ombros": 3444
+   }
+  },
+  "Correr": {
+   "quadros": 17,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 16,
+    "ombros": 94
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 16,
+    "ombros": 94
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 210,
+    "ombros": 1156
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 210,
+    "ombros": 1156
+   }
+  },
+  "KQ_Andar": {
+   "quadros": 32,
+   "dif_max_mm": 1.98,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 26,
+    "ombros": 92
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 23,
+    "ombros": 90
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 542,
+    "ombros": 2427
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 518,
+    "ombros": 2410
+   }
+  },
+  "KQ_Conversar": {
+   "quadros": 71,
+   "dif_max_mm": 1.04,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 26,
+    "ombros": 105
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 26,
+    "ombros": 105
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 1470,
+    "ombros": 6186
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 1470,
+    "ombros": 6187
+   }
+  },
+  "KQ_Dancar": {
+   "quadros": 25,
+   "dif_max_mm": 4.05,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 36,
+    "ombros": 97
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 28,
+    "ombros": 94
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 620,
+    "ombros": 2059
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 466,
+    "ombros": 1958
+   }
+  },
+  "KQ_Levantar": {
+   "quadros": 26,
+   "dif_max_mm": 8.32,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 25,
+    "ombros": 105
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 23,
+    "ombros": 105
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 419,
+    "ombros": 2062
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 414,
+    "ombros": 2061
+   }
+  },
+  "KQ_Levar_Golpe": {
+   "quadros": 11,
+   "dif_max_mm": 5.8,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 13,
+    "ombros": 65
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 13,
+    "ombros": 65
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 116,
+    "ombros": 697
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 117,
+    "ombros": 697
+   }
+  },
+  "KQ_Mexer": {
+   "quadros": 49,
+   "dif_max_mm": 0.49,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 36,
+    "ombros": 105
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 36,
+    "ombros": 105
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 969,
+    "ombros": 3654
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 969,
+    "ombros": 3654
+   }
+  },
+  "KQ_No_Ar": {
+   "quadros": 61,
+   "dif_max_mm": 2.21,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 27,
+    "ombros": 117
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 28,
+    "ombros": 118
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 1590,
+    "ombros": 7097
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 1613,
+    "ombros": 7120
+   }
+  },
+  "KQ_Parado": {
+   "quadros": 61,
+   "dif_max_mm": 0.49,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 10,
+    "ombros": 64
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 10,
+    "ombros": 64
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 583,
+    "ombros": 3797
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 583,
+    "ombros": 3797
+   }
+  },
+  "KQ_Pousar": {
+   "quadros": 31,
+   "dif_max_mm": 10.03,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 78,
+    "ombros": 146
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 71,
+    "ombros": 145
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 1233,
+    "ombros": 3166
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 1176,
+    "ombros": 3175
+   }
+  },
+  "KQ_Sentado": {
+   "quadros": 41,
+   "dif_max_mm": 0.78,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 13,
+    "ombros": 69
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 13,
+    "ombros": 69
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 501,
+    "ombros": 2768
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 501,
+    "ombros": 2768
+   }
+  },
+  "KQ_Sentar": {
+   "quadros": 32,
+   "dif_max_mm": 3.22,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 18,
+    "ombros": 80
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 18,
+    "ombros": 80
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 446,
+    "ombros": 2273
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 448,
+    "ombros": 2273
+   }
+  },
+  "KQ_Trotar": {
+   "quadros": 22,
+   "dif_max_mm": 12.17,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 129,
+    "ombros": 146
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 126,
+    "ombros": 138
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 1375,
+    "ombros": 2341
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 1322,
+    "ombros": 2266
+   }
+  },
+  "Lingua_Lancar": {
+   "quadros": 28,
+   "dif_max_mm": 12.17,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 129,
+    "ombros": 146
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 126,
+    "ombros": 138
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 3612,
+    "ombros": 4088
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 3528,
+    "ombros": 3864
+   }
+  },
+  "O_Acenar": {
+   "quadros": 49,
+   "dif_max_mm": 3.19,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 15,
+    "ombros": 117
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 15,
+    "ombros": 116
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 667,
+    "ombros": 5544
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 667,
+    "ombros": 5518
+   }
+  },
+  "O_Agachar": {
+   "quadros": 49,
+   "dif_max_mm": 3.46,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 48,
+    "ombros": 130
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 50,
+    "ombros": 130
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 1198,
+    "ombros": 4959
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 1257,
+    "ombros": 4957
+   }
+  },
+  "O_Andar": {
+   "quadros": 25,
+   "dif_max_mm": 0.76,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 13,
+    "ombros": 69
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 12,
+    "ombros": 69
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 228,
+    "ombros": 1439
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 227,
+    "ombros": 1438
+   }
+  },
+  "O_Apontar": {
+   "quadros": 37,
+   "dif_max_mm": 4.24,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 28,
+    "ombros": 131
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 28,
+    "ombros": 131
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 645,
+    "ombros": 3960
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 620,
+    "ombros": 3935
+   }
+  },
+  "O_Correr": {
+   "quadros": 17,
+   "dif_max_mm": 1.68,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 17,
+    "ombros": 80
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 17,
+    "ombros": 80
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 197,
+    "ombros": 1091
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 197,
+    "ombros": 1091
+   }
+  },
+  "O_Duvida": {
+   "quadros": 49,
+   "dif_max_mm": 4.71,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 24,
+    "ombros": 110
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 24,
+    "ombros": 110
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 729,
+    "ombros": 4091
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 706,
+    "ombros": 4091
+   }
+  },
+  "O_Mostrar": {
+   "quadros": 45,
+   "dif_max_mm": 5.36,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 21,
+    "ombros": 115
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 21,
+    "ombros": 114
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 779,
+    "ombros": 4602
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 761,
+    "ombros": 4584
+   }
+  },
+  "O_Pensando": {
+   "quadros": 61,
+   "dif_max_mm": 3.3,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 16,
+    "ombros": 95
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 16,
+    "ombros": 95
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 798,
+    "ombros": 5204
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 753,
+    "ombros": 5203
+   }
+  },
+  "Parado": {
+   "quadros": 49,
+   "dif_max_mm": 0.72,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 9,
+    "ombros": 64
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 9,
+    "ombros": 64
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 441,
+    "ombros": 2945
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 441,
+    "ombros": 2945
+   }
+  },
+  "Piscar": {
+   "quadros": 7,
+   "dif_max_mm": 0.35,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 9,
+    "ombros": 60
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 9,
+    "ombros": 60
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 63,
+    "ombros": 420
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 63,
+    "ombros": 420
+   }
+  },
+  "Pose_Apresentacao": {
+   "quadros": 1,
+   "dif_max_mm": 0.35,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 18,
+    "ombros": 85
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 18,
+    "ombros": 85
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 18,
+    "ombros": 85
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 18,
+    "ombros": 85
+   }
+  },
+  "Pular": {
+   "quadros": 37,
+   "dif_max_mm": 0.0,
+   "pior_quadro_esticadas_e1e5": {
+    "pescoco_e_base": 25,
+    "ombros": 136
+   },
+   "pior_quadro_esticadas_variante": {
+    "pescoco_e_base": 25,
+    "ombros": 136
+   },
+   "soma_quadros_e1e5": {
+    "pescoco_e_base": 508,
+    "ombros": 3054
+   },
+   "soma_quadros_variante": {
+    "pescoco_e_base": 508,
+    "ombros": 3054
+   }
+  }
+ }
+}

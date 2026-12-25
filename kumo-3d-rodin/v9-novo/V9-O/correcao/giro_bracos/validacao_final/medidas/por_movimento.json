@@ -1,0 +1,310 @@
+{
+ "perto do tronco": {
+  "E": {
+   "quadros": 673,
+   "acoes": [
+    "Acenar",
+    "Apontar",
+    "Caminhar",
+    "Comemorar",
+    "Correr",
+    "KQ_Andar",
+    "KQ_Conversar",
+    "KQ_Dancar",
+    "KQ_Levantar",
+    "KQ_Levar_Golpe",
+    "KQ_Mexer",
+    "KQ_Parado",
+    "KQ_Pousar",
+    "KQ_Sentado",
+    "KQ_Sentar",
+    "KQ_Trotar",
+    "O_Agachar",
+    "O_Andar",
+    "O_Apontar",
+    "O_Correr",
+    "O_Duvida",
+    "O_Mostrar",
+    "O_Pensando",
+    "Parado",
+    "Pose_Apresentacao",
+    "Pular"
+   ],
+   "orig": {
+    "entra": 203,
+    "pior_mm": 185,
+    "axila": 68
+   },
+   "G25": {
+    "entra": 470,
+    "pior_mm": 186,
+    "axila": 478
+   },
+   "g1": {
+    "entra": 199,
+    "pior_mm": 186,
+    "axila": 105
+   }
+  },
+  "D": {
+   "quadros": 505,
+   "acoes": [
+    "Apontar",
+    "Caminhar",
+    "Comemorar",
+    "Correr",
+    "KQ_Andar",
+    "KQ_Conversar",
+    "KQ_Dancar",
+    "KQ_Levantar",
+    "KQ_Levar_Golpe",
+    "KQ_Mexer",
+    "KQ_Parado",
+    "KQ_Pousar",
+    "KQ_Sentado",
+    "KQ_Sentar",
+    "KQ_Trotar",
+    "O_Agachar",
+    "O_Apontar",
+    "O_Duvida",
+    "O_Mostrar",
+    "O_Pensando",
+    "Parado",
+    "Pose_Apresentacao",
+    "Pular"
+   ],
+   "orig": {
+    "entra": 232,
+    "pior_mm": 179,
+    "axila": 187
+   },
+   "G25": {
+    "entra": 202,
+    "pior_mm": 182,
+    "axila": 124
+   },
+   "g1": {
+    "entra": 234,
+    "pior_mm": 186,
+    "axila": 193
+   }
+  }
+ },
+ "para o lado": {
+  "E": {
+   "quadros": 280,
+   "acoes": [
+    "Comemorar",
+    "KQ_Conversar",
+    "KQ_No_Ar",
+    "KQ_Pousar",
+    "O_Acenar",
+    "O_Apontar",
+    "O_Duvida",
+    "O_Mostrar",
+    "O_Pensando"
+   ],
+   "orig": {
+    "entra": 88,
+    "pior_mm": 184,
+    "axila": 88
+   },
+   "G25": {
+    "entra": 81,
+    "pior_mm": 185,
+    "axila": 88
+   },
+   "g1": {
+    "entra": 88,
+    "pior_mm": 185,
+    "axila": 88
+   }
+  },
+  "D": {
+   "quadros": 238,
+   "acoes": [
+    "Apontar",
+    "Caminhar",
+    "Comemorar",
+    "Correr",
+    "KQ_Andar",
+    "KQ_Dancar",
+    "KQ_Levantar",
+    "O_Agachar",
+    "O_Andar",
+    "O_Apontar",
+    "O_Correr",
+    "O_Duvida",
+    "O_Mostrar",
+    "O_Pensando",
+    "Parado",
+    "Pular"
+   ],
+   "orig": {
+    "entra": 3,
+    "pior_mm": 175,
+    "axila": 49
+   },
+   "G25": {
+    "entra": 1,
+    "pior_mm": 166,
+    "axila": 22
+   },
+   "g1": {
+    "entra": 2,
+    "pior_mm": 172,
+    "axila": 26
+   }
+  }
+ },
+ "à frente": {
+  "E": {
+   "quadros": 49,
+   "acoes": [
+    "Correr",
+    "O_Agachar",
+    "O_Correr",
+    "Pular"
+   ],
+   "orig": {
+    "entra": 0,
+    "pior_mm": 0,
+    "axila": 0
+   },
+   "G25": {
+    "entra": 0,
+    "pior_mm": 0,
+    "axila": 11
+   },
+   "g1": {
+    "entra": 0,
+    "pior_mm": 0,
+    "axila": 19
+   }
+  },
+  "D": {
+   "quadros": 93,
+   "acoes": [
+    "KQ_No_Ar",
+    "KQ_Pousar",
+    "O_Agachar",
+    "O_Pensando",
+    "Pular"
+   ],
+   "orig": {
+    "entra": 91,
+    "pior_mm": 125,
+    "axila": 91
+   },
+   "G25": {
+    "entra": 65,
+    "pior_mm": 103,
+    "axila": 90
+   },
+   "g1": {
+    "entra": 65,
+    "pior_mm": 118,
+    "axila": 91
+   }
+  }
+ },
+ "atrás": {
+  "E": {
+   "quadros": 20,
+   "acoes": [
+    "KQ_Conversar",
+    "KQ_Mexer"
+   ],
+   "orig": {
+    "entra": 20,
+    "pior_mm": 186,
+    "axila": 20
+   },
+   "G25": {
+    "entra": 20,
+    "pior_mm": 186,
+    "axila": 20
+   },
+   "g1": {
+    "entra": 20,
+    "pior_mm": 187,
+    "axila": 20
+   }
+  },
+  "D": {
+   "quadros": 6,
+   "acoes": [
+    "Correr",
+    "Pular"
+   ],
+   "orig": {
+    "entra": 3,
+    "pior_mm": 29,
+    "axila": 0
+   },
+   "G25": {
+    "entra": 0,
+    "pior_mm": 0,
+    "axila": 0
+   },
+   "g1": {
+    "entra": 3,
+    "pior_mm": 29,
+    "axila": 0
+   }
+  }
+ },
+ "erguido": {
+  "E": {
+   "quadros": 43,
+   "acoes": [
+    "Cair",
+    "Comemorar",
+    "KQ_Mexer"
+   ],
+   "orig": {
+    "entra": 22,
+    "pior_mm": 131,
+    "axila": 4
+   },
+   "G25": {
+    "entra": 23,
+    "pior_mm": 124,
+    "axila": 4
+   },
+   "g1": {
+    "entra": 27,
+    "pior_mm": 121,
+    "axila": 32
+   }
+  },
+  "D": {
+   "quadros": 223,
+   "acoes": [
+    "Acenar",
+    "Apontar",
+    "Cair",
+    "Comemorar",
+    "O_Acenar",
+    "O_Apontar",
+    "O_Pensando",
+    "Pular"
+   ],
+   "orig": {
+    "entra": 67,
+    "pior_mm": 68,
+    "axila": 91
+   },
+   "G25": {
+    "entra": 71,
+    "pior_mm": 60,
+    "axila": 95
+   },
+   "g1": {
+    "entra": 94,
+    "pior_mm": 82,
+    "axila": 13
+   }
+  }
+ }
+}

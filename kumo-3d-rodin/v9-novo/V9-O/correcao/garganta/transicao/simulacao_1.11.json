@@ -1,0 +1,41 @@
+{
+ "Z0": 1.11,
+ "Z1": 1.17,
+ "vertices_mudados": 154,
+ "vertices_ja_com_4_ossos_sem_head_pulados": 1,
+ "so_neck_head_mudaram": true,
+ "cauda_igual": true,
+ "soma_min_max": [
+  0.9999,
+  1.0007
+ ],
+ "max_ossos": 4,
+ "head_abaixo_de_z_1.06": 0,
+ "head_onde_o_ombro_domina": {
+  "antes": 0,
+  "depois": 0
+ },
+ "head_no_tronco_z<1.00": 0,
+ "faixa_head_0.1_a_0.9": {
+  "frente": {
+   "antes": [
+    1.14,
+    1.17
+   ],
+   "depois": [
+    1.126,
+    1.158
+   ]
+  },
+  "tras": {
+   "antes": [
+    1.138,
+    1.152
+   ],
+   "depois": [
+    1.124,
+    1.152
+   ]
+  }
+ }
+}

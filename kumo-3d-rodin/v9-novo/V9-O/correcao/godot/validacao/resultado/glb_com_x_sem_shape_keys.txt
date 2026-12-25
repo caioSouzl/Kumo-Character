@@ -1,0 +1,12 @@
+nós iguais True ossos 111 111
+transformações de repouso iguais True
+inverse bind iguais True
+primitivas 1 1 alvos [6] [0]
+  POSITION iguais True
+  NORMAL iguais True
+  TEXCOORD_0 iguais True
+  JOINTS_0 iguais True
+  WEIGHTS_0 iguais True
+ índices iguais True
+animações 43 43 True
+canais de ossos comparados 14319 diferentes 0 | trilhas de shape keys novas 43

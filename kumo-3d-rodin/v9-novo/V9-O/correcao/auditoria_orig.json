@@ -1,0 +1,1442 @@
+{
+ "juntas": {
+  "quadril.L": {
+   "raio_mm": 90.8,
+   "descentrado": 0.27,
+   "raios_ok": 16
+  },
+  "joelho.L": {
+   "raio_mm": 88.6,
+   "descentrado": 0.27,
+   "raios_ok": 16
+  },
+  "tornozelo.L": {
+   "raio_mm": 138.0,
+   "descentrado": 0.21,
+   "raios_ok": 16
+  },
+  "quadril.R": {
+   "raio_mm": 91.3,
+   "descentrado": 0.23,
+   "raios_ok": 16
+  },
+  "joelho.R": {
+   "raio_mm": 81.1,
+   "descentrado": 0.49,
+   "raios_ok": 16
+  },
+  "tornozelo.R": {
+   "raio_mm": 111.3,
+   "descentrado": 0.12,
+   "raios_ok": 16
+  },
+  "ombro.L": {
+   "raio_mm": 104.3,
+   "descentrado": 0.77,
+   "raios_ok": 16
+  },
+  "cotovelo.L": {
+   "raio_mm": 69.0,
+   "descentrado": 0.25,
+   "raios_ok": 16
+  },
+  "pulso.L": {
+   "fora_da_malha_ou_borda": true
+  },
+  "ombro.R": {
+   "raio_mm": 162.1,
+   "descentrado": 0.48,
+   "raios_ok": 16
+  },
+  "cotovelo.R": {
+   "raio_mm": 67.8,
+   "descentrado": 0.29,
+   "raios_ok": 16
+  },
+  "pulso.R": {
+   "raio_mm": 67.1,
+   "descentrado": 0.25,
+   "raios_ok": 16
+  },
+  "cintura": {
+   "raio_mm": 191.4,
+   "descentrado": 0.16,
+   "raios_ok": 16
+  },
+  "peito": {
+   "raio_mm": 180.7,
+   "descentrado": 0.15,
+   "raios_ok": 16
+  },
+  "pescoco": {
+   "raio_mm": 162.5,
+   "descentrado": 0.19,
+   "raios_ok": 16
+  },
+  "base_cabeca": {
+   "raio_mm": 98.9,
+   "descentrado": 0.25,
+   "raios_ok": 16
+  },
+  "base_cauda": {
+   "raio_mm": 89.2,
+   "descentrado": 0.19,
+   "raios_ok": 16
+  },
+  "cauda_06": {
+   "raio_mm": 77.0,
+   "descentrado": 0.02,
+   "raios_ok": 16
+  },
+  "cauda_13": {
+   "raio_mm": 54.5,
+   "descentrado": 0.02,
+   "raios_ok": 16
+  },
+  "cauda_20": {
+   "raio_mm": 32.8,
+   "descentrado": 0.07,
+   "raios_ok": 16
+  }
+ },
+ "espelho_LR": {
+  "olho": {
+   "dir_osso_graus": 4.6,
+   "eixo_dobra_graus": 15.9,
+   "comp_L_mm": 80,
+   "comp_R_mm": 80
+  },
+  "corr_borda": {
+   "dir_osso_graus": 0.0,
+   "eixo_dobra_graus": 22.0,
+   "comp_L_mm": 48,
+   "comp_R_mm": 48
+  },
+  "palpebra_sup_0": {
+   "dir_osso_graus": 160.6,
+   "eixo_dobra_graus": 21.3,
+   "comp_L_mm": 80,
+   "comp_R_mm": 80
+  },
+  "palpebra_sup_1": {
+   "dir_osso_graus": 160.6,
+   "eixo_dobra_graus": 21.3,
+   "comp_L_mm": 80,
+   "comp_R_mm": 80
+  },
+  "palpebra_sup_2": {
+   "dir_osso_graus": 160.6,
+   "eixo_dobra_graus": 21.3,
+   "comp_L_mm": 80,
+   "comp_R_mm": 80
+  },
+  "palpebra_sup_3": {
+   "dir_osso_graus": 160.6,
+   "eixo_dobra_graus": 21.3,
+   "comp_L_mm": 80,
+   "comp_R_mm": 80
+  },
+  "palpebra_inf": {
+   "dir_osso_graus": 160.6,
+   "eixo_dobra_graus": 21.3,
+   "comp_L_mm": 80,
+   "comp_R_mm": 80
+  },
+  "shoulder": {
+   "dir_osso_graus": 32.7,
+   "eixo_dobra_graus": 14.3,
+   "comp_L_mm": 152,
+   "comp_R_mm": 175
+  },
+  "upper_arm": {
+   "dir_osso_graus": 33.1,
+   "eixo_dobra_graus": 34.1,
+   "comp_L_mm": 188,
+   "comp_R_mm": 216
+  },
+  "forearm": {
+   "dir_osso_graus": 15.4,
+   "eixo_dobra_graus": 47.2,
+   "comp_L_mm": 189,
+   "comp_R_mm": 190
+  },
+  "hand": {
+   "dir_osso_graus": 37.5,
+   "eixo_dobra_graus": 59.1,
+   "comp_L_mm": 84,
+   "comp_R_mm": 79
+  },
+  "metacarpo": {
+   "dir_osso_graus": 44.3,
+   "eixo_dobra_graus": 1.8,
+   "comp_L_mm": 117,
+   "comp_R_mm": 95
+  },
+  "dedo3_1": {
+   "dir_osso_graus": 37.8,
+   "eixo_dobra_graus": 51.6,
+   "comp_L_mm": 26,
+   "comp_R_mm": 24
+  },
+  "dedo3_2": {
+   "dir_osso_graus": 37.8,
+   "eixo_dobra_graus": 51.6,
+   "comp_L_mm": 26,
+   "comp_R_mm": 24
+  },
+  "dedo1_1": {
+   "dir_osso_graus": 23.1,
+   "eixo_dobra_graus": 15.1,
+   "comp_L_mm": 22,
+   "comp_R_mm": 24
+  },
+  "dedo1_2": {
+   "dir_osso_graus": 23.1,
+   "eixo_dobra_graus": 15.1,
+   "comp_L_mm": 22,
+   "comp_R_mm": 24
+  },
+  "dedo2_1": {
+   "dir_osso_graus": 18.3,
+   "eixo_dobra_graus": 17.8,
+   "comp_L_mm": 26,
+   "comp_R_mm": 21
+  },
+  "dedo2_2": {
+   "dir_osso_graus": 18.3,
+   "eixo_dobra_graus": 17.8,
+   "comp_L_mm": 26,
+   "comp_R_mm": 21
+  },
+  "polegar_1": {
+   "dir_osso_graus": 12.9,
+   "eixo_dobra_graus": 17.2,
+   "comp_L_mm": 35,
+   "comp_R_mm": 31
+  },
+  "polegar_2": {
+   "dir_osso_graus": 12.9,
+   "eixo_dobra_graus": 17.2,
+   "comp_L_mm": 28,
+   "comp_R_mm": 25
+  },
+  "corr_trapezio": {
+   "dir_osso_graus": 8.6,
+   "eixo_dobra_graus": 31.7,
+   "comp_L_mm": 48,
+   "comp_R_mm": 54
+  },
+  "thigh": {
+   "dir_osso_graus": 15.7,
+   "eixo_dobra_graus": 13.9,
+   "comp_L_mm": 202,
+   "comp_R_mm": 216
+  },
+  "shin": {
+   "dir_osso_graus": 17.8,
+   "eixo_dobra_graus": 21.0,
+   "comp_L_mm": 131,
+   "comp_R_mm": 134
+  },
+  "foot": {
+   "dir_osso_graus": 9.4,
+   "eixo_dobra_graus": 54.7,
+   "comp_L_mm": 232,
+   "comp_R_mm": 242
+  }
+ },
+ "hierarquia": {
+  "hips": "root",
+  "spine": "hips",
+  "chest": "spine",
+  "neck": "chest",
+  "head": "neck",
+  "jaw": "head",
+  "olho.L": "head",
+  "olho.R": "head",
+  "corr_borda.L": "head",
+  "corr_borda.R": "head",
+  "corr_borda_tras": "head",
+  "labio_costura": "head",
+  "shoulder.L": "chest",
+  "upper_arm.L": "shoulder.L",
+  "forearm.L": "upper_arm.L",
+  "hand.L": "forearm.L",
+  "metacarpo.L": "hand.L",
+  "corr_trapezio.L": "shoulder.L",
+  "shoulder.R": "chest",
+  "upper_arm.R": "shoulder.R",
+  "forearm.R": "upper_arm.R",
+  "hand.R": "forearm.R",
+  "metacarpo.R": "hand.R",
+  "corr_trapezio.R": "shoulder.R",
+  "corr_nuca": "chest",
+  "corr_garganta": "chest",
+  "thigh.L": "hips",
+  "shin.L": "thigh.L",
+  "foot.L": "shin.L",
+  "thigh.R": "hips",
+  "shin.R": "thigh.R",
+  "foot.R": "shin.R",
+  "corr_lombar": "hips",
+  "tail_01..26": "cadeia: hips > tail_01 > tail_02 > tail_03 > tail_04 > tail_05 > tai…"
+ },
+ "pesos": {
+  "vertices": 5394,
+  "influencias_por_vertice": {
+   "1": 1958,
+   "2": 498,
+   "3": 1127,
+   "4": 1810,
+   "5": 1
+  },
+  "soma_min": 1.0,
+  "soma_max": 1.001,
+  "ossos_deform_sem_vertice": [
+   "lingua_00",
+   "lingua_01",
+   "lingua_02",
+   "lingua_03",
+   "lingua_04",
+   "lingua_05",
+   "lingua_06",
+   "lingua_07",
+   "lingua_08",
+   "lingua_09",
+   "lingua_10",
+   "lingua_ponta",
+   "olho.L",
+   "olho.R",
+   "corr_borda.L",
+   "corr_borda.R",
+   "corr_borda_tras",
+   "labio_costura",
+   "metacarpo.L",
+   "corr_trapezio.L",
+   "metacarpo.R",
+   "corr_trapezio.R",
+   "corr_nuca",
+   "corr_garganta",
+   "corr_lombar"
+  ],
+  "rigidez_por_regiao": {
+   "braco.L": {
+    "vertices": 174,
+    "um_osso_so_%": 0
+   },
+   "braco.R": {
+    "vertices": 233,
+    "um_osso_so_%": 0
+   },
+   "cabeca": {
+    "vertices": 1815,
+    "um_osso_so_%": 76
+   },
+   "cauda": {
+    "vertices": 1105,
+    "um_osso_so_%": 0
+   },
+   "mao.L": {
+    "vertices": 241,
+    "um_osso_so_%": 12
+   },
+   "mao.R": {
+    "vertices": 186,
+    "um_osso_so_%": 5
+   },
+   "ombro.L": {
+    "vertices": 93,
+    "um_osso_so_%": 0
+   },
+   "ombro.R": {
+    "vertices": 83,
+    "um_osso_so_%": 0
+   },
+   "palpebra.L": {
+    "vertices": 44,
+    "um_osso_so_%": 100
+   },
+   "palpebra.R": {
+    "vertices": 44,
+    "um_osso_so_%": 100
+   },
+   "pe.L": {
+    "vertices": 278,
+    "um_osso_so_%": 86
+   },
+   "pe.R": {
+    "vertices": 250,
+    "um_osso_so_%": 86
+   },
+   "perna.L": {
+    "vertices": 153,
+    "um_osso_so_%": 0
+   },
+   "perna.R": {
+    "vertices": 173,
+    "um_osso_so_%": 0
+   },
+   "pescoco": {
+    "vertices": 15,
+    "um_osso_so_%": 0
+   },
+   "quadril": {
+    "vertices": 199,
+    "um_osso_so_%": 4
+   },
+   "tronco": {
+    "vertices": 308,
+    "um_osso_so_%": 0
+   }
+  },
+  "influencia_longe": {
+   "hips": {
+    "vertices": 38,
+    "regioes": [
+     "cauda",
+     "perna.R",
+     "quadril"
+    ],
+    "dist_max_cm": 35.2
+   },
+   "spine": {
+    "vertices": 39,
+    "regioes": [
+     "braco.R",
+     "cauda",
+     "ombro.L",
+     "ombro.R",
+     "perna.L",
+     "perna.R"
+    ],
+    "dist_max_cm": 34.0
+   },
+   "chest": {
+    "vertices": 5,
+    "regioes": [
+     "braco.L",
+     "ombro.L"
+    ],
+    "dist_max_cm": 24.5
+   },
+   "head": {
+    "vertices": 28,
+    "regioes": [
+     "cabeca"
+    ],
+    "dist_max_cm": 47.7
+   },
+   "forearm.L": {
+    "vertices": 50,
+    "regioes": [
+     "braco.L",
+     "mao.L"
+    ],
+    "dist_max_cm": 15.5
+   },
+   "hand.L": {
+    "vertices": 24,
+    "regioes": [
+     "braco.L",
+     "mao.L"
+    ],
+    "dist_max_cm": 15.6
+   },
+   "forearm.R": {
+    "vertices": 31,
+    "regioes": [
+     "braco.R",
+     "mao.R"
+    ],
+    "dist_max_cm": 14.3
+   },
+   "hand.R": {
+    "vertices": 11,
+    "regioes": [
+     "braco.R",
+     "mao.R"
+    ],
+    "dist_max_cm": 13.9
+   },
+   "thigh.L": {
+    "vertices": 17,
+    "regioes": [
+     "cauda",
+     "quadril"
+    ],
+    "dist_max_cm": 33.7
+   },
+   "shin.R": {
+    "vertices": 1,
+    "regioes": [
+     "pe.R"
+    ],
+    "dist_max_cm": 15.7
+   },
+   "tail_03": {
+    "vertices": 5,
+    "regioes": [
+     "cauda"
+    ],
+    "dist_max_cm": 20.7
+   }
+  },
+  "vazamentos": {
+   "perna_na_cauda": 15,
+   "cauda_na_perna": 0,
+   "braco_na_cabeca": 0,
+   "braco_no_tronco": 5,
+   "cabeca_no_tronco": 103,
+   "perna_no_tronco": 29
+  },
+  "transicao_juntas": {
+   "joelho.L": {
+    "faixa_mm": 185.6,
+    "vertices_na_faixa": 86,
+    "raio_mm": 88.6,
+    "faixa_sobre_raio": 2.09,
+    "centro_da_faixa_mm": -8.4
+   },
+   "joelho.R": {
+    "faixa_mm": 176.4,
+    "vertices_na_faixa": 82,
+    "raio_mm": 81.1,
+    "faixa_sobre_raio": 2.17,
+    "centro_da_faixa_mm": 7.7
+   },
+   "tornozelo.L": {
+    "faixa_mm": 291.0,
+    "vertices_na_faixa": 53,
+    "raio_mm": 138.0,
+    "faixa_sobre_raio": 2.11,
+    "centro_da_faixa_mm": 62.1
+   },
+   "tornozelo.R": {
+    "faixa_mm": 366.4,
+    "vertices_na_faixa": 58,
+    "raio_mm": 111.3,
+    "faixa_sobre_raio": 3.29,
+    "centro_da_faixa_mm": 30.0
+   },
+   "quadril.L": {
+    "faixa_mm": 224.3,
+    "vertices_na_faixa": 104,
+    "raio_mm": 90.8,
+    "faixa_sobre_raio": 2.47,
+    "centro_da_faixa_mm": 1.4
+   },
+   "quadril.R": {
+    "faixa_mm": 158.3,
+    "vertices_na_faixa": 91,
+    "raio_mm": 91.3,
+    "faixa_sobre_raio": 1.73,
+    "centro_da_faixa_mm": -37.5
+   },
+   "cotovelo.L": {
+    "faixa_mm": 185.5,
+    "vertices_na_faixa": 90,
+    "raio_mm": 69.0,
+    "faixa_sobre_raio": 2.69,
+    "centro_da_faixa_mm": 5.6
+   },
+   "cotovelo.R": {
+    "faixa_mm": 168.9,
+    "vertices_na_faixa": 84,
+    "raio_mm": 67.8,
+    "faixa_sobre_raio": 2.49,
+    "centro_da_faixa_mm": -2.2
+   },
+   "pulso.L": {
+    "faixa_mm": 155.4,
+    "vertices_na_faixa": 111,
+    "raio_mm": null,
+    "faixa_sobre_raio": null,
+    "centro_da_faixa_mm": -13.3
+   },
+   "pulso.R": {
+    "faixa_mm": 128.7,
+    "vertices_na_faixa": 96,
+    "raio_mm": 67.1,
+    "faixa_sobre_raio": 1.92,
+    "centro_da_faixa_mm": -26.3
+   },
+   "ombro.L": {
+    "faixa_mm": 158.6,
+    "vertices_na_faixa": 48,
+    "raio_mm": 104.3,
+    "faixa_sobre_raio": 1.52,
+    "centro_da_faixa_mm": 34.5
+   },
+   "ombro.R": {
+    "faixa_mm": 221.8,
+    "vertices_na_faixa": 69,
+    "raio_mm": 162.1,
+    "faixa_sobre_raio": 1.37,
+    "centro_da_faixa_mm": -43.3
+   },
+   "cintura": {
+    "faixa_mm": 253.1,
+    "vertices_na_faixa": 128,
+    "raio_mm": 191.4,
+    "faixa_sobre_raio": 1.32,
+    "centro_da_faixa_mm": 21.0
+   },
+   "pescoco": {
+    "faixa_mm": 57.8,
+    "vertices_na_faixa": 146,
+    "raio_mm": 162.5,
+    "faixa_sobre_raio": 0.36,
+    "centro_da_faixa_mm": 6.2
+   },
+   "peito_pescoco": {
+    "faixa_mm": 77.2,
+    "vertices_na_faixa": 51,
+    "raio_mm": null,
+    "faixa_sobre_raio": null,
+    "centro_da_faixa_mm": 40.6
+   },
+   "base_cauda": {
+    "faixa_mm": 0.0,
+    "vertices_na_faixa": 0,
+    "raio_mm": 89.2,
+    "faixa_sobre_raio": 0.0,
+    "centro_da_faixa_mm": null
+   }
+  },
+  "cauda": {
+   "vertices": 1100,
+   "um_osso_so_%": 0,
+   "ossos_por_vertice_max": 4,
+   "vertices_com_ossos_distantes(>2)": 937,
+   "vertices_por_osso": {
+    "tail_01": 0,
+    "tail_02": 111,
+    "tail_03": 78,
+    "tail_04": 78,
+    "tail_05": 78,
+    "tail_06": 78,
+    "tail_07": 52,
+    "tail_08": 52,
+    "tail_09": 52,
+    "tail_10": 52,
+    "tail_11": 52,
+    "tail_12": 26,
+    "tail_13": 52,
+    "tail_14": 52,
+    "tail_15": 26,
+    "tail_16": 52,
+    "tail_17": 26,
+    "tail_18": 26,
+    "tail_19": 26,
+    "tail_20": 26,
+    "tail_21": 26,
+    "tail_22": 26,
+    "tail_23": 26,
+    "tail_24": 27,
+    "tail_25": 0,
+    "tail_26": 0
+   }
+  }
+ },
+ "topologia": {
+  "faces": 9287,
+  "triangulos": 7878,
+  "quads": 1409,
+  "aresta_media_mm": 39.9,
+  "juntas": {
+   "quadril.L": {
+    "vertices_na_junta": 85,
+    "vertices_por_cm": 4.7,
+    "cortes_ao_longo(aprox)": 12
+   },
+   "joelho.L": {
+    "vertices_na_junta": 93,
+    "vertices_por_cm": 5.2,
+    "cortes_ao_longo(aprox)": 5
+   },
+   "tornozelo.L": {
+    "vertices_na_junta": 224,
+    "vertices_por_cm": 8.1,
+    "cortes_ao_longo(aprox)": 7
+   },
+   "quadril.R": {
+    "vertices_na_junta": 122,
+    "vertices_por_cm": 6.7,
+    "cortes_ao_longo(aprox)": 13
+   },
+   "joelho.R": {
+    "vertices_na_junta": 45,
+    "vertices_por_cm": 2.8,
+    "cortes_ao_longo(aprox)": 14
+   },
+   "tornozelo.R": {
+    "vertices_na_junta": 152,
+    "vertices_por_cm": 6.8,
+    "cortes_ao_longo(aprox)": 8
+   },
+   "ombro.L": {
+    "vertices_na_junta": 125,
+    "vertices_por_cm": 6.0,
+    "cortes_ao_longo(aprox)": 14
+   },
+   "cotovelo.L": {
+    "vertices_na_junta": 80,
+    "vertices_por_cm": 5.8,
+    "cortes_ao_longo(aprox)": 11
+   },
+   "pulso.L": {
+    "vertices_na_junta": 50,
+    "vertices_por_cm": 4.2,
+    "cortes_ao_longo(aprox)": 10
+   },
+   "ombro.R": {
+    "vertices_na_junta": 219,
+    "vertices_por_cm": 6.8,
+    "cortes_ao_longo(aprox)": 15
+   },
+   "cotovelo.R": {
+    "vertices_na_junta": 44,
+    "vertices_por_cm": 3.2,
+    "cortes_ao_longo(aprox)": 14
+   },
+   "pulso.R": {
+    "vertices_na_junta": 102,
+    "vertices_por_cm": 7.6,
+    "cortes_ao_longo(aprox)": 5
+   },
+   "cintura": {
+    "vertices_na_junta": 506,
+    "vertices_por_cm": 13.2,
+    "cortes_ao_longo(aprox)": 6
+   },
+   "peito": {
+    "vertices_na_junta": 439,
+    "vertices_por_cm": 12.1,
+    "cortes_ao_longo(aprox)": 4
+   },
+   "pescoco": {
+    "vertices_na_junta": 458,
+    "vertices_por_cm": 14.1,
+    "cortes_ao_longo(aprox)": 6
+   },
+   "base_cauda": {
+    "vertices_na_junta": 124,
+    "vertices_por_cm": 7.0,
+    "cortes_ao_longo(aprox)": 9
+   }
+  }
+ },
+ "testes": {
+  "joelho.L": {
+   "45": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.94,
+    "encolhe_junta_min": 0.93,
+    "mexeu_fora_do_esperado": {
+     "quadril": {
+      "vertices": 1,
+      "mov_max_mm": 3.0
+     }
+    }
+   },
+   "90": {
+    "cruzamentos_novos": 27,
+    "cruzamentos_por_regiao": {
+     "perna.L+perna.L": 26,
+     "pe.L+perna.L": 1
+    },
+    "encolhe_junta_p5": 0.78,
+    "encolhe_junta_min": 0.72,
+    "mexeu_fora_do_esperado": {
+     "quadril": {
+      "vertices": 8,
+      "mov_max_mm": 5.5
+     }
+    }
+   },
+   "120": {
+    "cruzamentos_novos": 77,
+    "cruzamentos_por_regiao": {
+     "pe.L+quadril": 38,
+     "perna.L+perna.L": 24,
+     "pe.L+perna.L": 15
+    },
+    "encolhe_junta_p5": 0.63,
+    "encolhe_junta_min": 0.52,
+    "mexeu_fora_do_esperado": {
+     "quadril": {
+      "vertices": 9,
+      "mov_max_mm": 6.7
+     }
+    }
+   }
+  },
+  "quadril.L": {
+   "45": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.93,
+    "encolhe_junta_min": 0.92,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 15,
+      "mov_max_mm": 51.9
+     },
+     "quadril": {
+      "vertices": 95,
+      "mov_max_mm": 52.2
+     },
+     "tronco": {
+      "vertices": 18,
+      "mov_max_mm": 30.3
+     }
+    }
+   },
+   "90": {
+    "cruzamentos_novos": 37,
+    "cruzamentos_por_regiao": {
+     "perna.L+quadril": 21,
+     "quadril+quadril": 9,
+     "perna.L+perna.L": 7
+    },
+    "encolhe_junta_p5": 0.73,
+    "encolhe_junta_min": 0.71,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 15,
+      "mov_max_mm": 95.9
+     },
+     "quadril": {
+      "vertices": 101,
+      "mov_max_mm": 96.4
+     },
+     "tronco": {
+      "vertices": 18,
+      "mov_max_mm": 56.0
+     }
+    }
+   },
+   "120": {
+    "cruzamentos_novos": 192,
+    "cruzamentos_por_regiao": {
+     "perna.L+quadril": 58,
+     "mao.L+perna.L": 34,
+     "quadril+quadril": 31,
+     "braco.L+perna.L": 23,
+     "pe.L+tronco": 19,
+     "braco.L+pe.L": 17,
+     "perna.L+perna.L": 10
+    },
+    "encolhe_junta_p5": 0.54,
+    "encolhe_junta_min": 0.51,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 15,
+      "mov_max_mm": 117.5
+     },
+     "quadril": {
+      "vertices": 102,
+      "mov_max_mm": 118.1
+     },
+     "tronco": {
+      "vertices": 18,
+      "mov_max_mm": 68.6
+     }
+    }
+   }
+  },
+  "cotovelo.L": {
+   "45": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.93,
+    "encolhe_junta_min": 0.92,
+    "mexeu_fora_do_esperado": {}
+   },
+   "90": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.72,
+    "encolhe_junta_min": 0.71,
+    "mexeu_fora_do_esperado": {}
+   },
+   "120": {
+    "cruzamentos_novos": 55,
+    "cruzamentos_por_regiao": {
+     "braco.L+ombro.L": 27,
+     "braco.L+braco.L": 23,
+     "mao.L+ombro.L": 5
+    },
+    "encolhe_junta_p5": 0.53,
+    "encolhe_junta_min": 0.5,
+    "mexeu_fora_do_esperado": {}
+   }
+  },
+  "ombro.L": {
+   "45": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.94,
+    "encolhe_junta_min": 0.93,
+    "mexeu_fora_do_esperado": {}
+   },
+   "90": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.77,
+    "encolhe_junta_min": 0.75,
+    "mexeu_fora_do_esperado": {}
+   },
+   "120": {
+    "cruzamentos_novos": 46,
+    "cruzamentos_por_regiao": {
+     "cabeca+mao.L": 32,
+     "braco.L+cabeca": 14
+    },
+    "encolhe_junta_p5": 0.62,
+    "encolhe_junta_min": 0.58,
+    "mexeu_fora_do_esperado": {}
+   }
+  },
+  "joelho.R": {
+   "45": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.94,
+    "encolhe_junta_min": 0.93,
+    "mexeu_fora_do_esperado": {}
+   },
+   "90": {
+    "cruzamentos_novos": 57,
+    "cruzamentos_por_regiao": {
+     "perna.R+perna.R": 42,
+     "pe.R+perna.R": 12,
+     "pe.R+quadril": 2,
+     "perna.R+quadril": 1
+    },
+    "encolhe_junta_p5": 0.78,
+    "encolhe_junta_min": 0.72,
+    "mexeu_fora_do_esperado": {}
+   },
+   "120": {
+    "cruzamentos_novos": 125,
+    "cruzamentos_por_regiao": {
+     "pe.R+quadril": 47,
+     "perna.R+perna.R": 42,
+     "pe.R+perna.R": 21,
+     "pe.R+tronco": 13,
+     "perna.R+quadril": 2
+    },
+    "encolhe_junta_p5": 0.65,
+    "encolhe_junta_min": 0.53,
+    "mexeu_fora_do_esperado": {}
+   }
+  },
+  "quadril.R": {
+   "45": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.93,
+    "encolhe_junta_min": 0.93,
+    "mexeu_fora_do_esperado": {
+     "quadril": {
+      "vertices": 64,
+      "mov_max_mm": 30.1
+     },
+     "tronco": {
+      "vertices": 18,
+      "mov_max_mm": 27.8
+     }
+    }
+   },
+   "90": {
+    "cruzamentos_novos": 27,
+    "cruzamentos_por_regiao": {
+     "perna.R+quadril": 19,
+     "perna.R+tronco": 5,
+     "perna.R+perna.R": 3
+    },
+    "encolhe_junta_p5": 0.75,
+    "encolhe_junta_min": 0.71,
+    "mexeu_fora_do_esperado": {
+     "quadril": {
+      "vertices": 73,
+      "mov_max_mm": 55.5
+     },
+     "tronco": {
+      "vertices": 20,
+      "mov_max_mm": 51.4
+     }
+    }
+   },
+   "120": {
+    "cruzamentos_novos": 112,
+    "cruzamentos_por_regiao": {
+     "perna.R+tronco": 45,
+     "perna.R+quadril": 31,
+     "pe.R+tronco": 31,
+     "tronco+tronco": 4,
+     "perna.R+perna.R": 1
+    },
+    "encolhe_junta_p5": 0.58,
+    "encolhe_junta_min": 0.51,
+    "mexeu_fora_do_esperado": {
+     "quadril": {
+      "vertices": 74,
+      "mov_max_mm": 68.0
+     },
+     "tronco": {
+      "vertices": 21,
+      "mov_max_mm": 63.0
+     }
+    }
+   }
+  },
+  "cotovelo.R": {
+   "45": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.93,
+    "encolhe_junta_min": 0.92,
+    "mexeu_fora_do_esperado": {
+     "tronco": {
+      "vertices": 2,
+      "mov_max_mm": 3.3
+     }
+    }
+   },
+   "90": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.75,
+    "encolhe_junta_min": 0.71,
+    "mexeu_fora_do_esperado": {
+     "ombro.R": {
+      "vertices": 1,
+      "mov_max_mm": 3.3
+     },
+     "tronco": {
+      "vertices": 2,
+      "mov_max_mm": 6.0
+     }
+    }
+   },
+   "120": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.59,
+    "encolhe_junta_min": 0.51,
+    "mexeu_fora_do_esperado": {
+     "ombro.R": {
+      "vertices": 1,
+      "mov_max_mm": 4.0
+     },
+     "tronco": {
+      "vertices": 2,
+      "mov_max_mm": 7.4
+     }
+    }
+   }
+  },
+  "ombro.R": {
+   "45": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.95,
+    "encolhe_junta_min": 0.93,
+    "mexeu_fora_do_esperado": {
+     "tronco": {
+      "vertices": 7,
+      "mov_max_mm": 30.4
+     }
+    }
+   },
+   "90": {
+    "cruzamentos_novos": 8,
+    "cruzamentos_por_regiao": {
+     "braco.R+ombro.R": 4,
+     "braco.R+braco.R": 4
+    },
+    "encolhe_junta_p5": 0.83,
+    "encolhe_junta_min": 0.72,
+    "mexeu_fora_do_esperado": {
+     "tronco": {
+      "vertices": 10,
+      "mov_max_mm": 56.1
+     }
+    }
+   },
+   "120": {
+    "cruzamentos_novos": 228,
+    "cruzamentos_por_regiao": {
+     "cabeca+mao.R": 97,
+     "braco.R+cabeca": 91,
+     "braco.R+ombro.R": 37,
+     "braco.R+braco.R": 3
+    },
+    "encolhe_junta_p5": 0.74,
+    "encolhe_junta_min": 0.52,
+    "mexeu_fora_do_esperado": {
+     "tronco": {
+      "vertices": 10,
+      "mov_max_mm": 68.7
+     }
+    }
+   }
+  },
+  "agachar": {
+   "45": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.96,
+    "encolhe_junta_min": 0.96,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 15,
+      "mov_max_mm": 39.4
+     },
+     "tronco": {
+      "vertices": 33,
+      "mov_max_mm": 23.0
+     }
+    }
+   },
+   "90": {
+    "cruzamentos_novos": 91,
+    "cruzamentos_por_regiao": {
+     "perna.R+perna.R": 42,
+     "perna.L+perna.L": 30,
+     "pe.R+perna.R": 18,
+     "pe.L+perna.L": 1
+    },
+    "encolhe_junta_p5": 0.85,
+    "encolhe_junta_min": 0.85,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 15,
+      "mov_max_mm": 75.4
+     },
+     "tronco": {
+      "vertices": 38,
+      "mov_max_mm": 44.0
+     }
+    }
+   },
+   "120": {
+    "cruzamentos_novos": 269,
+    "cruzamentos_por_regiao": {
+     "pe.R+quadril": 53,
+     "perna.R+perna.R": 51,
+     "pe.R+perna.R": 48,
+     "pe.L+perna.L": 32,
+     "perna.L+perna.L": 27,
+     "perna.R+quadril": 25,
+     "perna.L+quadril": 13,
+     "quadril+quadril": 8,
+     "perna.R+tronco": 8,
+     "pe.L+quadril": 2,
+     "pe.R+tronco": 2
+    },
+    "encolhe_junta_p5": 0.74,
+    "encolhe_junta_min": 0.74,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 15,
+      "mov_max_mm": 95.9
+     },
+     "tronco": {
+      "vertices": 38,
+      "mov_max_mm": 56.0
+     }
+    }
+   }
+  },
+  "tronco_torcao": {
+   "45": {
+    "cruzamentos_novos": -3,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": -3
+    },
+    "encolhe_junta_p5": null,
+    "encolhe_junta_min": null,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 11,
+      "mov_max_mm": 28.4
+     },
+     "perna.L": {
+      "vertices": 6,
+      "mov_max_mm": 5.6
+     },
+     "perna.R": {
+      "vertices": 11,
+      "mov_max_mm": 30.3
+     },
+     "quadril": {
+      "vertices": 91,
+      "mov_max_mm": 35.5
+     }
+    }
+   },
+   "90": {
+    "cruzamentos_novos": 2,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 2
+    },
+    "encolhe_junta_p5": null,
+    "encolhe_junta_min": null,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 11,
+      "mov_max_mm": 56.0
+     },
+     "perna.L": {
+      "vertices": 10,
+      "mov_max_mm": 11.1
+     },
+     "perna.R": {
+      "vertices": 11,
+      "mov_max_mm": 59.8
+     },
+     "quadril": {
+      "vertices": 105,
+      "mov_max_mm": 70.1
+     }
+    }
+   },
+   "120": {
+    "cruzamentos_novos": 34,
+    "cruzamentos_por_regiao": {
+     "cauda+mao.L": 33,
+     "perna.R+perna.R": 4,
+     "braco.R+tronco": 1,
+     "cabeca+cabeca": -4
+    },
+    "encolhe_junta_p5": null,
+    "encolhe_junta_min": null,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 11,
+      "mov_max_mm": 73.8
+     },
+     "perna.L": {
+      "vertices": 11,
+      "mov_max_mm": 14.6
+     },
+     "perna.R": {
+      "vertices": 11,
+      "mov_max_mm": 78.7
+     },
+     "quadril": {
+      "vertices": 109,
+      "mov_max_mm": 92.2
+     }
+    }
+   }
+  },
+  "tronco_frente": {
+   "45": {
+    "cruzamentos_novos": 6,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 6
+    },
+    "encolhe_junta_p5": null,
+    "encolhe_junta_min": null,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 11,
+      "mov_max_mm": 38.9
+     },
+     "perna.L": {
+      "vertices": 9,
+      "mov_max_mm": 10.2
+     },
+     "perna.R": {
+      "vertices": 11,
+      "mov_max_mm": 25.9
+     },
+     "quadril": {
+      "vertices": 110,
+      "mov_max_mm": 38.7
+     }
+    }
+   },
+   "90": {
+    "cruzamentos_novos": 14,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 14
+    },
+    "encolhe_junta_p5": null,
+    "encolhe_junta_min": null,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 11,
+      "mov_max_mm": 76.4
+     },
+     "perna.L": {
+      "vertices": 12,
+      "mov_max_mm": 19.9
+     },
+     "perna.R": {
+      "vertices": 11,
+      "mov_max_mm": 50.8
+     },
+     "quadril": {
+      "vertices": 113,
+      "mov_max_mm": 75.9
+     }
+    }
+   },
+   "120": {
+    "cruzamentos_novos": 15,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 15
+    },
+    "encolhe_junta_p5": null,
+    "encolhe_junta_min": null,
+    "mexeu_fora_do_esperado": {
+     "cauda": {
+      "vertices": 11,
+      "mov_max_mm": 99.8
+     },
+     "perna.L": {
+      "vertices": 12,
+      "mov_max_mm": 26.1
+     },
+     "perna.R": {
+      "vertices": 11,
+      "mov_max_mm": 66.4
+     },
+     "quadril": {
+      "vertices": 114,
+      "mov_max_mm": 99.2
+     }
+    }
+   }
+  },
+  "pescoco": {
+   "45": {
+    "cruzamentos_novos": 4,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 4
+    },
+    "encolhe_junta_p5": 0.99,
+    "encolhe_junta_min": 0.99,
+    "mexeu_fora_do_esperado": {
+     "ombro.L": {
+      "vertices": 7,
+      "mov_max_mm": 6.8
+     },
+     "ombro.R": {
+      "vertices": 42,
+      "mov_max_mm": 19.2
+     },
+     "tronco": {
+      "vertices": 56,
+      "mov_max_mm": 22.9
+     }
+    }
+   },
+   "90": {
+    "cruzamentos_novos": 9,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 9
+    },
+    "encolhe_junta_p5": 0.97,
+    "encolhe_junta_min": 0.96,
+    "mexeu_fora_do_esperado": {
+     "ombro.L": {
+      "vertices": 11,
+      "mov_max_mm": 13.5
+     },
+     "ombro.R": {
+      "vertices": 45,
+      "mov_max_mm": 38.1
+     },
+     "tronco": {
+      "vertices": 56,
+      "mov_max_mm": 45.4
+     }
+    }
+   },
+   "120": {
+    "cruzamentos_novos": 10,
+    "cruzamentos_por_regiao": {
+     "cabeca+cabeca": 10
+    },
+    "encolhe_junta_p5": 0.94,
+    "encolhe_junta_min": 0.93,
+    "mexeu_fora_do_esperado": {
+     "ombro.L": {
+      "vertices": 14,
+      "mov_max_mm": 17.8
+     },
+     "ombro.R": {
+      "vertices": 47,
+      "mov_max_mm": 50.3
+     },
+     "tronco": {
+      "vertices": 56,
+      "mov_max_mm": 60.0
+     }
+    }
+   }
+  },
+  "cauda": {
+   "45": {
+    "cruzamentos_novos": 0,
+    "cruzamentos_por_regiao": {},
+    "encolhe_junta_p5": 0.97,
+    "encolhe_junta_min": 0.97,
+    "mexeu_fora_do_esperado": {
+     "quadril": {
+      "vertices": 24,
+      "mov_max_mm": 5.0
+     },
+     "tronco": {
+      "vertices": 15,
+      "mov_max_mm": 5.5
+     }
+    }
+   },
+   "90": {
+    "cruzamentos_novos": 122,
+    "cruzamentos_por_regiao": {
+     "cauda+cauda": 122
+    },
+    "encolhe_junta_p5": 0.95,
+    "encolhe_junta_min": 0.95,
+    "mexeu_fora_do_esperado": {
+     "quadril": {
+      "vertices": 38,
+      "mov_max_mm": 10.5
+     },
+     "tronco": {
+      "vertices": 19,
+      "mov_max_mm": 10.9
+     }
+    }
+   },
+   "120": {
+    "cruzamentos_novos": 138,
+    "cruzamentos_por_regiao": {
+     "cauda+cauda": 138
+    },
+    "encolhe_junta_p5": 0.93,
+    "encolhe_junta_min": 0.93,
+    "mexeu_fora_do_esperado": {
+     "quadril": {
+      "vertices": 46,
+      "mov_max_mm": 14.4
+     },
+     "tronco": {
+      "vertices": 20,
+      "mov_max_mm": 14.5
+     }
+    }
+   }
+  }
+ },
+ "testes_nota": "encolhe_junta = distância deformada / distância em repouso dos vértices perto da junta; <0.6 = a malha afunda na junta. cruzamentos_novos = pares de faces que passam a se atravessar. mexeu_fora_do_esperado = regiões que se moveram >2 mm sem pertencerem ao membro testado."
+}

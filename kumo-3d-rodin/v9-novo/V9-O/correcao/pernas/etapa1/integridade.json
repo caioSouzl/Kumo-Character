@@ -1,0 +1,21 @@
+{
+ "itens comparados": 20736,
+ "curvas alteradas": 128,
+ "ações alteradas": [
+  "KQ_Andar",
+  "KQ_Dancar",
+  "KQ_Levantar",
+  "KQ_No_Ar",
+  "KQ_Pousar",
+  "KQ_Sentado",
+  "KQ_Sentar",
+  "KQ_Trotar"
+ ],
+ "ossos alterados": [
+  "shin.L",
+  "shin.R",
+  "thigh.L",
+  "thigh.R"
+ ],
+ "diferenças fora do autorizado": []
+}

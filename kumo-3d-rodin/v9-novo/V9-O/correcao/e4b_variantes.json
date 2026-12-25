@@ -1,0 +1,392 @@
+{
+ "1.6_0.0": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 26,
+    "contatos": 0,
+    "volume": 0.693
+   },
+   "120": {
+    "dobras": 25,
+    "contatos": 28,
+    "volume": 0.525
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 32,
+    "contatos": 0,
+    "volume": 0.696
+   },
+   "120": {
+    "dobras": 28,
+    "contatos": 31,
+    "volume": 0.532
+   }
+  }
+ },
+ "2.0_0.0": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 18,
+    "contatos": 0,
+    "volume": 0.683
+   },
+   "120": {
+    "dobras": 22,
+    "contatos": 28,
+    "volume": 0.508
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 27,
+    "contatos": 0,
+    "volume": 0.68
+   },
+   "120": {
+    "dobras": 31,
+    "contatos": 30,
+    "volume": 0.509
+   }
+  }
+ },
+ "2.4_-0.25": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 13,
+    "contatos": 0,
+    "volume": 0.634
+   },
+   "120": {
+    "dobras": 15,
+    "contatos": 28,
+    "volume": 0.444
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 8,
+    "contatos": 0,
+    "volume": 0.628
+   },
+   "120": {
+    "dobras": 22,
+    "contatos": 33,
+    "volume": 0.441
+   }
+  }
+ },
+ "2.4_0.0": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 9,
+    "contatos": 0,
+    "volume": 0.663
+   },
+   "120": {
+    "dobras": 20,
+    "contatos": 28,
+    "volume": 0.478
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 9,
+    "contatos": 0,
+    "volume": 0.654
+   },
+   "120": {
+    "dobras": 21,
+    "contatos": 30,
+    "volume": 0.473
+   }
+  }
+ },
+ "2.4_0.25": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 12,
+    "contatos": 0,
+    "volume": 0.711
+   },
+   "120": {
+    "dobras": 24,
+    "contatos": 28,
+    "volume": 0.544
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 14,
+    "contatos": 0,
+    "volume": 0.7
+   },
+   "120": {
+    "dobras": 29,
+    "contatos": 28,
+    "volume": 0.537
+   }
+  }
+ },
+ "2.8_0.0": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.641
+   },
+   "120": {
+    "dobras": 16,
+    "contatos": 29,
+    "volume": 0.445
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.629
+   },
+   "120": {
+    "dobras": 18,
+    "contatos": 28,
+    "volume": 0.438
+   }
+  }
+ },
+ "2.8_0.25": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.688
+   },
+   "120": {
+    "dobras": 17,
+    "contatos": 24,
+    "volume": 0.51
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.675
+   },
+   "120": {
+    "dobras": 26,
+    "contatos": 28,
+    "volume": 0.501
+   }
+  }
+ },
+ "3.2_-0.25": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.602
+   },
+   "120": {
+    "dobras": 16,
+    "contatos": 29,
+    "volume": 0.394
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.592
+   },
+   "120": {
+    "dobras": 20,
+    "contatos": 27,
+    "volume": 0.387
+   }
+  }
+ },
+ "3.2_0.0": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.621
+   },
+   "120": {
+    "dobras": 15,
+    "contatos": 28,
+    "volume": 0.416
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.608
+   },
+   "120": {
+    "dobras": 20,
+    "contatos": 27,
+    "volume": 0.407
+   }
+  }
+ },
+ "3.2_0.25": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.664
+   },
+   "120": {
+    "dobras": 18,
+    "contatos": 22,
+    "volume": 0.476
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.65
+   },
+   "120": {
+    "dobras": 21,
+    "contatos": 29,
+    "volume": 0.466
+   }
+  }
+ },
+ "3.6_0.25": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.642
+   },
+   "120": {
+    "dobras": 19,
+    "contatos": 24,
+    "volume": 0.445
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.627
+   },
+   "120": {
+    "dobras": 24,
+    "contatos": 28,
+    "volume": 0.434
+   }
+  }
+ },
+ "2.6_0.0": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 1,
+    "contatos": 0,
+    "volume": 0.651
+   },
+   "120": {
+    "dobras": 17,
+    "contatos": 28,
+    "volume": 0.461
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.641
+   },
+   "120": {
+    "dobras": 19,
+    "contatos": 28,
+    "volume": 0.455
+   }
+  }
+ },
+ "2.8_0.1": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.657
+   },
+   "120": {
+    "dobras": 19,
+    "contatos": 28,
+    "volume": 0.468
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.645
+   },
+   "120": {
+    "dobras": 20,
+    "contatos": 28,
+    "volume": 0.46
+   }
+  }
+ },
+ "3.0_0.0": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.63
+   },
+   "120": {
+    "dobras": 16,
+    "contatos": 28,
+    "volume": 0.43
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.618
+   },
+   "120": {
+    "dobras": 25,
+    "contatos": 27,
+    "volume": 0.422
+   }
+  }
+ },
+ "3.0_0.15": {
+  "cotovelo_mundo.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.655
+   },
+   "120": {
+    "dobras": 16,
+    "contatos": 26,
+    "volume": 0.465
+   }
+  },
+  "cotovelo_eixo_do_osso.L": {
+   "90": {
+    "dobras": 0,
+    "contatos": 0,
+    "volume": 0.642
+   },
+   "120": {
+    "dobras": 20,
+    "contatos": 28,
+    "volume": 0.455
+   }
+  }
+ }
+}

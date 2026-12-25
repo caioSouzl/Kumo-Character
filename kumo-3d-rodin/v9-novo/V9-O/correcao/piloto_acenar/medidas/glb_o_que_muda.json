@@ -1,0 +1,35 @@
+{
+ "fora das animacoes": {
+  "comparados": 26,
+  "diferentes": []
+ },
+ "animacoes": {
+  "canais comparados": 14362,
+  "acoes": 43,
+  "canais que mudam": [
+   {
+    "osso": "forearm.R",
+    "canal": "rotation",
+    "acoes": 1,
+    "maior_diferenca": 45.1877
+   },
+   {
+    "osso": "hand.R",
+    "canal": "rotation",
+    "acoes": 1,
+    "maior_diferenca": 27.7315
+   },
+   {
+    "osso": "upper_arm.R",
+    "canal": "rotation",
+    "acoes": 1,
+    "maior_diferenca": 9.4008
+   }
+  ],
+  "nomes das acoes que mudam": [
+   "O_Acenar"
+  ],
+  "problemas": [],
+  "numero de chaves diferente": []
+ }
+}

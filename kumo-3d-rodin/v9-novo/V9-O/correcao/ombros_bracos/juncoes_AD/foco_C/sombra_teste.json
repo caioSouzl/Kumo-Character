@@ -1,0 +1,1476 @@
+{
+ "_info": {
+  "vertices_medidos": 166,
+  "escuros_em_repouso": 19
+ },
+ "base": {
+  "total": {
+   "vertices_escuros": 13120,
+   "dobras_vivas": 29572
+  },
+  "pior_quadro": {
+   "escuros": 24,
+   "animacao": "Comemorar",
+   "quadro": 13
+  },
+  "vertices_mais_escuros": [
+   [
+    838,
+    1377
+   ],
+   [
+    872,
+    1349
+   ],
+   [
+    851,
+    1342
+   ],
+   [
+    839,
+    1178
+   ],
+   [
+    857,
+    1118
+   ],
+   [
+    871,
+    692
+   ],
+   [
+    950,
+    522
+   ],
+   [
+    852,
+    288
+   ],
+   [
+    4086,
+    250
+   ],
+   [
+    2293,
+    217
+   ],
+   [
+    970,
+    216
+   ],
+   [
+    946,
+    204
+   ],
+   [
+    2317,
+    189
+   ],
+   [
+    2292,
+    187
+   ],
+   [
+    2294,
+    170
+   ]
+  ],
+  "por_animacao": {
+   "Acenar": {
+    "vertices_escuros": 784,
+    "dobras_vivas": 1372,
+    "oclusao_media_x1000": 7636
+   },
+   "Apontar": {
+    "vertices_escuros": 209,
+    "dobras_vivas": 873,
+    "oclusao_media_x1000": 3839
+   },
+   "Boca_Abrir": {
+    "vertices_escuros": 182,
+    "dobras_vivas": 832,
+    "oclusao_media_x1000": 3250
+   },
+   "Cair": {
+    "vertices_escuros": 474,
+    "dobras_vivas": 911,
+    "oclusao_media_x1000": 4059
+   },
+   "Caminhar": {
+    "vertices_escuros": 142,
+    "dobras_vivas": 429,
+    "oclusao_media_x1000": 2966
+   },
+   "Cauda_Alegre": {
+    "vertices_escuros": 125,
+    "dobras_vivas": 400,
+    "oclusao_media_x1000": 2750
+   },
+   "Cauda_Balanco": {
+    "vertices_escuros": 245,
+    "dobras_vivas": 784,
+    "oclusao_media_x1000": 5390
+   },
+   "Cauda_Contracao": {
+    "vertices_escuros": 65,
+    "dobras_vivas": 208,
+    "oclusao_media_x1000": 1430
+   },
+   "Cauda_Curiosa": {
+    "vertices_escuros": 245,
+    "dobras_vivas": 784,
+    "oclusao_media_x1000": 5390
+   },
+   "Cauda_Curva": {
+    "vertices_escuros": 320,
+    "dobras_vivas": 1024,
+    "oclusao_media_x1000": 7040
+   },
+   "Cauda_Esticar": {
+    "vertices_escuros": 180,
+    "dobras_vivas": 576,
+    "oclusao_media_x1000": 3960
+   },
+   "Cauda_Extensao": {
+    "vertices_escuros": 125,
+    "dobras_vivas": 400,
+    "oclusao_media_x1000": 2750
+   },
+   "Cauda_Irritada": {
+    "vertices_escuros": 125,
+    "dobras_vivas": 400,
+    "oclusao_media_x1000": 2750
+   },
+   "Cauda_Medo": {
+    "vertices_escuros": 185,
+    "dobras_vivas": 592,
+    "oclusao_media_x1000": 4070
+   },
+   "Cauda_Onda": {
+    "vertices_escuros": 240,
+    "dobras_vivas": 768,
+    "oclusao_media_x1000": 5280
+   },
+   "Cauda_Repouso": {
+    "vertices_escuros": 245,
+    "dobras_vivas": 784,
+    "oclusao_media_x1000": 5390
+   },
+   "Comemorar": {
+    "vertices_escuros": 464,
+    "dobras_vivas": 963,
+    "oclusao_media_x1000": 5029
+   },
+   "Correr": {
+    "vertices_escuros": 95,
+    "dobras_vivas": 258,
+    "oclusao_media_x1000": 1919
+   },
+   "KQ_Andar": {
+    "vertices_escuros": 268,
+    "dobras_vivas": 569,
+    "oclusao_media_x1000": 4398
+   },
+   "KQ_Conversar": {
+    "vertices_escuros": 1415,
+    "dobras_vivas": 1159,
+    "oclusao_media_x1000": 13621
+   },
+   "KQ_Dancar": {
+    "vertices_escuros": 248,
+    "dobras_vivas": 421,
+    "oclusao_media_x1000": 3610
+   },
+   "KQ_Levantar": {
+    "vertices_escuros": 331,
+    "dobras_vivas": 384,
+    "oclusao_media_x1000": 4028
+   },
+   "KQ_Levar_Golpe": {
+    "vertices_escuros": 84,
+    "dobras_vivas": 193,
+    "oclusao_media_x1000": 1443
+   },
+   "KQ_Mexer": {
+    "vertices_escuros": 294,
+    "dobras_vivas": 833,
+    "oclusao_media_x1000": 5761
+   },
+   "KQ_No_Ar": {
+    "vertices_escuros": 270,
+    "dobras_vivas": 549,
+    "oclusao_media_x1000": 7378
+   },
+   "KQ_Parado": {
+    "vertices_escuros": 398,
+    "dobras_vivas": 1037,
+    "oclusao_media_x1000": 7291
+   },
+   "KQ_Pousar": {
+    "vertices_escuros": 348,
+    "dobras_vivas": 449,
+    "oclusao_media_x1000": 4356
+   },
+   "KQ_Sentado": {
+    "vertices_escuros": 391,
+    "dobras_vivas": 656,
+    "oclusao_media_x1000": 6135
+   },
+   "KQ_Sentar": {
+    "vertices_escuros": 411,
+    "dobras_vivas": 493,
+    "oclusao_media_x1000": 5149
+   },
+   "KQ_Trotar": {
+    "vertices_escuros": 217,
+    "dobras_vivas": 269,
+    "oclusao_media_x1000": 3373
+   },
+   "Lingua_Lancar": {
+    "vertices_escuros": 308,
+    "dobras_vivas": 392,
+    "oclusao_media_x1000": 3976
+   },
+   "O_Acenar": {
+    "vertices_escuros": 671,
+    "dobras_vivas": 1966,
+    "oclusao_media_x1000": 7050
+   },
+   "O_Agachar": {
+    "vertices_escuros": 515,
+    "dobras_vivas": 1199,
+    "oclusao_media_x1000": 6998,
+    "q15_vertices_escuros": 13,
+    "q15_dobras_vivas": 29
+   },
+   "O_Andar": {
+    "vertices_escuros": 139,
+    "dobras_vivas": 431,
+    "oclusao_media_x1000": 2813
+   },
+   "O_Apontar": {
+    "vertices_escuros": 352,
+    "dobras_vivas": 1205,
+    "oclusao_media_x1000": 4867
+   },
+   "O_Correr": {
+    "vertices_escuros": 95,
+    "dobras_vivas": 287,
+    "oclusao_media_x1000": 1878
+   },
+   "O_Duvida": {
+    "vertices_escuros": 240,
+    "dobras_vivas": 439,
+    "oclusao_media_x1000": 5341
+   },
+   "O_Mostrar": {
+    "vertices_escuros": 497,
+    "dobras_vivas": 1098,
+    "oclusao_media_x1000": 6648
+   },
+   "O_Pensando": {
+    "vertices_escuros": 633,
+    "dobras_vivas": 1444,
+    "oclusao_media_x1000": 9084
+   },
+   "Parado": {
+    "vertices_escuros": 291,
+    "dobras_vivas": 875,
+    "oclusao_media_x1000": 5529
+   },
+   "Piscar": {
+    "vertices_escuros": 35,
+    "dobras_vivas": 126,
+    "oclusao_media_x1000": 791
+   },
+   "Pose_Apresentacao": {
+    "vertices_escuros": 11,
+    "dobras_vivas": 16,
+    "oclusao_media_x1000": 158
+   },
+   "Pular": {
+    "vertices_escuros": 208,
+    "dobras_vivas": 724,
+    "oclusao_media_x1000": 4345,
+    "q14_vertices_escuros": 7,
+    "q14_dobras_vivas": 35
+   }
+  }
+ },
+ "A": {
+  "total": {
+   "vertices_escuros": 9431,
+   "dobras_vivas": 17564
+  },
+  "pior_quadro": {
+   "escuros": 21,
+   "animacao": "Comemorar",
+   "quadro": 13
+  },
+  "vertices_mais_escuros": [
+   [
+    872,
+    1302
+   ],
+   [
+    851,
+    1168
+   ],
+   [
+    950,
+    584
+   ],
+   [
+    871,
+    563
+   ],
+   [
+    857,
+    387
+   ],
+   [
+    4086,
+    250
+   ],
+   [
+    852,
+    241
+   ],
+   [
+    970,
+    216
+   ],
+   [
+    2317,
+    189
+   ],
+   [
+    2293,
+    189
+   ],
+   [
+    2294,
+    189
+   ],
+   [
+    968,
+    150
+   ],
+   [
+    1037,
+    150
+   ],
+   [
+    949,
+    143
+   ],
+   [
+    965,
+    132
+   ]
+  ],
+  "por_animacao": {
+   "Acenar": {
+    "vertices_escuros": 735,
+    "dobras_vivas": 1127,
+    "oclusao_media_x1000": 7313
+   },
+   "Apontar": {
+    "vertices_escuros": 116,
+    "dobras_vivas": 638,
+    "oclusao_media_x1000": 3854
+   },
+   "Boca_Abrir": {
+    "vertices_escuros": 104,
+    "dobras_vivas": 650,
+    "oclusao_media_x1000": 3328
+   },
+   "Cair": {
+    "vertices_escuros": 412,
+    "dobras_vivas": 755,
+    "oclusao_media_x1000": 3992
+   },
+   "Caminhar": {
+    "vertices_escuros": 76,
+    "dobras_vivas": 149,
+    "oclusao_media_x1000": 2886
+   },
+   "Cauda_Alegre": {
+    "vertices_escuros": 50,
+    "dobras_vivas": 200,
+    "oclusao_media_x1000": 2800
+   },
+   "Cauda_Balanco": {
+    "vertices_escuros": 98,
+    "dobras_vivas": 392,
+    "oclusao_media_x1000": 5488
+   },
+   "Cauda_Contracao": {
+    "vertices_escuros": 26,
+    "dobras_vivas": 104,
+    "oclusao_media_x1000": 1456
+   },
+   "Cauda_Curiosa": {
+    "vertices_escuros": 98,
+    "dobras_vivas": 392,
+    "oclusao_media_x1000": 5488
+   },
+   "Cauda_Curva": {
+    "vertices_escuros": 128,
+    "dobras_vivas": 512,
+    "oclusao_media_x1000": 7168
+   },
+   "Cauda_Esticar": {
+    "vertices_escuros": 72,
+    "dobras_vivas": 288,
+    "oclusao_media_x1000": 4032
+   },
+   "Cauda_Extensao": {
+    "vertices_escuros": 50,
+    "dobras_vivas": 200,
+    "oclusao_media_x1000": 2800
+   },
+   "Cauda_Irritada": {
+    "vertices_escuros": 50,
+    "dobras_vivas": 200,
+    "oclusao_media_x1000": 2800
+   },
+   "Cauda_Medo": {
+    "vertices_escuros": 74,
+    "dobras_vivas": 296,
+    "oclusao_media_x1000": 4144
+   },
+   "Cauda_Onda": {
+    "vertices_escuros": 96,
+    "dobras_vivas": 384,
+    "oclusao_media_x1000": 5376
+   },
+   "Cauda_Repouso": {
+    "vertices_escuros": 98,
+    "dobras_vivas": 392,
+    "oclusao_media_x1000": 5488
+   },
+   "Comemorar": {
+    "vertices_escuros": 380,
+    "dobras_vivas": 681,
+    "oclusao_media_x1000": 4950
+   },
+   "Correr": {
+    "vertices_escuros": 50,
+    "dobras_vivas": 120,
+    "oclusao_media_x1000": 1877
+   },
+   "KQ_Andar": {
+    "vertices_escuros": 209,
+    "dobras_vivas": 218,
+    "oclusao_media_x1000": 4436
+   },
+   "KQ_Conversar": {
+    "vertices_escuros": 1251,
+    "dobras_vivas": 576,
+    "oclusao_media_x1000": 14354
+   },
+   "KQ_Dancar": {
+    "vertices_escuros": 186,
+    "dobras_vivas": 141,
+    "oclusao_media_x1000": 3536
+   },
+   "KQ_Levantar": {
+    "vertices_escuros": 273,
+    "dobras_vivas": 184,
+    "oclusao_media_x1000": 3985
+   },
+   "KQ_Levar_Golpe": {
+    "vertices_escuros": 54,
+    "dobras_vivas": 59,
+    "oclusao_media_x1000": 1413
+   },
+   "KQ_Mexer": {
+    "vertices_escuros": 142,
+    "dobras_vivas": 275,
+    "oclusao_media_x1000": 5674
+   },
+   "KQ_No_Ar": {
+    "vertices_escuros": 285,
+    "dobras_vivas": 505,
+    "oclusao_media_x1000": 8565
+   },
+   "KQ_Parado": {
+    "vertices_escuros": 216,
+    "dobras_vivas": 316,
+    "oclusao_media_x1000": 7106
+   },
+   "KQ_Pousar": {
+    "vertices_escuros": 313,
+    "dobras_vivas": 274,
+    "oclusao_media_x1000": 4715
+   },
+   "KQ_Sentado": {
+    "vertices_escuros": 253,
+    "dobras_vivas": 146,
+    "oclusao_media_x1000": 5862
+   },
+   "KQ_Sentar": {
+    "vertices_escuros": 344,
+    "dobras_vivas": 182,
+    "oclusao_media_x1000": 5232
+   },
+   "KQ_Trotar": {
+    "vertices_escuros": 191,
+    "dobras_vivas": 247,
+    "oclusao_media_x1000": 3479
+   },
+   "Lingua_Lancar": {
+    "vertices_escuros": 280,
+    "dobras_vivas": 476,
+    "oclusao_media_x1000": 4172
+   },
+   "O_Acenar": {
+    "vertices_escuros": 619,
+    "dobras_vivas": 1566,
+    "oclusao_media_x1000": 7283
+   },
+   "O_Agachar": {
+    "vertices_escuros": 415,
+    "dobras_vivas": 799,
+    "oclusao_media_x1000": 7347,
+    "q15_vertices_escuros": 14,
+    "q15_dobras_vivas": 23
+   },
+   "O_Andar": {
+    "vertices_escuros": 77,
+    "dobras_vivas": 166,
+    "oclusao_media_x1000": 2782
+   },
+   "O_Apontar": {
+    "vertices_escuros": 258,
+    "dobras_vivas": 831,
+    "oclusao_media_x1000": 4776
+   },
+   "O_Correr": {
+    "vertices_escuros": 53,
+    "dobras_vivas": 145,
+    "oclusao_media_x1000": 1841
+   },
+   "O_Duvida": {
+    "vertices_escuros": 160,
+    "dobras_vivas": 290,
+    "oclusao_media_x1000": 5000
+   },
+   "O_Mostrar": {
+    "vertices_escuros": 347,
+    "dobras_vivas": 721,
+    "oclusao_media_x1000": 6249
+   },
+   "O_Pensando": {
+    "vertices_escuros": 512,
+    "dobras_vivas": 1201,
+    "oclusao_media_x1000": 9492
+   },
+   "Parado": {
+    "vertices_escuros": 121,
+    "dobras_vivas": 294,
+    "oclusao_media_x1000": 5395
+   },
+   "Piscar": {
+    "vertices_escuros": 14,
+    "dobras_vivas": 42,
+    "oclusao_media_x1000": 763
+   },
+   "Pose_Apresentacao": {
+    "vertices_escuros": 10,
+    "dobras_vivas": 8,
+    "oclusao_media_x1000": 162
+   },
+   "Pular": {
+    "vertices_escuros": 135,
+    "dobras_vivas": 422,
+    "oclusao_media_x1000": 4205,
+    "q14_vertices_escuros": 6,
+    "q14_dobras_vivas": 31
+   }
+  }
+ },
+ "C": {
+  "total": {
+   "vertices_escuros": 12465,
+   "dobras_vivas": 26860
+  },
+  "pior_quadro": {
+   "escuros": 23,
+   "animacao": "KQ_Conversar",
+   "quadro": 7
+  },
+  "vertices_mais_escuros": [
+   [
+    838,
+    1363
+   ],
+   [
+    872,
+    1349
+   ],
+   [
+    851,
+    1340
+   ],
+   [
+    839,
+    1178
+   ],
+   [
+    857,
+    1118
+   ],
+   [
+    871,
+    692
+   ],
+   [
+    950,
+    522
+   ],
+   [
+    852,
+    288
+   ],
+   [
+    4086,
+    250
+   ],
+   [
+    2293,
+    216
+   ],
+   [
+    946,
+    204
+   ],
+   [
+    2317,
+    189
+   ],
+   [
+    2294,
+    170
+   ],
+   [
+    869,
+    167
+   ],
+   [
+    949,
+    157
+   ]
+  ],
+  "por_animacao": {
+   "Acenar": {
+    "vertices_escuros": 686,
+    "dobras_vivas": 1225,
+    "oclusao_media_x1000": 7460
+   },
+   "Apontar": {
+    "vertices_escuros": 229,
+    "dobras_vivas": 813,
+    "oclusao_media_x1000": 3983
+   },
+   "Boca_Abrir": {
+    "vertices_escuros": 208,
+    "dobras_vivas": 780,
+    "oclusao_media_x1000": 3432
+   },
+   "Cair": {
+    "vertices_escuros": 439,
+    "dobras_vivas": 836,
+    "oclusao_media_x1000": 4038
+   },
+   "Caminhar": {
+    "vertices_escuros": 142,
+    "dobras_vivas": 388,
+    "oclusao_media_x1000": 3004
+   },
+   "Cauda_Alegre": {
+    "vertices_escuros": 125,
+    "dobras_vivas": 375,
+    "oclusao_media_x1000": 2775
+   },
+   "Cauda_Balanco": {
+    "vertices_escuros": 245,
+    "dobras_vivas": 735,
+    "oclusao_media_x1000": 5439
+   },
+   "Cauda_Contracao": {
+    "vertices_escuros": 65,
+    "dobras_vivas": 195,
+    "oclusao_media_x1000": 1443
+   },
+   "Cauda_Curiosa": {
+    "vertices_escuros": 245,
+    "dobras_vivas": 735,
+    "oclusao_media_x1000": 5439
+   },
+   "Cauda_Curva": {
+    "vertices_escuros": 320,
+    "dobras_vivas": 960,
+    "oclusao_media_x1000": 7104
+   },
+   "Cauda_Esticar": {
+    "vertices_escuros": 180,
+    "dobras_vivas": 540,
+    "oclusao_media_x1000": 3996
+   },
+   "Cauda_Extensao": {
+    "vertices_escuros": 125,
+    "dobras_vivas": 375,
+    "oclusao_media_x1000": 2775
+   },
+   "Cauda_Irritada": {
+    "vertices_escuros": 125,
+    "dobras_vivas": 375,
+    "oclusao_media_x1000": 2775
+   },
+   "Cauda_Medo": {
+    "vertices_escuros": 185,
+    "dobras_vivas": 555,
+    "oclusao_media_x1000": 4107
+   },
+   "Cauda_Onda": {
+    "vertices_escuros": 240,
+    "dobras_vivas": 720,
+    "oclusao_media_x1000": 5328
+   },
+   "Cauda_Repouso": {
+    "vertices_escuros": 245,
+    "dobras_vivas": 735,
+    "oclusao_media_x1000": 5439
+   },
+   "Comemorar": {
+    "vertices_escuros": 437,
+    "dobras_vivas": 879,
+    "oclusao_media_x1000": 5090
+   },
+   "Correr": {
+    "vertices_escuros": 95,
+    "dobras_vivas": 236,
+    "oclusao_media_x1000": 1959
+   },
+   "KQ_Andar": {
+    "vertices_escuros": 268,
+    "dobras_vivas": 506,
+    "oclusao_media_x1000": 4459
+   },
+   "KQ_Conversar": {
+    "vertices_escuros": 1415,
+    "dobras_vivas": 1022,
+    "oclusao_media_x1000": 13681
+   },
+   "KQ_Dancar": {
+    "vertices_escuros": 248,
+    "dobras_vivas": 375,
+    "oclusao_media_x1000": 3657
+   },
+   "KQ_Levantar": {
+    "vertices_escuros": 333,
+    "dobras_vivas": 348,
+    "oclusao_media_x1000": 4083
+   },
+   "KQ_Levar_Golpe": {
+    "vertices_escuros": 84,
+    "dobras_vivas": 176,
+    "oclusao_media_x1000": 1458
+   },
+   "KQ_Mexer": {
+    "vertices_escuros": 294,
+    "dobras_vivas": 762,
+    "oclusao_media_x1000": 5828
+   },
+   "KQ_No_Ar": {
+    "vertices_escuros": 260,
+    "dobras_vivas": 427,
+    "oclusao_media_x1000": 7727
+   },
+   "KQ_Parado": {
+    "vertices_escuros": 398,
+    "dobras_vivas": 961,
+    "oclusao_media_x1000": 7371
+   },
+   "KQ_Pousar": {
+    "vertices_escuros": 349,
+    "dobras_vivas": 399,
+    "oclusao_media_x1000": 4409
+   },
+   "KQ_Sentado": {
+    "vertices_escuros": 391,
+    "dobras_vivas": 574,
+    "oclusao_media_x1000": 6225
+   },
+   "KQ_Sentar": {
+    "vertices_escuros": 411,
+    "dobras_vivas": 442,
+    "oclusao_media_x1000": 5221
+   },
+   "KQ_Trotar": {
+    "vertices_escuros": 215,
+    "dobras_vivas": 240,
+    "oclusao_media_x1000": 3446
+   },
+   "Lingua_Lancar": {
+    "vertices_escuros": 308,
+    "dobras_vivas": 336,
+    "oclusao_media_x1000": 4116
+   },
+   "O_Acenar": {
+    "vertices_escuros": 615,
+    "dobras_vivas": 1632,
+    "oclusao_media_x1000": 6738
+   },
+   "O_Agachar": {
+    "vertices_escuros": 519,
+    "dobras_vivas": 1191,
+    "oclusao_media_x1000": 7451,
+    "q15_vertices_escuros": 13,
+    "q15_dobras_vivas": 29
+   },
+   "O_Andar": {
+    "vertices_escuros": 139,
+    "dobras_vivas": 390,
+    "oclusao_media_x1000": 2863
+   },
+   "O_Apontar": {
+    "vertices_escuros": 256,
+    "dobras_vivas": 1007,
+    "oclusao_media_x1000": 4715
+   },
+   "O_Correr": {
+    "vertices_escuros": 95,
+    "dobras_vivas": 259,
+    "oclusao_media_x1000": 1923
+   },
+   "O_Duvida": {
+    "vertices_escuros": 225,
+    "dobras_vivas": 392,
+    "oclusao_media_x1000": 5336
+   },
+   "O_Mostrar": {
+    "vertices_escuros": 325,
+    "dobras_vivas": 1100,
+    "oclusao_media_x1000": 6019
+   },
+   "O_Pensando": {
+    "vertices_escuros": 446,
+    "dobras_vivas": 1284,
+    "oclusao_media_x1000": 8472
+   },
+   "Parado": {
+    "vertices_escuros": 291,
+    "dobras_vivas": 821,
+    "oclusao_media_x1000": 5595
+   },
+   "Piscar": {
+    "vertices_escuros": 35,
+    "dobras_vivas": 119,
+    "oclusao_media_x1000": 805
+   },
+   "Pose_Apresentacao": {
+    "vertices_escuros": 11,
+    "dobras_vivas": 14,
+    "oclusao_media_x1000": 158
+   },
+   "Pular": {
+    "vertices_escuros": 198,
+    "dobras_vivas": 626,
+    "oclusao_media_x1000": 4367,
+    "q14_vertices_escuros": 6,
+    "q14_dobras_vivas": 26
+   }
+  }
+ },
+ "D": {
+  "total": {
+   "vertices_escuros": 10751,
+   "dobras_vivas": 26512
+  },
+  "pior_quadro": {
+   "escuros": 23,
+   "animacao": "Comemorar",
+   "quadro": 13
+  },
+  "vertices_mais_escuros": [
+   [
+    851,
+    1368
+   ],
+   [
+    872,
+    1349
+   ],
+   [
+    857,
+    1105
+   ],
+   [
+    871,
+    687
+   ],
+   [
+    950,
+    522
+   ],
+   [
+    852,
+    288
+   ],
+   [
+    838,
+    283
+   ],
+   [
+    4086,
+    256
+   ],
+   [
+    2293,
+    221
+   ],
+   [
+    970,
+    216
+   ],
+   [
+    946,
+    204
+   ],
+   [
+    2317,
+    189
+   ],
+   [
+    869,
+    165
+   ],
+   [
+    949,
+    157
+   ],
+   [
+    968,
+    150
+   ]
+  ],
+  "por_animacao": {
+   "Acenar": {
+    "vertices_escuros": 686,
+    "dobras_vivas": 1176,
+    "oclusao_media_x1000": 6970
+   },
+   "Apontar": {
+    "vertices_escuros": 169,
+    "dobras_vivas": 811,
+    "oclusao_media_x1000": 3742
+   },
+   "Boca_Abrir": {
+    "vertices_escuros": 156,
+    "dobras_vivas": 780,
+    "oclusao_media_x1000": 3146
+   },
+   "Cair": {
+    "vertices_escuros": 431,
+    "dobras_vivas": 786,
+    "oclusao_media_x1000": 3730
+   },
+   "Caminhar": {
+    "vertices_escuros": 97,
+    "dobras_vivas": 349,
+    "oclusao_media_x1000": 2939
+   },
+   "Cauda_Alegre": {
+    "vertices_escuros": 75,
+    "dobras_vivas": 375,
+    "oclusao_media_x1000": 2725
+   },
+   "Cauda_Balanco": {
+    "vertices_escuros": 147,
+    "dobras_vivas": 735,
+    "oclusao_media_x1000": 5341
+   },
+   "Cauda_Contracao": {
+    "vertices_escuros": 39,
+    "dobras_vivas": 195,
+    "oclusao_media_x1000": 1417
+   },
+   "Cauda_Curiosa": {
+    "vertices_escuros": 147,
+    "dobras_vivas": 735,
+    "oclusao_media_x1000": 5341
+   },
+   "Cauda_Curva": {
+    "vertices_escuros": 192,
+    "dobras_vivas": 960,
+    "oclusao_media_x1000": 6976
+   },
+   "Cauda_Esticar": {
+    "vertices_escuros": 108,
+    "dobras_vivas": 540,
+    "oclusao_media_x1000": 3924
+   },
+   "Cauda_Extensao": {
+    "vertices_escuros": 75,
+    "dobras_vivas": 375,
+    "oclusao_media_x1000": 2725
+   },
+   "Cauda_Irritada": {
+    "vertices_escuros": 75,
+    "dobras_vivas": 375,
+    "oclusao_media_x1000": 2725
+   },
+   "Cauda_Medo": {
+    "vertices_escuros": 111,
+    "dobras_vivas": 555,
+    "oclusao_media_x1000": 4033
+   },
+   "Cauda_Onda": {
+    "vertices_escuros": 144,
+    "dobras_vivas": 720,
+    "oclusao_media_x1000": 5232
+   },
+   "Cauda_Repouso": {
+    "vertices_escuros": 147,
+    "dobras_vivas": 735,
+    "oclusao_media_x1000": 5341
+   },
+   "Comemorar": {
+    "vertices_escuros": 399,
+    "dobras_vivas": 804,
+    "oclusao_media_x1000": 4686
+   },
+   "Correr": {
+    "vertices_escuros": 70,
+    "dobras_vivas": 207,
+    "oclusao_media_x1000": 1924
+   },
+   "KQ_Andar": {
+    "vertices_escuros": 237,
+    "dobras_vivas": 476,
+    "oclusao_media_x1000": 4389
+   },
+   "KQ_Conversar": {
+    "vertices_escuros": 1375,
+    "dobras_vivas": 979,
+    "oclusao_media_x1000": 13640
+   },
+   "KQ_Dancar": {
+    "vertices_escuros": 208,
+    "dobras_vivas": 334,
+    "oclusao_media_x1000": 3531
+   },
+   "KQ_Levantar": {
+    "vertices_escuros": 299,
+    "dobras_vivas": 340,
+    "oclusao_media_x1000": 3961
+   },
+   "KQ_Levar_Golpe": {
+    "vertices_escuros": 65,
+    "dobras_vivas": 167,
+    "oclusao_media_x1000": 1439
+   },
+   "KQ_Mexer": {
+    "vertices_escuros": 196,
+    "dobras_vivas": 735,
+    "oclusao_media_x1000": 5772
+   },
+   "KQ_No_Ar": {
+    "vertices_escuros": 293,
+    "dobras_vivas": 549,
+    "oclusao_media_x1000": 7104
+   },
+   "KQ_Parado": {
+    "vertices_escuros": 276,
+    "dobras_vivas": 915,
+    "oclusao_media_x1000": 7283
+   },
+   "KQ_Pousar": {
+    "vertices_escuros": 321,
+    "dobras_vivas": 376,
+    "oclusao_media_x1000": 4334
+   },
+   "KQ_Sentado": {
+    "vertices_escuros": 308,
+    "dobras_vivas": 552,
+    "oclusao_media_x1000": 6103
+   },
+   "KQ_Sentar": {
+    "vertices_escuros": 361,
+    "dobras_vivas": 414,
+    "oclusao_media_x1000": 5159
+   },
+   "KQ_Trotar": {
+    "vertices_escuros": 187,
+    "dobras_vivas": 254,
+    "oclusao_media_x1000": 3268
+   },
+   "Lingua_Lancar": {
+    "vertices_escuros": 280,
+    "dobras_vivas": 364,
+    "oclusao_media_x1000": 3948
+   },
+   "O_Acenar": {
+    "vertices_escuros": 634,
+    "dobras_vivas": 1765,
+    "oclusao_media_x1000": 6560
+   },
+   "O_Agachar": {
+    "vertices_escuros": 444,
+    "dobras_vivas": 1059,
+    "oclusao_media_x1000": 6768,
+    "q15_vertices_escuros": 14,
+    "q15_dobras_vivas": 26
+   },
+   "O_Andar": {
+    "vertices_escuros": 96,
+    "dobras_vivas": 341,
+    "oclusao_media_x1000": 2733
+   },
+   "O_Apontar": {
+    "vertices_escuros": 315,
+    "dobras_vivas": 1036,
+    "oclusao_media_x1000": 4909
+   },
+   "O_Correr": {
+    "vertices_escuros": 73,
+    "dobras_vivas": 223,
+    "oclusao_media_x1000": 1840
+   },
+   "O_Duvida": {
+    "vertices_escuros": 191,
+    "dobras_vivas": 500,
+    "oclusao_media_x1000": 5054
+   },
+   "O_Mostrar": {
+    "vertices_escuros": 376,
+    "dobras_vivas": 977,
+    "oclusao_media_x1000": 5987
+   },
+   "O_Pensando": {
+    "vertices_escuros": 565,
+    "dobras_vivas": 1452,
+    "oclusao_media_x1000": 9308
+   },
+   "Parado": {
+    "vertices_escuros": 193,
+    "dobras_vivas": 747,
+    "oclusao_media_x1000": 5268
+   },
+   "Piscar": {
+    "vertices_escuros": 21,
+    "dobras_vivas": 105,
+    "oclusao_media_x1000": 749
+   },
+   "Pose_Apresentacao": {
+    "vertices_escuros": 9,
+    "dobras_vivas": 14,
+    "oclusao_media_x1000": 151
+   },
+   "Pular": {
+    "vertices_escuros": 160,
+    "dobras_vivas": 625,
+    "oclusao_media_x1000": 4326,
+    "q14_vertices_escuros": 7,
+    "q14_dobras_vivas": 33
+   }
+  }
+ },
+ "ABCD": {
+  "total": {
+   "vertices_escuros": 8748,
+   "dobras_vivas": 16212
+  },
+  "pior_quadro": {
+   "escuros": 20,
+   "animacao": "KQ_Conversar",
+   "quadro": 6
+  },
+  "vertices_mais_escuros": [
+   [
+    872,
+    1302
+   ],
+   [
+    851,
+    1168
+   ],
+   [
+    950,
+    584
+   ],
+   [
+    871,
+    563
+   ],
+   [
+    857,
+    388
+   ],
+   [
+    4086,
+    256
+   ],
+   [
+    852,
+    241
+   ],
+   [
+    2317,
+    189
+   ],
+   [
+    2293,
+    189
+   ],
+   [
+    2294,
+    173
+   ],
+   [
+    969,
+    151
+   ],
+   [
+    1037,
+    150
+   ],
+   [
+    949,
+    143
+   ],
+   [
+    946,
+    129
+   ],
+   [
+    867,
+    128
+   ]
+  ],
+  "por_animacao": {
+   "Acenar": {
+    "vertices_escuros": 588,
+    "dobras_vivas": 931,
+    "oclusao_media_x1000": 6985
+   },
+   "Apontar": {
+    "vertices_escuros": 136,
+    "dobras_vivas": 642,
+    "oclusao_media_x1000": 3810
+   },
+   "Boca_Abrir": {
+    "vertices_escuros": 130,
+    "dobras_vivas": 650,
+    "oclusao_media_x1000": 3276
+   },
+   "Cair": {
+    "vertices_escuros": 363,
+    "dobras_vivas": 738,
+    "oclusao_media_x1000": 3846
+   },
+   "Caminhar": {
+    "vertices_escuros": 76,
+    "dobras_vivas": 149,
+    "oclusao_media_x1000": 2882
+   },
+   "Cauda_Alegre": {
+    "vertices_escuros": 50,
+    "dobras_vivas": 200,
+    "oclusao_media_x1000": 2800
+   },
+   "Cauda_Balanco": {
+    "vertices_escuros": 98,
+    "dobras_vivas": 392,
+    "oclusao_media_x1000": 5488
+   },
+   "Cauda_Contracao": {
+    "vertices_escuros": 26,
+    "dobras_vivas": 104,
+    "oclusao_media_x1000": 1456
+   },
+   "Cauda_Curiosa": {
+    "vertices_escuros": 98,
+    "dobras_vivas": 392,
+    "oclusao_media_x1000": 5488
+   },
+   "Cauda_Curva": {
+    "vertices_escuros": 128,
+    "dobras_vivas": 512,
+    "oclusao_media_x1000": 7168
+   },
+   "Cauda_Esticar": {
+    "vertices_escuros": 72,
+    "dobras_vivas": 288,
+    "oclusao_media_x1000": 4032
+   },
+   "Cauda_Extensao": {
+    "vertices_escuros": 50,
+    "dobras_vivas": 200,
+    "oclusao_media_x1000": 2800
+   },
+   "Cauda_Irritada": {
+    "vertices_escuros": 50,
+    "dobras_vivas": 200,
+    "oclusao_media_x1000": 2800
+   },
+   "Cauda_Medo": {
+    "vertices_escuros": 74,
+    "dobras_vivas": 296,
+    "oclusao_media_x1000": 4144
+   },
+   "Cauda_Onda": {
+    "vertices_escuros": 96,
+    "dobras_vivas": 384,
+    "oclusao_media_x1000": 5376
+   },
+   "Cauda_Repouso": {
+    "vertices_escuros": 98,
+    "dobras_vivas": 392,
+    "oclusao_media_x1000": 5488
+   },
+   "Comemorar": {
+    "vertices_escuros": 353,
+    "dobras_vivas": 669,
+    "oclusao_media_x1000": 4886
+   },
+   "Correr": {
+    "vertices_escuros": 50,
+    "dobras_vivas": 118,
+    "oclusao_media_x1000": 1880
+   },
+   "KQ_Andar": {
+    "vertices_escuros": 210,
+    "dobras_vivas": 209,
+    "oclusao_media_x1000": 4411
+   },
+   "KQ_Conversar": {
+    "vertices_escuros": 1253,
+    "dobras_vivas": 532,
+    "oclusao_media_x1000": 14289
+   },
+   "KQ_Dancar": {
+    "vertices_escuros": 186,
+    "dobras_vivas": 141,
+    "oclusao_media_x1000": 3537
+   },
+   "KQ_Levantar": {
+    "vertices_escuros": 273,
+    "dobras_vivas": 175,
+    "oclusao_media_x1000": 3989
+   },
+   "KQ_Levar_Golpe": {
+    "vertices_escuros": 54,
+    "dobras_vivas": 59,
+    "oclusao_media_x1000": 1419
+   },
+   "KQ_Mexer": {
+    "vertices_escuros": 142,
+    "dobras_vivas": 275,
+    "oclusao_media_x1000": 5720
+   },
+   "KQ_No_Ar": {
+    "vertices_escuros": 304,
+    "dobras_vivas": 456,
+    "oclusao_media_x1000": 8716
+   },
+   "KQ_Parado": {
+    "vertices_escuros": 216,
+    "dobras_vivas": 316,
+    "oclusao_media_x1000": 7141
+   },
+   "KQ_Pousar": {
+    "vertices_escuros": 315,
+    "dobras_vivas": 253,
+    "oclusao_media_x1000": 4721
+   },
+   "KQ_Sentado": {
+    "vertices_escuros": 253,
+    "dobras_vivas": 146,
+    "oclusao_media_x1000": 5825
+   },
+   "KQ_Sentar": {
+    "vertices_escuros": 345,
+    "dobras_vivas": 182,
+    "oclusao_media_x1000": 5220
+   },
+   "KQ_Trotar": {
+    "vertices_escuros": 191,
+    "dobras_vivas": 245,
+    "oclusao_media_x1000": 3482
+   },
+   "Lingua_Lancar": {
+    "vertices_escuros": 280,
+    "dobras_vivas": 476,
+    "oclusao_media_x1000": 4116
+   },
+   "O_Acenar": {
+    "vertices_escuros": 499,
+    "dobras_vivas": 1266,
+    "oclusao_media_x1000": 6820
+   },
+   "O_Agachar": {
+    "vertices_escuros": 387,
+    "dobras_vivas": 740,
+    "oclusao_media_x1000": 7417,
+    "q15_vertices_escuros": 14,
+    "q15_dobras_vivas": 19
+   },
+   "O_Andar": {
+    "vertices_escuros": 77,
+    "dobras_vivas": 166,
+    "oclusao_media_x1000": 2799
+   },
+   "O_Apontar": {
+    "vertices_escuros": 184,
+    "dobras_vivas": 694,
+    "oclusao_media_x1000": 4546
+   },
+   "O_Correr": {
+    "vertices_escuros": 50,
+    "dobras_vivas": 135,
+    "oclusao_media_x1000": 1842
+   },
+   "O_Duvida": {
+    "vertices_escuros": 159,
+    "dobras_vivas": 284,
+    "oclusao_media_x1000": 5030
+   },
+   "O_Mostrar": {
+    "vertices_escuros": 244,
+    "dobras_vivas": 638,
+    "oclusao_media_x1000": 6149
+   },
+   "O_Pensando": {
+    "vertices_escuros": 322,
+    "dobras_vivas": 865,
+    "oclusao_media_x1000": 8544
+   },
+   "Parado": {
+    "vertices_escuros": 121,
+    "dobras_vivas": 294,
+    "oclusao_media_x1000": 5457
+   },
+   "Piscar": {
+    "vertices_escuros": 14,
+    "dobras_vivas": 42,
+    "oclusao_media_x1000": 777
+   },
+   "Pose_Apresentacao": {
+    "vertices_escuros": 10,
+    "dobras_vivas": 8,
+    "oclusao_media_x1000": 162
+   },
+   "Pular": {
+    "vertices_escuros": 123,
+    "dobras_vivas": 358,
+    "oclusao_media_x1000": 4186,
+    "q14_vertices_escuros": 5,
+    "q14_dobras_vivas": 22
+   }
+  }
+ }
+}

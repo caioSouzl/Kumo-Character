@@ -1,0 +1,2684 @@
+{
+ "acoes": {
+  "Acenar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 71,
+     "mediana": 71,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 34,
+     "mediana": 34,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 91,
+     "mediana": 91,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "Apontar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 35,
+     "mediana": 63,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 7,
+     "pior": -49,
+     "mediana": 27,
+     "descolou": 0,
+     "encostou": 7
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 46,
+     "mediana": 79,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 32,
+     "mediana": 102,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 66,
+     "mediana": 180,
+     "descolou": 8,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 44,
+     "mediana": 161,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "Cair": {
+   "E cabeça": {
+    "orig": {
+     "quadros_dentro": 9,
+     "pior": -57,
+     "mediana": 34,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 10,
+     "pior": -64,
+     "mediana": 24,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 12,
+     "pior": -81,
+     "mediana": -13,
+     "descolou": 0,
+     "encostou": 3
+    }
+   },
+   "D cabeça": {
+    "orig": {
+     "quadros_dentro": 3,
+     "pior": -50,
+     "mediana": 62,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 1,
+     "mediana": 67,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 5,
+     "mediana": 72,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "Caminhar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 13,
+     "mediana": 36,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 18,
+     "pior": -63,
+     "mediana": -43,
+     "descolou": 0,
+     "encostou": 18
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 14,
+     "mediana": 48,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 48,
+     "mediana": 106,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 22,
+     "mediana": 79,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 49,
+     "mediana": 107,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 25,
+     "mediana": 44,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 74,
+     "mediana": 80,
+     "descolou": 25,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 24,
+     "mediana": 46,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 54,
+     "mediana": 98,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 123,
+     "mediana": 149,
+     "descolou": 4,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 52,
+     "mediana": 101,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "Comemorar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 3,
+     "pior": -44,
+     "mediana": 140,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 6,
+     "pior": -83,
+     "mediana": 174,
+     "descolou": 0,
+     "encostou": 1
+    },
+    "g1": {
+     "quadros_dentro": 3,
+     "pior": -41,
+     "mediana": 186,
+     "descolou": 1,
+     "encostou": 0
+    }
+   },
+   "E cabeça": {
+    "orig": {
+     "quadros_dentro": 9,
+     "pior": -50,
+     "mediana": 280,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 9,
+     "pior": -56,
+     "mediana": 285,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 11,
+     "pior": -72,
+     "mediana": 265,
+     "descolou": 0,
+     "encostou": 1
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 77,
+     "mediana": 341,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 51,
+     "mediana": 322,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 59,
+     "mediana": 381,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 17,
+     "mediana": 119,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 55,
+     "mediana": 229,
+     "descolou": 7,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 24,
+     "mediana": 229,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D cabeça": {
+    "orig": {
+     "quadros_dentro": 8,
+     "pior": -41,
+     "mediana": 218,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 10,
+     "mediana": 238,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 7,
+     "mediana": 236,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "Correr": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 2,
+     "pior": -26,
+     "mediana": 42,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 12,
+     "pior": -73,
+     "mediana": -44,
+     "descolou": 0,
+     "encostou": 6
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": -13,
+     "mediana": 43,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 2,
+     "pior": -20,
+     "mediana": 97,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 5,
+     "pior": -45,
+     "mediana": 81,
+     "descolou": 0,
+     "encostou": 2
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": -10,
+     "mediana": 104,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 3,
+     "pior": -29,
+     "mediana": 43,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 65,
+     "mediana": 74,
+     "descolou": 6,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 5,
+     "pior": -29,
+     "mediana": 47,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Andar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 2,
+     "pior": -19,
+     "mediana": 66,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 12,
+     "pior": -65,
+     "mediana": 25,
+     "descolou": 0,
+     "encostou": 6
+    },
+    "g1": {
+     "quadros_dentro": 2,
+     "pior": -19,
+     "mediana": 80,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 36,
+     "mediana": 118,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 14,
+     "mediana": 87,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 36,
+     "mediana": 120,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 11,
+     "pior": -71,
+     "mediana": 26,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 2,
+     "pior": -25,
+     "mediana": 63,
+     "descolou": 17,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 10,
+     "pior": -69,
+     "mediana": 41,
+     "descolou": 7,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 4,
+     "pior": -40,
+     "mediana": 60,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 23,
+     "mediana": 144,
+     "descolou": 12,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 1,
+     "pior": -23,
+     "mediana": 59,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Conversar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 71,
+     "pior": -185,
+     "mediana": -153,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 71,
+     "pior": -186,
+     "mediana": -149,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 71,
+     "pior": -187,
+     "mediana": -150,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 19,
+     "mediana": 81,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 30,
+     "mediana": 97,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 37,
+     "mediana": 73,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E outro braço": {
+    "orig": {
+     "quadros_dentro": 16,
+     "pior": -174,
+     "mediana": 11,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 13,
+     "pior": -177,
+     "mediana": 3,
+     "descolou": 9,
+     "encostou": 2
+    },
+    "g1": {
+     "quadros_dentro": 7,
+     "pior": -168,
+     "mediana": 44,
+     "descolou": 46,
+     "encostou": 0
+    }
+   },
+   "E cauda": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 31,
+     "mediana": 76,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 33,
+     "mediana": 71,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 51,
+     "mediana": 91,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 71,
+     "pior": -165,
+     "mediana": -137,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 71,
+     "pior": -132,
+     "mediana": -105,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 71,
+     "pior": -150,
+     "mediana": -123,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 25,
+     "mediana": 77,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 2,
+     "pior": -62,
+     "mediana": 48,
+     "descolou": 0,
+     "encostou": 3
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 28,
+     "mediana": 72,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D outro braço": {
+    "orig": {
+     "quadros_dentro": 16,
+     "pior": -174,
+     "mediana": 13,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 13,
+     "pior": -177,
+     "mediana": 4,
+     "descolou": 9,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 7,
+     "pior": -168,
+     "mediana": 43,
+     "descolou": 45,
+     "encostou": 0
+    }
+   },
+   "D cauda": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 36,
+     "mediana": 78,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 68,
+     "mediana": 100,
+     "descolou": 17,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 51,
+     "mediana": 91,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Dancar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 13,
+     "pior": -25,
+     "mediana": -16,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 23,
+     "pior": -47,
+     "mediana": -35,
+     "descolou": 0,
+     "encostou": 2
+    },
+    "g1": {
+     "quadros_dentro": 7,
+     "pior": -25,
+     "mediana": -8,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 1,
+     "pior": -16,
+     "mediana": 13,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 3,
+     "pior": -27,
+     "mediana": 2,
+     "descolou": 0,
+     "encostou": 4
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 8,
+     "mediana": 29,
+     "descolou": 1,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 14,
+     "pior": -86,
+     "mediana": -37,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 12,
+     "pior": -57,
+     "mediana": 1,
+     "descolou": 2,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 15,
+     "pior": -83,
+     "mediana": -28,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 12,
+     "pior": -74,
+     "mediana": -6,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 9,
+     "pior": -47,
+     "mediana": 4,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 9,
+     "pior": -53,
+     "mediana": 6,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Levantar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 17,
+     "pior": -185,
+     "mediana": -57,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 26,
+     "pior": -183,
+     "mediana": -77,
+     "descolou": 0,
+     "encostou": 3
+    },
+    "g1": {
+     "quadros_dentro": 17,
+     "pior": -186,
+     "mediana": -57,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 6,
+     "pior": -74,
+     "mediana": 46,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 8,
+     "pior": -85,
+     "mediana": 33,
+     "descolou": 0,
+     "encostou": 1
+    },
+    "g1": {
+     "quadros_dentro": 5,
+     "pior": -48,
+     "mediana": 49,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E outro braço": {
+    "orig": {
+     "quadros_dentro": 9,
+     "pior": -167,
+     "mediana": 189,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 9,
+     "pior": -182,
+     "mediana": 229,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 9,
+     "pior": -172,
+     "mediana": 199,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E cauda": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 65,
+     "mediana": 158,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 51,
+     "mediana": 137,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 81,
+     "mediana": 161,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 22,
+     "pior": -179,
+     "mediana": -98,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 15,
+     "pior": -181,
+     "mediana": -47,
+     "descolou": 4,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 22,
+     "pior": -184,
+     "mediana": -105,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 1,
+     "pior": -72,
+     "mediana": 79,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 6,
+     "mediana": 116,
+     "descolou": 3,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 1,
+     "pior": -60,
+     "mediana": 78,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D outro braço": {
+    "orig": {
+     "quadros_dentro": 9,
+     "pior": -167,
+     "mediana": 189,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 9,
+     "pior": -182,
+     "mediana": 229,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 9,
+     "pior": -172,
+     "mediana": 199,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D cauda": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 28,
+     "mediana": 113,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 43,
+     "mediana": 138,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 35,
+     "mediana": 118,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Levar_Golpe": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 15,
+     "mediana": 25,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 11,
+     "pior": -71,
+     "mediana": -47,
+     "descolou": 0,
+     "encostou": 10
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 22,
+     "mediana": 34,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 84,
+     "mediana": 104,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 57,
+     "mediana": 78,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 83,
+     "mediana": 104,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 32,
+     "mediana": 38,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 68,
+     "mediana": 75,
+     "descolou": 11,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 45,
+     "mediana": 49,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 52,
+     "mediana": 68,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 106,
+     "mediana": 139,
+     "descolou": 3,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 51,
+     "mediana": 67,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Mexer": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 26,
+     "pior": -186,
+     "mediana": -45,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 49,
+     "pior": -186,
+     "mediana": -83,
+     "descolou": 0,
+     "encostou": 20
+    },
+    "g1": {
+     "quadros_dentro": 27,
+     "pior": -186,
+     "mediana": -38,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 4,
+     "mediana": 60,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 1,
+     "pior": -19,
+     "mediana": 38,
+     "descolou": 0,
+     "encostou": 3
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": -9,
+     "mediana": 58,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E cauda": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 40,
+     "mediana": 219,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 26,
+     "mediana": 196,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 16,
+     "mediana": 211,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 40,
+     "mediana": 43,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 76,
+     "mediana": 80,
+     "descolou": 49,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 45,
+     "mediana": 48,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_No_Ar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 61,
+     "pior": -139,
+     "mediana": -119,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 55,
+     "pior": -152,
+     "mediana": -129,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 61,
+     "pior": -137,
+     "mediana": -122,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E outro braço": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 15,
+     "mediana": 35,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 36,
+     "mediana": 46,
+     "descolou": 18,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 15,
+     "mediana": 45,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 61,
+     "pior": -109,
+     "mediana": -97,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 61,
+     "pior": -103,
+     "mediana": -73,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 61,
+     "pior": -117,
+     "mediana": -106,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 46,
+     "mediana": 69,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 34,
+     "mediana": 52,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 59,
+     "mediana": 85,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D outro braço": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 15,
+     "mediana": 38,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 39,
+     "mediana": 49,
+     "descolou": 18,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 15,
+     "mediana": 46,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Parado": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 26,
+     "mediana": 30,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 61,
+     "pior": -63,
+     "mediana": -47,
+     "descolou": 0,
+     "encostou": 61
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 35,
+     "mediana": 40,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 38,
+     "mediana": 41,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 74,
+     "mediana": 77,
+     "descolou": 61,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 43,
+     "mediana": 45,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Pousar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 25,
+     "pior": -183,
+     "mediana": -138,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 28,
+     "pior": -182,
+     "mediana": -161,
+     "descolou": 1,
+     "encostou": 5
+    },
+    "g1": {
+     "quadros_dentro": 24,
+     "pior": -185,
+     "mediana": -146,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 2,
+     "pior": -73,
+     "mediana": 94,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 4,
+     "pior": -80,
+     "mediana": 109,
+     "descolou": 1,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 2,
+     "pior": -73,
+     "mediana": 94,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E outro braço": {
+    "orig": {
+     "quadros_dentro": 13,
+     "pior": -170,
+     "mediana": 11,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 13,
+     "pior": -177,
+     "mediana": 34,
+     "descolou": 2,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 14,
+     "pior": -177,
+     "mediana": 9,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E cauda": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 18,
+     "mediana": 160,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 11,
+     "mediana": 160,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 13,
+     "mediana": 151,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 26,
+     "pior": -178,
+     "mediana": -116,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 22,
+     "pior": -151,
+     "mediana": -88,
+     "descolou": 4,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 26,
+     "pior": -186,
+     "mediana": -114,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 5,
+     "mediana": 51,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 0,
+     "mediana": 62,
+     "descolou": 12,
+     "encostou": 1
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 5,
+     "mediana": 58,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D outro braço": {
+    "orig": {
+     "quadros_dentro": 12,
+     "pior": -165,
+     "mediana": 16,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 12,
+     "pior": -177,
+     "mediana": 36,
+     "descolou": 2,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 13,
+     "pior": -177,
+     "mediana": 12,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D cauda": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 13,
+     "mediana": 133,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 27,
+     "mediana": 154,
+     "descolou": 2,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 33,
+     "mediana": 152,
+     "descolou": 2,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Sentado": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 41,
+     "pior": -88,
+     "mediana": -75,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 41,
+     "pior": -87,
+     "mediana": -80,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 41,
+     "pior": -81,
+     "mediana": -66,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 41,
+     "pior": -68,
+     "mediana": -57,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 41,
+     "pior": -68,
+     "mediana": -56,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 21,
+     "pior": -39,
+     "mediana": -25,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 41,
+     "pior": -95,
+     "mediana": -93,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 41,
+     "pior": -55,
+     "mediana": -52,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 41,
+     "pior": -97,
+     "mediana": -90,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 10,
+     "mediana": 21,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 17,
+     "mediana": 26,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 6,
+     "mediana": 13,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Sentar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 26,
+     "pior": -94,
+     "mediana": -35,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 32,
+     "pior": -114,
+     "mediana": -71,
+     "descolou": 0,
+     "encostou": 3
+    },
+    "g1": {
+     "quadros_dentro": 25,
+     "pior": -88,
+     "mediana": -34,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 21,
+     "pior": -81,
+     "mediana": -35,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 23,
+     "pior": -85,
+     "mediana": -42,
+     "descolou": 0,
+     "encostou": 1
+    },
+    "g1": {
+     "quadros_dentro": 13,
+     "pior": -41,
+     "mediana": 1,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E outro braço": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 34,
+     "mediana": 278,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 55,
+     "mediana": 297,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 50,
+     "mediana": 288,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 28,
+     "pior": -153,
+     "mediana": -85,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 20,
+     "pior": -152,
+     "mediana": -43,
+     "descolou": 4,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 28,
+     "pior": -148,
+     "mediana": -82,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 3,
+     "pior": -73,
+     "mediana": 60,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 2,
+     "pior": -27,
+     "mediana": 40,
+     "descolou": 2,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 3,
+     "pior": -71,
+     "mediana": 56,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D outro braço": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 34,
+     "mediana": 278,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 55,
+     "mediana": 297,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 50,
+     "mediana": 288,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D cauda": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 43,
+     "mediana": 89,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 81,
+     "mediana": 118,
+     "descolou": 7,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 55,
+     "mediana": 95,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "KQ_Trotar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 22,
+     "pior": -160,
+     "mediana": -141,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 22,
+     "pior": -167,
+     "mediana": -143,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 22,
+     "pior": -165,
+     "mediana": -148,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 32,
+     "mediana": 85,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 33,
+     "mediana": 94,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 44,
+     "mediana": 78,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E outro braço": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 26,
+     "mediana": 54,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 21,
+     "mediana": 78,
+     "descolou": 9,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 35,
+     "mediana": 75,
+     "descolou": 2,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 22,
+     "pior": -112,
+     "mediana": -91,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 22,
+     "pior": -93,
+     "mediana": -76,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 22,
+     "pior": -102,
+     "mediana": -88,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 3,
+     "pior": -77,
+     "mediana": 59,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 7,
+     "mediana": 63,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 21,
+     "mediana": 85,
+     "descolou": 6,
+     "encostou": 0
+    }
+   },
+   "D outro braço": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 26,
+     "mediana": 54,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 21,
+     "mediana": 78,
+     "descolou": 9,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 35,
+     "mediana": 75,
+     "descolou": 2,
+     "encostou": 0
+    }
+   }
+  },
+  "O_Acenar": {
+   "D cabeça": {
+    "orig": {
+     "quadros_dentro": 28,
+     "pior": -68,
+     "mediana": -18,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 25,
+     "pior": -60,
+     "mediana": -16,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 48,
+     "pior": -82,
+     "mediana": -51,
+     "descolou": 0,
+     "encostou": 13
+    }
+   }
+  },
+  "O_Agachar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": -4,
+     "mediana": 111,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 18,
+     "pior": -51,
+     "mediana": 85,
+     "descolou": 0,
+     "encostou": 16
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 7,
+     "mediana": 115,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 48,
+     "mediana": 139,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 44,
+     "mediana": 117,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 73,
+     "mediana": 145,
+     "descolou": 1,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 29,
+     "pior": -57,
+     "mediana": -26,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 61,
+     "mediana": 70,
+     "descolou": 20,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 49,
+     "mediana": 58,
+     "descolou": 4,
+     "encostou": 0
+    }
+   }
+  },
+  "O_Andar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 42,
+     "mediana": 52,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 11,
+     "pior": -37,
+     "mediana": 17,
+     "descolou": 0,
+     "encostou": 11
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 52,
+     "mediana": 70,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 58,
+     "mediana": 66,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 94,
+     "mediana": 104,
+     "descolou": 7,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 74,
+     "mediana": 78,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "O_Apontar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 7,
+     "mediana": 110,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 11,
+     "pior": -65,
+     "mediana": 99,
+     "descolou": 0,
+     "encostou": 10
+    },
+    "g1": {
+     "quadros_dentro": 1,
+     "pior": -41,
+     "mediana": 90,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 75,
+     "mediana": 167,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 45,
+     "mediana": 148,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 56,
+     "mediana": 146,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 43,
+     "mediana": 113,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 80,
+     "mediana": 187,
+     "descolou": 5,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 49,
+     "mediana": 171,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "O_Correr": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 33,
+     "mediana": 44,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 3,
+     "pior": -31,
+     "mediana": 23,
+     "descolou": 0,
+     "encostou": 7
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 48,
+     "mediana": 72,
+     "descolou": 3,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 56,
+     "mediana": 69,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 91,
+     "mediana": 98,
+     "descolou": 2,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 66,
+     "mediana": 81,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "O_Duvida": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 10,
+     "mediana": 112,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 15,
+     "pior": -65,
+     "mediana": 153,
+     "descolou": 0,
+     "encostou": 12
+    },
+    "g1": {
+     "quadros_dentro": 2,
+     "pior": -28,
+     "mediana": 176,
+     "descolou": 0,
+     "encostou": 3
+    }
+   },
+   "E cabeça": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 83,
+     "mediana": 137,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 101,
+     "mediana": 153,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 57,
+     "mediana": 113,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 42,
+     "mediana": 393,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 14,
+     "mediana": 360,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 24,
+     "mediana": 404,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 19,
+     "mediana": 113,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 56,
+     "mediana": 158,
+     "descolou": 9,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 1,
+     "pior": -17,
+     "mediana": 93,
+     "descolou": 2,
+     "encostou": 3
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 63,
+     "mediana": 262,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 71,
+     "mediana": 330,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 49,
+     "mediana": 217,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "O_Mostrar": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 10,
+     "mediana": 126,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 8,
+     "pior": -63,
+     "mediana": 147,
+     "descolou": 0,
+     "encostou": 5
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 15,
+     "mediana": 149,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 43,
+     "mediana": 82,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 80,
+     "mediana": 88,
+     "descolou": 13,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 22,
+     "mediana": 76,
+     "descolou": 1,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 75,
+     "mediana": 106,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 92,
+     "mediana": 94,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 47,
+     "mediana": 89,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "O_Pensando": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 12,
+     "mediana": 104,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 12,
+     "pior": -65,
+     "mediana": 65,
+     "descolou": 0,
+     "encostou": 10
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 16,
+     "mediana": 104,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 67,
+     "mediana": 177,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 40,
+     "mediana": 151,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 61,
+     "mediana": 186,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 16,
+     "mediana": 115,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 70,
+     "mediana": 97,
+     "descolou": 12,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 1,
+     "pior": -22,
+     "mediana": 41,
+     "descolou": 0,
+     "encostou": 2
+    }
+   },
+   "D cabeça": {
+    "orig": {
+     "quadros_dentro": 28,
+     "pior": -40,
+     "mediana": -11,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 46,
+     "pior": -51,
+     "mediana": -25,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 46,
+     "pior": -59,
+     "mediana": -41,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "Parado": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 52,
+     "mediana": 58,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 13,
+     "mediana": 19,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 67,
+     "mediana": 73,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 52,
+     "mediana": 60,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 90,
+     "mediana": 98,
+     "descolou": 23,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 64,
+     "mediana": 77,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "Pose_Apresentacao": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 1,
+     "pior": -52,
+     "mediana": -52,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 1,
+     "pior": -84,
+     "mediana": -84,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 1,
+     "pior": -58,
+     "mediana": -58,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 1,
+     "pior": -23,
+     "mediana": -23,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 1,
+     "pior": -50,
+     "mediana": -50,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 1,
+     "pior": -27,
+     "mediana": -27,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 1,
+     "pior": -67,
+     "mediana": -67,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 1,
+     "pior": -26,
+     "mediana": -26,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 1,
+     "pior": -54,
+     "mediana": -54,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 1,
+     "pior": -42,
+     "mediana": -42,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 1,
+     "pior": -20,
+     "mediana": -20,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 1,
+     "pior": -23,
+     "mediana": -23,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  },
+  "Pular": {
+   "E tronco": {
+    "orig": {
+     "quadros_dentro": 4,
+     "pior": -39,
+     "mediana": 35,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 20,
+     "pior": -74,
+     "mediana": -40,
+     "descolou": 0,
+     "encostou": 15
+    },
+    "g1": {
+     "quadros_dentro": 4,
+     "pior": -40,
+     "mediana": 46,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "E perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 8,
+     "mediana": 117,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 7,
+     "mediana": 92,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 11,
+     "mediana": 117,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D tronco": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 24,
+     "mediana": 43,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 78,
+     "mediana": 109,
+     "descolou": 20,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 23,
+     "mediana": 49,
+     "descolou": 0,
+     "encostou": 0
+    }
+   },
+   "D perna": {
+    "orig": {
+     "quadros_dentro": 0,
+     "pior": 53,
+     "mediana": 167,
+     "descolou": 0,
+     "encostou": 0
+    },
+    "G25": {
+     "quadros_dentro": 0,
+     "pior": 123,
+     "mediana": 192,
+     "descolou": 2,
+     "encostou": 0
+    },
+    "g1": {
+     "quadros_dentro": 0,
+     "pior": 51,
+     "mediana": 155,
+     "descolou": 0,
+     "encostou": 0
+    }
+   }
+  }
+ }
+}

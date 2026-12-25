@@ -1,0 +1,26 @@
+{
+ "on": {
+  "vertices_godot": 6931,
+  "vertices_blender": 5394,
+  "casamento_rms_mm": 0.024,
+  "cobertura": 5394,
+  "bake_inclui_shape_key_mm": 13.17,
+  "poses": 108,
+  "erro_max_mm": 0.0607,
+  "pior_pose": "KQ_Levar_Golpe q5",
+  "p99_na_pior_mm": 0.0561,
+  "mediana_dos_max_mm": 0.0154
+ },
+ "off": {
+  "vertices_godot": 6931,
+  "vertices_blender": 5394,
+  "casamento_rms_mm": 0.0238,
+  "cobertura": 5394,
+  "bake_inclui_shape_key_mm": 13.17,
+  "poses": 95,
+  "erro_max_mm": 0.0607,
+  "pior_pose": "KQ_Levar_Golpe q5",
+  "p99_na_pior_mm": 0.0561,
+  "mediana_dos_max_mm": 0.0147
+ }
+}

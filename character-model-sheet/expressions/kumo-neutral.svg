@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 136" width="608" height="544"><defs>
+<radialGradient id="irisL" cx="0.62" cy="0.5" r="0.62"><stop offset="0.55" stop-color="#F9D993"/><stop offset="0.86" stop-color="#F2B24A"/><stop offset="1" stop-color="#DE9728"/></radialGradient>
+<radialGradient id="irisR" cx="0.38" cy="0.5" r="0.62"><stop offset="0.55" stop-color="#F9D993"/><stop offset="0.86" stop-color="#F2B24A"/><stop offset="1" stop-color="#DE9728"/></radialGradient>
+<linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3C8F4C"/><stop offset="1" stop-color="#5BAE5E"/></linearGradient>
+<filter id="soft" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="1.4"/></filter></defs><image href="../assets/face-front.png" x="0" y="0" width="152" height="136"/><clipPath id="ec19"><ellipse cx="35" cy="87" rx="18.6" ry="25.4"/></clipPath><g clip-path="url(#ec19)"></g><clipPath id="ec20"><ellipse cx="114.5" cy="87" rx="18.6" ry="25.4"/></clipPath><g clip-path="url(#ec20)"></g></svg>

@@ -1,0 +1,54 @@
+{
+ "sinais": {
+  "baixo_x": -1,
+  "esquerda_z": -1
+ },
+ "Cauda_Repouso": {
+  "quadros": 48,
+  "cauda_z_min_m": 0.282,
+  "ponta_maior_passo_cm": 0.4,
+  "loop_ponta_mm": 0.0
+ },
+ "Cauda_Extensao": {
+  "quadros": 24,
+  "cauda_z_min_m": 0.205,
+  "ponta_maior_passo_cm": 16.4,
+  "loop_ponta_mm": null
+ },
+ "Cauda_Balanco": {
+  "quadros": 48,
+  "cauda_z_min_m": 0.047,
+  "ponta_maior_passo_cm": 4.0,
+  "loop_ponta_mm": 0.0
+ },
+ "Cauda_Contracao": {
+  "quadros": 12,
+  "cauda_z_min_m": 0.282,
+  "ponta_maior_passo_cm": 31.0,
+  "loop_ponta_mm": null
+ },
+ "Cauda_Curiosa": {
+  "quadros": 48,
+  "cauda_z_min_m": 0.435,
+  "ponta_maior_passo_cm": 1.6,
+  "loop_ponta_mm": 0.0
+ },
+ "Cauda_Alegre": {
+  "quadros": 24,
+  "cauda_z_min_m": 0.326,
+  "ponta_maior_passo_cm": 23.3,
+  "loop_ponta_mm": 0.0
+ },
+ "Cauda_Medo": {
+  "quadros": 36,
+  "cauda_z_min_m": 0.121,
+  "ponta_maior_passo_cm": 6.3,
+  "loop_ponta_mm": null
+ },
+ "Cauda_Irritada": {
+  "quadros": 24,
+  "cauda_z_min_m": 0.283,
+  "ponta_maior_passo_cm": 7.4,
+  "loop_ponta_mm": 0.0
+ }
+}

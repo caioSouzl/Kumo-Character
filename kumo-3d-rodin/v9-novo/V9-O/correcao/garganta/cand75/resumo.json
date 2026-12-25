@@ -1,0 +1,33 @@
+{
+ "arquivo": "experimental/kumo_v9_O_cand_corretiva_75.blend",
+ "exportacao_glb": {
+  "opcoes": "export_morph=True, export_morph_animation=True, export_animation_mode=ACTIONS, export_force_sampling=True, export_skins=True, export_def_bones=False",
+  "alvos_de_morph": [
+   "Corr_cabeca_frente",
+   "Corr_cabeca_tras",
+   "Corr_cabeca_lado_E",
+   "Corr_cabeca_lado_D",
+   "Corr_cabeca_giro_E",
+   "Corr_cabeca_giro_D"
+  ],
+  "animacoes_com_pesos": 43,
+  "pesos_assados_vs_blender_erro_max": 0.0,
+  "formula_godot_sobre_rotacoes_exportadas_erro_max": 0.0001,
+  "head_filho_de_neck": true
+ },
+ "investigacao_cruzamentos": {
+  "testes": 19,
+  "iguais_ao_e1e4b": 17,
+  "cabeca_tras_90": [
+   104,
+   89
+  ],
+  "cabeca_tras_120": [
+   144,
+   140
+  ]
+ },
+ "auditoria_deformacao": "idêntica ao e1e4b (0 diferenças)",
+ "medidas": "idênticas às da investigação a 75%",
+ "repouso": "0 mm; render 0 pixels diferentes"
+}
