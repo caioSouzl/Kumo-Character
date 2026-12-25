@@ -545,6 +545,11 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - A leve e a média A cabem na perna de hoje. A média B e a profunda esperam a correção da perna.
 - Nenhum `.blend` mudou. O manual passou para a 1.2: o "peso fora dos pés" do `O_Agachar` era alarme falso.
 
+## Agachar com os pés mais abertos (só leitura, em avaliação)
+- Relatório e imagens: `agachar/abertura/ABERTURA.md`. Médio A com os pés 10%, 20% e 30% mais afastados, a pedido do Caio, e uma extra de 45%.
+- Só com a postura, a descida vai de 12 para 16 cm. Mais que isso pede a correção do joelho.
+- Nenhum `.blend` mudou. O manual passou para a 1.3.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.

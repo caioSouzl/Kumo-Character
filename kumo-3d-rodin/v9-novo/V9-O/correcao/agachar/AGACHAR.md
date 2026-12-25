@@ -65,6 +65,6 @@ Erros meus, corrigidos na [versão 1.2](../../../../../estudos-animacao/REVISAO-
 
 - Poses: `poses.json`. Números: `medidas/`. Scripts: `kumo-3d-rodin/v9-novo/src/agachar/`, com o uso no topo de cada um.
 
-## Próximo passo, se o Caio autorizar
+## Próximo passo
 
-Refazer o `O_Agachar` **numa cópia** com o Médio A, com vídeo ao lado do de hoje. O Médio B e o Profundo ficam para depois da correção da perna.
+Eu tinha sugerido refazer o `O_Agachar` numa cópia com o Médio A. Antes disso, o Caio pediu o teste com os [pés mais abertos](abertura/ABERTURA.md), e a sugestão atual está lá. O Médio B e o Profundo continuam esperando a correção da perna.

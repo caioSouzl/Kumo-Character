@@ -1,0 +1,23 @@
+{
+ "sobre": "Quanto do equilíbrio vem dos braços? Folga do peso dentro dos pés, em mm, no pior dos três pesos de cabeça.",
+ "Medio_A": {
+  "braços do Médio A": 20.0,
+  "braços novos": 23.0
+ },
+ "Pes_10": {
+  "braços do Médio A": 23.0,
+  "braços novos": 26.0
+ },
+ "Pes_20": {
+  "braços do Médio A": 27.0,
+  "braços novos": 30.0
+ },
+ "Pes_30": {
+  "braços do Médio A": 26.0,
+  "braços novos": 30.0
+ },
+ "Extra_45": {
+  "braços do Médio A": 17.0,
+  "braços novos": 20.0
+ }
+}

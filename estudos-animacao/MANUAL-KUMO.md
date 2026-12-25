@@ -1,6 +1,6 @@
 # Manual de animação do Kumo
 
-**Versão 1.2**, 25/12/2026. Especificação de referência para toda animação nova ou refeita.
+**Versão 1.3**, 25/12/2026. Especificação de referência para toda animação nova ou refeita.
 
 - **Não autoriza nada.** Mudar modelo, rig, pesos ou animação depende do Caio, caso a caso.
 - Tudo foi medido na cópia com os braços corrigidos (`kumo_v9_O_exp_G25_giro_bracos.blend`), só leitura. Os números do agachar, na seção 3, são do oficial e1e8.
@@ -85,7 +85,7 @@ Para levantar mais o braço, incline a cabeça para o outro lado.
 
 **Com os pés no chão, o quadril desce reto uns 4 cm** antes de o joelho direito estragar (5 cm no esquerdo), contando do repouso. O Pular desce 11 e o O_Agachar, 20.
 
-A partir do Parado, a cabeça baixa uns 5 cm com os joelhos indo para a frente. Com o quadril indo para trás, como quem senta, baixa 12, mas o tronco inclina 13° ([estudo do agachar](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)). Mais fundo que isso **não se resolve na animação**: espera o rig da perna.
+A partir do Parado, a cabeça baixa uns 5 cm com os joelhos indo para a frente. Com o quadril indo para trás, como quem senta, baixa 12, mas o tronco inclina 13° ([estudo do agachar](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)). Com os pés 45% mais abertos e a mesma inclinação, baixa 16 ([pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md)). Mais fundo que isso **não se resolve na animação**: espera o rig da perna.
 
 ## 4. Como ele se mexe
 

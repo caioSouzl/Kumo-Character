@@ -35,6 +35,22 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 25/12: agachar com os pés mais abertos (em avaliação)
+
+- **O que o Caio pediu:** três variações do Médio A, com os pés 10%, 20% e 30% mais afastados e a mesma descida de 12 cm, para saber quanto dá para melhorar só pela postura. Sem mudar o modelo oficial, os pesos nem o esqueleto.
+- **O que foi feito:** as três poses, medidas e fotografadas de frente, de perfil, de três quartos e de cima. E uma extra, que ele não pediu: 45%, com 16 cm.
+- **O que não mudou:** nenhum `.blend`. As seis poses do estudo anterior dão os mesmos números com os scripts de agora.
+- **Manual 1.3:** a 1.2 dizia que mais de 12 cm só com o rig da perna. Com os pés 45% mais abertos, chega a 16.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md`, com imagens na mesma pasta e números em `medidas/`.
+- **Scripts, em `kumo-3d-rodin/v9-novo/src/agachar/`:** mudaram `poses.py` (abre os pés, joelho segue a ponta do pé, vista de cima) e `conferir.py` (contorno do apoio na própria pose). São novos `abertura.py`, `silhueta.py` e `folhas_abertura.py`.
+
+Codex, vale a pena revisar:
+
+1. **Pés e joelhos em `poses.py`:** a porcentagem, o lado e o sinal estão certos? A coxa aponta mesmo para onde o pé aponta?
+2. **Medidas novas:** `canela_para_o_lado`, `entre_tornozelos_mm`, `apoio_contorno_mm` e as do `silhueta.py` medem o que o nome diz?
+3. **Critérios do `abertura.py`:** algum deixa passar uma pose ruim ou descarta uma boa? O corte de 30° na canela é meu, tirado de `3_tornozelo.jpg`.
+4. **Números:** os do `ABERTURA.md` batem com os de `abertura/medidas/*.json`?
+
 ### 25/12: estudo de poses do agachar (em avaliação)
 
 - **O que o Caio pediu:** ele enviou uma orientação sobre a diferença entre agachar e se curvar, com três poses para comparar (leve, média e profunda), de frente, de perfil e de três quartos.

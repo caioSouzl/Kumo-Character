@@ -51,7 +51,8 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
-| Qual agachar médio? A: quadril para trás, cabe no corpo de hoje. B: joelhos à frente, só com a perna corrigida ([estudo](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)) | A agora, numa cópia e com vídeo. B e o profundo quando a perna for corrigida |
+| Testar a correção do joelho numa cópia, com as mesmas poses do agachar? Só com a postura, ele desce até 16 cm ([pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md)) | Sim. A pose já foi testada, e o próximo na ordem aprovada é o pivô |
+| Qual agachar, enquanto o joelho não muda? Médio A (12 cm) ou pés 45% mais abertos (16 cm). O Médio B e o Profundo só com a perna corrigida ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)) | Pés 45% mais abertos, numa cópia e com vídeo |
 | Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |

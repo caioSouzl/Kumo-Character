@@ -1,6 +1,12 @@
 # Revisão técnica do manual
 
-Da versão 1.0 (commit `cd71a8b`) para a 1.1, em 24/12/2026, e para a 1.2, em 25/12/2026. Nenhum modelo, rig, peso ou animação mudou.
+Da versão 1.0 (commit `cd71a8b`) para a 1.1, em 24/12/2026, e para a 1.2 e a 1.3, em 25/12/2026. Nenhum modelo, rig, peso ou animação mudou.
+
+## O que mudou da 1.2 para a 1.3
+
+| 1.2 | 1.3 | Por quê |
+|---|---|---|
+| A cabeça baixa até 12 cm; mais que isso, só com o rig da perna | **16 cm, com os pés 45% mais abertos** | A 1.2 só testou com os pés no lugar ([pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md)) |
 
 ## O que estava errado na 1.1
 
@@ -48,7 +54,7 @@ Com a regra nova do apoio, só o O_Agachar mudou na triagem. Os números vêm do
 | K3. Zona livre dos braços em repouso | Alta | `zona_braco.py` |
 | K4. Teto do braço conforme a cabeça | Média: passos de 10° | `bracos_inclinado.py` |
 | K5. Ângulo em que cada junta perde volume | Alta, com 5° de erro | `amplitude.py`, `combinadas.py`, `joelho_pe_plantado.py` |
-| K6. Quadril desce reto 4 cm antes de estragar o joelho; indo para trás, a cabeça baixa 12 | Alta: medido no corpo inteiro, com o pé plantado | `src/agachar/varrer.py` |
+| K6. Quadril desce reto 4 cm antes de estragar o joelho; indo para trás, a cabeça baixa 12, ou 16 com os pés 45% mais abertos | Alta: medido no corpo inteiro, com o pé plantado | `src/agachar/varrer.py`, `abertura.py` |
 | K7. Estado das 28 ações de corpo | Média: depende dos cortes | `triagem.py` |
 | K8. Começo e fim de cada ação | Alta | `transicoes.py` |
 
@@ -118,4 +124,5 @@ Depois de uma correção aprovada, estas regras ficam **suspensas** até a nova 
 |---|---|---|
 | 1.0 | 24/12/2026 | Primeira versão, commit `cd71a8b` |
 | 1.1 | 24/12/2026 | Correção do peso, teto do braço conforme a cabeça, etiquetas por tipo, módulos 06 a 09. Commit `61f3afd` |
-| 1.2 | 25/12/2026 | Peso do O_Agachar, descida do joelho esquerdo, joelho com o pé plantado |
+| 1.2 | 25/12/2026 | Peso do O_Agachar, descida do joelho esquerdo, joelho com o pé plantado. Commit `22d3c70` |
+| 1.3 | 25/12/2026 | Agachar com os pés mais abertos: 16 cm em vez de 12 |

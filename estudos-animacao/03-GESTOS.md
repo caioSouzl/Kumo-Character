@@ -21,7 +21,7 @@ Pesquisa feita em 17/12 para as animações do V9-O, o Kumo de mídia social: An
 - Os joelhos não descem retos: ficam tensos e então dobram de uma vez com o peso ([blog de estudante, UAL](https://yuhanlin.myblog.arts.ac.uk/?p=421)).
 - A curva do quadril precisa ser um arco limpo ([blog de estudante, UAL](https://lucylueng.myblog.arts.ac.uk/2021/12/08/fmp15-animation_crouch/)); o peso fica na pelve ([Key to Keyframes](https://keytokeyframes.blogspot.com/2011_05_22_archive.html)).
 - Preparação maior parece mais desenho; menor parece mais duro ([Toon Boom](https://learn.toonboom.com/modules/animation-principles/topic/anticipation-principle?c=11)).
-- No Kumo (proposta, em avaliação): a cabeça desce reta, com o olhar na altura e o peito aberto. O de hoje leva a cabeça 10 cm para a frente e parece uma reverência ([estudo do agachar](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)).
+- No Kumo (proposta, em avaliação): a cabeça desce reta, com o olhar na altura e o peito aberto. O de hoje leva a cabeça 10 cm para a frente e parece uma reverência ([estudo do agachar](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)). Com os [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md) ele desce mais e parece mais agachado, mas precisa de um passinho antes.
 
 ## Acenar
 - O pulso lidera e a mão chega atrasada a cada vai e vem. Bloqueie o braço, depois atrase a mão ([EVL](https://www.evl.uic.edu/ralph/508S99/follow.html); [Animation Mentor](https://www.animationmentor.com/?p=96605)).

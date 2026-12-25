@@ -1,0 +1,184 @@
+{
+ "Em_pe": {
+  "volume_pct": {
+   "joelho.E": 91.8,
+   "joelho.D": 89.5,
+   "tornozelo.E": 103.3,
+   "tornozelo.D": 105.8,
+   "bacia": 100.1,
+   "cintura": 101.1,
+   "peito e ombros": 101.1,
+   "pescoço": 102.1,
+   "cauda base": 101.8
+  },
+  "entra": {
+   "mao.E x mao.E": {
+    "mm": 12,
+    "cm2": 2
+   },
+   "tronco x tronco": {
+    "mm": 6,
+    "cm2": 1
+   }
+  }
+ },
+ "Medio_A": {
+  "volume_pct": {
+   "joelho.E": 71.0,
+   "joelho.D": 72.1,
+   "tornozelo.E": 98.3,
+   "tornozelo.D": 91.4,
+   "bacia": 88.6,
+   "cintura": 102.6,
+   "peito e ombros": 99.9,
+   "pescoço": 95.6,
+   "cauda base": 108.6
+  },
+  "entra": {
+   "tronco x tronco": {
+    "mm": 17,
+    "cm2": 13
+   },
+   "coxa.D x tronco": {
+    "mm": 12,
+    "cm2": 7
+   },
+   "mao.E x mao.E": {
+    "mm": 12,
+    "cm2": 2
+   },
+   "cauda x cauda": {
+    "mm": 9,
+    "cm2": 12
+   }
+  }
+ },
+ "Pes_10": {
+  "volume_pct": {
+   "joelho.E": 71.4,
+   "joelho.D": 75.5,
+   "tornozelo.E": 97.8,
+   "tornozelo.D": 91.2,
+   "bacia": 86.6,
+   "cintura": 101.9,
+   "peito e ombros": 99.8,
+   "pescoço": 95.7,
+   "cauda base": 104.0
+  },
+  "entra": {
+   "tronco x tronco": {
+    "mm": 35,
+    "cm2": 34
+   },
+   "mao.E x mao.E": {
+    "mm": 12,
+    "cm2": 2
+   },
+   "cauda x cauda": {
+    "mm": 8,
+    "cm2": 12
+   }
+  }
+ },
+ "Pes_20": {
+  "volume_pct": {
+   "joelho.E": 71.3,
+   "joelho.D": 71.0,
+   "tornozelo.E": 99.5,
+   "tornozelo.D": 95.7,
+   "bacia": 89.6,
+   "cintura": 102.3,
+   "peito e ombros": 99.8,
+   "pescoço": 96.1,
+   "cauda base": 112.1
+  },
+  "entra": {
+   "tronco x tronco": {
+    "mm": 18,
+    "cm2": 22
+   },
+   "mao.E x mao.E": {
+    "mm": 12,
+    "cm2": 2
+   },
+   "cauda x cauda": {
+    "mm": 9,
+    "cm2": 12
+   },
+   "coxa.D x tronco": {
+    "mm": 6,
+    "cm2": 8
+   }
+  }
+ },
+ "Pes_30": {
+  "volume_pct": {
+   "joelho.E": 72.7,
+   "joelho.D": 72.6,
+   "tornozelo.E": 99.7,
+   "tornozelo.D": 100.5,
+   "bacia": 91.4,
+   "cintura": 102.4,
+   "peito e ombros": 99.9,
+   "pescoço": 96.4,
+   "cauda base": 116.2
+  },
+  "entra": {
+   "tronco x tronco": {
+    "mm": 20,
+    "cm2": 12
+   },
+   "mao.E x mao.E": {
+    "mm": 12,
+    "cm2": 2
+   },
+   "cauda x cauda": {
+    "mm": 10,
+    "cm2": 16
+   },
+   "coxa.D x tronco": {
+    "mm": 10,
+    "cm2": 7
+   },
+   "coxa.E x tronco": {
+    "mm": 7,
+    "cm2": 9
+   }
+  }
+ },
+ "Extra_45": {
+  "volume_pct": {
+   "joelho.E": 71.7,
+   "joelho.D": 71.5,
+   "tornozelo.E": 97.3,
+   "tornozelo.D": 94.8,
+   "bacia": 87.8,
+   "cintura": 102.5,
+   "peito e ombros": 99.7,
+   "pescoço": 95.6,
+   "cauda base": 119.8
+  },
+  "entra": {
+   "tronco x tronco": {
+    "mm": 32,
+    "cm2": 20
+   },
+   "coxa.D x tronco": {
+    "mm": 20,
+    "cm2": 23
+   },
+   "coxa.E x tronco": {
+    "mm": 16,
+    "cm2": 9
+   },
+   "mao.E x mao.E": {
+    "mm": 12,
+    "cm2": 2
+   },
+   "cauda x cauda": {
+    "mm": 10,
+    "cm2": 16
+   }
+  }
+ }
+}
