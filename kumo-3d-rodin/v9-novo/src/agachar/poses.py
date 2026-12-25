@@ -1,5 +1,5 @@
 """Estudo de poses do agachar. Monta poses a partir do Parado (quadro 0), mede e fotografa. Só leitura: o .blend aberto não é salvo.
-  blender -b <oficial.blend> --python src/agachar/poses.py -- <poses.json> <peso.npz (preparar.py)> <pasta> [fotos=perfil+frente+tresq] [px=LxA] [amostras=N] [so=Nome+Nome]
+  blender -b <oficial.blend> --python src/agachar/poses.py -- <poses.json> <peso.npz (preparar.py)> <pasta> [fotos=perfil+frente+tresq] [px=LxA] [amostras=N] [so=Nome+Nome] [malha=<npz>]
   Cada pose é {"acao": "Nome:quadro"} (pose que já existe) ou, em mm e graus a partir do Parado:
     desce, recua, lado     quadril para baixo, para trás e para o lado esquerdo dele
     bacia, coluna, peito, pescoco   giro de cada trecho para a frente (cada um soma com o de baixo)
@@ -7,6 +7,7 @@
     joelhos [E, D]         para fora, a partir de reto para a frente; ou "pes": a coxa aponta para onde o pé aponta
     pes {"abre": %, "vira": [E, D]}   afasta os tornozelos (metade para cada lado) e vira as pontas para fora, em graus, com a sola no chão
     ombros/bracos/antebracos/maos {"E": [frente, fora, torce], "D": [...]}   giro no espaço, com o braço pendurado como no Parado; frente = mão vai para a frente
+    punhos {"E": [x, y, z], "D": [...]}   em vez dos giros do braço: leva o punho até esse ponto, em mm; dedos e palmas {"E": [fora, frente, cima], ...} dizem para onde os dedos apontam e a palma olha
     cauda [base, resto]    graus para cima na base (6 ossos) e no resto
   Grava <pasta>/medidas.json, <pasta>/malhas.npz (o corpo de cada pose, para medir.py) e <pasta>/ossos.json (posição e giro locais dos ossos que saem do Parado, prontos para virar chave)."""
 import bpy, sys, os, json, math; import numpy as np; from mathutils import Matrix, Vector
@@ -47,6 +48,14 @@ def casco(P):   # contorno do apoio visto de cima, como retas (normal para fora,
     q = np.array(q); d = np.roll(q, -1, 0) - q; n = np.c_[d[:, 1], -d[:, 0]] / np.linalg.norm(d, axis=1)[:, None]; return q, np.c_[n, -(n * q).sum(1)]
 
 
+def mao_ate(l, s, alvo, dedos=None, palma=None):   # punho no alvo, com o cotovelo para fora e para trás; depois aponta os dedos e vira a palma, com parte do giro no antebraço
+    A, B, H = (PB[f'{n}.{l}'] for n in ('upper_arm', 'forearm', 'hand')); a, b = RB[A.name].length, RB[B.name].length; S = A.head.copy(); d = alvo - S; n = min(d.length, .995 * (a + b)); u = d.normalized(); x = (a * a - b * b + n * n) / (2 * n); r = math.sqrt(max(a * a - x * x, 0)); c = Vector((s * .8, .6, 0)); c -= u * c.dot(u); cot = S + u * x + c.normalized() * r
+    for o, para in ((A.name, cot), (B.name, S + u * n)): mundo(o, PB[o].vector.rotation_difference(para - PB[o].head).to_matrix())
+    if not dedos: return
+    q3 = lambda f, p: (lambda f, p: Matrix((f, p, f.cross(p))).transposed())(f.normalized(), (p - f.normalized() * p.dot(f.normalized())).normalized()); D = [(PB[f'dedo{i}_1.{l}'], PB[f'dedo{i}_2.{l}']) for i in (1, 2, 3)]; hoje = lambda: q3(sum((i.head for i, _ in D), Vector()) / 3 - H.head, sum((k.tail - i.head for i, k in D), Vector())); falta = lambda: q3(dedos, palma) @ hoje().inverted()
+    q = falta().to_quaternion(); e = B.vector.normalized(); g = 2 * math.atan2(Vector((q.x, q.y, q.z)).dot(e), q.w); g = (g + math.pi) % (2 * math.pi) - math.pi; mundo(B.name, Matrix.Rotation(.6 * g, 3, e)); mundo(H.name, falta())
+
+
 def montar(p):
     if 'acao' in p: return acao(*p['acao'].split(':'))
     acao('Parado', 0); rig.animation_data.action = None
@@ -69,6 +78,8 @@ def montar(p):
             R = Matrix.Rotation(rad(-f), 3, 'X') @ Matrix.Rotation(rad(-fo * s), 3, 'Y')
             if f or fo: mundo(n, R)
             if to: PB[n].matrix_basis = PB[n].matrix_basis @ Matrix.Rotation(rad(to * s), 4, 'Y'); up()
+    for l, k, s in (('L', 'E', 1), ('R', 'D', -1)):
+        if g('punhos'): v = lambda q: Vector((s * q[0], -q[1], q[2])); mao_ate(l, s, Vector(g('punhos')[k]) / 1000, *(v(g(n)[k]) if g(n) else None for n in ('dedos', 'palmas')))
     b, r = g('cauda', [0, 0])
     for i in range(1, 27): PB[f'tail_{i:02d}'].matrix_basis = BASE[f'tail_{i:02d}'] @ Matrix.Rotation(rad((b / 6 if i <= 6 else r / 20)), 3, RB[f'tail_{i:02d}'].matrix_local.to_3x3().inverted() @ X).to_4x4()
     for _ in range(4): up(); PB['MCH_cabeca_mundo'].matrix_basis = PB['MCH_cabeca_mundo'].matrix_basis @ Matrix.Rotation(rad((g('cabeca') - arfagem('head')) / .8), 3, RB['MCH_cabeca_mundo'].matrix_local.to_3x3().inverted() @ X).to_4x4()
@@ -92,9 +103,11 @@ if 'fotos' in op:
     cam = bpy.data.objects.new('c', bpy.data.cameras.new('c')); sc.collection.objects.link(cam); sc.camera = cam; cam.data.type = 'ORTHO'; cam.data.sensor_fit = 'VERTICAL'; cam.data.ortho_scale = float(op.get('escala', 2.3)); lz = bpy.data.objects.new('s', bpy.data.lights.new('s', 'SUN')); lz.data.energy = 2.2; lz.data.angle = rad(25); sc.collection.objects.link(lz)
     VIS = {'perfil': (-1, 0, 0), 'frente': (0, -1, 0), 'tresq': (-.62, -.78, .10), 'tras': (0, 1, 0), 'perfilE': (1, 0, 0), 'tresqE': (.62, -.78, .10), 'topo': (0, 0, 1), 'toposem': (0, 0, 1)}   # topo: de cima, com a frente dele embaixo e os lados iguais aos da frente; toposem: o mesmo, cortado na cintura para ver as pernas
     CB = {'chest'} | {b.name for b in PB['chest'].children_recursive}; gi = {x.index for x in ob.vertex_groups if x.name in CB}; vg = ob.vertex_groups.new(name='_de_cima'); vg.add([v.index for v in ob.data.vertices if sum(x.weight for x in v.groups if x.group in gi) > .5], 1, 'REPLACE'); MK = ob.modifiers.new('_so_as_pernas', 'MASK'); MK.vertex_group = vg.name; MK.invert_vertex_group = True; MK.show_viewport = MK.show_render = False
+    if 'malha' in op: SIM = np.load(op['malha']); me = ob.data.copy(); o2 = bpy.data.objects.new('_simulado', me); o2.shape_key_clear(); sc.collection.objects.link(o2); o2.matrix_world = ob.matrix_world; ob.hide_render = True   # fotografa outro corpo na mesma pose (simulação), sem mexer no Kumo
 R, MA, OS = {}, {}, {}
 for nome, p in C.items():
     montar(p); V = malha(); R[nome] = medir(V); MA[nome] = V.astype(np.float32); OS[nome] = {b.name: [[round(x, 7) for x in b.matrix_basis.to_translation()], [round(x, 7) for x in b.matrix_basis.to_quaternion()]] for b in PB if max(abs(x) for l in b.matrix_basis - BASE[b.name] for x in l) > 1e-6}; m = R[nome]; k = m['pernas']; print(f"{nome:22s} desce {m['quadril_desce_mm']:4.0f} recua {m['quadril_recua_mm']:4.0f} | tronco {m['tronco_inclina_graus']:5.1f} cabeça avança {m['cabeca_avanca_mm']:4.0f} desce {m['cabeca_desce_mm']:4.0f} inclina {m['giro_por_trecho_graus']['cabeca']:5.1f} | peso {list(m['peso_folga_mm'].values())} | joelho {k['E']['joelho']:.0f}/{k['D']['joelho']:.0f} coxa {k['E']['coxa_da_vertical']:.0f}/{k['D']['coxa_da_vertical']:.0f} canela {k['E']['canela_da_vertical']:.0f}/{k['D']['canela_da_vertical']:.0f} | sola {m['sola_sai_do_lugar_mm']} chão {m['ponto_mais_baixo_mm']} cauda {m['cauda_mais_baixa_mm']} | >2x {m['arestas_acima_de_2x']} pior {m['pior_esticada']} <0,4x {m['arestas_abaixo_de_0,4x']}")
+    if 'malha' in op: me.vertices.foreach_set('co', SIM[nome].astype(np.float32).ravel()); me.update()
     for v in op.get('fotos', '').split('+') if 'fotos' in op else []:
         d = Vector(VIS[v]).normalized(); al = Vector((-.07, .06, float(op.get('alvo', 1.02)))); MK.show_render = v == 'toposem'; ob.update_tag(); up(); al = Vector((-.08, .22, 1.02)) if 'topo' in v else al; gc = Matrix.Identity(3) if 'topo' in v else d.to_track_quat('Z', 'Y').to_matrix(); cam.location = al + d * 6; cam.rotation_euler = gc.to_euler(); lz.rotation_euler = (gc @ Matrix.Rotation(rad(-38), 3, 'X') @ Matrix.Rotation(rad(-28), 3, 'Y')).to_euler(); sc.render.filepath = f'{P}/{nome}_{v}.png'; bpy.ops.render.render(write_still=True)
 json.dump(R, open(f'{P}/medidas.json', 'w'), ensure_ascii=False, indent=1); json.dump(OS, open(f'{P}/ossos.json', 'w')); np.savez(f'{P}/malhas.npz', **MA); print('POSES_OK', len(R))

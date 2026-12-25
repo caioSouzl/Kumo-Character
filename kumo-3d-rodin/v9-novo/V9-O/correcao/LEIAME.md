@@ -550,6 +550,11 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Só com a postura, a descida vai de 12 para 16 cm. Mais que isso pede a correção do joelho.
 - Nenhum `.blend` mudou. O manual passou para a 1.3.
 
+## Agachar fundo e o joelho novo (só simulação, em avaliação)
+- Relatório, imagens e vídeo: `agachar/fundo/FUNDO.md`. A pose segue as referências que o Caio enviou, com as mãos sobre os joelhos.
+- Joelhos: 46 e 41% do volume com a perna de hoje, 82 e 83% com o joelho simulado. Atrás do joelho, a pele ainda entra 62 mm na régua do manual, e o corte é 40.
+- Nenhum `.blend` mudou. O joelho novo não existe no modelo: falta o Caio autorizar a cópia.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.

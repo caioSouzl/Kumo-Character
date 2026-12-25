@@ -54,4 +54,5 @@ Todas só leem. Rodam em `kumo-3d-rodin/v9-novo`, e cada uma explica o uso no to
 | `src/agachar/poses.py`, `medir.py` | Uma pose nova: altura, tronco, peso, joelhos e pele, sem salvar nada |
 | `src/agachar/varrer.py`, `abertura.py` | Até onde dá para agachar sem estragar o joelho, com os pés no lugar ou mais abertos |
 | `src/agachar/silhueta.py` | Largura dos pés contra a altura, distância das mãos até as pernas |
+| `src/agachar/fundo/` | Simula a perna com carne macia, refaz o resultado com ossos e corretivas e mede quanto a pele atravessa |
 | `src/auditoria_corpo/amplitude.py` | Até onde cada junta aguenta |

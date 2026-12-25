@@ -35,6 +35,23 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 25/12: agachar fundo e joelho novo, em simulação (em avaliação)
+
+- **O que o Caio pediu:** esquecer a distância entre os pés e seguir as referências que ele enviou: duas imagens, um texto sobre a pose agachada e um vídeo sobre joelhos.
+- **O que foi feito:** uma pose de agachar fundo, com as mãos sobre os joelhos, na perna de hoje e com um joelho novo **simulado**. O volume dos joelhos vai de 46% e 41% para 82% e 83%.
+- **O que não mudou:** nenhum `.blend`. O joelho novo não existe no modelo, e a cópia para testá-lo depende da autorização do Caio. As poses dos dois estudos anteriores dão os mesmos números com os scripts de agora.
+- **O que ainda não passa:** atrás do joelho, a pele entra 62 mm na régua do manual, e o corte é 40.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/fundo/FUNDO.md`, com imagens e vídeo na mesma pasta e números em `medidas/`.
+- **Scripts:** são novos os de `kumo-3d-rodin/v9-novo/src/agachar/fundo/`. O `poses.py` ganhou `punhos`, `dedos` e `palmas` (leva a mão a um ponto) e `malha=` (fotografa outro corpo na mesma pose).
+
+Codex, vale a pena revisar:
+
+1. **Simulação (`simula.py` e `carne.c`):** o contato impede mesmo uma parte de entrar na outra? O eixo novo fica à frente da linha quadril–tornozelo nas duas pernas?
+2. **Ajuste para o jogo (`ajuste.py`):** respeita até 4 ossos por ponto? Os erros que ele informa são os certos?
+3. **Régua nova (`atravessa.py`):** mede o que o nome diz, ou esconde um defeito que a do manual mostra?
+4. **Números:** os do `FUNDO.md` batem com os de `fundo/medidas/*.json`?
+5. **Só leitura:** algum script poderia gravar por cima de um `.blend`?
+
 ### 25/12: agachar com os pés mais abertos (em avaliação)
 
 - **O que o Caio pediu:** três variações do Médio A, com os pés 10%, 20% e 30% mais afastados e a mesma descida de 12 cm, para saber quanto dá para melhorar só pela postura. Sem mudar o modelo oficial, os pesos nem o esqueleto.

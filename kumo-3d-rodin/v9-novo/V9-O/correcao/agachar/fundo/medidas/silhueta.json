@@ -1,0 +1,66 @@
+{
+ "hoje": {
+  "base_mm": 804.0,
+  "queixo_mm": 806.0,
+  "base_por_queixo": 1.0,
+  "tronco_acima_dos_joelhos_mm": -108.0,
+  "mao_ate_a_perna_mm": {
+   "E": 31.0,
+   "D": 42.0
+  },
+  "sola_do_chao_mm": {
+   "E": -0.0,
+   "D": 3.3
+  },
+  "entre_joelhos_mm": 453.0,
+  "entre_tornozelos_mm": 381.0
+ },
+ "novo": {
+  "base_mm": 804.0,
+  "queixo_mm": 806.0,
+  "base_por_queixo": 1.0,
+  "tronco_acima_dos_joelhos_mm": -115.0,
+  "mao_ate_a_perna_mm": {
+   "E": 20.0,
+   "D": 21.0
+  },
+  "sola_do_chao_mm": {
+   "E": -0.0,
+   "D": 3.3
+  },
+  "entre_joelhos_mm": 453.0,
+  "entre_tornozelos_mm": 381.0
+ },
+ "so_ossos": {
+  "base_mm": 804.0,
+  "queixo_mm": 806.0,
+  "base_por_queixo": 1.0,
+  "tronco_acima_dos_joelhos_mm": -84.0,
+  "mao_ate_a_perna_mm": {
+   "E": 18.0,
+   "D": 17.0
+  },
+  "sola_do_chao_mm": {
+   "E": -0.0,
+   "D": 3.3
+  },
+  "entre_joelhos_mm": 453.0,
+  "entre_tornozelos_mm": 381.0
+ },
+ "em_pe": {
+  "base_mm": 785.0,
+  "queixo_mm": 1128.0,
+  "base_por_queixo": 0.7,
+  "tronco_acima_dos_joelhos_mm": 125.0,
+  "mao_ate_a_perna_mm": {
+   "E": 150.0,
+   "D": 151.0
+  },
+  "sola_do_chao_mm": {
+   "E": -0.0,
+   "D": 3.3
+  },
+  "entre_joelhos_mm": 453.0,
+  "entre_tornozelos_mm": 381.0
+ }
+}

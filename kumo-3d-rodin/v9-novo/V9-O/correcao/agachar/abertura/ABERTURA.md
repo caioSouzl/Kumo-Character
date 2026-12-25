@@ -96,3 +96,5 @@ São as melhores entre 1.890 poses testadas. "Joelho mais cheio" mantém o quadr
 **Testar a correção do joelho numa cópia** e refazer estas mesmas poses, para ver quanto ele deixa de murchar. Segue a ordem já aprovada: primeiro a pose, depois o pivô, que é o ponto em volta do qual o joelho dobra.
 
 Se ele quiser um agachar já, sem mexer no joelho, a melhor base é a de 45%, numa cópia e com vídeo.
+
+**Depois deste estudo**, o Caio pediu para esquecer a distância entre os pés e olhar o [agachar fundo](../fundo/FUNDO.md). A sugestão atual está lá.
