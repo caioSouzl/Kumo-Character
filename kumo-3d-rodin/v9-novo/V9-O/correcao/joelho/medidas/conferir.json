@@ -1,0 +1,28 @@
+{
+ "md5 [oficial, cópia]": [
+  "fe19bb85ae2c7acc3795669e5ae68849",
+  "6b20a2539733378d22e1c8d7c16762d2"
+ ],
+ "itens antigos comparados": 5629,
+ "vértices com peso novo": 276,
+ "mudanças fora da lista": [],
+ "itens novos": [
+  "driver key_blocks[\"Corr_joelho_em_pe_1.L\"].value",
+  "driver key_blocks[\"Corr_joelho_em_pe_1.R\"].value",
+  "driver key_blocks[\"Corr_joelho_em_pe_2.L\"].value",
+  "driver key_blocks[\"Corr_joelho_em_pe_2.R\"].value",
+  "forma Corr_joelho_em_pe_1.L",
+  "forma Corr_joelho_em_pe_1.R",
+  "forma Corr_joelho_em_pe_2.L",
+  "forma Corr_joelho_em_pe_2.R",
+  "osso joelho_extra.L",
+  "osso joelho_extra.R",
+  "pose joelho_extra.L",
+  "pose joelho_extra.R"
+ ],
+ "dos 15 travados": [],
+ "com peso da cauda": [],
+ "máximo de ossos": 4,
+ "pior soma": 1.000000000139778e-06,
+ "peso de quadril e pé mudou (maior)": 0.0051215
+}

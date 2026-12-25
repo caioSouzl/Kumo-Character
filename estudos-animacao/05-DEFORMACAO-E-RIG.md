@@ -27,6 +27,8 @@ O que o rig precisa garantir para o movimento existir sem destruir a anatomia. M
 - **Afastar os ossos:** conforme o joelho dobra, a coxa se separa da canela, e sobra lugar para a carne [2]. Com os dois ossos presos no mesmo ponto, a coxa entra na panturrilha.
 - **Teste no joelho a 90°:** o esquerdo foi de 55% para 80%; o direito, de 32% para 61% (simulação).
 - **Teste no agachar fundo:** com eixo no centro, osso extra, coxa afastada até 5 cm e duas corretivas por perna, os joelhos vão de 46 e 41% para 82 e 83% ([simulação](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/fundo/FUNDO.md)).
+- **Na cópia experimental (25/12):** mudar só o eixo do joelho não ajudou. Um osso extra com metade do giro da canela, no eixo de hoje, levou os joelhos de 46 e 41% para 59 e 54% no agachar fundo, e melhorou também Pular, Correr e Caminhar ([passo 1](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/JOELHO.md)).
+- **Pesos ajustados numa pose só enganam:** o que serve com o pé plantado pode quebrar quando o pé gira. Conferir sempre em todas as animações.
 - **Quaternion duplo:** guarda volume, mas estufa a dobra [1] e nem todo motor aceita.
 
 ## 6. A cauda

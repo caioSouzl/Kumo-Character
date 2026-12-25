@@ -34,6 +34,8 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | A pele da G25 está **aprovada** e entra no oficial. A nova referência oficial é `kumo_v9_O_corrigido_e1e8.blend`: o e1e7 com só os pesos de 105 vértices ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/incorporacao/REGISTRO_E1E8.md)). Ele foi avisado antes de que a axila também muda um pouco na animação `Parado` | 24/12 |
 | Abrir um pull request em rascunho para o Codex revisar essa mudança, sem juntar nada à `main` | 24/12 |
 | No agachar, esquecer a distância entre os pés e seguir as referências que ele enviou: o agachar fundo, com atenção aos joelhos | 25/12 |
+| Criar uma **cópia experimental** para desenvolver o joelho novo, uma etapa de cada vez, comparando antes e depois, sem alterar o oficial. O Kumo parado, os pesos da cauda e os 15 vértices de `thigh.L` ficam como estão (texto do Codex que ele repassou como resposta). **Nenhuma incorporação ao oficial está autorizada** ([passo 1](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/JOELHO.md)) | 25/12 |
+| A solução técnica do joelho e o visual do agachar são aprovados separadamente | 25/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -52,7 +54,8 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
-| Criar uma cópia experimental com o joelho novo? Na [simulação](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/fundo/FUNDO.md), no agachar fundo, o volume dos joelhos vai de 46 e 41% para 82 e 83% | Sim, um passo de cada vez: pivô, pesos, osso extra e formas corretivas |
+| Joelho novo, decisão técnica: aprovar o [passo 1](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/JOELHO.md) (osso extra) como base e seguir, em outra cópia, para os pesos do peito do pé? | Sim |
+| Joelho novo, decisão visual: agachar fundo ou com o tronco mais ereto? | O mais ereto |
 | Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |
 | Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |

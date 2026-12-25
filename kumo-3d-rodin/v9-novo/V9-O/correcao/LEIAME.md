@@ -565,3 +565,9 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - O e1e5 não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
 - A Central continua com o V9-O original.
+
+## Joelho novo, passo 1 (cópia experimental, em avaliação)
+- Relatório, imagens e vídeos: `joelho/JOELHO.md`. Cópia: `experimental/kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`.
+- Um osso extra em cada joelho, pesos de 276 vértices e 4 formas que mantêm o Kumo em pé igual ao oficial.
+- No agachar fundo, os joelhos vão de 46 e 41% para 59 e 54%. Melhoram também as ações de andar, correr e pular; nas KQ o resultado é misto.
+- O oficial continua sendo o e1e8. Incorporar não está autorizado.

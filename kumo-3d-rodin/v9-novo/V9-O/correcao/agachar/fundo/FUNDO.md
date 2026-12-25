@@ -58,6 +58,8 @@ Proposta, para testar numa cópia, um passo de cada vez, na ordem já aprovada:
 
 Isso cabe nas regras do jogo. Refiz a simulação só com essas peças: ela fica a 3 mm da original, em média (4 cm no pior ponto). Sem as formas corretivas, 5 mm (7 cm no pior), e os joelhos ficam com 67% e 72%.
 
+> **Correção (25/12):** esse ajuste só vale com o pé plantado. Ele dava muito peso do osso do pé à canela e ao joelho, o que quebra a perna em ações como Correr. Com o osso extra que serve para todas as animações, os joelhos chegam a 59% e 54%. Além disso, mudar o eixo sozinho não ajudou. Ver [`joelho/JOELHO.md`](../../joelho/JOELHO.md).
+
 ![A dobra em passos](3_dobra_em_passos.jpg)
 
 ## O que ainda não está resolvido
@@ -103,4 +105,4 @@ Ordem para refazer: `poses.py`, `malha.py`, `caminho.py`, `simula.py` (usa `carn
 
 ## Próximo passo, se o Caio autorizar
 
-**Criar uma cópia experimental e montar o joelho novo nela**, começando pelo eixo. A cada passo, as mesmas poses e as animações atuais, com imagens para o Caio julgar antes do próximo. O oficial não muda.
+**Autorizado em 25/12; o passo 1 está em [`joelho/JOELHO.md`](../../joelho/JOELHO.md).** A proposta era: criar uma cópia experimental e montar o joelho novo nela, começando pelo eixo. A cada passo, as mesmas poses e as animações atuais, com imagens para o Caio julgar antes do próximo. O oficial não muda.

@@ -35,6 +35,25 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 25/12: joelho novo, passo 1, numa cópia experimental (em avaliação)
+
+- **O que o Caio autorizou:** criar uma cópia experimental e desenvolver o joelho novo nela, uma etapa de cada vez, sem alterar o oficial. Incorporar **não** está autorizado. A solução técnica e o jeito de agachar são duas aprovações separadas.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e8_joelho_1_osso.blend` (na pasta `experimental`, md5 `6b20a2539733378d22e1c8d7c16762d2`) ganhou um osso extra em cada joelho, pesos novos em 276 vértices e 4 formas que mantêm o Kumo em pé igual. Também há uma variação do agachar com o tronco mais ereto.
+- **Mudança de plano:** o passo 1 seria o eixo do joelho. A simulação mostrou que o eixo sozinho não melhora, então ele ficou como está.
+- **Correção de um número meu:** os 67% e 72% "só com ossos" do `FUNDO.md` eram otimistas. O motivo está no relatório.
+- **O que não mudou:** o oficial, a malha, os ossos antigos, as curvas das 43 animações, os pesos da cauda e os 15 vértices de `thigh.L`.
+- **O que ainda não passa:** volume de 59% e 54% (o manual pede 70) e pele entrando 58 mm (o corte é 40). Na virilha direita piorou, de 35 para 58 mm. Nas KQ o resultado é misto.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/JOELHO.md`, com imagens e vídeos na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/joelho/`.
+
+Codex, vale a pena revisar:
+
+1. **Escrita (`aplicar.py`):** ele só grava na cópia? Alguma trava falha?
+2. **Osso extra:** o Copy Rotation de 50%, em espaço local, dá mesmo metade do giro da canela, inclusive nas KQ?
+3. **Formas (`pesos.py`):** o driver lê a dobra certa? Há salto entre 30° e 80°?
+4. **Comparação dos caminhos (`comparar_caminhos.py`):** é justa com o eixo novo? Foi ela que mudou o plano.
+5. **Números:** os do `JOELHO.md` batem com os de `medidas/*.json`?
+
 ### 25/12: agachar fundo e joelho novo, em simulação (em avaliação)
 
 - **O que o Caio pediu:** esquecer a distância entre os pés e seguir as referências que ele enviou: duas imagens, um texto sobre a pose agachada e um vídeo sobre joelhos.
