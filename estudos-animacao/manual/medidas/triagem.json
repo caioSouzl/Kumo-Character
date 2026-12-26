@@ -393,8 +393,7 @@
   "quadros": 49,
   "pose": [
    "arco quebrado",
-   "limite de junta cortando",
-   "peso fora dos pés (até 41 mm)"
+   "limite de junta cortando"
   ],
   "rig": {
    "joelho.E": [

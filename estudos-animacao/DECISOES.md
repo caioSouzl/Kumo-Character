@@ -11,7 +11,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Nada de mexer nos pesos da cauda nem nos 15 vértices de `thigh.L` | dezembro |
 | Corretiva da cabeça a 75% | 19/12 |
 | `kumo_v9_O_corrigido_e1e6.blend` é a referência oficial (até 24/12, quando passou a ser o e1e7) | 21/12 |
-| G25 é a candidata preferida, **sem** entrar na oficial | 22/12 |
+| G25 é a candidata preferida, **sem** entrar na oficial (até 24/12, quando a pele dela entrou no e1e8) | 22/12 |
 | Dois volumes do corpo não ocupam o mesmo lugar | 22/12 |
 | Não é preciso corrigir todo comportamento matematicamente imperfeito: ele precisa se mover bem e continuar bonito | 22/12 |
 | Cada correção numa cópia, julgada no corpo inteiro, antes da próxima | 22/12 |
@@ -22,7 +22,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Quatro critérios **obrigatórios** para qualquer nova candidata (abaixo). Não é preciso repetir a trajetória exata do original | 24/12 |
 | Antes de qualquer correção, uma avaliação visual desses quatro critérios entre a G25 e a corrigida | 24/12 |
 | As regressões do passo 1 não se corrigem agora: nenhum ajuste de pose, peso, pivô, geometria, rig, Shape Key ou animação | 24/12 |
-| Modelo oficial e passo 2 congelados | 24/12 |
+| Modelo oficial e passo 2 (dos braços) congelados | 24/12 |
 | Uma rotação que ajuda numa pose não se aplica às outras: a palma do aceno é daquela ação, não do corpo inteiro | 24/12 |
 | Silhueta se lê pela intenção: a mão parcialmente escondida (como perto do queixo em O_Pensando) não é defeito por si; atravessar a cabeça é | 24/12 |
 | [Piloto](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/PILOTO.md) só em O_Acenar, numa cópia da corrigida, mexendo só nas poses dos braços. O método só vai para outras animações depois da avaliação dele | 24/12 |
@@ -30,6 +30,14 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Teste com o ChatGPT (Codex) como revisor pelo GitHub: regras em [`AGENTS.md`](../AGENTS.md) e um pull request que não se junta à `main` | 24/12 |
 | [Correções da revisão do Codex](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/REVISAO-CODEX.md) nos scripts, no relatório e nos textos das imagens do piloto, sem mexer no modelo. Palma vira estimativa com método documentado, e `aplicar.py` ganha travas | 24/12 |
 | O aceno do piloto está **aprovado** e entra no oficial. A nova referência oficial é `kumo_v9_O_corrigido_e1e7.blend`: o e1e6 com só `O_Acenar` trocada ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/incorporacao/REGISTRO_E1E7.md)) | 24/12 |
+| Fazer uma **cópia** do e1e7 com só a pele da G25, com um vídeo comparando os dois ([relatório](../kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/PELE.md)), e registrar no `AGENTS.md`. O oficial não muda sem nova aprovação | 24/12 |
+| A pele da G25 está **aprovada** e entra no oficial. A nova referência oficial é `kumo_v9_O_corrigido_e1e8.blend`: o e1e7 com só os pesos de 105 vértices ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/incorporacao/REGISTRO_E1E8.md)). Ele foi avisado antes de que a axila também muda um pouco na animação `Parado` | 24/12 |
+| Abrir um pull request em rascunho para o Codex revisar essa mudança, sem juntar nada à `main` | 24/12 |
+| No agachar, esquecer a distância entre os pés e seguir as referências que ele enviou: o agachar fundo, com atenção aos joelhos | 25/12 |
+| Criar uma **cópia experimental** para desenvolver o joelho novo, uma etapa de cada vez, comparando antes e depois, sem alterar o oficial. O Kumo parado, os pesos da cauda e os 15 vértices de `thigh.L` ficam como estão (texto do Codex que ele repassou como resposta). **Nenhuma incorporação ao oficial está autorizada** ([passo 1](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/JOELHO.md)) | 25/12 |
+| A solução técnica do joelho e o visual do agachar são aprovados separadamente | 25/12 |
+| O agachar com o **tronco mais ereto** é a referência visual dos próximos testes. O agachamento **não** está finalizado (texto do Codex que ele repassou como resposta) | 26/12 |
+| Seguir para o passo 2 do joelho (peito do pé) em outra cópia, com o osso extra como base e o oficial intacto. Buscar o volume dos joelhos, suavizar a dobra do tornozelo e preservar as demais animações ([passo 2](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/passo2/PEITO_DO_PE.md)) | 26/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -48,8 +56,11 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
+| Joelho novo: aprovar o [passo 2](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/passo2/PEITO_DO_PE.md) como base e seguir, em outra cópia, para as formas que devolvem volume ao joelho? | Sim |
+| Pose do agachar: joelhos mais altos e arredondados, com as mãos apoiadas neles | Ajustar a pose depois do volume do joelho |
+| Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |
+| Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
-| Levar a pele da G25 para o oficial? | Sim: no conjunto das 43 animações, ela estica bem menos a pele que o oficial. No aceno, o ombro do oficial ainda marca mais que no vídeo aprovado |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
 | Gravidade única de 70% | Testar num pulo e decidir no olho |
@@ -58,4 +69,4 @@ Reduzir interseções não basta para aprovar uma candidata.
 | Alargar os limites de `forearm.L` (6,4°) e `upper_arm.R` (8,2°), que cortam 90 quadros | Decidir ao refazer essas ações |
 | Kumo no jogo em 3D ou em sprites | Definir antes de validar no Godot |
 
-O passo 2 não começou e só começa com autorização.
+O passo 2 dos braços não começou e só começa com autorização.

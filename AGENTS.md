@@ -16,19 +16,134 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 ## O que está congelado
 
-- **Modelo oficial:** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`.
-- **Oficial anterior, guardado:** `kumo_v9_O_corrigido_e1e6.blend`, na mesma pasta, md5 `9ab48cd424d56030b1ed147b5b597e55`.
-- **Candidata preferida (G25):** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. Ela **não** é a oficial.
+- **Modelo oficial (e1e8):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`.
+- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
+- **G25, guardada:** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. A pele dela entrou no e1e8, mas o arquivo **não** é o oficial.
+- **Cópia do vídeo, guardada:** `kumo_v9_O_exp_e1e7_pele_G25.blend`, na pasta da G25. É idêntica ao e1e8 e tem o mesmo md5.
 - **Arquivos antigos:** na raiz, `sha256sum -c kumo-3d-rodin/auditoria/hashes-antes.sha256` precisa dar 27 OK.
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.
 - **Aparência:** nenhuma animação muda o Kumo parado.
-- **Passo 2:** não começou e só começa com autorização do Caio.
+- **Passo 2 dos braços:** não começou e só começa com autorização do Caio. Não confundir com o passo 2 do joelho, autorizado em 26/12 só em cópia experimental.
+- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`. Cada passo novo grava outro arquivo.
 
 ## Onde ler antes de opinar
 
 1. `estudos-animacao/DECISOES.md`: o que o Caio aprovou e o que está em aberto.
 2. `estudos-animacao/MANUAL-KUMO.md`: o padrão técnico. O manual não autoriza nenhuma mudança.
 3. `kumo-3d-rodin/v9-novo/V9-O/correcao/LEIAME.md`: o histórico das correções.
+
+## Registro de mudanças
+
+O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
+
+### 26/12: joelho novo, passo 2, o peito do pé (em avaliação)
+
+- **O que o Caio respondeu:** prefere o agachar com o tronco mais ereto, que vira a referência visual, e autorizou o passo 2 em outra cópia, com o oficial intacto. Ele pediu para buscar o volume dos joelhos, suavizar a dobra do tornozelo e preservar as demais animações. O agachamento **não** está finalizado.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e8_joelho_2_pe.blend` (na pasta `experimental`, md5 `0dded8bd6f58fdaf569669d8e955131d`), feita a partir da do passo 1. O peito do pé passa a seguir o pé, com pesos novos em 167 vértices. As 4 formas do Kumo em pé foram refeitas, e entraram 2 pequenas.
+- **O que melhorou:** o vinco entre a canela e o pé sumiu, e a pele estica bem menos nas animações.
+- **O que não melhorou:** o volume dos joelhos no agachar ereto continua em 47% e 44% (o manual pede 70).
+- **O que piorou:** nas KQ, o tornozelo afina mais (KQ_Pousar: 35 → 19%). Fora delas, o joelho esquerdo perde de 1 a 4 pontos em relação ao passo 1.
+- **O que não mudou:** o oficial, a cópia do passo 1, a malha, os ossos, as curvas das 43 animações, os pesos da cauda e os 15 vértices de `thigh.L`.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/passo2/PEITO_DO_PE.md`, com imagens e vídeos na mesma pasta e números em `medidas/`.
+- **Scripts, em `kumo-3d-rodin/v9-novo/src/joelho/`:** são novos `peito_do_pe.py`, `aplicar_passo2.py` e `montar_passo2.py`. O `conferir.py` ganhou o modo do passo 2; o do passo 1 dá o mesmo resultado de antes.
+
+Codex, vale a pena revisar:
+
+1. **Escrita (`aplicar_passo2.py`):** ele só grava numa cópia nova? O pé pode perder peso em algum ponto?
+2. **Forma nova (`Corr_pe_em_pe`):** o driver soma o pé e o joelho certos? Ela some mesmo aos 80°?
+3. **Ajuste (`peito_do_pe.py`):** o cálculo favorece alguma ação e esconde uma piora em outra?
+4. **Números:** os do `PEITO_DO_PE.md` batem com os de `passo2/medidas/*.json`?
+
+### 25/12: joelho novo, passo 1, numa cópia experimental (técnica aceita como base em 26/12)
+
+- **O que o Caio autorizou:** criar uma cópia experimental e desenvolver o joelho novo nela, uma etapa de cada vez, sem alterar o oficial. Incorporar **não** está autorizado. A solução técnica e o jeito de agachar são duas aprovações separadas.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e8_joelho_1_osso.blend` (na pasta `experimental`, md5 `6b20a2539733378d22e1c8d7c16762d2`) ganhou um osso extra em cada joelho, pesos novos em 276 vértices e 4 formas que mantêm o Kumo em pé igual. Também há uma variação do agachar com o tronco mais ereto.
+- **Mudança de plano:** o passo 1 seria o eixo do joelho. A simulação mostrou que o eixo sozinho não melhora, então ele ficou como está.
+- **Correção de um número meu:** os 67% e 72% "só com ossos" do `FUNDO.md` eram otimistas. O motivo está no relatório.
+- **O que não mudou:** o oficial, a malha, os ossos antigos, as curvas das 43 animações, os pesos da cauda e os 15 vértices de `thigh.L`.
+- **O que ainda não passa:** volume de 59% e 54% (o manual pede 70) e pele entrando 58 mm (o corte é 40). Na virilha direita piorou, de 35 para 58 mm. Nas KQ o resultado é misto.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/JOELHO.md`, com imagens e vídeos na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/joelho/`.
+
+Codex, vale a pena revisar:
+
+1. **Escrita (`aplicar.py`):** ele só grava na cópia? Alguma trava falha?
+2. **Osso extra:** o Copy Rotation de 50%, em espaço local, dá mesmo metade do giro da canela, inclusive nas KQ?
+3. **Formas (`pesos.py`):** o driver lê a dobra certa? Há salto entre 30° e 80°?
+4. **Comparação dos caminhos (`comparar_caminhos.py`):** é justa com o eixo novo? Foi ela que mudou o plano.
+5. **Números:** os do `JOELHO.md` batem com os de `medidas/*.json`?
+
+### 25/12: agachar fundo e joelho novo, em simulação (em avaliação)
+
+- **O que o Caio pediu:** esquecer a distância entre os pés e seguir as referências que ele enviou: duas imagens, um texto sobre a pose agachada e um vídeo sobre joelhos.
+- **O que foi feito:** uma pose de agachar fundo, com as mãos sobre os joelhos, na perna de hoje e com um joelho novo **simulado**. O volume dos joelhos vai de 46% e 41% para 82% e 83%.
+- **O que não mudou:** nenhum `.blend`. O joelho novo não existe no modelo, e a cópia para testá-lo depende da autorização do Caio. As poses dos dois estudos anteriores dão os mesmos números com os scripts de agora.
+- **O que ainda não passa:** atrás do joelho, a pele entra 62 mm na régua do manual, e o corte é 40.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/fundo/FUNDO.md`, com imagens e vídeo na mesma pasta e números em `medidas/`.
+- **Scripts:** são novos os de `kumo-3d-rodin/v9-novo/src/agachar/fundo/`. O `poses.py` ganhou `punhos`, `dedos` e `palmas` (leva a mão a um ponto) e `malha=` (fotografa outro corpo na mesma pose).
+
+Codex, vale a pena revisar:
+
+1. **Simulação (`simula.py` e `carne.c`):** o contato impede mesmo uma parte de entrar na outra? O eixo novo fica à frente da linha quadril–tornozelo nas duas pernas?
+2. **Ajuste para o jogo (`ajuste.py`):** respeita até 4 ossos por ponto? Os erros que ele informa são os certos?
+3. **Régua nova (`atravessa.py`):** mede o que o nome diz, ou esconde um defeito que a do manual mostra?
+4. **Números:** os do `FUNDO.md` batem com os de `fundo/medidas/*.json`?
+5. **Só leitura:** algum script poderia gravar por cima de um `.blend`?
+
+### 25/12: agachar com os pés mais abertos (em avaliação)
+
+- **O que o Caio pediu:** três variações do Médio A, com os pés 10%, 20% e 30% mais afastados e a mesma descida de 12 cm, para saber quanto dá para melhorar só pela postura. Sem mudar o modelo oficial, os pesos nem o esqueleto.
+- **O que foi feito:** as três poses, medidas e fotografadas de frente, de perfil, de três quartos e de cima. E uma extra, que ele não pediu: 45%, com 16 cm.
+- **O que não mudou:** nenhum `.blend`. As seis poses do estudo anterior dão os mesmos números com os scripts de agora.
+- **Manual 1.3:** a 1.2 dizia que mais de 12 cm só com o rig da perna. Com os pés 45% mais abertos, chega a 16.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md`, com imagens na mesma pasta e números em `medidas/`.
+- **Scripts, em `kumo-3d-rodin/v9-novo/src/agachar/`:** mudaram `poses.py` (abre os pés, joelho segue a ponta do pé, vista de cima) e `conferir.py` (contorno do apoio na própria pose). São novos `abertura.py`, `silhueta.py` e `folhas_abertura.py`.
+
+Codex, vale a pena revisar:
+
+1. **Pés e joelhos em `poses.py`:** a porcentagem, o lado e o sinal estão certos? A coxa aponta mesmo para onde o pé aponta?
+2. **Medidas novas:** `canela_para_o_lado`, `entre_tornozelos_mm`, `apoio_contorno_mm` e as do `silhueta.py` medem o que o nome diz?
+3. **Critérios do `abertura.py`:** algum deixa passar uma pose ruim ou descarta uma boa? O corte de 30° na canela é meu, tirado de `3_tornozelo.jpg`.
+4. **Números:** os do `ABERTURA.md` batem com os de `abertura/medidas/*.json`?
+
+### 25/12: estudo de poses do agachar (em avaliação)
+
+- **O que o Caio pediu:** ele enviou uma orientação sobre a diferença entre agachar e se curvar, com três poses para comparar (leve, média e profunda), de frente, de perfil e de três quartos.
+- **O que foi feito:** as poses foram montadas em memória, medidas e fotografadas. A média tem duas versões, porque a perna de hoje não permite seguir a orientação inteira nessa altura.
+- **O que não mudou:** nenhum `.blend`. Modelo, ossos, pesos e animações são os mesmos.
+- **Manual 1.2:** o Claude corrigiu dois números dele. O "peso fora dos pés" do `O_Agachar` era alarme falso, e o quadril desce 5 cm, não 8, antes de estragar o joelho esquerdo. A regra do apoio mudou em `src/manual_animacao/peso.py`.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md`, com imagens na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/agachar/`.
+
+Codex, vale a pena revisar:
+
+1. **Contas do `poses.py` e do `medir.py`:** cada medida mede o que o nome diz? Lado, unidade e sinal estão certos?
+2. **Regra nova do apoio em `peso.py`:** ela esconde algum caso real de peso fora dos pés?
+3. **Números:** os do `AGACHAR.md` batem com os de `medidas/*.json`? E os do manual com os de `estudos-animacao/manual/medidas/`?
+4. **Só leitura:** algum script poderia gravar por cima de um `.blend`?
+
+### 24/12: pele da G25 no oficial (aprovada)
+
+- **O que o Caio aprovou:** primeiro, uma cópia do e1e7 com só a pele da G25 e um vídeo comparando os dois. Depois de receber o vídeo, levar essa pele para o oficial e abrir um pull request em rascunho para o Codex, sem juntar nada à `main`.
+- **O que foi feito:** o e1e8, um arquivo novo. É o e1e7 com os pesos de 105 vértices das axilas e dos ombros copiados da G25, em 6 grupos (`chest`, `spine`, `shoulder.L/R`, `upper_arm.L/R`).
+- **O que não mudou:** malha, ossos, Shape Keys, animações, cauda e os 15 vértices de `thigh.L`. O e1e7, o e1e6 e a G25 estão intactos.
+- **Registro:** `kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/incorporacao/REGISTRO_E1E8.md`, com a conferência na mesma pasta.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/pele_oficial/PELE.md`, com vídeo e imagens na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/pele_oficial/`.
+- **Defeitos já conhecidos:** estão no relatório, em "O que não melhora ou piora".
+- **Kumo parado:** em repouso ele é idêntico, mas na animação `Parado` a pele da axila muda um pouco. O Caio foi avisado disso antes de aprovar.
+
+Codex, vale a pena revisar:
+
+1. **Travas do `trocar_pele.py`:** existe algum jeito de ele gravar por cima de um arquivo que já existe, ou de mudar algo fora dos 105 vértices e dos 6 grupos?
+2. **Contas do `medir_pele.py`, `medir_corpo.py` e `medir_trocas.py`:** cada medida mede o que o nome diz? Lado, unidade e quadros estão certos?
+3. **Conferência do oficial novo (`conferir_incorporacao.py`):** ela deixaria passar alguma diferença que não foi aprovada?
+4. **Números:** os do `PELE.md` batem com os de `medidas/*.json`? E os do `REGISTRO_E1E8.md` com os de `incorporacao/conferencia.json`?
+5. **Arquivos congelados:** os md5 acima continuam iguais?
+
+### 24/12: aceno novo no oficial (aprovado)
+
+O e1e7 virou o oficial, até o e1e8 entrar: é o e1e6 com só `O_Acenar` trocada. Registro em `kumo-3d-rodin/v9-novo/V9-O/correcao/piloto_acenar/incorporacao/REGISTRO_E1E7.md`.
 
 ## Code Review Rules
 

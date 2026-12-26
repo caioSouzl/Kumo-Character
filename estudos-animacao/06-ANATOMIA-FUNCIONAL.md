@@ -43,11 +43,20 @@ Junta girada 60°, pele da parte de cima que anda mais de 5 mm:
 
 **Dobrar o joelho mexe em quase toda a coxa.** Falta um miolo firme no meio dela. Isso combina com o joelho fora do centro e é mais um motivo para começar o rig pela perna, quando o Caio autorizar.
 
+## Agachar com o pé no chão
+
+Medido no [estudo do agachar](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md). Na mesma altura, ou os joelhos avançam e murcham, ou o quadril recua e o tronco inclina. Com a perna de hoje, a cabeça baixa uns 5 cm do primeiro jeito e 12 do segundo.
+
+Com os [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md):
+
+- **Quem abre os joelhos é a ponta do pé**, não a distância entre os pés.
+- **Até 45% mais abertos**, a cabeça chega a 16 cm. Depois disso, quem falha é o tornozelo direito.
+- **Canela para o lado, com o pé no chão:** livre até uns 30°. Perto de 35° aparece um degrau no calcanhar. É corte de olho, em proposta.
+
 ## O que falta medir
 
-- Agachamento completo: quadril, joelho e tornozelo juntos, com o pé no chão.
 - Antebraço torcido com o cotovelo dobrado.
-- Coxa aberta e para a frente ao mesmo tempo.
+- Coxa aberta e para a frente ao mesmo tempo, fora do agachar.
 - Tudo de novo depois de cada correção de rig.
 
 ## Pronto quando

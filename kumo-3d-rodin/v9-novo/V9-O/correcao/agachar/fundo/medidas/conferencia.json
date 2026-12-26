@@ -1,0 +1,61 @@
+{
+ "Em_pe": {
+  "folga_dos_pes_mm [aqui, poses.py]": [
+   37,
+   38
+  ],
+  "tronco_graus [pele, ossos]": [
+   0.0,
+   0.0
+  ],
+  "cabeca_desce_mm [aqui, poses.py]": [
+   0,
+   0
+  ],
+  "cabeca_avanca_mm [aqui, poses.py]": [
+   0,
+   0
+  ]
+ },
+ "Hoje": {
+  "folga_dos_pes_mm [aqui, poses.py]": [
+   103,
+   108
+  ],
+  "tronco_graus [pele, ossos]": [
+   20.1,
+   18.0
+  ],
+  "cabeca_desce_mm [aqui, poses.py]": [
+   254,
+   254
+  ],
+  "cabeca_avanca_mm [aqui, poses.py]": [
+   103,
+   103
+  ]
+ },
+ "Fundo": {
+  "salvar_e_reabrir_mm": 0.0007,
+  "corpo_por_conta_mm (sem as corretivas da cabeça)": {
+   "fora da cabeça": 3.26,
+   "cabeça": 3.96
+  },
+  "folga_dos_pes_mm [aqui, poses.py]": [
+   144,
+   142
+  ],
+  "tronco_graus [pele, ossos]": [
+   23.8,
+   22.9
+  ],
+  "cabeca_desce_mm [aqui, poses.py]": [
+   317,
+   317
+  ],
+  "cabeca_avanca_mm [aqui, poses.py]": [
+   170,
+   170
+  ]
+ }
+}

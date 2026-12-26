@@ -1,0 +1,129 @@
+{
+ "sobre": "Tudo conta a partir do Parado (some 12 mm para contar o quadril a partir do repouso). Passa quem tem os dois joelhos com 70% do volume ou mais, pele entrando até 40 mm (cortes do manual) e o centro do peso pelo menos 12 mm dentro dos pés, com a cabeça pesando 1, 1/2 ou 1/5 do que o volume dela indica.",
+ "descida_reta": {
+  "joelho E passa do limite em mm": 42,
+  "joelho D passa do limite em mm": 32
+ },
+ "descendo_e_recuando": [
+  {
+   "recuo por cm de descida": 0,
+   "cabeca_desce_mm": 33.0,
+   "quadril_desce_mm": 32.0,
+   "quadril_recua_mm": 0.0,
+   "tronco_graus": 1.6,
+   "joelhos_avancam_mm": [
+    30.0,
+    29.0
+   ],
+   "joelhos_pct": [
+    75.1,
+    71.1
+   ],
+   "pele_entra_mm": 10,
+   "peso_folga_mm": 47.0
+  },
+  {
+   "recuo por cm de descida": 0.25,
+   "cabeca_desce_mm": 38.0,
+   "quadril_desce_mm": 36.0,
+   "quadril_recua_mm": 9.0,
+   "tronco_graus": 2.5,
+   "joelhos_avancam_mm": [
+    29.0,
+    26.0
+   ],
+   "joelhos_pct": [
+    73.9,
+    70.4
+   ],
+   "pele_entra_mm": 13,
+   "peso_folga_mm": 45.0
+  },
+  {
+   "recuo por cm de descida": 0.5,
+   "cabeca_desce_mm": 43.0,
+   "quadril_desce_mm": 40.0,
+   "quadril_recua_mm": 20.0,
+   "tronco_graus": 3.6,
+   "joelhos_avancam_mm": [
+    27.0,
+    21.0
+   ],
+   "joelhos_pct": [
+    73.0,
+    70.3
+   ],
+   "pele_entra_mm": 13,
+   "peso_folga_mm": 43.0
+  },
+  {
+   "recuo por cm de descida": 0.75,
+   "cabeca_desce_mm": 49.0,
+   "quadril_desce_mm": 44.0,
+   "quadril_recua_mm": 33.0,
+   "tronco_graus": 4.7,
+   "joelhos_avancam_mm": [
+    23.0,
+    14.0
+   ],
+   "joelhos_pct": [
+    72.6,
+    70.8
+   ],
+   "pele_entra_mm": 13,
+   "peso_folga_mm": 39.0
+  },
+  {
+   "recuo por cm de descida": 1,
+   "cabeca_desce_mm": 64.0,
+   "quadril_desce_mm": 56.0,
+   "quadril_recua_mm": 56.0,
+   "tronco_graus": 6.8,
+   "joelhos_avancam_mm": [
+    17.0,
+    4.0
+   ],
+   "joelhos_pct": [
+    70.9,
+    70.2
+   ],
+   "pele_entra_mm": 13,
+   "peso_folga_mm": 33.0
+  },
+  {
+   "recuo por cm de descida": 1.25,
+   "cabeca_desce_mm": 123.0,
+   "quadril_desce_mm": 100.0,
+   "quadril_recua_mm": 125.0,
+   "tronco_graus": 12.9,
+   "joelhos_avancam_mm": [
+    -13.0,
+    -36.0
+   ],
+   "joelhos_pct": [
+    71.0,
+    72.0
+   ],
+   "pele_entra_mm": 17,
+   "peso_folga_mm": 14.0
+  }
+ ],
+ "joelho_gira_de_5_em_5_graus": {
+  "pe_acompanha E": {
+   "livre_abaixo": 45,
+   "defeito_em": 70
+  },
+  "pe_acompanha D": {
+   "livre_abaixo": 25,
+   "defeito_em": 45
+  },
+  "pe_plantado E": {
+   "livre_abaixo": 30,
+   "defeito_em": 55
+  },
+  "pe_plantado D": {
+   "livre_abaixo": 30,
+   "defeito_em": 50
+  }
+ }
+}

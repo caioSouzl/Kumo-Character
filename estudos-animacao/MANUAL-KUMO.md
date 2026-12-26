@@ -1,9 +1,9 @@
 # Manual de animação do Kumo
 
-**Versão 1.1**, 24/12/2026. Especificação de referência para toda animação nova ou refeita.
+**Versão 1.3**, 25/12/2026. Especificação de referência para toda animação nova ou refeita.
 
 - **Não autoriza nada.** Mudar modelo, rig, pesos ou animação depende do Caio, caso a caso.
-- Tudo foi medido na cópia com os braços corrigidos (`kumo_v9_O_exp_G25_giro_bracos.blend`), só leitura.
+- Tudo foi medido na cópia com os braços corrigidos (`kumo_v9_O_exp_G25_giro_bracos.blend`), só leitura. Os números do agachar, na seção 3, são do oficial e1e8.
 - O que mudou desde a 1.0 e o tipo de cada regra: [revisão técnica](REVISAO-DO-MANUAL.md). Por onde começar: [índice](README.md).
 
 | Etiqueta | Quer dizer |
@@ -81,8 +81,11 @@ Para levantar mais o braço, incline a cabeça para o outro lado.
 - Graus contados a partir do repouso, testados de 5 em 5. Leia como faixa, não como muro.
 - **O limite é da junta, não da pose.** O joelho murcha no mesmo ângulo com a coxa em 0°, 30° ou 60°, e o cotovelo, em cinco posições do braço. O que muda com a pose é quem encosta em quem.
 - Cabeça para a frente e girando não deram defeito até 60° e 80°.
+- Os joelhos da tabela têm o pé acompanhando a canela. **Com o pé plantado no chão**, o defeito começa a 55° no esquerdo e a 50° no direito.
 
-**Com os pés no chão, o quadril desce uns 4 cm** antes de o joelho direito estragar (8 cm no esquerdo), contando descida reta. O Pular desce 11 e o O_Agachar, 20. Agachamento fundo **não se resolve na animação**: espera o rig da perna.
+**Com os pés no chão, o quadril desce reto uns 4 cm** antes de o joelho direito estragar (5 cm no esquerdo), contando do repouso. O Pular desce 11 e o O_Agachar, 20.
+
+A partir do Parado, a cabeça baixa uns 5 cm com os joelhos indo para a frente. Com o quadril indo para trás, como quem senta, baixa 12, mas o tronco inclina 13° ([estudo do agachar](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)). Com os pés 45% mais abertos e a mesma inclinação, baixa 16 ([pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md)). Mais fundo que isso **não se resolve na animação**: espera o rig da perna.
 
 ## 4. Como ele se mexe
 
@@ -214,7 +217,7 @@ blender -b <arquivo.blend> --python src/conferir_animacao.py -- relatorio.json A
 | Caminhar | pose + rig | andar sem pé no chão | joelhos |
 | Comemorar | pose + rig | mão some na silhueta; braços em espelho; braço entra no tronco (41 mm); braço entra na cabeça (72 mm) | joelhos |
 | Correr | pose + rig | loop não emenda; braço entra no tronco (29 mm) | joelhos |
-| O_Agachar | pose + rig | arco quebrado; limite de rotação cortando; peso fora dos pés (até 41 mm) | joelhos, cabeça para trás |
+| O_Agachar | pose + rig | arco quebrado; limite de rotação cortando | joelhos, cabeça para trás |
 | O_Mostrar | pose + rig | limite de rotação cortando | cotovelos |
 | O_Pensando | pose + rig | mão some na silhueta; braço entra no tronco (22 mm); braço entra na cabeça (59 mm) | cotovelos |
 | Pular | pose + rig | braço entra no tronco (40 mm) | joelhos |

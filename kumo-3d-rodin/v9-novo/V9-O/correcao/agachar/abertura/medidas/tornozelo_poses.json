@@ -1,0 +1,6 @@
+{
+ "canela_28": {"desce": 137, "recua": 120, "lado": -15, "bacia": 17.9, "coluna": -6.0, "peito": -3.0, "pescoco": -5.0, "joelhos": "pes", "pes": {"abre": 45, "vira": [14.7, 5.0]}, "bracos": {"E": [5, 4, 0], "D": [7, 4, 0]}, "antebracos": {"D": [8, 0, 0]}, "cauda": [6, 0]},
+ "canela_36": {"desce": 132, "recua": 120, "lado": -20, "bacia": 17.9, "coluna": -6.0, "peito": -3.0, "pescoco": -5.0, "joelhos": "pes", "pes": {"abre": 45, "vira": [14.7, 5.0]}, "bracos": {"E": [5, 4, 0], "D": [7, 4, 0]}, "antebracos": {"D": [8, 0, 0]}, "cauda": [6, 0]},
+ "canela_40": {"desce": 104, "recua": 90, "lado": -20, "bacia": 14.0, "coluna": -4.7, "peito": -2.3, "pescoco": -3.9, "joelhos": "pes", "pes": {"abre": 45, "vira": [14.7, 5.0]}, "bracos": {"E": [5, 4, 0], "D": [7, 4, 0]}, "antebracos": {"D": [8, 0, 0]}, "cauda": [6, 0]},
+ "canela_48": {"desce": 132, "recua": 130, "lado": -5, "bacia": 18, "coluna": -6.0, "peito": -3.0, "pescoco": -5.0, "joelhos": "pes", "pes": {"abre": 45, "vira": [14.7, 5.0]}, "bracos": {"E": [5, 4, 0], "D": [7, 4, 0]}, "antebracos": {"D": [8, 0, 0]}, "cauda": [6, 0]}
+}

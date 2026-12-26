@@ -15,7 +15,7 @@ O que o rig precisa garantir para o movimento existir sem destruir a anatomia. M
 ## 3. O pivô fica no meio do membro
 - **Regra:** osso fora do centro dobra um lado demais e o outro de menos.
 - **No Kumo:** joelhos 51 mm (esquerdo) e 82 mm (direito) fora do centro, numa perna de uns 100 mm de raio. É a causa principal do joelho murcho.
-- **Cuidado:** no centro exato o joelho passaria para trás da linha quadril–tornozelo e o IK dobraria ao contrário. Precisa ficar um pouco à frente.
+- **Cuidado:** no centro exato o joelho passaria para trás da linha quadril–tornozelo e o IK dobraria ao contrário. Precisa ficar um pouco à frente. Na [simulação do agachar fundo](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/fundo/FUNDO.md), 18 mm bastaram.
 
 ## 4. A transição de peso tem a largura do membro
 - **Ponto de partida (proposta):** cerca de duas vezes o raio, tirado de rigs de outros personagens. Estreita quebra; larga amolece e invade o vizinho. Quem decide a largura é o teste no Kumo.
@@ -24,7 +24,12 @@ O que o rig precisa garantir para o movimento existir sem destruir a anatomia. M
 ## 5. Dobra funda pede ajuda
 - **Osso auxiliar:** gira metade da dobra e segura o volume.
 - **Corretiva (Shape Key):** devolve a forma num ângulo certo.
+- **Afastar os ossos:** conforme o joelho dobra, a coxa se separa da canela, e sobra lugar para a carne [2]. Com os dois ossos presos no mesmo ponto, a coxa entra na panturrilha.
 - **Teste no joelho a 90°:** o esquerdo foi de 55% para 80%; o direito, de 32% para 61% (simulação).
+- **Teste no agachar fundo:** com eixo no centro, osso extra, coxa afastada até 5 cm e duas corretivas por perna, os joelhos vão de 46 e 41% para 82 e 83% ([simulação](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/fundo/FUNDO.md)).
+- **Na cópia experimental (25/12):** mudar só o eixo do joelho não ajudou. Um osso extra com metade do giro da canela, no eixo de hoje, levou os joelhos de 46 e 41% para 59 e 54% no agachar fundo, e melhorou também Pular, Correr e Caminhar ([passo 1](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/JOELHO.md)).
+- **Pesos ajustados numa pose só enganam:** o que serve com o pé plantado pode quebrar quando o pé gira. Conferir sempre em todas as animações.
+- **Peito do pé segue o pé, não a canela (26/12, na cópia):** foi o que tirou o vinco do agachar e reduziu a pele muito esticada para menos da metade ([passo 2](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/passo2/PEITO_DO_PE.md)). Pesos calculados em todas as ações ao mesmo tempo, com a trava de que o pé só ganha pele. Sem ela, o calcanhar vira uma cunha.
 - **Quaternion duplo:** guarda volume, mas estufa a dobra [1] e nem todo motor aceita.
 
 ## 6. A cauda
@@ -43,3 +48,4 @@ Cada passo numa cópia, julgado no corpo inteiro, aprovado pelo Caio antes do pr
 
 ## Fonte
 1. Le e Hodgins, Disney Research, [*Real-time Skeletal Skinning with Optimized Centers of Rotation*](https://la.disneyresearch.com/wp-content/uploads/Real-time-Skeletal-Skinning-with-Optimized-Centers-of-Rotation-Paper.pdf).
+2. Ramón Arango, [*Perfect Squat !*](https://www.instagram.com/reel/C9IwOtHBIsW/), Instagram. Enviado pelo Caio em 25/12.
