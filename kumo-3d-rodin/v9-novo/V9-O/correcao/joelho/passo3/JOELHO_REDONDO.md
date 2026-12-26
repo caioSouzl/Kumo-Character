@@ -66,7 +66,9 @@ Volume mínimo do joelho (esquerdo / direito), em todos os quadros:
 1. **Virilha direita:** 62 mm, com corte de 40. É a dobra entre a coxa e o quadril, no ponto mais baixo; na descida, quatro quadros antes, são 27 mm. Pede uma correção no quadril, não no joelho.
 2. **Barriga e quadril dobrados neles mesmos:** 57 mm. Eram 46 na pose anterior.
 3. **Mãos:** encostam, mas ainda não abraçam o joelho.
-4. **KQ:** continuam com o joelho dobrando para o lado errado. As formas novas não resolvem isso; é preciso refazer essas ações.
+4. **Visto de longe, a diferença é discreta:** o joelho muda bastante de perto, mas o corpo inteiro parece pouco mais baixo que no passo 2.
+5. **Marca escura no quadril esquerdo,** perto da cauda: já existe no oficial e diminuiu, mas ainda aparece.
+6. **KQ:** continuam com o joelho dobrando para o lado errado. As formas novas não resolvem isso; é preciso refazer essas ações.
 
 O agachamento **não** está finalizado. A pose existe só como estudo, em `poses.json`: ela não virou animação do modelo.
 
