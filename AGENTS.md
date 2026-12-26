@@ -24,7 +24,7 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.
 - **Aparência:** nenhuma animação muda o Kumo parado.
 - **Passo 2 dos braços:** não começou e só começa com autorização do Caio. Não confundir com o passo 2 do joelho, autorizado em 26/12 só em cópia experimental.
-- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`. Cada passo novo grava outro arquivo.
+- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, e a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`. Cada passo novo grava outro arquivo.
 
 ## Onde ler antes de opinar
 
@@ -36,7 +36,26 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 26/12: joelho novo, passo 2, o peito do pé (em avaliação)
+### 26/12: joelho novo, passo 3, joelho redondo e pose nova (em avaliação)
+
+- **O que o Caio respondeu:** aprovou o passo 2 como base experimental e autorizou o passo 3 em outra cópia, com o oficial intacto. Pediu joelhos mais altos, redondos e bem definidos, quadril baixo com a barriga entre as coxas, tronco mais ereto, canela esquerda menos tombada, espaço para as mãos nos joelhos e atenção às KQ. Pediu também para conferir os ossos antes das formas. O agachamento **não** está finalizado.
+- **Os ossos:** permitem a postura, com um teto. Com a sola no chão, o osso do joelho chega no máximo a 22 cm. A canela esquerda tombava por causa da pose: com o quadril centrado, foi de 44° para 20°.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend` (na pasta `experimental`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`), feita a partir da do passo 2. Entraram 6 formas, 3 por perna, movidas pela dobra do joelho. A pose nova é só um estudo, em `poses.json`.
+- **O que melhorou:** no agachar, os joelhos vão de 47% e 44% para 83% e 72% do volume. Todas as ações que dobram a perna para o lado certo melhoram.
+- **O que piorou:** a virilha direita entra mais (54 → 62 mm, por causa da pose), a pele entra mais em Pular, O_Andar, Comemorar, Cair e Correr, e há mais arestas esmagadas em O_Agachar.
+- **O que ainda não passa:** a virilha direita; o corte é 40 mm. As KQ quase não mudam (até 5,9 mm).
+- **O que não mudou:** o oficial, as cópias dos passos 1 e 2, os pesos, a malha, os ossos, as formas antigas, as curvas das 43 animações, a cauda e os 15 vértices de `thigh.L`.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/passo3/JOELHO_REDONDO.md`, com imagens e vídeos na mesma pasta e números em `medidas/`.
+- **Scripts, em `kumo-3d-rodin/v9-novo/src/joelho/`:** são novos `joelho_redondo.py`, `aplicar_passo3.py`, `malhas_passo3.py` e `montar_passo3.py`. O `conferir.py` ganhou o modo do passo 3, e o `medir.py` passou a contar também os pontos das formas como "área nova". O `src/agachar/poses.py` ganhou a opção `gira`.
+
+Codex, vale a pena revisar:
+
+1. **Escrita (`aplicar_passo3.py`):** ele só grava numa cópia nova? Alguma trava falha?
+2. **Formas (`joelho_redondo.py`):** valem mesmo zero até 40° e com o joelho dobrando ao contrário? Há salto no caminho?
+3. **Ajuste:** as formas foram calculadas pela descida do agachar. Alguma outra ação sai prejudicada e não está no relatório?
+4. **Números:** os do `JOELHO_REDONDO.md` batem com os de `passo3/medidas/*.json`?
+
+### 26/12: joelho novo, passo 2, o peito do pé (aceito como base experimental em 26/12)
 
 - **O que o Caio respondeu:** prefere o agachar com o tronco mais ereto, que vira a referência visual, e autorizou o passo 2 em outra cópia, com o oficial intacto. Ele pediu para buscar o volume dos joelhos, suavizar a dobra do tornozelo e preservar as demais animações. O agachamento **não** está finalizado.
 - **O que foi feito:** a cópia `kumo_v9_O_exp_e1e8_joelho_2_pe.blend` (na pasta `experimental`, md5 `0dded8bd6f58fdaf569669d8e955131d`), feita a partir da do passo 1. O peito do pé passa a seguir o pé, com pesos novos em 167 vértices. As 4 formas do Kumo em pé foram refeitas, e entraram 2 pequenas.

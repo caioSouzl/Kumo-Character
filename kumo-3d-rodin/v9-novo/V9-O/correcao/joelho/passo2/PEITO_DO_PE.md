@@ -1,6 +1,6 @@
 # Joelho novo, passo 2: o peito do pé
 
-26/12. **Em avaliação.** É outra cópia experimental, feita a partir da do passo 1. O oficial (e1e8) não mudou, e nada foi incorporado.
+26/12. **Aceito pelo Caio como base experimental** no mesmo dia; o agachamento continua em avaliação. É outra cópia experimental, feita a partir da do passo 1. O oficial (e1e8) não mudou, e nada foi incorporado.
 
 Arquivo: `V9-O/correcao/experimental/kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`.
 
@@ -68,7 +68,9 @@ Também testei levar a parte de trás da canela com o pé. O agachar fica melhor
 
 O agachamento **não** está finalizado.
 
-## Próximo passo, se o Caio aprovar
+## Próximo passo
+
+Autorizado em 26/12 e feito: `../passo3/JOELHO_REDONDO.md`. O plano era este:
 
 **Passo 3: formas que devolvem volume ao joelho**, em outra cópia, ajustadas pela pose ereta. A ideia é que só apareçam quando o joelho dobra para o lado certo, para não mexer nas KQ. O mesmo recurso pode aliviar a parte de trás do joelho e a virilha.
 

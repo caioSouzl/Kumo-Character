@@ -30,6 +30,9 @@ O que o rig precisa garantir para o movimento existir sem destruir a anatomia. M
 - **Na cópia experimental (25/12):** mudar só o eixo do joelho não ajudou. Um osso extra com metade do giro da canela, no eixo de hoje, levou os joelhos de 46 e 41% para 59 e 54% no agachar fundo, e melhorou também Pular, Correr e Caminhar ([passo 1](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/JOELHO.md)).
 - **Pesos ajustados numa pose só enganam:** o que serve com o pé plantado pode quebrar quando o pé gira. Conferir sempre em todas as animações.
 - **Peito do pé segue o pé, não a canela (26/12, na cópia):** foi o que tirou o vinco do agachar e reduziu a pele muito esticada para menos da metade ([passo 2](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/passo2/PEITO_DO_PE.md)). Pesos calculados em todas as ações ao mesmo tempo, com a trava de que o pé só ganha pele. Sem ela, o calcanhar vira uma cunha.
+- **Joelho redondo por formas (26/12, na cópia):** cada ponto gira em arco em volta do joelho, a frente cresce e o que entra recua até encostar. Resumido em 3 formas por perna, movidas pela dobra, levou os joelhos do agachar de 47 e 44% para 83 e 72% ([passo 3](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/passo3/JOELHO_REDONDO.md)).
+- **Forma tirada de um caminho precisa de curva suave:** as 43 animações podem não mostrar um salto que aparece na descida lenta. Conferir quanto cada ponto anda a cada 5° de dobra.
+- **Volume e altura são coisas diferentes:** a altura do joelho vem do comprimento da canela e da pose. Antes de criar formas, conferir se o quadril está centrado entre os pés.
 - **Quaternion duplo:** guarda volume, mas estufa a dobra [1] e nem todo motor aceita.
 
 ## 6. A cauda

@@ -2,6 +2,7 @@
   blender -b <oficial.blend> --python src/agachar/poses.py -- <poses.json> <peso.npz (preparar.py)> <pasta> [fotos=perfil+frente+tresq] [px=LxA] [amostras=N] [so=Nome+Nome] [malha=<npz>]
   Cada pose é {"acao": "Nome:quadro"} (pose que já existe) ou, em mm e graus a partir do Parado:
     desce, recua, lado     quadril para baixo, para trás e para o lado esquerdo dele
+    gira [quadril, coluna, peito]   giro de cada trecho em volta do eixo vertical, em graus (positivo = para a esquerda dele)
     bacia, coluna, peito, pescoco   giro de cada trecho para a frente (cada um soma com o de baixo)
     cabeca                 inclinação final da cabeça (0 = a do Parado; positivo olha para baixo)
     joelhos [E, D]         para fora, a partir de reto para a frente; ou "pes": a coxa aponta para onde o pé aponta
@@ -62,9 +63,10 @@ def montar(p):
     for b in PB: b.matrix_basis = BASE[b.name].copy()
     up(); g = lambda k, d=0: p.get(k, d); pe = g('pes', {}); ab = pe.get('abre', 0) / 200 * (M0['pe_ik.L'].translation - M0['pe_ik.R'].translation).x; m = M0['hips']
     for l, k, s in (('L', 0, 1), ('R', 1, -1)): q = M0[f'pe_ik.{l}']; PB[f'pe_ik.{l}'].matrix = Matrix.Translation(q.translation + Vector((s * ab, 0, 0))) @ (Matrix.Rotation(rad(s * pe.get('vira', [0, 0])[k]), 3, 'Z') @ q.to_3x3()).to_4x4()
-    PB['hips'].matrix = Matrix.Translation(m.translation + Vector((g('lado') / 1000, g('recua') / 1000, -g('desce') / 1000))) @ Matrix.Rotation(rad(g('bacia')), 4, 'X') @ m.to_3x3().to_4x4()
+    PB['hips'].matrix = Matrix.Translation(m.translation + Vector((g('lado') / 1000, g('recua') / 1000, -g('desce') / 1000))) @ Matrix.Rotation(rad(g('gira', [0, 0, 0])[0]), 4, 'Z') @ Matrix.Rotation(rad(g('bacia')), 4, 'X') @ m.to_3x3().to_4x4()
     for n, k in (('spine', 'coluna'), ('chest', 'peito'), ('neck', 'pescoco')): local(n, g(k))
     up()
+    for n, a in zip(('spine', 'chest'), g('gira', [0, 0, 0])[1:]): mundo(n, Matrix.Rotation(rad(a), 3, 'Z')) if a else None
     o, corr = g('joelhos', [0, 0]), {'L': 0, 'R': 0}
     for _ in range(4 if o == 'pes' else 1):   # joelho: alvo do IK a 45 cm do meio da perna, na direção pedida; com "pes", corrige até a coxa apontar para onde o pé aponta
         for l, k, s in (('L', 'E', 1), ('R', 'D', -1)):

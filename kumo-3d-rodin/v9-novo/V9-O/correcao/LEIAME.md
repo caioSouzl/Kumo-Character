@@ -572,8 +572,15 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - No agachar fundo, os joelhos vão de 46 e 41% para 59 e 54%. Melhoram também as ações de andar, correr e pular; nas KQ o resultado é misto.
 - O oficial continua sendo o e1e8. Incorporar não está autorizado.
 
-## Joelho novo, passo 2: o peito do pé (cópia experimental, em avaliação)
+## Joelho novo, passo 2: o peito do pé (cópia experimental, aceita como base em 26/12)
 - Relatório, imagens e vídeos: `joelho/passo2/PEITO_DO_PE.md`. Cópia: `experimental/kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`.
 - O peito do pé segue o pé, e não mais a canela: pesos de 167 vértices. O vinco sumiu, e a pele estica menos da metade do passo 1 fora das KQ.
 - O volume dos joelhos no agachar ereto não mudou (47 e 44%). Nas KQ, o tornozelo afina mais.
+- O oficial continua sendo o e1e8. Incorporar não está autorizado.
+
+## Joelho novo, passo 3: joelho redondo e pose nova (cópia experimental, em avaliação)
+- Relatório, imagens e vídeos: `joelho/passo3/JOELHO_REDONDO.md`. Cópia: `experimental/kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`.
+- 6 formas novas, movidas pela dobra do joelho. No agachar, com a pose nova, os joelhos vão de 47 e 44% para 83 e 72%.
+- A canela esquerda tombava 44° por causa da pose; com o quadril centrado, são 20°. As mãos encostam nos joelhos.
+- Ainda não passa a virilha direita: 62 mm, com corte de 40. As KQ quase não mudam.
 - O oficial continua sendo o e1e8. Incorporar não está autorizado.
