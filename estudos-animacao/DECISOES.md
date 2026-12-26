@@ -41,6 +41,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | O passo 2 do joelho serve como **base experimental**. Avançar para o passo 3 em outra cópia, com o oficial intacto: joelhos mais altos, redondos e definidos, quadril baixo com a barriga entre as coxas, tronco mais ereto, canela esquerda menos tombada, espaço para as mãos nos joelhos e atenção às KQ. Conferir os ossos antes das formas. O agachamento continua em avaliação (texto do Codex que ele repassou como resposta) | 26/12 |
 | O joelho novo (passos 1, 2 e 3) está **aprovado** e entra no oficial. A nova referência é `kumo_v9_O_corrigido_e1e9.blend` ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/incorporacao/REGISTRO_E1E9.md)). Ele foi avisado antes do que não passa e do que piorou. Esta decisão substitui a de 25/12, que não autorizava incorporar | 26/12 |
 | Atualizar o estúdio (Central do Kumo) com o oficial novo | 26/12 |
+| Corrigir a virilha direita **numa cópia** do e1e9, com o oficial intacto ([resultado, em avaliação](../kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/VIRILHA.md)) | 26/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -59,7 +60,7 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
-| Virilha direita no agachar: a pele entra 62 mm, e o corte é 40. Corrigir numa cópia do e1e9? | Sim, é o próximo passo |
+| Virilha direita: a cópia passa (62 → 30 mm) e não muda nenhuma animação. Entra no oficial, como e1e10? | Sim |
 | Pose do agachar do passo 3: vira animação, numa cópia? | Sim, depois da virilha |
 | Joelho acima de 22 cm no agachar: pede calcanhar erguido ou canela mais comprida | Só se a altura de hoje não agradar |
 | Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |

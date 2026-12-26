@@ -24,7 +24,7 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.
 - **Aparência:** nenhuma animação muda o Kumo parado.
 - **Passo 2 dos braços:** não começou e só começa com autorização do Caio. Não confundir com o passo 2 do joelho, que já está no oficial.
-- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. Cada passo novo grava outro arquivo.
+- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. **Cópia da virilha, em avaliação, na mesma pasta:** `kumo_v9_O_exp_e1e9_virilha.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`. Cada passo novo grava outro arquivo.
 
 ## Onde ler antes de opinar
 
@@ -35,6 +35,23 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 ## Registro de mudanças
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
+
+### 26/12: virilha direita, numa cópia experimental (em avaliação)
+
+- **O que o Caio autorizou:** respondeu "Sim" à pergunta "Posso corrigir a virilha direita numa cópia do e1e9, sem mexer no oficial?". Incorporar **não** está autorizado.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e9_virilha.blend` (na pasta `experimental`, md5 `ba29a7ba9d5db93b85820846bfa25f55`), feita a partir do e1e9. Entrou uma forma, `Corr_virilha.R`, em 34 pontos, movida pelo giro da coxa direita. Vale zero até 83° e fica inteira em 99°.
+- **O que melhorou, na pose Agachado:** a pele que entra na virilha direita vai de 62 para 30 mm (corte 40).
+- **O que piorou:** as arestas esmagadas em volta da dobra vão de 5 para 10.
+- **O que não mudou:** o e1e9, os pesos, os ossos, a malha, as formas antigas e as 43 animações (diferença zero nos 1.546 quadros), porque nenhuma dobra essa coxa mais de 82°.
+- **O que não foi tratado:** o quadril dobrado nele mesmo, entre as pernas e perto da cauda (50 mm), e as KQ.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/VIRILHA.md`, com imagens e a pasta `medidas`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/virilha/`. O `src/joelho/conferir.py` passou a ler o nome da forma do `.json`, quando houver.
+
+Codex, vale a pena revisar:
+
+1. **Driver:** a conta do giro da coxa no `aplicar_virilha.py` é a mesma do `virilha.py`? Há pose em que ela ligue fora do agachar?
+2. **Folga:** KQ_Levantar chega a 81,6° e a forma liga em 83°. É folga suficiente para misturas entre animações no jogo?
+3. **Conferência:** a mudança no `conferir.py` mantém iguais as conferências dos passos 1, 2 e 3?
 
 ### 26/12: joelho novo no oficial (e1e9) e estúdio atualizado (aprovado)
 

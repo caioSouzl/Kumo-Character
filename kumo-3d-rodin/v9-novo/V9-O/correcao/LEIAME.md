@@ -584,3 +584,8 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - A canela esquerda tombava 44° por causa da pose; com o quadril centrado, são 20°. As mãos encostam nos joelhos.
 - Ainda não passa a virilha direita: 62 mm, com corte de 40. As KQ quase não mudam.
 - **Entrou no oficial:** `kumo_v9_O_corrigido_e1e9.blend`, idêntico à cópia. Registro: `joelho/incorporacao/REGISTRO_E1E9.md`. A pose Agachado não virou animação do modelo.
+
+## Virilha direita no agachar (cópia experimental, em avaliação)
+- Relatório e imagens: `virilha/VIRILHA.md`. Cópia: `experimental/kumo_v9_O_exp_e1e9_virilha.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`.
+- Uma forma nova deixa a dobra mais rasa: a pele que entra vai de 62 para 30 mm (corte 40). Só liga com a coxa acima de 83°, e nenhuma das 43 animações muda.
+- O oficial continua sendo o e1e9. Incorporar não está autorizado.
