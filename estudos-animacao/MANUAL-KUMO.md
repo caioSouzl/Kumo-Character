@@ -3,7 +3,7 @@
 **Versão 1.3**, 25/12/2026. Especificação de referência para toda animação nova ou refeita.
 
 - **Não autoriza nada.** Mudar modelo, rig, pesos ou animação depende do Caio, caso a caso.
-- Tudo foi medido na cópia com os braços corrigidos (`kumo_v9_O_exp_G25_giro_bracos.blend`), só leitura. Os números do agachar, na seção 3, são do oficial e1e8.
+- Tudo foi medido na cópia com os braços corrigidos (`kumo_v9_O_exp_G25_giro_bracos.blend`), só leitura. Os números do agachar, na seção 3, são do e1e8, o oficial até 26/12; o e1e9, com o joelho novo, ainda não foi medido aqui.
 - O que mudou desde a 1.0 e o tipo de cada regra: [revisão técnica](REVISAO-DO-MANUAL.md). Por onde começar: [índice](README.md).
 
 | Etiqueta | Quer dizer |

@@ -1,6 +1,6 @@
 # Correção do V9-O, etapas 1 a 6 (cópia experimental)
 
-**Referência atual: `kumo_v9_O_corrigido_e1e8.blend`** (o e1e7 com a pele da G25, aprovado em 24/12: `pele_oficial/incorporacao/REGISTRO_E1E8.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
+**Referência atual: `kumo_v9_O_corrigido_e1e9.blend`** (o e1e8 com o joelho novo, aprovado em 26/12: `joelho/incorporacao/REGISTRO_E1E9.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
 
 **G25: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (candidata preferida de 22/12 até 24/12, quando a pele dela entrou no oficial). Fica guardada. Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
 
@@ -460,7 +460,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - A correção do pescoço → peito está encerrada.
 - O nome "etapa 6" também foi usado para a mudança do exportador (acima). As duas foram aprovadas.
 
-**Regra:** o e1e8 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `fe19bb85ae2c7acc3795669e5ae68849` é conferido antes de cada commit. O e1e7 (md5 `6eb22982257fb59bd491c80fd5915682`), o e1e6 (md5 `9ab48cd424d56030b1ed147b5b597e55`) e o e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continuam conferidos.
+**Regra:** o e1e9 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `3a3a5c2a5788f7e0ff32855234b162c0` é conferido antes de cada commit. O e1e8 (md5 `fe19bb85ae2c7acc3795669e5ae68849`), o e1e7 (md5 `6eb22982257fb59bd491c80fd5915682`), o e1e6 (md5 `9ab48cd424d56030b1ed147b5b597e55`) e o e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continuam conferidos.
 
 ## Etapa 7: ombros e braços, diagnóstico (nada alterado)
 - Relatório e imagens: `ombros_bracos/diagnostico/RELATORIO.md`.
@@ -578,9 +578,9 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - O volume dos joelhos no agachar ereto não mudou (47 e 44%). Nas KQ, o tornozelo afina mais.
 - O oficial continua sendo o e1e8. Incorporar não está autorizado.
 
-## Joelho novo, passo 3: joelho redondo e pose nova (cópia experimental, em avaliação)
+## Joelho novo, passo 3: joelho redondo e pose nova (aprovado em 26/12, entrou no oficial como e1e9)
 - Relatório, imagens e vídeos: `joelho/passo3/JOELHO_REDONDO.md`. Cópia: `experimental/kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`.
 - 6 formas novas, movidas pela dobra do joelho. No agachar, com a pose nova, os joelhos vão de 47 e 44% para 83 e 72%.
 - A canela esquerda tombava 44° por causa da pose; com o quadril centrado, são 20°. As mãos encostam nos joelhos.
 - Ainda não passa a virilha direita: 62 mm, com corte de 40. As KQ quase não mudam.
-- O oficial continua sendo o e1e8. Incorporar não está autorizado.
+- **Entrou no oficial:** `kumo_v9_O_corrigido_e1e9.blend`, idêntico à cópia. Registro: `joelho/incorporacao/REGISTRO_E1E9.md`. A pose Agachado não virou animação do modelo.

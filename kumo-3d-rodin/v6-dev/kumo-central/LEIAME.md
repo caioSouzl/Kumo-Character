@@ -148,3 +148,12 @@ Navegador automático, em tela de computador e de celular:
 A Central abre numa tela de entrada com as versões do Kumo (v9 novo e v8 em movimento). O modelo escolhido vale para todas as abas. "Trocar modelo", no alto do palco, recarrega a página e volta à entrada.
 
 No v9: o piscar (régua e "Piscar os dois") mistura o repouso das pálpebras com a pose fechada tirada da ação Piscar; a boca usa a mandíbula como no v8; olhar e língua ficam escondidos (as contas são do v8). A aba "Marcar boca" só aparece no v9 e marca sobre o próprio modelo carregado.
+
+## Oficial e1e9 no v9 (26/12)
+
+- **Modelo:** `kumo_v9_O_e1e9.wasm` = `../../v9-novo/central/kumo_v9_O_e1e9.glb`, exportado de `kumo_v9_O_corrigido_e1e9.blend` por `v9-novo/central/exportar_central.py`. Até aqui a página no ar usava o `kumo_v9.wasm`, de 14/12.
+- **Regras do v9 na página (`V9`):** formas, limites e ossos corretivos, gerados por `v9-novo/central/dados_da_pagina.py`. Ao trocar o oficial, exportar o GLB, rodar esse script e substituir o `V9` no `index.html`. As regras do v8 não mudaram.
+- **Joelho:** a página gira o osso `joelho_extra` pela metade da canela e refaz as 18 formas. Nas animações do arquivo, tudo já vem gravado.
+- **Animações:** as 43 aparecem, em grupos. O v8 continua com os mesmos botões de antes.
+- **Botão Agachado (só no v9):** usa a pose do estudo `joelho/passo3/poses.json`. Para isso, as poses agora guardam também o deslocamento do quadril.
+- **Testes:** contra o Blender, até 0,03 mm; detalhes em `v9-novo/V9-O/correcao/joelho/incorporacao/REGISTRO_E1E9.md`.

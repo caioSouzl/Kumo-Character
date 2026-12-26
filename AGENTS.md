@@ -16,15 +16,15 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 ## O que está congelado
 
-- **Modelo oficial (e1e8):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`.
-- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
+- **Modelo oficial (e1e9):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`.
+- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
 - **G25, guardada:** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. A pele dela entrou no e1e8, mas o arquivo **não** é o oficial.
 - **Cópia do vídeo, guardada:** `kumo_v9_O_exp_e1e7_pele_G25.blend`, na pasta da G25. É idêntica ao e1e8 e tem o mesmo md5.
 - **Arquivos antigos:** na raiz, `sha256sum -c kumo-3d-rodin/auditoria/hashes-antes.sha256` precisa dar 27 OK.
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.
 - **Aparência:** nenhuma animação muda o Kumo parado.
-- **Passo 2 dos braços:** não começou e só começa com autorização do Caio. Não confundir com o passo 2 do joelho, autorizado em 26/12 só em cópia experimental.
-- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, e a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`. Cada passo novo grava outro arquivo.
+- **Passo 2 dos braços:** não começou e só começa com autorização do Caio. Não confundir com o passo 2 do joelho, que já está no oficial.
+- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. Cada passo novo grava outro arquivo.
 
 ## Onde ler antes de opinar
 
@@ -36,7 +36,24 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 26/12: joelho novo, passo 3, joelho redondo e pose nova (em avaliação)
+### 26/12: joelho novo no oficial (e1e9) e estúdio atualizado (aprovado)
+
+- **O que o Caio respondeu,** depois de receber os vídeos e as imagens do passo 3: "Está ótimo, pode salvar no oficial e atualizar no estúdio".
+- **O que foi feito no modelo:** o e1e9, um arquivo novo, idêntico byte a byte à cópia do passo 3. Traz os três passos do joelho.
+- **O que não mudou:** a malha, as curvas das 43 animações, a cauda, os 15 vértices de `thigh.L` e o Kumo parado (até 0,02 mm). O e1e8 e as cópias estão intactos.
+- **O que não entrou:** a pose Agachado não virou animação do modelo.
+- **O que foi feito no estúdio (Central do Kumo):** mostra o e1e9, com as 43 animações e o botão Agachado. A página refaz as contas do joelho e bate com o Blender em até 0,03 mm.
+- **O que continua sem passar:** a virilha direita no agachar (62 mm, corte 40) e as KQ.
+- **Registro:** `kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/incorporacao/REGISTRO_E1E9.md`, com a conferência na mesma pasta.
+- **Scripts novos:** `kumo-3d-rodin/v9-novo/src/joelho/conferir_incorporacao.py` e `kumo-3d-rodin/v9-novo/central/dados_da_pagina.py`. A página é `kumo-3d-rodin/v6-dev/kumo-central/index.html`.
+
+Codex, vale a pena revisar:
+
+1. **Conferência:** o `conferir_incorporacao.py` deixa passar alguma diferença que não foi autorizada?
+2. **Contas da página:** `lerVar` (modo `SWING_TWIST_Y`), `naCurva` e `joelhoExtra` fazem o mesmo que o Blender em qualquer pose, e não só nas testadas?
+3. **Pose com o quadril deslocado:** `quadrilGet` e `quadrilSet` funcionam com rascunhos antigos, que não têm esse dado?
+
+### 26/12: joelho novo, passo 3, joelho redondo e pose nova (aprovado, entrou no e1e9)
 
 - **O que o Caio respondeu:** aprovou o passo 2 como base experimental e autorizou o passo 3 em outra cópia, com o oficial intacto. Pediu joelhos mais altos, redondos e bem definidos, quadril baixo com a barriga entre as coxas, tronco mais ereto, canela esquerda menos tombada, espaço para as mãos nos joelhos e atenção às KQ. Pediu também para conferir os ossos antes das formas. O agachamento **não** está finalizado.
 - **Os ossos:** permitem a postura, com um teto. Com a sola no chão, o osso do joelho chega no máximo a 22 cm. A canela esquerda tombava por causa da pose: com o quadril centrado, foi de 44° para 20°.

@@ -1,6 +1,6 @@
 # Joelho novo, passo 3: joelho redondo e pose nova
 
-26/12. **Em avaliação.** É outra cópia experimental, feita a partir da do passo 2. O oficial (e1e8) não mudou, e nada foi incorporado.
+26/12. **Aprovado e incorporado:** entrou no oficial como e1e9 ([registro](../incorporacao/REGISTRO_E1E9.md)). Este relatório foi escrito antes da aprovação, quando o oficial era o e1e8 e esta era só uma cópia experimental.
 
 Arquivo: `V9-O/correcao/experimental/kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`.
 
