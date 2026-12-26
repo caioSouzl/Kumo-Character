@@ -29,6 +29,7 @@ O que o rig precisa garantir para o movimento existir sem destruir a anatomia. M
 - **Teste no agachar fundo:** com eixo no centro, osso extra, coxa afastada até 5 cm e duas corretivas por perna, os joelhos vão de 46 e 41% para 82 e 83% ([simulação](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/fundo/FUNDO.md)).
 - **Na cópia experimental (25/12):** mudar só o eixo do joelho não ajudou. Um osso extra com metade do giro da canela, no eixo de hoje, levou os joelhos de 46 e 41% para 59 e 54% no agachar fundo, e melhorou também Pular, Correr e Caminhar ([passo 1](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/JOELHO.md)).
 - **Pesos ajustados numa pose só enganam:** o que serve com o pé plantado pode quebrar quando o pé gira. Conferir sempre em todas as animações.
+- **Peito do pé segue o pé, não a canela (26/12, na cópia):** foi o que tirou o vinco do agachar e reduziu a pele muito esticada para menos da metade ([passo 2](../kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/passo2/PEITO_DO_PE.md)). Pesos calculados em todas as ações ao mesmo tempo, com a trava de que o pé só ganha pele. Sem ela, o calcanhar vira uma cunha.
 - **Quaternion duplo:** guarda volume, mas estufa a dobra [1] e nem todo motor aceita.
 
 ## 6. A cauda

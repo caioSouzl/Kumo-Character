@@ -1,6 +1,6 @@
 # Joelho novo, passo 1: um osso extra em cada joelho
 
-25/12. **Em avaliação.** É uma cópia experimental. O oficial (e1e8) não mudou e nada foi incorporado.
+25/12. **Aceito como base em 26/12**, só na cópia; o agachar ainda não está pronto. Continua no [passo 2](passo2/PEITO_DO_PE.md). É uma cópia experimental. O oficial (e1e8) não mudou e nada foi incorporado.
 
 Arquivo: `V9-O/correcao/experimental/kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`.
 

@@ -23,7 +23,8 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 - **Arquivos antigos:** na raiz, `sha256sum -c kumo-3d-rodin/auditoria/hashes-antes.sha256` precisa dar 27 OK.
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.
 - **Aparência:** nenhuma animação muda o Kumo parado.
-- **Passo 2:** não começou e só começa com autorização do Caio.
+- **Passo 2 dos braços:** não começou e só começa com autorização do Caio. Não confundir com o passo 2 do joelho, autorizado em 26/12 só em cópia experimental.
+- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`. Cada passo novo grava outro arquivo.
 
 ## Onde ler antes de opinar
 
@@ -35,7 +36,25 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 25/12: joelho novo, passo 1, numa cópia experimental (em avaliação)
+### 26/12: joelho novo, passo 2, o peito do pé (em avaliação)
+
+- **O que o Caio respondeu:** prefere o agachar com o tronco mais ereto, que vira a referência visual, e autorizou o passo 2 em outra cópia, com o oficial intacto. Ele pediu para buscar o volume dos joelhos, suavizar a dobra do tornozelo e preservar as demais animações. O agachamento **não** está finalizado.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e8_joelho_2_pe.blend` (na pasta `experimental`, md5 `0dded8bd6f58fdaf569669d8e955131d`), feita a partir da do passo 1. O peito do pé passa a seguir o pé, com pesos novos em 167 vértices. As 4 formas do Kumo em pé foram refeitas, e entraram 2 pequenas.
+- **O que melhorou:** o vinco entre a canela e o pé sumiu, e a pele estica bem menos nas animações.
+- **O que não melhorou:** o volume dos joelhos no agachar ereto continua em 47% e 44% (o manual pede 70).
+- **O que piorou:** nas KQ, o tornozelo afina mais (KQ_Pousar: 35 → 19%). Fora delas, o joelho esquerdo perde de 1 a 4 pontos em relação ao passo 1.
+- **O que não mudou:** o oficial, a cópia do passo 1, a malha, os ossos, as curvas das 43 animações, os pesos da cauda e os 15 vértices de `thigh.L`.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/passo2/PEITO_DO_PE.md`, com imagens e vídeos na mesma pasta e números em `medidas/`.
+- **Scripts, em `kumo-3d-rodin/v9-novo/src/joelho/`:** são novos `peito_do_pe.py`, `aplicar_passo2.py` e `montar_passo2.py`. O `conferir.py` ganhou o modo do passo 2; o do passo 1 dá o mesmo resultado de antes.
+
+Codex, vale a pena revisar:
+
+1. **Escrita (`aplicar_passo2.py`):** ele só grava numa cópia nova? O pé pode perder peso em algum ponto?
+2. **Forma nova (`Corr_pe_em_pe`):** o driver soma o pé e o joelho certos? Ela some mesmo aos 80°?
+3. **Ajuste (`peito_do_pe.py`):** o cálculo favorece alguma ação e esconde uma piora em outra?
+4. **Números:** os do `PEITO_DO_PE.md` batem com os de `passo2/medidas/*.json`?
+
+### 25/12: joelho novo, passo 1, numa cópia experimental (técnica aceita como base em 26/12)
 
 - **O que o Caio autorizou:** criar uma cópia experimental e desenvolver o joelho novo nela, uma etapa de cada vez, sem alterar o oficial. Incorporar **não** está autorizado. A solução técnica e o jeito de agachar são duas aprovações separadas.
 - **O que foi feito:** a cópia `kumo_v9_O_exp_e1e8_joelho_1_osso.blend` (na pasta `experimental`, md5 `6b20a2539733378d22e1c8d7c16762d2`) ganhou um osso extra em cada joelho, pesos novos em 276 vértices e 4 formas que mantêm o Kumo em pé igual. Também há uma variação do agachar com o tronco mais ereto.
