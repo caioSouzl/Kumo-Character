@@ -36,6 +36,20 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 27/12: poses principais do agachar (em avaliação)
+
+- **O que o Caio pediu:** começar a animação do agachar numa cópia, com tronco ereto, joelhos arredondados, quadril baixo e mãos apoiadas naturalmente, e aprovar as poses principais antes de animar.
+- **O que foi feito:** sete poses, medidas e fotografadas. Nada foi animado, e nenhum `.blend` mudou. A cópia vem depois da aprovação.
+- **O que mudou na pose agachada:** as mãos se apoiam nos joelhos, os pés não saem do lugar e o quadril fica 1,3 cm mais alto.
+- **O que ainda não passa:** entre as pernas, perto da cauda, a pele entra até 53 mm (corte 40). Já era assim.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/POSES.md`, com imagens e números na mesma pasta.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/agachar/animar/`. O `src/agachar/poses.py` ganhou `curva` e `cotovelos`.
+
+Codex, vale a pena revisar:
+
+1. **Mãos (`maos.py`):** a busca impede mesmo a mão e o braço de entrar no corpo?
+2. **Números:** os do `POSES.md` batem com os de `medidas/poses.json`?
+
 ### 27/12: virilha direita no oficial (e1e10) e estúdio atualizado (aprovado)
 
 - **O que o Caio respondeu,** enviando a revisão do Codex: "Pode salvar a correção como e1e10, preservar o e1e9 e atualizar o estúdio." Autorizou também começar a animação do agachar numa cópia e pediu para aprovar as poses principais antes de animar.

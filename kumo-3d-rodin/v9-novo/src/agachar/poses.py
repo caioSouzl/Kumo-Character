@@ -9,6 +9,8 @@
     pes {"abre": %, "vira": [E, D]}   afasta os tornozelos (metade para cada lado) e vira as pontas para fora, em graus, com a sola no chão
     ombros/bracos/antebracos/maos {"E": [frente, fora, torce], "D": [...]}   giro no espaço, com o braço pendurado como no Parado; frente = mão vai para a frente
     punhos {"E": [x, y, z], "D": [...]}   em vez dos giros do braço: leva o punho até esse ponto, em mm; dedos e palmas {"E": [fora, frente, cima], ...} dizem para onde os dedos apontam e a palma olha
+    cotovelos {"E": graus, "D": graus}   para onde o cotovelo aponta, visto de cima (0 = para fora, 90 = para trás; sem isto, 37)
+    curva {"E": [base, ponta, polegar], "D": [...]}   dobra dos dedos, em graus, somada à do Parado
     cauda [base, resto]    graus para cima na base (6 ossos) e no resto
   Grava <pasta>/medidas.json, <pasta>/malhas.npz (o corpo de cada pose, para medir.py) e <pasta>/ossos.json (posição e giro locais dos ossos que saem do Parado, prontos para virar chave)."""
 import bpy, sys, os, json, math; import numpy as np; from mathutils import Matrix, Vector
@@ -49,12 +51,17 @@ def casco(P):   # contorno do apoio visto de cima, como retas (normal para fora,
     q = np.array(q); d = np.roll(q, -1, 0) - q; n = np.c_[d[:, 1], -d[:, 0]] / np.linalg.norm(d, axis=1)[:, None]; return q, np.c_[n, -(n * q).sum(1)]
 
 
-def mao_ate(l, s, alvo, dedos=None, palma=None):   # punho no alvo, com o cotovelo para fora e para trás; depois aponta os dedos e vira a palma, com parte do giro no antebraço
-    A, B, H = (PB[f'{n}.{l}'] for n in ('upper_arm', 'forearm', 'hand')); a, b = RB[A.name].length, RB[B.name].length; S = A.head.copy(); d = alvo - S; n = min(d.length, .995 * (a + b)); u = d.normalized(); x = (a * a - b * b + n * n) / (2 * n); r = math.sqrt(max(a * a - x * x, 0)); c = Vector((s * .8, .6, 0)); c -= u * c.dot(u); cot = S + u * x + c.normalized() * r
+def mao_ate(l, s, alvo, dedos=None, palma=None, cotovelo=None):   # punho no alvo, com o cotovelo para fora e para trás; depois aponta os dedos e vira a palma, com parte do giro no antebraço
+    A, B, H = (PB[f'{n}.{l}'] for n in ('upper_arm', 'forearm', 'hand')); a, b = RB[A.name].length, RB[B.name].length; S = A.head.copy(); d = alvo - S; n = min(d.length, .995 * (a + b)); u = d.normalized(); x = (a * a - b * b + n * n) / (2 * n); r = math.sqrt(max(a * a - x * x, 0)); c = Vector((s * .8, .6, 0)) if cotovelo is None else Vector((s * math.cos(rad(cotovelo)), math.sin(rad(cotovelo)), 0)); c -= u * c.dot(u); cot = S + u * x + c.normalized() * r
     for o, para in ((A.name, cot), (B.name, S + u * n)): mundo(o, PB[o].vector.rotation_difference(para - PB[o].head).to_matrix())
     if not dedos: return
     q3 = lambda f, p: (lambda f, p: Matrix((f, p, f.cross(p))).transposed())(f.normalized(), (p - f.normalized() * p.dot(f.normalized())).normalized()); D = [(PB[f'dedo{i}_1.{l}'], PB[f'dedo{i}_2.{l}']) for i in (1, 2, 3)]; hoje = lambda: q3(sum((i.head for i, _ in D), Vector()) / 3 - H.head, sum((k.tail - i.head for i, k in D), Vector())); falta = lambda: q3(dedos, palma) @ hoje().inverted()
     q = falta().to_quaternion(); e = B.vector.normalized(); g = 2 * math.atan2(Vector((q.x, q.y, q.z)).dot(e), q.w); g = (g + math.pi) % (2 * math.pi) - math.pi; mundo(B.name, Matrix.Rotation(.6 * g, 3, e)); mundo(H.name, falta())
+
+
+def curvar(l, base, ponta, pol):
+    for n, a in [(f'dedo{i}_{j}.{l}', (base, ponta)[j - 1]) for i in (1, 2, 3) for j in (1, 2)] + [(f'polegar_{j}.{l}', pol) for j in (1, 2)]: PB[n].matrix_basis = BASE[n] @ Matrix.Rotation(rad(a), 4, 'X')
+    up()
 
 
 def montar(p):
@@ -81,7 +88,9 @@ def montar(p):
             if f or fo: mundo(n, R)
             if to: PB[n].matrix_basis = PB[n].matrix_basis @ Matrix.Rotation(rad(to * s), 4, 'Y'); up()
     for l, k, s in (('L', 'E', 1), ('R', 'D', -1)):
-        if g('punhos'): v = lambda q: Vector((s * q[0], -q[1], q[2])); mao_ate(l, s, Vector(g('punhos')[k]) / 1000, *(v(g(n)[k]) if g(n) else None for n in ('dedos', 'palmas')))
+        if g('punhos'): v = lambda q: Vector((s * q[0], -q[1], q[2])); mao_ate(l, s, Vector(g('punhos')[k]) / 1000, *(v(g(n)[k]) if g(n) else None for n in ('dedos', 'palmas')), (g('cotovelos') or {}).get(k))
+    for l, k in (('L', 'E'), ('R', 'D')):
+        if g('curva'): curvar(l, *g('curva')[k])
     b, r = g('cauda', [0, 0])
     for i in range(1, 27): PB[f'tail_{i:02d}'].matrix_basis = BASE[f'tail_{i:02d}'] @ Matrix.Rotation(rad((b / 6 if i <= 6 else r / 20)), 3, RB[f'tail_{i:02d}'].matrix_local.to_3x3().inverted() @ X).to_4x4()
     for _ in range(4): up(); PB['MCH_cabeca_mundo'].matrix_basis = PB['MCH_cabeca_mundo'].matrix_basis @ Matrix.Rotation(rad((g('cabeca') - arfagem('head')) / .8), 3, RB['MCH_cabeca_mundo'].matrix_local.to_3x3().inverted() @ X).to_4x4()
