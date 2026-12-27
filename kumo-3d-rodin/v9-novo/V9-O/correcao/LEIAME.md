@@ -1,6 +1,6 @@
 # Correção do V9-O, etapas 1 a 6 (cópia experimental)
 
-**Referência atual: `kumo_v9_O_corrigido_e1e9.blend`** (o e1e8 com o joelho novo, aprovado em 26/12: `joelho/incorporacao/REGISTRO_E1E9.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
+**Referência atual: `kumo_v9_O_corrigido_e1e10.blend`** (o e1e9 com a virilha direita corrigida, aprovado em 27/12: `virilha/incorporacao/REGISTRO_E1E10.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
 
 **G25: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (candidata preferida de 22/12 até 24/12, quando a pele dela entrou no oficial). Fica guardada. Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
 
@@ -460,7 +460,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - A correção do pescoço → peito está encerrada.
 - O nome "etapa 6" também foi usado para a mudança do exportador (acima). As duas foram aprovadas.
 
-**Regra:** o e1e9 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `3a3a5c2a5788f7e0ff32855234b162c0` é conferido antes de cada commit. O e1e8 (md5 `fe19bb85ae2c7acc3795669e5ae68849`), o e1e7 (md5 `6eb22982257fb59bd491c80fd5915682`), o e1e6 (md5 `9ab48cd424d56030b1ed147b5b597e55`) e o e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continuam conferidos.
+**Regra:** o e1e10 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `ba29a7ba9d5db93b85820846bfa25f55` é conferido antes de cada commit. O e1e9 (md5 `3a3a5c2a5788f7e0ff32855234b162c0`), o e1e8 (md5 `fe19bb85ae2c7acc3795669e5ae68849`), o e1e7 (md5 `6eb22982257fb59bd491c80fd5915682`), o e1e6 (md5 `9ab48cd424d56030b1ed147b5b597e55`) e o e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continuam conferidos.
 
 ## Etapa 7: ombros e braços, diagnóstico (nada alterado)
 - Relatório e imagens: `ombros_bracos/diagnostico/RELATORIO.md`.
@@ -585,7 +585,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Ainda não passa a virilha direita: 62 mm, com corte de 40. As KQ quase não mudam.
 - **Entrou no oficial:** `kumo_v9_O_corrigido_e1e9.blend`, idêntico à cópia. Registro: `joelho/incorporacao/REGISTRO_E1E9.md`. A pose Agachado não virou animação do modelo.
 
-## Virilha direita no agachar (cópia experimental, em avaliação)
+## Virilha direita no agachar (aprovada em 27/12, entrou no oficial como e1e10)
 - Relatório e imagens: `virilha/VIRILHA.md`. Cópia: `experimental/kumo_v9_O_exp_e1e9_virilha.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`.
 - Uma forma nova deixa a dobra mais rasa: a pele que entra vai de 62 para 30 mm (corte 40). Só liga com a coxa acima de 83°, e nenhuma das 43 animações muda.
-- O oficial continua sendo o e1e9. Incorporar não está autorizado.
+- **Entrou no oficial:** `kumo_v9_O_corrigido_e1e10.blend`, idêntico à cópia. Registro: `virilha/incorporacao/REGISTRO_E1E10.md`.

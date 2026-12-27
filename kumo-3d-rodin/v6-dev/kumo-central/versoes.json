@@ -455,14 +455,40 @@
    "origem_imagem": "kumo-3d-rodin/v6-dev/movimento/folha_animacoes.png"
   },
   {
-   "id": "v9-e1e9",
-   "nome": "Kumo v9 oficial (e1e9)",
+   "id": "v9-e1e10",
+   "nome": "Kumo v9 oficial (e1e10)",
    "grupo": "Kumo 3D",
    "situacao": "oficial",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e10.blend",
+   "data": "2026-12-27",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/incorporacao/REGISTRO_E1E10.md",
+   "descricao": "O modelo oficial, aprovado pelo Caio em 27/12: o e1e9 com a virilha direita corrigida no agachar fundo. É o v9 que esta página mostra.",
+   "mudancas": [
+    "1 forma que deixa a dobra da virilha direita mais rasa",
+    "Só liga quando ele agacha fundo",
+    "43 animações, sem mudança"
+   ],
+   "testes": [
+    "Pele que entra na virilha direita: 62 → 30 mm (corte 40)",
+    "43 animações iguais às do e1e9 (diferença zero)",
+    "Trocas entre as 43 no Godot: a forma nunca liga",
+    "Ainda não passa: a dobra entre as pernas, perto da cauda, 50 mm"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e10.blend"
+   ],
+   "imagem": "versoes/v9-e1e10.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/2_corpo_inteiro.jpg"
+  },
+  {
+   "id": "v9-e1e9",
+   "nome": "Kumo v9 (e1e9)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
    "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e9.blend",
    "data": "2026-12-26",
    "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/incorporacao/REGISTRO_E1E9.md",
-   "descricao": "O modelo oficial, aprovado pelo Caio em 26/12: malha única, esqueleto refeito e joelho novo, que fica redondo quando ele agacha. É o v9 que esta página mostra.",
+   "descricao": "O oficial de 26 a 27/12, guardado: malha única, esqueleto refeito e joelho novo, que fica redondo quando ele agacha.",
    "mudancas": [
     "Osso extra em cada joelho",
     "O peito do pé segue o pé",

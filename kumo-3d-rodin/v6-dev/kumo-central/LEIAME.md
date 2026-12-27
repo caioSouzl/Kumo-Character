@@ -157,3 +157,8 @@ No v9: o piscar (régua e "Piscar os dois") mistura o repouso das pálpebras com
 - **Animações:** as 43 aparecem, em grupos. O v8 continua com os mesmos botões de antes.
 - **Botão Agachado (só no v9):** usa a pose do estudo `joelho/passo3/poses.json`. Para isso, as poses agora guardam também o deslocamento do quadril.
 - **Testes:** contra o Blender, até 0,03 mm; detalhes em `v9-novo/V9-O/correcao/joelho/incorporacao/REGISTRO_E1E9.md`.
+
+## Oficial e1e10 no v9 (27/12)
+
+- **Modelo:** `kumo_v9_O_e1e10.wasm` = `../../v9-novo/central/kumo_v9_O_e1e10.glb`. O `V9` do `index.html` ganhou a forma `Corr_virilha.R`; o resto das regras é igual.
+- **Testes:** os mesmos do e1e9, contra o Blender, até 0,03 mm.

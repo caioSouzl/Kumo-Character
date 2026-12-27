@@ -16,15 +16,15 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 ## O que está congelado
 
-- **Modelo oficial (e1e9):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`.
-- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
+- **Modelo oficial (e1e10):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e10.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`.
+- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`, `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
 - **G25, guardada:** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. A pele dela entrou no e1e8, mas o arquivo **não** é o oficial.
 - **Cópia do vídeo, guardada:** `kumo_v9_O_exp_e1e7_pele_G25.blend`, na pasta da G25. É idêntica ao e1e8 e tem o mesmo md5.
 - **Arquivos antigos:** na raiz, `sha256sum -c kumo-3d-rodin/auditoria/hashes-antes.sha256` precisa dar 27 OK.
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.
 - **Aparência:** nenhuma animação muda o Kumo parado.
 - **Passo 2 dos braços:** não começou e só começa com autorização do Caio. Não confundir com o passo 2 do joelho, que já está no oficial.
-- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. **Cópia da virilha, em avaliação, na mesma pasta:** `kumo_v9_O_exp_e1e9_virilha.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`. Cada passo novo grava outro arquivo.
+- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. **Cópia da virilha, guardada na mesma pasta:** `kumo_v9_O_exp_e1e9_virilha.blend`, idêntica ao e1e10. Cada passo novo grava outro arquivo.
 
 ## Onde ler antes de opinar
 
@@ -36,7 +36,15 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 26/12: virilha direita, numa cópia experimental (em avaliação)
+### 27/12: virilha direita no oficial (e1e10) e estúdio atualizado (aprovado)
+
+- **O que o Caio respondeu,** enviando a revisão do Codex: "Pode salvar a correção como e1e10, preservar o e1e9 e atualizar o estúdio." Autorizou também começar a animação do agachar numa cópia e pediu para aprovar as poses principais antes de animar.
+- **O que foi feito no modelo:** o e1e10, idêntico byte a byte à cópia da virilha. Do e1e9 para ele só mudam as formas e os drivers; as 43 animações dão diferença zero.
+- **O que foi feito no estúdio:** mostra o e1e10 e bate com o Blender em até 0,03 mm.
+- **Os dois cuidados do Codex:** o `misturas.py` agora mede todos os quadros das trocas, e não só os pares. São 3.870: 2 passam de 40 mm, e o pior continua com 47. O `VIRILHA.md` agora diz que a forma piora 26 quadros, 9 deles em mais de 3 mm.
+- **Registro:** `kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/incorporacao/REGISTRO_E1E10.md`, com a conferência na mesma pasta.
+
+### 26/12: virilha direita, numa cópia experimental (aprovada, entrou no e1e10)
 
 - **O que o Caio autorizou:** respondeu "Sim" à pergunta "Posso corrigir a virilha direita numa cópia do e1e9, sem mexer no oficial?". Incorporar **não** está autorizado.
 - **O que foi feito:** a cópia `kumo_v9_O_exp_e1e9_virilha.blend` (na pasta `experimental`, md5 `ba29a7ba9d5db93b85820846bfa25f55`), feita a partir do e1e9. Entrou uma forma, `Corr_virilha.R`, em 34 pontos, movida pelo giro da coxa direita. Vale zero até 83° e fica inteira em 99°.
@@ -47,10 +55,10 @@ O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avali
 - **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/VIRILHA.md`, com imagens e a pasta `medidas`.
 - **Scripts:** `kumo-3d-rodin/v9-novo/src/virilha/`. O `src/joelho/conferir.py` passou a ler o nome da forma do `.json`, quando houver.
 
-**Resposta à revisão do Codex (27/12):** ele recomendou incorporar como e1e10 e apontou a folga de 1,4° e a falta de teste no jogo. O Caio ainda não aprovou a incorporação.
+**Resposta à revisão do Codex (27/12):** ele recomendou incorporar como e1e10 e apontou a folga de 1,4° e a falta de teste no jogo. O Caio aprovou depois, em 27/12.
 
 - **Folga:** nas 3.612 trocas entre as 43 animações, no Godot, a coxa não passa de 81,6° e a forma fica em zero.
-- **Agachar no Godot:** com uma ação provisória, fora do repositório, a virilha entra até 30 mm (63 sem a forma). Ao entrar e sair dele, passa de 40 mm em 2 de 2.064 quadros (333 sem a forma); o pior tem 47.
+- **Agachar no Godot:** com uma ação provisória, fora do repositório, a virilha entra até 30 mm (63 sem a forma). Ao entrar e sair dele, passa de 40 mm em 2 de 3.870 quadros (545 sem a forma); o pior tem 47.
 - **Onde está:** seção "Transições e agachar no Godot" do relatório e `medidas/misturas.json`. Scripts novos: `agachar_provisorio.py`, `misturas.gd` e `misturas.py`.
 
 Codex, vale a pena revisar:

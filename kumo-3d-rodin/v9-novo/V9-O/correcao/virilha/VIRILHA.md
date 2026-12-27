@@ -1,6 +1,6 @@
 # Virilha direita no agachar
 
-26/12. **Em avaliação.** É uma cópia experimental do oficial (e1e9). O oficial não mudou, e nada foi incorporado.
+26/12. **Aprovado em 27/12 e incorporado:** entrou no oficial como e1e10 ([registro](incorporacao/REGISTRO_E1E10.md)). Este relatório foi escrito antes, quando o oficial era o e1e9 e esta era só uma cópia experimental.
 
 **Cópia:** `V9-O/correcao/experimental/kumo_v9_O_exp_e1e9_virilha.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`.
 
@@ -52,8 +52,9 @@ O Codex revisou o commit `21a45fb` e apontou dois pontos sem teste. Testei no Go
 
 - **Trocas entre as 43 animações:** 3.612, sempre partindo do quadro em que a coxa está mais dobrada. Ela não passa de 81,6°, e a forma fica em zero. No jogo a forma vem gravada em cada animação, então uma mistura entre elas não tem como ligá-la.
 - **Agachar provisório:** a pose virou uma ação só de teste, fora do repositório, com descida, permanência e subida. O Godot toca igual ao Blender (0,013 mm), e a virilha entra no máximo 30 mm; sem a forma, 63.
-- **Entrar e sair do agachar:** 258 trocas com as 43, de 0,1, 0,2 e 0,4 segundo. A virilha passa de 40 mm em 2 dos 2.064 quadros medidos; sem a forma, seriam 333. O pior tem 47 mm (68 sem a forma), em KQ_Levantar → agachado.
-- **Defeito pequeno:** nessas trocas o Godot liga a forma pelo tempo, e não pelo ângulo da coxa. Em 6 quadros, em trocas com KQ_Conversar, KQ_Sentado, KQ_Sentar e KQ_Trotar, a pele entra mais do que sem a forma, até 12 mm a mais. Nenhum passa de 40 mm.
+- **Entrar e sair do agachar:** 258 trocas com as 43, de 0,1, 0,2 e 0,4 segundo. A virilha passa de 40 mm em 2 dos 3.870 quadros; sem a forma, seriam 545. O pior tem 47 mm (68 sem a forma), em KQ_Levantar → agachado.
+- **Defeito pequeno:** nessas trocas o Godot liga a forma pelo tempo, e não pelo ângulo da coxa. A pele entra mais do que sem a forma em 26 quadros. Em 9 deles a piora passa de 3 mm, sempre em trocas com KQ (KQ_Conversar, KQ_Pousar, KQ_Sentado, KQ_Sentar e KQ_Trotar), e chega a 12 mm. Nenhum desses 9 passa de 40 mm. Em 1.911 quadros a forma melhora.
+- **Correção (27/12):** a primeira medida pulava os quadros ímpares, como o Codex apontou. Agora são todos; o pior caso não mudou.
 
 ## Limites
 
@@ -61,7 +62,6 @@ O Codex revisou o commit `21a45fb` e apontou dois pontos sem teste. Testei no Go
 - As trocas foram medidas, mas não vistas em vídeo.
 
 - A pose Agachado ainda não é uma animação do modelo. O ganho só aparece no jogo quando ela virar animação e a forma for gravada junto.
-- O estúdio não tem esta forma: ele continua com o e1e9.
 - Quando a coxa dobra mais de 83° em outra direção, não foi testado.
 
 ## Conferência

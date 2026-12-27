@@ -17,7 +17,7 @@
  },
  "trocas com o agachar": {
   "trocas": 258,
-  "quadros medidos": 2064,
+  "quadros medidos": 3870,
   "entra, mm (Godot)": 47,
   "entra, mm (forma desligada)": 68,
   "entra, mm (forma pelo ângulo)": 45,
@@ -29,9 +29,13 @@
   "arestas esmagadas (forma pelo ângulo)": 8,
   "quadros em que entra mais que 40 mm [Godot, desligada]": [
    2,
-   333
+   545
   ],
-  "quadros em que a forma piora mais de 3 mm": 6,
+  "quadros em que a forma piora [1 mm ou mais, mais de 3 mm]": [
+   26,
+   9
+  ],
+  "quadros em que a forma melhora 1 mm ou mais": 1911,
   "pele mais longe do que o Blender faria (mm)": 31.8
  },
  "piores": [
@@ -174,6 +178,29 @@
    ]
   },
   {
+   "troca": "agachado → KQ_Trotar 0.2s",
+   "passo": 3,
+   "coxa": 69.8,
+   "forma": 0.818,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 31.3,
+   "godot": [
+    4,
+    0,
+    1
+   ],
+   "desligada": [
+    13,
+    0,
+    3
+   ],
+   "blender": [
+    13,
+    0,
+    3
+   ]
+  },
+  {
    "troca": "agachado → KQ_Trotar 0.1s",
    "passo": 2,
    "coxa": 65.0,
@@ -194,29 +221,6 @@
     12,
     0,
     3
-   ]
-  },
-  {
-   "troca": "KQ_Trotar → agachado 0.4s",
-   "passo": 20,
-   "coxa": 79.2,
-   "forma": 0.826,
-   "forma_blender": 0.0,
-   "longe_do_blender_mm": 30.5,
-   "godot": [
-    1,
-    0,
-    8
-   ],
-   "desligada": [
-    15,
-    0,
-    4
-   ],
-   "blender": [
-    15,
-    0,
-    4
    ]
   },
   {
@@ -325,6 +329,24 @@
    2,
    0,
    8
+  ],
+  [
+   "agachado → KQ_Conversar 0.4s",
+   15,
+   20,
+   24
+  ],
+  [
+   "agachado → KQ_Conversar 0.4s",
+   17,
+   13,
+   21
+  ],
+  [
+   "agachado → KQ_Pousar 0.4s",
+   15,
+   10,
+   15
   ]
  ]
 }
