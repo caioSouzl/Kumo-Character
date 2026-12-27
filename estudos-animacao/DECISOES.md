@@ -60,7 +60,7 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
-| Virilha direita: a cópia passa (62 → 30 mm) e não muda nenhuma animação. Entra no oficial, como e1e10? | Sim |
+| Virilha direita: a cópia passa (62 → 30 mm) e não muda nenhuma animação. Entra no oficial, como e1e10? | Sim. O Codex também recomenda, e as transições foram testadas no Godot |
 | Pose do agachar do passo 3: vira animação, numa cópia? | Sim, depois da virilha |
 | Joelho acima de 22 cm no agachar: pede calcanhar erguido ou canela mais comprida | Só se a altura de hoje não agradar |
 | Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |

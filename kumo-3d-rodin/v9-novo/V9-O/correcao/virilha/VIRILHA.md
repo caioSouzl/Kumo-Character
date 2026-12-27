@@ -46,7 +46,19 @@ Não mudaram: pesos, ossos, malha, formas antigas, animações, cauda e os 15 v�
 - **Pular, O_Andar, Comemorar, Cair e Correr:** a pele que entra mais desde o joelho novo continua igual, porque a forma não liga nessas ações.
 - **KQ:** o joelho ainda dobra para o lado errado.
 
+## Transições e agachar no Godot (27/12)
+
+O Codex revisou o commit `21a45fb` e apontou dois pontos sem teste. Testei no Godot 4.4.1 (`medidas/misturas.json`):
+
+- **Trocas entre as 43 animações:** 3.612, sempre partindo do quadro em que a coxa está mais dobrada. Ela não passa de 81,6°, e a forma fica em zero. No jogo a forma vem gravada em cada animação, então uma mistura entre elas não tem como ligá-la.
+- **Agachar provisório:** a pose virou uma ação só de teste, fora do repositório, com descida, permanência e subida. O Godot toca igual ao Blender (0,013 mm), e a virilha entra no máximo 30 mm; sem a forma, 63.
+- **Entrar e sair do agachar:** 258 trocas com as 43, de 0,1, 0,2 e 0,4 segundo. A virilha passa de 40 mm em 2 dos 2.064 quadros medidos; sem a forma, seriam 333. O pior tem 47 mm (68 sem a forma), em KQ_Levantar → agachado.
+- **Defeito pequeno:** nessas trocas o Godot liga a forma pelo tempo, e não pelo ângulo da coxa. Em 6 quadros, em trocas com KQ_Conversar, KQ_Sentado, KQ_Sentar e KQ_Trotar, a pele entra mais do que sem a forma, até 12 mm a mais. Nenhum passa de 40 mm.
+
 ## Limites
+
+- O teste do Godot é um projeto de validação. O jogo (`projetos/jogo`) ainda não usa este modelo.
+- As trocas foram medidas, mas não vistas em vídeo.
 
 - A pose Agachado ainda não é uma animação do modelo. O ganho só aparece no jogo quando ela virar animação e a forma for gravada junto.
 - O estúdio não tem esta forma: ele continua com o e1e9.

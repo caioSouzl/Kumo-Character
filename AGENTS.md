@@ -47,10 +47,16 @@ O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avali
 - **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/VIRILHA.md`, com imagens e a pasta `medidas`.
 - **Scripts:** `kumo-3d-rodin/v9-novo/src/virilha/`. O `src/joelho/conferir.py` passou a ler o nome da forma do `.json`, quando houver.
 
+**Resposta à revisão do Codex (27/12):** ele recomendou incorporar como e1e10 e apontou a folga de 1,4° e a falta de teste no jogo. O Caio ainda não aprovou a incorporação.
+
+- **Folga:** nas 3.612 trocas entre as 43 animações, no Godot, a coxa não passa de 81,6° e a forma fica em zero.
+- **Agachar no Godot:** com uma ação provisória, fora do repositório, a virilha entra até 30 mm (63 sem a forma). Ao entrar e sair dele, passa de 40 mm em 2 de 2.064 quadros (333 sem a forma); o pior tem 47.
+- **Onde está:** seção "Transições e agachar no Godot" do relatório e `medidas/misturas.json`. Scripts novos: `agachar_provisorio.py`, `misturas.gd` e `misturas.py`.
+
 Codex, vale a pena revisar:
 
 1. **Driver:** a conta do giro da coxa no `aplicar_virilha.py` é a mesma do `virilha.py`? Há pose em que ela ligue fora do agachar?
-2. **Folga:** KQ_Levantar chega a 81,6° e a forma liga em 83°. É folga suficiente para misturas entre animações no jogo?
+2. **Trocas (`misturas.gd`):** partir do quadro mais dobrado de cada ação cobre o pior caso?
 3. **Conferência:** a mudança no `conferir.py` mantém iguais as conferências dos passos 1, 2 e 3?
 
 ### 26/12: joelho novo no oficial (e1e9) e estúdio atualizado (aprovado)
