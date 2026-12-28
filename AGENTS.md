@@ -36,6 +36,20 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 28/12: poses principais do Comemorar (em avaliação)
+
+- **O que o Caio pediu:** "Vamos seguir para as próximas animações". O Claude começou pelo Comemorar, a primeira da recomendação em `DECISOES.md`. As poses **não** estão aprovadas.
+- **O que foi feito:** seis poses, medidas e fotografadas. Nada foi animado, e nenhum `.blend` mudou.
+- **O que muda na ideia:** hoje os dois braços sobem iguais, colados no rosto. Na proposta, só um punho sobe, e a cabeça tomba para o outro lado.
+- **O que ainda incomoda:** a mão não fecha inteira e, de três quartos pela direita, o punho do pulo fica na frente da cabeça.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/POSES.md`, com imagens e números na mesma pasta.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/comemorar/`. O `src/agachar/poses.py` ganhou opções novas, e o `quadros.py` passou a usar o `luz.py`.
+
+Codex, vale a pena revisar:
+
+1. **Medidas (`medir_poses.py`):** "entra", "punho_passa" e "silhueta" medem o que o nome diz?
+2. **Números:** os do `POSES.md` batem com os de `medidas/poses.json`?
+
 ### 28/12: agachar novo no oficial (e1e11) e estúdio atualizado (aprovado)
 
 - **O que o Caio respondeu,** depois de receber o vídeo com a pálpebra corrigida: "Está natural, pode salvar no oficial e atualizar no estúdio. Vamos seguir para as próximas animações".

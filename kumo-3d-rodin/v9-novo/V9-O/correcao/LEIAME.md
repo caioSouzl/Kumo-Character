@@ -595,3 +595,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e10_agachar.blend`, md5 `227e64d64007f1b7341c12524e50d42b`. É o e1e10 com uma ação a mais, `O_Agachar_2`.
 - **Relatório e vídeo:** `agachar/animar/ANIMACAO.md`.
 - **Entrou no oficial:** `kumo_v9_O_corrigido_e1e11.blend`, idêntico à cópia. Registro: `agachar/animar/incorporacao/REGISTRO_E1E11.md`.
+
+## Poses do Comemorar (só leitura, em avaliação)
+- Relatório e imagens: `comemorar/POSES.md`. Seis poses, com um punho no alto em vez dos dois braços iguais.
+- Nenhum `.blend` mudou.
