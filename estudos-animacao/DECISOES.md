@@ -62,7 +62,7 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
-| Agachar: as [sete poses principais](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/POSES.md) estão boas para animar? | Sim |
+| Agachar: a [animação](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/ANIMACAO.md), feita numa cópia do e1e10, está natural? O Caio respondeu às [sete poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/POSES.md) enviando a revisão do Codex, que recomenda mantê-las e animar | Ver o vídeo antes de decidir sobre o oficial |
 | Joelho acima de 22 cm no agachar: pede calcanhar erguido ou canela mais comprida | Só se a altura de hoje não agradar |
 | Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |
 | Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |

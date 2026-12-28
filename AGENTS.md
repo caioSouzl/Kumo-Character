@@ -24,7 +24,7 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.
 - **Aparência:** nenhuma animação muda o Kumo parado.
 - **Passo 2 dos braços:** não começou e só começa com autorização do Caio. Não confundir com o passo 2 do joelho, que já está no oficial.
-- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. **Cópia da virilha, guardada na mesma pasta:** `kumo_v9_O_exp_e1e9_virilha.blend`, idêntica ao e1e10. Cada passo novo grava outro arquivo.
+- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. **Cópia da virilha, guardada na mesma pasta:** `kumo_v9_O_exp_e1e9_virilha.blend`, idêntica ao e1e10. **Cópia do agachar, em avaliação, na mesma pasta:** `kumo_v9_O_exp_e1e10_agachar.blend`, md5 `227e64d64007f1b7341c12524e50d42b`. Cada passo novo grava outro arquivo.
 
 ## Onde ler antes de opinar
 
@@ -36,7 +36,26 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 27/12: poses principais do agachar (em avaliação)
+### 28/12: agachar animado, numa cópia experimental (em avaliação)
+
+- **O que o Caio respondeu:** à pergunta sobre as sete poses, enviou a sua revisão, que recomenda manter as sete e animar numa cópia do e1e10. Ele **não** aprovou a animação, e incorporar não está autorizado.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e10_agachar.blend` (na pasta `experimental`, md5 `227e64d64007f1b7341c12524e50d42b`), feita a partir do e1e10. Entrou uma ação, `O_Agachar_2`, de 0 a 60.
+- **Seus três cuidados:** a sola anda até 0,03 mm; as mãos soltam aos poucos, do quadro 36 ao 44; o vídeo tem frente, três quartos e perfil, em velocidade normal e lenta.
+- **Pose 6:** a mão direita fica encostada até o quadro 44, com 6,6 cm² (eram 1,7).
+- **`maos.py`:** você estava certo. A busca agora vê qualquer profundidade (`dentro.py`) e respeita o limite real do punho. Nas poses 4, 5 e 6, a mão entra até 4 mm e o braço até 5.
+- **O que não mudou:** o e1e10, o estúdio e, dentro da cópia, tudo que já existia, inclusive as 43 animações (20.736 itens iguais).
+- **O que ainda não passa:** entre as pernas, perto da cauda, a pele entra até 54 mm (corte 40). Já era assim. Nas trocas, 2 de 3.870 quadros passam de 40 mm; o pior tem 47.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/ANIMACAO.md`, com o vídeo na mesma pasta e números em `medidas/`.
+- **Scripts:** em `kumo-3d-rodin/v9-novo/src/agachar/animar/`, são novos `animar.py`, `dentro.py`, `quadros.py`, `medir_animacao.py` e `video.py`. O `misturas.gd` e o `misturas.py` aceitam o nome da ação.
+
+Codex, vale a pena revisar:
+
+1. **Escrita (`animar.py`):** ele só acrescenta a ação numa cópia nova? Alguma trava falha?
+2. **Dentro ou fora (`dentro.py`):** a conta dos três raios erra em algum ponto do corpo?
+3. **Movimento:** no vídeo, o peso, a chegada e a soltura das mãos parecem naturais?
+4. **Números:** os do `ANIMACAO.md` batem com os de `medidas/*.json`?
+
+### 27/12: poses principais do agachar (usadas na animação de 28/12)
 
 - **O que o Caio pediu:** começar a animação do agachar numa cópia, com tronco ereto, joelhos arredondados, quadril baixo e mãos apoiadas naturalmente, e aprovar as poses principais antes de animar.
 - **O que foi feito:** sete poses, medidas e fotografadas. Nada foi animado, e nenhum `.blend` mudou. A cópia vem depois da aprovação.

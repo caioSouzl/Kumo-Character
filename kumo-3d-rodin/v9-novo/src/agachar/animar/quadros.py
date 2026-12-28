@@ -1,0 +1,25 @@
+"""Abre a cópia, toca a ação quadro a quadro, mede e fotografa. Só leitura.
+  blender -b <copia.blend> --python src/agachar/animar/quadros.py -- <ação> <pasta> <vistas ou -> <LxA> <amostras> [início:fim:passo] [malha]
+  Grava <pasta>/<vista>_<quadro>.png e, com "malha", <pasta>/malhas.npz (a pele de cada quadro) e <pasta>/ossos.json."""
+import bpy, sys, os, json, math, numpy as np; from mathutils import Matrix, Vector
+N, P, VS, PX, AM, *R = sys.argv[sys.argv.index('--') + 1:]; os.makedirs(P, exist_ok=True); rig = bpy.data.objects['Kumo_Rig']; ob = bpy.data.objects['Kumo']; sc = bpy.context.scene; PB = rig.pose.bones; rad = math.radians
+for b in PB: b.matrix_basis = Matrix()
+a = bpy.data.actions[N]; rig.animation_data.action = a; rig.animation_data.action_slot = a.slots[0]; i, f = map(int, a.frame_range); p = 1
+if R and ':' in R[0]: i, f, p = map(int, R[0].split(':'))
+Q = range(i, f + 1, p)
+if 'malha' in R:
+    V, O = {}, {}
+    for q in Q:
+        sc.frame_set(q); e = ob.evaluated_get(bpy.context.evaluated_depsgraph_get()); m = e.to_mesh(); c = np.empty(len(m.vertices) * 3); m.vertices.foreach_get('co', c); e.to_mesh_clear(); V[f'q{q:02d}'] = c.reshape(-1, 3); O[q] = {b.name: [list(b.head), list(b.tail), list(b.matrix_basis.to_quaternion())] for b in PB}
+    np.savez(f'{P}/malhas.npz', **V); json.dump(O, open(f'{P}/ossos.json', 'w'))
+if VS != '-':
+    for o in list(bpy.data.objects):
+        if o.type in ('CAMERA', 'LIGHT'): bpy.data.objects.remove(o)
+    r = sc.render; r.engine = 'CYCLES'; sc.cycles.samples = int(AM); sc.cycles.use_denoising = True; sc.cycles.max_bounces = 2; r.resolution_x, r.resolution_y = map(int, PX.split('x')); r.resolution_percentage = 100; r.use_persistent_data = True; r.film_transparent = True; r.image_settings.color_mode = 'RGBA'; sc.view_settings.view_transform = 'Standard'
+    w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; bg = w.node_tree.nodes.get('Background') or w.node_tree.nodes.new('ShaderNodeBackground'); bg.inputs[0].default_value = (.80, .85, .92, 1); bg.inputs[1].default_value = 1
+    cam = bpy.data.objects.new('c', bpy.data.cameras.new('c')); sc.collection.objects.link(cam); sc.camera = cam; cam.data.type = 'ORTHO'; cam.data.sensor_fit = 'VERTICAL'; cam.data.ortho_scale = 2.2; lz = bpy.data.objects.new('s', bpy.data.lights.new('s', 'SUN')); lz.data.energy = 2.2; lz.data.angle = rad(25); sc.collection.objects.link(lz)
+    VI = {'frente': (0, -1, 0), 'tresq': (-.62, -.78, .10), 'perfil': (-1, 0, 0), 'tresqE': (.62, -.78, .10)}
+    for v in VS.split('+'):
+        d = Vector(VI[v]).normalized(); g = d.to_track_quat('Z', 'Y').to_matrix(); al = Vector((-.07, .06, 1.03)) + (Vector((0, .12, 0)) if v == 'perfil' else Vector()); cam.location = al + d * 6; cam.rotation_euler = g.to_euler(); lz.rotation_euler = (g @ Matrix.Rotation(rad(-38), 3, 'X') @ Matrix.Rotation(rad(-28), 3, 'Y')).to_euler()
+        for q in Q: sc.frame_set(q); r.filepath = f'{P}/{v}_{q:02d}.png'; bpy.ops.render.render(write_still=True)
+print('QUADROS_OK', len(Q))

@@ -589,3 +589,9 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Relatório e imagens: `virilha/VIRILHA.md`. Cópia: `experimental/kumo_v9_O_exp_e1e9_virilha.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`.
 - Uma forma nova deixa a dobra mais rasa: a pele que entra vai de 62 para 30 mm (corte 40). Só liga com a coxa acima de 83°, e nenhuma das 43 animações muda.
 - **Entrou no oficial:** `kumo_v9_O_corrigido_e1e10.blend`, idêntico à cópia. Registro: `virilha/incorporacao/REGISTRO_E1E10.md`.
+
+## Agachar animado (em avaliação, 28/12)
+
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e10_agachar.blend`, md5 `227e64d64007f1b7341c12524e50d42b`. É o e1e10 com uma ação a mais, `O_Agachar_2`.
+- **Relatório e vídeo:** `agachar/animar/ANIMACAO.md`.
+- **Falta:** a avaliação visual do Caio. O oficial e o estúdio não mudaram.

@@ -1,5 +1,7 @@
 # Agachar: poses principais
 
+**Atualização de 28/12:** o Caio enviou a revisão do Codex, que recomenda manter as sete poses, e elas foram [animadas numa cópia](ANIMACAO.md).
+
 27/12. **Em avaliação:** o Caio pediu para aprovar as poses antes da animação. Nada foi animado, e nenhum `.blend` mudou. A cópia experimental será criada depois da aprovação, a partir do e1e10.
 
 **A ação em uma frase:** ele olha para baixo, se acomoda agachado com as mãos nos joelhos, olha para a frente e levanta.
