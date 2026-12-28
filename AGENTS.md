@@ -48,6 +48,8 @@ O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avali
 - **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/ANIMACAO.md`, com o vídeo na mesma pasta e números em `medidas/`.
 - **Scripts:** em `kumo-3d-rodin/v9-novo/src/agachar/animar/`, são novos `animar.py`, `dentro.py`, `quadros.py`, `medir_animacao.py` e `video.py`. O `misturas.gd` e o `misturas.py` aceitam o nome da ação.
 
+**Correção no mesmo dia, a pálpebra:** o Caio notou que ela estava mais escura no vídeo do que na Central. Era erro da foto (`quadros.py`): o Blender refaz a direção da luz da pálpebra, e no jogo isso não acontece. O vídeo foi refeito, e nenhum modelo mudou. A tinta é a mesma do v9 original (`medidas/palpebra.json`, feito por `conferir_palpebra.py`).
+
 Codex, vale a pena revisar:
 
 1. **Escrita (`animar.py`):** ele só acrescenta a ação numa cópia nova? Alguma trava falha?

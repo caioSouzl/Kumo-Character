@@ -52,14 +52,25 @@ O Codex estava certo: a busca ignorava mão mais de 60 mm e braço mais de 90 mm
 - **Outro erro achado:** a busca não usava o limite certo do punho direito. Nas poses 5 e 6, ele pedia até 12° a mais. O esqueleto já cortava isso, então as fotos não mudam; na animação, o giro já é gravado dentro do limite.
 - **As poses aprovadas pela régua nova:** nas poses 4, 5 e 6, a mão entra até 4 mm e o braço até 5. Não havia penetração funda escondida.
 
+## A pálpebra escura do primeiro vídeo
+
+O Caio notou que a pálpebra estava mais escura do que na Central. Era erro das minhas fotos, não do Kumo, e a explicação que dei antes ("é sombra") estava errada.
+
+![Antes e corrigido](4_palpebra.jpg)
+
+- **Causa:** o modelo guarda a direção da luz da pálpebra pronta para o jogo. O Blender refaz essa conta ao fotografar e cria manchas pretas. Isso já estava no `v9-novo/LEIAME.md`, e o `quadros.py` não levava em conta.
+- **Correção:** só no `quadros.py`. O vídeo e a folha foram refeitos; nenhum modelo mudou.
+- **A cor:** a tinta é o mesmo verde (51, 129, 66) no v9 original, no e1e10 e na cópia. No arquivo da Central e no exportado para o jogo, a diferença é de até 1 em 255.
+- **No jogo:** nos dois arquivos exportados, nenhum canto da pálpebra fechada fica virado contra a luz.
+- **Por que a Central parece mais lisa:** ela mostra a tinta pura, sem luz. No vídeo há luz, então o tom varia um pouco, como no resto da pele.
+
 ## O que ainda incomoda
 
-- **Pálpebra:** na piscada ela aparece com manchas escuras nas minhas imagens. A tinta é verde; é sombra. Acontece igual na piscada do `Parado` e da `O_Agachar`.
 - **Palma:** continua sem encostar inteira, como nas poses.
 - **Alarme falso:** o conferidor antigo acusa a mão 30 mm dentro do tronco no quadro 46. As outras duas réguas dão zero ali, e as fotos de perto também.
 
 ## Arquivos
 
-- Números em `medidas/`: `animacao.json`, `deformacao.json`, `transicoes.json`, `integridade.json`, `conferidor.json` e `maos_das_poses.json`.
-- Scripts em `kumo-3d-rodin/v9-novo/src/agachar/animar/`: `animar.py` grava a cópia, `quadros.py` fotografa, `medir_animacao.py` mede e `video.py` monta o vídeo.
+- Números em `medidas/`: `animacao.json`, `deformacao.json`, `transicoes.json`, `integridade.json`, `palpebra.json`, `conferidor.json` e `maos_das_poses.json`.
+- Scripts em `kumo-3d-rodin/v9-novo/src/agachar/animar/`: `animar.py` grava a cópia, `quadros.py` fotografa, `medir_animacao.py` mede, `conferir_palpebra.py` compara a cor da pálpebra e `video.py` monta o vídeo.
 - `src/virilha/misturas.gd` e `misturas.py` passaram a aceitar o nome da ação do agachar.
