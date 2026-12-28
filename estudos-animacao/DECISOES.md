@@ -46,6 +46,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Fazer a animação do agachar numa **cópia experimental**: tronco ereto, joelhos arredondados, quadril baixo e mãos apoiadas naturalmente. O Caio aprova as **poses principais antes de animar**. Na validação final, conferir também os quadros ímpares das transições e apresentar o vídeo | 27/12 |
 | O agachar novo (`O_Agachar_2`) está **aprovado** e entra no oficial. A nova referência é `kumo_v9_O_corrigido_e1e11.blend`, com o e1e10 guardado ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/incorporacao/REGISTRO_E1E11.md)), e o estúdio passa a mostrá-la | 28/12 |
 | Seguir para as próximas animações | 28/12 |
+| Animar as seis poses do Comemorar numa **cópia experimental** do e1e11, sem mexer no oficial, e apresentar o vídeo ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/POSES.md)) | 28/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -68,7 +69,7 @@ Reduzir interseções não basta para aprovar uma candidata.
 | Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |
 | Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
-| As seis poses principais do Comemorar novo ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/POSES.md)) | Aprovar e animar numa cópia do e1e11 |
+| O Comemorar novo entra no oficial? ([animação](../kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/ANIMACAO.md)) | Sim, se o vídeo agradar |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
 | Gravidade única de 70% | Testar num pulo e decidir no olho |

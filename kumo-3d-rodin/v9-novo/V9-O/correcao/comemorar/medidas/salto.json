@@ -1,0 +1,70 @@
+{
+ "E": {
+  "ponta do pé anda no chão, mm [quanto, quadro]": [
+   5.8,
+   13
+  ],
+  "sola inteira parada nos quadros": "0 a 10 e 27 a 60",
+  "pé abaixo do chão, mm": -0.0,
+  "joelho, graus [mínimo, máximo]": [
+   35,
+   102
+  ],
+  "joelho muda no máximo por quadro": [
+   13,
+   27
+  ],
+  "joelho, maior quina": [
+   16,
+   13
+  ]
+ },
+ "D": {
+  "ponta do pé anda no chão, mm [quanto, quadro]": [
+   5.9,
+   13
+  ],
+  "sola inteira parada nos quadros": "0 a 10 e 27 a 60",
+  "pé abaixo do chão, mm": 0.0,
+  "joelho, graus [mínimo, máximo]": [
+   22,
+   85
+  ],
+  "joelho muda no máximo por quadro": [
+   28,
+   13
+  ],
+  "joelho, maior quina": [
+   24,
+   13
+  ]
+ },
+ "quadros no ar": [
+  14,
+  25,
+  12
+ ],
+ "gravidade, % da real": [
+  70.0,
+  70.0,
+  70.0,
+  70.0,
+  70.0,
+  70.0,
+  70.0,
+  70.0,
+  70.0,
+  70.0,
+  70.0
+ ],
+ "quadril mais alto, mm [quanto, quadro]": [
+  240,
+  19
+ ],
+ "ponto mais baixo no ar, mm": 183,
+ "peso no chão, menor folga [mm, quadro]": [
+  11.0,
+  51
+ ],
+ "peso fora dos pés no chão, quadros": []
+}

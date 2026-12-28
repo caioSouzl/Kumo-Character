@@ -599,3 +599,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Poses do Comemorar (só leitura, em avaliação)
 - Relatório e imagens: `comemorar/POSES.md`. Seis poses, com um punho no alto em vez dos dois braços iguais.
 - Nenhum `.blend` mudou.
+
+## Comemorar animado (em avaliação)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e11_comemorar.blend`, md5 `eb5b0c900e130f83f46c57c46c667423`. É o e1e11 com uma ação a mais, `Comemorar_2`.
+- **Relatório e vídeos:** `comemorar/ANIMACAO.md`.

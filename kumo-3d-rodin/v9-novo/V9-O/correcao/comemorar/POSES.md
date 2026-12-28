@@ -1,5 +1,7 @@
 # Comemorar: poses principais
 
+**Atualização de 28/12:** o Caio aprovou animar estas poses numa cópia. O resultado está em [ANIMACAO.md](ANIMACAO.md).
+
 28/12. **Em avaliação.** Nada foi animado, e nenhum `.blend` mudou. A cópia experimental só será criada se o Caio aprovar as poses, a partir do e1e11.
 
 **A ação em uma frase:** "Consegui!" Ele se encolhe, pula com um punho para o alto, cai e ainda vibra.

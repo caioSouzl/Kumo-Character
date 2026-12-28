@@ -36,9 +36,25 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 28/12: poses principais do Comemorar (em avaliação)
+### 28/12: Comemorar animado, numa cópia experimental (em avaliação)
 
-- **O que o Caio pediu:** "Vamos seguir para as próximas animações". O Claude começou pelo Comemorar, a primeira da recomendação em `DECISOES.md`. As poses **não** estão aprovadas.
+- **O que o Caio autorizou:** respondeu "sim" à pergunta "Posso animar essas seis poses numa cópia do modelo, sem mexer no oficial, e te mandar o vídeo?". Ele **não** aprovou a animação, e incorporar não está autorizado.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e11_comemorar.blend` (na pasta `experimental`, md5 `eb5b0c900e130f83f46c57c46c667423`), feita a partir do e1e11. Entrou uma ação, `Comemorar_2`, de 0 a 60.
+- **O que melhora:** a mão e o braço não entram mais no corpo (hoje, até 67 mm), e o pulo cai com 70% da gravidade do começo ao fim.
+- **O que não mudou:** o e1e11, o estúdio e, dentro da cópia, tudo que já existia, inclusive as 44 animações (21.745 itens iguais).
+- **O que ainda incomoda:** a mão não fecha inteira, o punho cobre a cabeça de três quartos pela direita e o joelho direito abre 28° em um quadro no impulso.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/ANIMACAO.md`, com os vídeos na mesma pasta e números em `medidas/`.
+- **Scripts:** em `kumo-3d-rodin/v9-novo/src/comemorar/`, são novos `animar.py`, `medir_salto.py` e `comparar_video.py`.
+
+Codex, vale a pena revisar:
+
+1. **Escrita (`animar.py`):** ele só acrescenta a ação numa cópia nova? Alguma trava falha?
+2. **Salto:** a parábola do quadril e a troca entre pé no chão e pé no ar têm algum tranco?
+3. **Números:** os do `ANIMACAO.md` batem com os de `medidas/*.json`?
+
+### 28/12: poses principais do Comemorar (aprovadas para animar)
+
+- **O que o Caio pediu:** "Vamos seguir para as próximas animações". O Claude começou pelo Comemorar, a primeira da recomendação em `DECISOES.md`. Depois de ver as poses, ele respondeu "sim" para animá-las numa cópia.
 - **O que foi feito:** seis poses, medidas e fotografadas. Nada foi animado, e nenhum `.blend` mudou.
 - **O que muda na ideia:** hoje os dois braços sobem iguais, colados no rosto. Na proposta, só um punho sobe, e a cabeça tomba para o outro lado.
 - **O que ainda incomoda:** a mão não fecha inteira e, de três quartos pela direita, o punho do pulo fica na frente da cabeça.

@@ -1,0 +1,304 @@
+{
+ "godot": "4.4.1-stable (official)",
+ "entre as 43 ações": {
+  "maior giro": [
+   102.951026529857,
+   "O_Agachar_2 → Acenar"
+  ],
+  "maior valor da forma": 1.0,
+  "quadros": 49192,
+  "quadros acima de 83": 482,
+  "trocas": 3784
+ },
+ "agachar (Comemorar_2)": {
+  "entra, com a forma (mm)": 0,
+  "entra, sem a forma (mm)": 0,
+  "forma no Godot x driver, maior diferença": 0.0
+ },
+ "trocas com o agachar": {
+  "trocas": 264,
+  "quadros medidos": 3960,
+  "entra, mm (Godot)": 28,
+  "entra, mm (forma desligada)": 60,
+  "entra, mm (forma pelo ângulo)": 28,
+  "arestas esticadas 2x (Godot)": 0,
+  "arestas esticadas 2x (forma desligada)": 2,
+  "arestas esticadas 2x (forma pelo ângulo)": 0,
+  "arestas esmagadas (Godot)": 7,
+  "arestas esmagadas (forma desligada)": 6,
+  "arestas esmagadas (forma pelo ângulo)": 7,
+  "quadros em que entra mais que 40 mm [Godot, desligada]": [
+   0,
+   7
+  ],
+  "quadros em que a forma piora [1 mm ou mais, mais de 3 mm]": [
+   0,
+   0
+  ],
+  "quadros em que a forma melhora 1 mm ou mais": 37,
+  "pele mais longe do que o Blender faria (mm)": 24.5
+ },
+ "piores": [
+  {
+   "troca": "KQ_Levantar → agachado 0.1s",
+   "passo": 3,
+   "coxa": 66.9,
+   "forma": 0.0,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 0.0,
+   "godot": [
+    28,
+    0,
+    4
+   ],
+   "desligada": [
+    28,
+    0,
+    4
+   ],
+   "blender": [
+    28,
+    0,
+    4
+   ]
+  },
+  {
+   "troca": "KQ_Levantar → agachado 0.4s",
+   "passo": 8,
+   "coxa": 61.4,
+   "forma": 0.0,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 0.0,
+   "godot": [
+    26,
+    0,
+    4
+   ],
+   "desligada": [
+    26,
+    0,
+    4
+   ],
+   "blender": [
+    26,
+    0,
+    4
+   ]
+  },
+  {
+   "troca": "agachado → KQ_Levantar 0.4s",
+   "passo": 16,
+   "coxa": 63.4,
+   "forma": 0.0,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 0.0,
+   "godot": [
+    25,
+    0,
+    3
+   ],
+   "desligada": [
+    25,
+    0,
+    3
+   ],
+   "blender": [
+    25,
+    0,
+    3
+   ]
+  },
+  {
+   "troca": "agachado → KQ_Levantar 0.4s",
+   "passo": 17,
+   "coxa": 65.6,
+   "forma": 0.0,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 0.0,
+   "godot": [
+    25,
+    0,
+    3
+   ],
+   "desligada": [
+    25,
+    0,
+    3
+   ],
+   "blender": [
+    25,
+    0,
+    3
+   ]
+  },
+  {
+   "troca": "agachado → KQ_Conversar 0.4s",
+   "passo": 23,
+   "coxa": 4.3,
+   "forma": 0.0,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 0.0,
+   "godot": [
+    22,
+    0,
+    0
+   ],
+   "desligada": [
+    22,
+    0,
+    0
+   ],
+   "blender": [
+    22,
+    0,
+    0
+   ]
+  },
+  {
+   "troca": "O_Agachar_2 → agachado 0.4s",
+   "passo": 8,
+   "coxa": 83.6,
+   "forma": 0.696,
+   "forma_blender": 0.018,
+   "longe_do_blender_mm": 24.5,
+   "godot": [
+    0,
+    0,
+    5
+   ],
+   "desligada": [
+    28,
+    0,
+    4
+   ],
+   "blender": [
+    28,
+    0,
+    4
+   ]
+  },
+  {
+   "troca": "O_Agachar_2 → agachado 0.4s",
+   "passo": 9,
+   "coxa": 80.3,
+   "forma": 0.652,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 24.0,
+   "godot": [
+    1,
+    0,
+    4
+   ],
+   "desligada": [
+    27,
+    0,
+    4
+   ],
+   "blender": [
+    27,
+    0,
+    4
+   ]
+  },
+  {
+   "troca": "O_Agachar_2 → agachado 0.2s",
+   "passo": 5,
+   "coxa": 82.3,
+   "forma": 0.636,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 23.2,
+   "godot": [
+    7,
+    0,
+    4
+   ],
+   "desligada": [
+    28,
+    0,
+    4
+   ],
+   "blender": [
+    28,
+    0,
+    4
+   ]
+  },
+  {
+   "troca": "Acenar → agachado 0.1s",
+   "passo": 0,
+   "coxa": 7.3,
+   "forma": 0.0,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 0.0,
+   "godot": [
+    0,
+    0,
+    0
+   ],
+   "desligada": [
+    0,
+    0,
+    0
+   ],
+   "blender": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "troca": "Acenar → agachado 0.1s",
+   "passo": 1,
+   "coxa": 7.3,
+   "forma": 0.0,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 0.0,
+   "godot": [
+    0,
+    0,
+    0
+   ],
+   "desligada": [
+    0,
+    0,
+    0
+   ],
+   "blender": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "troca": "Acenar → agachado 0.1s",
+   "passo": 2,
+   "coxa": 15.8,
+   "forma": 0.0,
+   "forma_blender": 0.0,
+   "longe_do_blender_mm": 0.0,
+   "godot": [
+    0,
+    0,
+    0
+   ],
+   "desligada": [
+    0,
+    0,
+    0
+   ],
+   "blender": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "quadros que pioram mais de 3 mm [troca, passo, sem a forma, com a forma]": [],
+ "agachar no Godot x Blender, maior distância (mm)": [
+  0.02,
+  "quadro",
+  59,
+  "quadros",
+  61
+ ]
+}
