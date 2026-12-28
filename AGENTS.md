@@ -36,6 +36,20 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 28/12: teste da mão direita com a forma da esquerda, numa cópia (em avaliação)
+
+- **O que o Caio pediu:** testar copiar a mão esquerda para a direita, fazer as correções necessárias e só depois mostrar o resultado. Ele **não** aprovou nada.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e11_mao_espelho.blend` (na pasta `experimental`, md5 `b991144b081d5f78545346e6910d1ccd`), feita do e1e11. Os pesos e as outras partes não mudaram; as 20 formas de correção foram ajustadas para não mudar.
+- **O que o teste mostrou:** a mão fica achatada, sem os dedos marcados. Espelhar no mundo erra 147 mm, porque a pose de repouso não é simétrica.
+- **O que não foi testado:** as animações em todos os quadros e o Godot.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/mao_espelho/TESTE.md`, com a imagem e os números em `medidas/`.
+- **Scripts:** em `kumo-3d-rodin/v9-novo/src/mao_espelho/`.
+
+Codex, vale a pena revisar:
+
+1. **Escrita (`aplicar.py`):** a trava por nome do arquivo basta? O relaxamento mexe em algo fora da mão?
+2. **Números:** os do `TESTE.md` batem com os de `medidas/teste.json`?
+
 ### 28/12: Comemorar animado, numa cópia experimental (em avaliação)
 
 - **O que o Caio autorizou:** respondeu "sim" à pergunta "Posso animar essas seis poses numa cópia do modelo, sem mexer no oficial, e te mandar o vídeo?". Ele **não** aprovou a animação, e incorporar não está autorizado.

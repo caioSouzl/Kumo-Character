@@ -1,0 +1,32 @@
+{
+ "centro_x_mm": -70.0,
+ "assimetria_ossos_mm": {
+  "dedo1_1.": 251.3,
+  "dedo1_2.": 242.2,
+  "dedo2_1.": 233.4,
+  "dedo2_2.": 225.2,
+  "dedo3_1.": 203.5,
+  "dedo3_2.": 190.4,
+  "hand.": 223.8,
+  "polegar_1.": 232.0,
+  "polegar_2.": 239.9
+ },
+ "mao_direita_vertices": 186,
+ "movidos": 186,
+ "sem_par": 0,
+ "deslocamento_mm_media": 14.67,
+ "deslocamento_mm_max": 60.54,
+ "relaxamento_dist_alvo_mm_media": 12.27,
+ "relaxamento_dist_alvo_mm_max": 50.72,
+ "esquerda_usada_vertices": 104,
+ "maior_vezes_no_mesmo_vertice_esquerdo": 8,
+ "arestas_da_mao_comparadas": 517,
+ "arestas_coladas_a_zero": 0,
+ "arestas_pior_proporcao": 0.487,
+ "arestas_mediana_proporcao": 0.896,
+ "fora_da_mao_max_mudanca": 0.0,
+ "vertices_com_pesos_diferentes": 0,
+ "formas_offset_da_mao_max_mudanca": 3.725290298461914e-09,
+ "formas_fora_da_mao_max_mudanca": 0.0,
+ "formas": 20
+}
