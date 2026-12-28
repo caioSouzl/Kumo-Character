@@ -44,6 +44,8 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Corrigir a virilha direita **numa cópia** do e1e9, com o oficial intacto ([resultado](../kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/VIRILHA.md)) | 26/12 |
 | A virilha corrigida está **aprovada** e entra no oficial. A nova referência é `kumo_v9_O_corrigido_e1e10.blend`, com o e1e9 guardado ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/incorporacao/REGISTRO_E1E10.md)), e o estúdio passa a mostrá-la | 27/12 |
 | Fazer a animação do agachar numa **cópia experimental**: tronco ereto, joelhos arredondados, quadril baixo e mãos apoiadas naturalmente. O Caio aprova as **poses principais antes de animar**. Na validação final, conferir também os quadros ímpares das transições e apresentar o vídeo | 27/12 |
+| O agachar novo (`O_Agachar_2`) está **aprovado** e entra no oficial. A nova referência é `kumo_v9_O_corrigido_e1e11.blend`, com o e1e10 guardado ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/incorporacao/REGISTRO_E1E11.md)), e o estúdio passa a mostrá-la | 28/12 |
+| Seguir para as próximas animações | 28/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -62,7 +64,6 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
-| Agachar: a [animação](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/ANIMACAO.md), feita numa cópia do e1e10, está natural? O Caio respondeu às [sete poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/POSES.md) enviando a revisão do Codex, que recomenda mantê-las e animar | Ver o vídeo antes de decidir sobre o oficial |
 | Joelho acima de 22 cm no agachar: pede calcanhar erguido ou canela mais comprida | Só se a altura de hoje não agradar |
 | Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |
 | Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |

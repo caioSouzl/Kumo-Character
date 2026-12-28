@@ -1,6 +1,6 @@
 # Agachar: animação experimental
 
-28/12. **Em avaliação:** o Caio ainda não viu o vídeo. A animação existe só na cópia `experimental/kumo_v9_O_exp_e1e10_agachar.blend` (md5 `227e64d64007f1b7341c12524e50d42b`). O oficial e o estúdio não mudaram.
+28/12. **Aprovada pelo Caio em 28/12** e salva no oficial como e1e11 ([registro](incorporacao/REGISTRO_E1E11.md)). A cópia do vídeo, `experimental/kumo_v9_O_exp_e1e10_agachar.blend` (md5 `227e64d64007f1b7341c12524e50d42b`), é idêntica a ele.
 
 **Vídeo:** [agachar.mp4](agachar.mp4), de frente, três quartos e perfil, em velocidade normal e depois 4 vezes mais devagar.
 

@@ -251,8 +251,8 @@ button:disabled { opacity: 0.45; cursor: default; }
     <h1 id="entradaTit">Central do Kumo</h1>
     <p class="sub">Escolha a versão do Kumo para trabalhar. Todas as abas (pose, mãos, rosto, animação, componentes…) passam a usar o modelo escolhido. Para trocar depois, use o botão “Trocar modelo” no alto do palco.</p>
     <div class="modelos" id="modelos">
-      <button class="modelo" data-modelo="v9"><span class="tag">Oficial</span><b>Kumo v9 · e1e10</b><span>O modelo oficial, com o joelho e a virilha corrigidos.</span>
-        <ul><li>Joelhos redondos quando ele agacha (veja em Pose, “Agachado”)</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos (mão esquerda com 3 dedos)</li><li>43 animações</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
+      <button class="modelo" data-modelo="v9"><span class="tag">Oficial</span><b>Kumo v9 · e1e11</b><span>O modelo oficial, com a animação nova de agachar.</span>
+        <ul><li>Agachar novo (veja em Animação, “O_Agachar_2”)</li><li>Joelhos redondos quando ele agacha</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos (mão esquerda com 3 dedos)</li><li>44 animações</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
       <button class="modelo" data-modelo="v8"><span class="tag">Anterior</span><b>Kumo v8 · em movimento</b><span>O Kumo que a Central sempre usou.</span>
         <ul><li>Olhos em calota (olhar com losangos)</li><li>Boca e língua em peças</li><li>Corretivas das mãos e contorno de jogo</li><li>6 animações</li></ul><span class="abrir">Trabalhar no v8</span></button>
     </div>
@@ -825,7 +825,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   // o modelo: publicado como kumo.wasm; no computador, o GLB da pasta dos olhos novos (ou o do Estúdio, com os olhos antigos)
   const MODELOS = {
     v8: { nome: 'v8 · em movimento', fontes: ['kumo.wasm', '../movimento/central/kumo_central.glb', '../olhos-novos/calota/central/kumo_central.glb', '../kumo-studio/kumo.glb'] },
-    v9: { nome: 'v9 · oficial e1e10', fontes: ['kumo_v9_O_e1e10.wasm', '../../v9-novo/central/kumo_v9_O_e1e10.glb'] } };
+    v9: { nome: 'v9 · oficial e1e11', fontes: ['kumo_v9_O_e1e11.wasm', '../../v9-novo/central/kumo_v9_O_e1e11.glb'] } };
   let MODELO = null, FONTES = [];
   let fonteUsada = 0;
   function carregar(i) {
@@ -837,7 +837,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     if (MODELO || !MODELOS[id]) return;
     MODELO = id; FONTES = MODELOS[id].fontes; document.body.classList.add('m-' + id);
     $('modeloNome').textContent = 'Kumo ' + MODELOS[id].nome; $('entrada').hidden = true; $('loading').hidden = false;
-    if (id === 'v9') { regrasDoV9(); ORIGEM.corpo = ['Kumo v9 oficial (e1e10): malha única, com o joelho novo e a virilha direita corrigida', 'kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/incorporacao/REGISTRO_E1E10.md']; }
+    if (id === 'v9') { regrasDoV9(); ORIGEM.corpo = ['Kumo v9 oficial (e1e11): malha única, com o joelho novo, a virilha direita corrigida e o agachar novo', 'kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/incorporacao/REGISTRO_E1E11.md']; }
     if (id === 'v8') { $('bocaAbrir').max = 35; LIMITES.jaw = [[-40, 2], [-3, 3], [-3, 3]]; }   // o v9 abre até 50° (mandíbula em cunha)
     carregar(0); resize();
   }
@@ -902,7 +902,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     const a = mixer.clipAction(clip); const loop = /Caminhar|Correr|Onda|Andar|Trotar|Parado|Repouso|Balanco|Alegre|Curiosa|Irritada|Conversar|Mexer|Sentado|No_Ar/.test(nome);
     a.reset(); a.setLoop(loop ? THREE.LoopRepeat : THREE.LoopOnce, Infinity); a.clampWhenFinished = true; a.play();
     tocandoArquivo = nome; $('pararArquivo').disabled = false;
-    document.querySelectorAll('#animsArquivo .chip').forEach((b) => b.setAttribute('aria-pressed', String(b.textContent === nome)));
+    document.querySelectorAll('#animsArquivo .chip').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.nome === nome)));
   }
   function pararArquivo() {
     if (!mixer) return; mixer.stopAllAction(); tocandoArquivo = null; $('pararArquivo').disabled = true;
@@ -912,13 +912,13 @@ button:disabled { opacity: 0.45; cursor: default; }
   }
   function buildAnimsArquivo() {
     const box = $('animsArquivo'); if (!box) return; box.innerHTML = '';
-    const NOMES = { Caminhar: 'Caminhar', Correr: 'Correr', Pular: 'Pular', Boca_Abrir: 'Abrir a boca', Lingua_Lancar: 'Lançar a língua', Piscar: 'Piscar', Cauda_Esticar: 'Esticar a cauda', Cauda_Onda: 'Cauda em onda', Cauda_Curva: 'Cauda em curva', Pose_Apresentacao: 'Pose de apresentação' };
+    const NOMES = { Caminhar: 'Caminhar', Correr: 'Correr', Pular: 'Pular', Boca_Abrir: 'Abrir a boca', Lingua_Lancar: 'Lançar a língua', Piscar: 'Piscar', Cauda_Esticar: 'Esticar a cauda', Cauda_Onda: 'Cauda em onda', Cauda_Curva: 'Cauda em curva', Pose_Apresentacao: 'Pose de apresentação', O_Agachar: 'Agachar (o de antes)', O_Agachar_2: 'Agachar (novo, aprovado em 28/12)' };
     const GRUPOS = MODELO === 'v9' ? [['Corpo', /^(?!KQ_|Cauda_|Boca_|Lingua_|Piscar|Pose_)/], ['Rosto e apresentação', /^(Boca_|Lingua_|Piscar|Pose_)/], ['Cauda', /^Cauda_/], ['KQ (nestas o joelho ainda dobra para o lado errado)', /^KQ_/]] : [['', /./]];
     for (const [titulo, re] of GRUPOS) {
       const lista = clipes.filter((c) => re.test(c.name) && (MODELO === 'v9' || NOMES[c.name])); if (!lista.length) continue;
       if (titulo) { const h = document.createElement('span'); h.className = 'hint'; h.style.flexBasis = '100%'; h.textContent = titulo; box.appendChild(h); }
       for (const c of lista) {
-        const b = document.createElement('button'); b.className = 'chip'; b.textContent = c.name; b.title = NOMES[c.name] || c.name.replace(/^(O|KQ)_/, '').replace(/_/g, ' '); b.setAttribute('aria-pressed', 'false');
+        const b = document.createElement('button'); b.className = 'chip'; b.dataset.nome = c.name; b.textContent = c.name + (c.name === 'O_Agachar_2' ? ' · novo' : ''); b.title = NOMES[c.name] || c.name.replace(/^(O|KQ)_/, '').replace(/_/g, ' '); b.setAttribute('aria-pressed', 'false');
         b.onclick = () => tocarArquivo(c.name); box.appendChild(b);
       }
     }

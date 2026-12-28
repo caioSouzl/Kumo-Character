@@ -16,15 +16,15 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 ## O que está congelado
 
-- **Modelo oficial (e1e10):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e10.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`.
-- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`, `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
+- **Modelo oficial (e1e11):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e11.blend`, md5 `227e64d64007f1b7341c12524e50d42b`.
+- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e10.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`, `kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`, `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
 - **G25, guardada:** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. A pele dela entrou no e1e8, mas o arquivo **não** é o oficial.
 - **Cópia do vídeo, guardada:** `kumo_v9_O_exp_e1e7_pele_G25.blend`, na pasta da G25. É idêntica ao e1e8 e tem o mesmo md5.
 - **Arquivos antigos:** na raiz, `sha256sum -c kumo-3d-rodin/auditoria/hashes-antes.sha256` precisa dar 27 OK.
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.
 - **Aparência:** nenhuma animação muda o Kumo parado.
 - **Passo 2 dos braços:** não começou e só começa com autorização do Caio. Não confundir com o passo 2 do joelho, que já está no oficial.
-- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. **Cópia da virilha, guardada na mesma pasta:** `kumo_v9_O_exp_e1e9_virilha.blend`, idêntica ao e1e10. **Cópia do agachar, em avaliação, na mesma pasta:** `kumo_v9_O_exp_e1e10_agachar.blend`, md5 `227e64d64007f1b7341c12524e50d42b`. Cada passo novo grava outro arquivo.
+- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. **Cópia da virilha, guardada na mesma pasta:** `kumo_v9_O_exp_e1e9_virilha.blend`, idêntica ao e1e10. **Cópia do agachar, guardada na mesma pasta:** `kumo_v9_O_exp_e1e10_agachar.blend`, idêntica ao e1e11. Cada passo novo grava outro arquivo.
 
 ## Onde ler antes de opinar
 
@@ -36,7 +36,15 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 28/12: agachar animado, numa cópia experimental (em avaliação)
+### 28/12: agachar novo no oficial (e1e11) e estúdio atualizado (aprovado)
+
+- **O que o Caio respondeu,** depois de receber o vídeo com a pálpebra corrigida: "Está natural, pode salvar no oficial e atualizar no estúdio. Vamos seguir para as próximas animações".
+- **O que foi feito no modelo:** o e1e11, idêntico byte a byte à cópia do agachar. Em relação ao e1e10, só entra a `O_Agachar_2`; os 20.736 itens de antes são iguais. A `O_Agachar` antiga continua no arquivo.
+- **O que foi feito no estúdio:** mostra o e1e11, com 44 animações, e bate com o Blender em até 0,03 mm.
+- **O que continua sem passar:** entre as pernas, perto da cauda, 54 mm (corte 40).
+- **Registro:** `kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/incorporacao/REGISTRO_E1E11.md`, com a conferência na mesma pasta, feita por `src/agachar/animar/conferir_incorporacao.py`.
+
+### 28/12: agachar animado, numa cópia experimental (aprovado, entrou no e1e11)
 
 - **O que o Caio respondeu:** à pergunta sobre as sete poses, enviou a sua revisão, que recomenda manter as sete e animar numa cópia do e1e10. Ele **não** aprovou a animação, e incorporar não está autorizado.
 - **O que foi feito:** a cópia `kumo_v9_O_exp_e1e10_agachar.blend` (na pasta `experimental`, md5 `227e64d64007f1b7341c12524e50d42b`), feita a partir do e1e10. Entrou uma ação, `O_Agachar_2`, de 0 a 60.
