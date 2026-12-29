@@ -615,3 +615,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Mão de 3 dedos e polegar, igual dos dois lados (em avaliação)
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_tres.blend`, md5 `619965a9c82818570d38747944a8ba40`.
 - **Relatório, imagens e vídeo:** `mao_tres/MAO.md`.
+
+## Braço esquerdo com o gesto do direito, em Comemorar e Cair (em avaliação)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_tres_braco.blend`, md5 `ce9a97271215d00563063fc59b770e76`.
+- **Relatório, imagem e vídeo:** `braco_espelho/BRACO.md`.

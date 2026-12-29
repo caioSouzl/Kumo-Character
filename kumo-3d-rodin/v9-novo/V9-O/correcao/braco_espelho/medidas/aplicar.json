@@ -1,0 +1,87 @@
+{
+ "afasta o braco da cabeca (graus)": 24.0,
+ "Comemorar": {
+  "quadros": [
+   0,
+   36
+  ],
+  "curvas refeitas": 48,
+  "curvas novas": 0,
+  "cotovelo esquerdo, dobra (graus) [menor, maior]": {
+   "hoje": [
+    25,
+    57
+   ],
+   "novo": [
+    4,
+    20
+   ]
+  },
+  "cotovelo direito": [
+   4,
+   20
+  ],
+  "punho esquerdo, desvio (graus)": {
+   "hoje": [
+    27,
+    27
+   ],
+   "novo": [
+    36,
+    36
+   ]
+  },
+  "punho direito": [
+   13,
+   13
+  ],
+  "limites das juntas seguram o gesto em, no maximo (graus) [ombro, braco, antebraco, mao]": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Cair": {
+  "quadros": [
+   0,
+   24
+  ],
+  "curvas refeitas": 48,
+  "curvas novas": 0,
+  "cotovelo esquerdo, dobra (graus) [menor, maior]": {
+   "hoje": [
+    19,
+    64
+   ],
+   "novo": [
+    4,
+    23
+   ]
+  },
+  "cotovelo direito": [
+   4,
+   23
+  ],
+  "punho esquerdo, desvio (graus)": {
+   "hoje": [
+    27,
+    27
+   ],
+   "novo": [
+    36,
+    36
+   ]
+  },
+  "punho direito": [
+   13,
+   13
+  ],
+  "limites das juntas seguram o gesto em, no maximo (graus) [ombro, braco, antebraco, mao]": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

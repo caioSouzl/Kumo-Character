@@ -36,6 +36,24 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 29/12: braço esquerdo com o gesto do direito, numa cópia (em avaliação)
+
+- **O que o Caio pediu:** circulou o braço esquerdo do Kumo numa foto do `Comemorar` e pediu a correção de "uma deformidade que não acompanha o gesto natural". Incorporar **não** está autorizado.
+- **A causa:** o movimento. No `Comemorar` e no `Cair`, o cotovelo esquerdo dobrava até 57 e 64°, e o direito, até 20 e 23°.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e11_mao_tres_braco.blend` (na pasta `experimental`, md5 `ce9a97271215d00563063fc59b770e76`), feita da `mao_tres`. Nessas duas ações, o braço esquerdo copia o gesto do direito e abre até 24° quando sobe, para não entrar na cabeça.
+- **O que não mudou:** o e1e11, o estúdio, a malha, os pesos, os ossos e as outras 42 ações (52.855 itens comparados; só 96 curvas mudaram).
+- **O que melhora:** a mão e o antebraço esquerdos não entram mais no corpo nessas ações (eram até 65 mm).
+- **Godot:** as 44 ações batem com o Blender em até 0,08 mm.
+- **O que não foi medido:** as trocas entre animações.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/braco_espelho/BRACO.md`, com imagem e vídeo na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/braco_espelho/`.
+
+Codex, vale a pena revisar:
+
+1. **Espelho (`espelho.py`):** a conta copia mesmo o gesto visto do peito, apesar de os dois braços não serem iguais em repouso?
+2. **Escrita (`aplicar.py`):** ele só troca as curvas do braço esquerdo de `Comemorar` e `Cair`, numa cópia nova?
+3. **Números:** os do `BRACO.md` batem com os de `medidas/*.json`?
+
 ### 29/12: mão de 3 dedos e polegar, igual dos dois lados, numa cópia (em avaliação)
 
 - **O que o Caio pediu,** depois de ver a mão de 4 dedos e polegar: "Refaça, o Kumo tem quatro dedos, 3 dedos e um polegar. como na versão antiga". Incorporar **não** está autorizado.

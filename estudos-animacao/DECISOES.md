@@ -71,6 +71,7 @@ Reduzir interseções não basta para aprovar uma candidata.
 | Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
 | A mão esquerda refeita, com 3 dedos e polegar, entra no oficial? Está só numa cópia experimental ([relatório](../kumo-3d-rodin/v9-novo/V9-O/correcao/mao_tres/MAO.md)) | Sim, se a forma agradar, depois de acertar a cor da emenda |
+| O braço esquerdo corrigido no `Comemorar` e no `Cair` entra no oficial? O Caio pediu a correção em 29/12; está só numa cópia experimental ([relatório](../kumo-3d-rodin/v9-novo/V9-O/correcao/braco_espelho/BRACO.md)) | Sim, junto com a mão esquerda |
 | O Comemorar novo entra no oficial? ([animação](../kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/ANIMACAO.md)) | Sim, se o vídeo agradar |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
