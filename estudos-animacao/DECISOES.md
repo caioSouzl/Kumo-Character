@@ -69,6 +69,7 @@ Reduzir interseções não basta para aprovar uma candidata.
 | Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |
 | Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
+| O Kumo passa a ter 4 dedos e polegar nas duas mãos? Em 17/12 ficou 3 e polegar ([montagem](../kumo-3d-rodin/v9-novo/V9-O/correcao/mao_montagem/MONTAGEM.md)) | Decidir olhando a montagem, antes de animar mais |
 | O Comemorar novo entra no oficial? ([animação](../kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/ANIMACAO.md)) | Sim, se o vídeo agradar |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |

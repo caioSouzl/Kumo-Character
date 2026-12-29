@@ -1,0 +1,94 @@
+{
+ "base": "kumo_v9_O_corrigido_e1e11.blend",
+ "itens comparados": 11238,
+ "itens que mudaram ou sumiram": [],
+ "itens novos": [],
+ "acoes": [
+  44,
+  44
+ ],
+ "objetos novos": [
+  "Mao5_direita",
+  "Mao5_direita_aberta",
+  "Mao5_esquerda",
+  "Mao5_esquerda_aberta"
+ ],
+ "quanto cada forma corretiva mexe nas maos (mm) [esquerda, direita]": {
+  "Corr_cabeca_frente": [
+   0.0,
+   0.0
+  ],
+  "Corr_cabeca_tras": [
+   0.0,
+   0.0
+  ],
+  "Corr_cabeca_lado_E": [
+   0.0,
+   0.0
+  ],
+  "Corr_cabeca_lado_D": [
+   0.0,
+   0.0
+  ],
+  "Corr_cabeca_giro_E": [
+   0.0,
+   0.0
+  ],
+  "Corr_cabeca_giro_D": [
+   0.0,
+   0.0
+  ],
+  "Corr_joelho_em_pe_1.L": [
+   0.0,
+   0.0
+  ],
+  "Corr_joelho_em_pe_2.L": [
+   0.0,
+   0.0
+  ],
+  "Corr_joelho_em_pe_1.R": [
+   0.0,
+   0.0
+  ],
+  "Corr_joelho_em_pe_2.R": [
+   0.0,
+   0.0
+  ],
+  "Corr_pe_em_pe.L": [
+   0.0,
+   0.0
+  ],
+  "Corr_pe_em_pe.R": [
+   0.0,
+   0.0
+  ],
+  "Corr_joelho_redondo_1.L": [
+   0.0,
+   0.0
+  ],
+  "Corr_joelho_redondo_2.L": [
+   0.0,
+   0.0
+  ],
+  "Corr_joelho_redondo_3.L": [
+   0.0,
+   0.0
+  ],
+  "Corr_joelho_redondo_1.R": [
+   0.0,
+   0.0
+  ],
+  "Corr_joelho_redondo_2.R": [
+   0.0,
+   0.0
+  ],
+  "Corr_joelho_redondo_3.R": [
+   0.0,
+   0.0
+  ],
+  "Corr_virilha.R": [
+   0.0,
+   0.0
+  ]
+ }
+}

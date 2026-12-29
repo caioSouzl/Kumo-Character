@@ -36,7 +36,26 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 28/12: teste da mão direita com a forma da esquerda, numa cópia (em avaliação)
+### 29/12: montagem visual da mão de cinco dedos (em avaliação)
+
+- **O que o Caio pediu:** enviou a sua revisão do `4925b3b`, com o teste que você recomendou: duplicar a malha completa da mão esquerda, espelhar, alinhar pelo pulso direito e mostrar como objeto separado. Nada mais está autorizado.
+- **Você estava certo:** o teste de 28/12 só empurrava os pontos da direita. Ele não prova nada contra copiar a mão.
+- **De onde vem a mão:** a esquerda original, de `kumo_v9.blend`, tem 4 dedos e polegar. Em 17/12 os dois do meio foram juntados, a pedido do Caio.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e11_mao_montagem.blend` (na pasta `experimental`, md5 `69d24d30022dfdf66e0b09e1ca4a8903`), com quatro objetos soltos na coleção `Montagem_mao_5`.
+- **Contagem:** 5 pontas na esquerda original, 5 na de hoje (duas a 27 mm) e 4 na direita. As duas mãos têm ossos para 3 dedos e polegar.
+- **Achado:** na esquerda de hoje, um dos dedos juntados segue só `hand.L`, 100%. Ele não dobra com os outros.
+- **Formas corretivas:** são 19 (mais a base), e nenhuma mexe nas mãos.
+- **O que não mudou:** o e1e11, o estúdio e, na cópia, 11.238 itens comparados.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/mao_montagem/MONTAGEM.md`, com imagens na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/mao_montagem/`.
+
+Codex, vale a pena revisar:
+
+1. **Contagem (`mao5.py`):** a busca das pontas pode contar um dedo a mais ou a menos?
+2. **Escrita (`montar.py`):** ele só acrescenta objetos numa cópia nova?
+3. **Integridade (`medir.py`):** falta comparar algo que já existia?
+
+### 28/12: teste da mão direita com a forma da esquerda, numa cópia (método descartado)
 
 - **O que o Caio pediu:** testar copiar a mão esquerda para a direita, fazer as correções necessárias e só depois mostrar o resultado. Ele **não** aprovou nada.
 - **O que foi feito:** a cópia `kumo_v9_O_exp_e1e11_mao_espelho.blend` (na pasta `experimental`, md5 `b991144b081d5f78545346e6910d1ccd`), feita do e1e11. Os pesos e as outras partes não mudaram; as 20 formas de correção foram ajustadas para não mudar.

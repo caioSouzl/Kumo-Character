@@ -1,5 +1,7 @@
 # Mão direita com a forma da esquerda (teste, em avaliação)
 
+**Correção de 29/12:** este teste não copiou a mão. Ele só empurrou os pontos da mão direita, que tem um dedo a menos, para perto dos da esquerda. Por isso não prova que copiar a mão seja inviável. A cópia de verdade está em [MONTAGEM.md](../mao_montagem/MONTAGEM.md). As "20 formas" abaixo são 19 e a base.
+
 28/12. **Resultado do teste:** o método funciona como conta, mas **não** dá a mão de cinco dedos. Na pose de repouso, a mão direita da cópia fica mais achatada e com os dedos menos marcados. O Caio ainda não viu isto e não aprovou nada.
 
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_espelho.blend`, md5 `b991144b081d5f78545346e6910d1ccd`, feita do e1e11. O e1e11 oficial continua `227e64d64007f1b7341c12524e50d42b`.

@@ -603,3 +603,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Comemorar animado (em avaliação)
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e11_comemorar.blend`, md5 `eb5b0c900e130f83f46c57c46c667423`. É o e1e11 com uma ação a mais, `Comemorar_2`.
 - **Relatório e vídeos:** `comemorar/ANIMACAO.md`.
+
+## Mão de cinco dedos, montagem visual (em avaliação)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_montagem.blend`, md5 `69d24d30022dfdf66e0b09e1ca4a8903`. É o e1e11 com quatro objetos soltos a mais.
+- **Relatório e imagens:** `mao_montagem/MONTAGEM.md`. O teste de 28/12, em `mao_espelho/`, foi descartado.
