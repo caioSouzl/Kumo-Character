@@ -1,7 +1,7 @@
 """Confere que só as mãos mudaram. Só leitura.
   blender -b <e1e11.blend> --python src/mao_integrada/conferir.py -- <copia.blend> <medidas/integrar.json> <saida.json>"""
 import bpy, sys, json, hashlib, numpy as np
-C, IJ, OUT = sys.argv[sys.argv.index('--') + 1:]; h = lambda *a: hashlib.md5(repr(a).encode()).hexdigest(); I = json.load(open(IJ)); MD = set(I['indices da mao direita']); ME = set(I['indices da esquerda que mudaram']); BA = set(I['borda do braco']); mao = MD | ME; dedo = lambda n: n.startswith(('dedo', 'polegar'))
+C, IJ, OUT = sys.argv[sys.argv.index('--') + 1:]; h = lambda *a: hashlib.md5(repr(a).encode()).hexdigest(); I = json.load(open(IJ)); MD = set(I.get('indices da mao direita') or I['indices da mao trocada']); ME = set(I.get('indices da esquerda que mudaram', [])); BA = set(I['borda do braco']); mao = MD | ME; dedo = lambda n: n.startswith(('dedo', 'polegar'))
 def le():
     ob = bpy.data.objects['Kumo']; rig = bpy.data.objects['Kumo_Rig']; me = ob.data; K = me.shape_keys.key_blocks; R = {}; arr = lambda d, a, k: (lambda v: (d.foreach_get(a, v), v.reshape(-1, k))[1])(np.empty(len(d) * k, np.float32)); uv = arr(me.uv_layers[0].data, 'uv', 2); gn = [g.name for g in ob.vertex_groups]; cn = arr(me.corner_normals, 'vector', 3); N = 5394
     co = {k.name: arr(k.data, 'co', 3) for k in K}; NR = {}

@@ -1,0 +1,65 @@
+{
+ "itens comparados": 50537,
+ "por tipo": {
+  "acao": 44,
+  "atributo": 20428,
+  "curva": 10841,
+  "driver": 69,
+  "face": 8691,
+  "forma": 20,
+  "imagem": 3,
+  "material": 1,
+  "osso": 113,
+  "pesos": 5107,
+  "ponto": 5107,
+  "restricoes": 113
+ },
+ "mudaram": [
+  "osso dedo1_1.L",
+  "osso dedo1_2.L",
+  "osso dedo2_1.L",
+  "osso dedo2_2.L",
+  "osso dedo3_1.L",
+  "osso dedo3_2.L",
+  "osso polegar_1.L",
+  "osso polegar_2.L"
+ ],
+ "sumiram": [],
+ "novos (por tipo)": {},
+ "novos que nao sao do dedo4": [],
+ "normais fora das maos: pontos com mais de 0,1 grau": [],
+ "mais ossos por ponto [antes, depois]": [
+  5,
+  5
+ ],
+ "ossos dos dedos": {
+  "L": [
+   "dedo1_1.L",
+   "dedo1_2.L",
+   "dedo2_1.L",
+   "dedo2_2.L",
+   "dedo3_1.L",
+   "dedo3_2.L",
+   "polegar_1.L",
+   "polegar_2.L"
+  ],
+  "R": [
+   "dedo1_1.R",
+   "dedo1_2.R",
+   "dedo2_1.R",
+   "dedo2_2.R",
+   "dedo3_1.R",
+   "dedo3_2.R",
+   "polegar_1.R",
+   "polegar_2.R"
+  ]
+ },
+ "arestas abertas [antes, depois]": [
+  160,
+  160
+ ],
+ "arestas com duas faces do mesmo lado [antes, depois]": [
+  80,
+  80
+ ]
+}

@@ -36,7 +36,25 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 29/12: mão de cinco dedos costurada e com ossos, numa cópia (em avaliação)
+### 29/12: mão de 3 dedos e polegar, igual dos dois lados, numa cópia (em avaliação)
+
+- **O que o Caio pediu,** depois de ver a mão de 4 dedos e polegar: "Refaça, o Kumo tem quatro dedos, 3 dedos e um polegar. como na versão antiga". Incorporar **não** está autorizado.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e11_mao_tres.blend` (na pasta `experimental`, md5 `619965a9c82818570d38747944a8ba40`), feita do e1e11. A direita, que já tem 3 dedos e polegar, foi espelhada e costurada no braço esquerdo.
+- **Ossos:** nenhum novo. Os 8 dos dedos da esquerda passaram a ser o espelho dos da direita.
+- **O que não mudou:** o e1e11, o estúdio, a mão direita, as curvas das 44 ações e tudo que não é mão esquerda (50.537 itens comparados).
+- **Godot:** as 44 ações batem com o Blender em até 0,08 mm.
+- **O que melhora:** a mão esquerda entra menos no corpo em 12 ações (Pular: 56 → 26 mm; O_Agachar_2: 11 → 2).
+- **O que piora:** Comemorar (32 → 44 mm), Cair (49 → 59) e KQ_Sentado (87 → 93). De perto, a emenda de cor aparece na mão esquerda.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/mao_tres/MAO.md`, com imagens e vídeo na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/mao_tres/`. O `costura.py` e o `conferir.py`, de `src/mao_integrada/`, passaram a servir para os dois lados.
+
+Codex, vale a pena revisar:
+
+1. **Escrita (`integrar.py`):** ele só grava numa cópia nova? Muda algo fora da mão esquerda que o `conferir.py` não veria?
+2. **Pontos no meio de arestas (`costura.py`):** os 39 pontos extras mudam mesmo só a contagem, e não a forma?
+3. **Números:** os do `MAO.md` batem com os de `medidas/*.json`?
+
+### 29/12: mão de cinco dedos costurada e com ossos, numa cópia (descartada pelo Caio)
 
 - **O que o Caio autorizou:** depois de ver a montagem, respondeu "Sim, pode costurar e criar os ossos na cópia experimental". Incorporar **não** está autorizado.
 - **O que foi feito:** a cópia `kumo_v9_O_exp_e1e11_mao_integrada.blend` (na pasta `experimental`, md5 `67dd8ee759986191fab5ce99bd5ef69b`), feita do e1e11. Na esquerda, os dois dedos juntados se separaram. Na direita, entrou a mesma mão, espelhada e costurada no antebraço.

@@ -76,11 +76,11 @@ def corte_minimo(n, ar, ca, cb):
         while y != S: c = min(c, G[pai[y]][y]); y = pai[y]
         y = T
         while y != S: G[pai[y]][y] -= c; G[y][pai[y]] += c; y = pai[y]
-def direita(k5, k3, W5, uvc, ilha, cor):
-    """Devolve a pele nova do lado direito. k5 = Kumo com a mão esquerda original, k3 = Kumo de hoje, W5 = pesos com a mão esquerda já refeita, cor(uv) = cor da textura."""
-    gn = k5.gn; A, b, _ = alinha(k5.mao('L'), k3.mao('R')); e, d = k5.mao('L', CORTE_MAO), k3.mao('R', CORTE_BRACO); largo = k3.mao('R', .2); pele = Pele(k3.co, k3.F, largo.idF, W5, uvc, ilha)
+def direita(k5, k3, W5, uvc, ilha, cor, de='L', para='R'):
+    """Devolve a pele nova do lado `para` (o direito, se nada for dito), feita com a mão do lado `de`. k5 = Kumo com a mão esquerda original, k3 = Kumo de hoje, W5 = pesos com a mão esquerda já refeita, cor(uv) = cor da textura."""
+    gn = k5.gn; A, b, _ = alinha(k5.mao(de), k3.mao(para)); e, d = k5.mao(de, CORTE_MAO), k3.mao(para, CORTE_BRACO); largo = k3.mao(para, .2); pele = Pele(k3.co, k3.F, largo.idF, W5, uvc, ilha)
     sai = set(d.idF); dentro = set(d.R); fs = [f for n, f in enumerate(k3.F) if n in sai]; bA = borda(fs); solta = sorted(dentro - set(bA))      # a borda fica: é do braço
-    X = k5.co[e.R] @ A.T + b; h, ax = k3.cab('hand.R'), k3.eixo('forearm.R'); t = (X - h) @ ax; bB = borda(e.F); n = len(X)
+    X = k5.co[e.R] @ A.T + b; h, ax = k3.cab('hand.' + para), k3.eixo('forearm.' + para); t = (X - h) @ ax; bB = borda(e.F); n = len(X)
     # moldagem: a borda da mão vai para a pele antiga do braço, na mesma direção em volta do osso; o resto acompanha liso até o pulso
     cb = k3.co[largo.R]; tb = (cb - h) @ ax; braco = largo.D[:, 0] > .09; meio = lambda P, T, q, x: P[q & (np.abs(T - x) < .025)].mean(0); val = np.zeros((n, 3)); fixo = (t > FIM_MOLDE) | ((e.dono == 0) & (e.D[:, 0] < .10)); w = 1 - liso((t + .10) / (.10 + FIM_MOLDE)); w[fixo] = 0
     for i in bB:
@@ -91,7 +91,7 @@ def direita(k5, k3, W5, uvc, ilha, cor):
     val = espalha([list(z) for z in viz], fixo, val); Y = X + val; anda = np.linalg.norm(val, axis=1)
     par = lambda n: n[:-1] + {'L': 'R', 'R': 'L'}[n[-1]] if n[-2:] in ('.L', '.R') else n; troca = [gn.index(par(n)) if par(n) in gn else i for i, n in enumerate(gn)]; WN = np.zeros((n, len(gn))); WN[:, troca] = W5[e.R]
     for i in np.where(w > 0)[0]: WN[i] = (1 - w[i]) * WN[i] + w[i] * pele.perto(Y[i])[1]
-    WN = np.array([quatro(x) for x in WN]); ini = len(k3.co); idx = solta[:n] + list(range(ini, ini + max(0, n - len(solta)))); assert len(solta) <= n
+    WN = np.array([quatro(x) for x in WN]); ini = len(k3.co); idx = solta[:n] + list(range(ini, ini + max(0, n - len(solta)))); resto = solta[n:]
     co = np.vstack([k3.co, np.zeros((max(0, n - len(solta)), 3))]); co[idx] = Y; T = fecha(bA, [idx[i] for i in bB[::-1]], co)
     # textura: perto do braço a pele nova usa a pintura que já estava ali; a troca para a pintura da mão passa por onde as cores mais combinam
     faces = [f[::-1] for f in e.F]; UM = [[uvc[m][k] for k in range(len(f))][::-1] for f, m in zip(e.F, e.idF)]; UB, longe = zip(*[pele.uv(Y[f]) for f in faces])
@@ -108,4 +108,14 @@ def direita(k5, k3, W5, uvc, ilha, cor):
     INF = 1e6; tf = np.array([t[f].mean() for f in faces]); bs = set(bB); ca = [INF if tf[m] > .05 or longe[m] > .03 or longe[m] > .02 or (e.dono[f] == 0).all() and e.D[f, 0].mean() < .08 else 100 * max(0, longe[m] - .008) for m, f in enumerate(faces)]; cbb = [INF if any(v in bs for v in f) and ca[m] < INF else 0 for m, f in enumerate(faces)]
     usa = corte_minimo(len(faces), ar, ca, cbb); emenda = [c for (i, j), c in ar.items() if usa[i] != usa[j]]
     UV = [UB[m] if usa[m] else UM[m] for m in range(len(faces))]; UT = [pele.uv(co[list(tr)])[0] for tr in T]
-    return dict(co=co, idx=idx, W=WN, tira=sai, faces=[[idx[i] for i in f] for f in faces] + [list(x) for x in T], uv=UV + UT, vao=len(T), solta=len(solta), A=A, b=b, anda=anda, origem=e.R, bordaA=bA, bordaB=[idx[i] for i in bB], pintura=[int(sum(usa)), len(usa)])
+    # se a mão nova tem menos pontos que a antiga, os que sobram dividem ao meio as arestas mais compridas: a forma não muda e nenhum índice do resto do corpo anda
+    meios = []; P = [p for p in Y]
+    for g in resto:
+        lado = {}
+        for m, f in enumerate(faces):
+            for x, y in zip(f, f[1:] + f[:1]): lado.setdefault((min(x, y), max(x, y)), []).append(m)
+        x, y = max((l for l, m in lado.items() if len(m) == 2), key=lambda l: np.linalg.norm(P[l[0]] - P[l[1]])); z = len(P); P.append((P[x] + P[y]) / 2); meios.append((x, y)); idx.append(g); co[g] = P[z]; WN = np.vstack([WN, quatro(WN[x] + WN[y])])
+        for m in sorted(lado[x, y], reverse=True):
+            f, u = faces[m], UV[m]; k = next(k for k in range(len(f)) if {f[k], f[(k + 1) % len(f)]} == {x, y}); k2 = (k + 1) % len(f); q = [z] + [f[(k2 + j) % len(f)] for j in range(len(f))]; v = [(u[k] + u[k2]) / 2] + [u[(k2 + j) % len(f)] for j in range(len(f))]; del faces[m], UV[m]
+            for j in range(1, len(q) - 1): faces.append([z, q[j], q[j + 1]]); UV.append([v[0], v[j], v[j + 1]])
+    return dict(meios=meios, co=co, idx=idx, W=WN, tira=sai, faces=[[idx[i] for i in f] for f in faces] + [list(x) for x in T], uv=UV + UT, vao=len(T), solta=len(solta), A=A, b=b, anda=anda, origem=e.R, bordaA=bA, bordaB=[idx[i] for i in bB], pintura=[int(sum(usa)), len(usa)])

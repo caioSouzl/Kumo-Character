@@ -1,0 +1,1326 @@
+{
+ "quadros": 1607,
+ "como": "src/mao_integrada/medir.py, no e1e11 e na copia",
+ "acoes": {
+  "Acenar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Apontar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     2
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     10,
+     10
+    ]
+   }
+  },
+  "Boca_Abrir": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cair": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     48.6,
+     58.6
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     8,
+     10
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Caminhar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     13.8,
+     0.3
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     4,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Alegre": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Balanco": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Contracao": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Curiosa": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Curva": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Esticar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Extensao": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Irritada": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Medo": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Onda": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cauda_Repouso": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Comemorar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     31.6,
+     43.7
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     9,
+     10
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     8,
+     9
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     9,
+     9
+    ]
+   }
+  },
+  "Correr": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     39.7,
+     40.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     6,
+     6
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Andar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     47.4,
+     19.9
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     8,
+     4
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Conversar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     184.6,
+     183.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     71,
+     71
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     128.1,
+     128.1
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     71,
+     71
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Dancar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     42.6,
+     40.6
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     22,
+     18
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     54.3,
+     54.3
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     11,
+     11
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Levantar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     180.4,
+     175.9
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     21,
+     18
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     173.5,
+     173.5
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     16,
+     16
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Levar_Golpe": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Mexer": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     183.0,
+     172.3
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     29,
+     26
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_No_Ar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     151.6,
+     138.1
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     61,
+     61
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     20.3,
+     20.3
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     22,
+     22
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Parado": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Pousar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     178.2,
+     178.3
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     26,
+     26
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     118.9,
+     118.9
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     16,
+     16
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Sentado": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     86.9,
+     93.3
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     41,
+     41
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     50.2,
+     50.2
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     41,
+     41
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Sentar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     109.6,
+     100.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     27,
+     26
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     152.0,
+     152.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     20,
+     20
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "KQ_Trotar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     163.1,
+     150.8
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     22,
+     22
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     87.1,
+     87.1
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     11,
+     11
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Lingua_Lancar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "O_Acenar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     2
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "O_Agachar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     13.5,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     1,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     1,
+     7
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     7,
+     7
+    ]
+   }
+  },
+  "O_Agachar_2": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     11.1,
+     1.9
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     12,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     4,
+     7
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     10.4,
+     10.4
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     4,
+     4
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     3,
+     3
+    ]
+   }
+  },
+  "O_Andar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "O_Apontar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     1,
+     2
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     10,
+     10
+    ]
+   }
+  },
+  "O_Correr": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "O_Duvida": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "O_Mostrar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     2,
+     2
+    ]
+   }
+  },
+  "O_Pensando": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     1,
+     4
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     33.2,
+     33.2
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     46,
+     46
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     5,
+     5
+    ]
+   }
+  },
+  "Parado": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Piscar": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Pose_Apresentacao": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     46.8,
+     47.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     1,
+     1
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     16.9,
+     16.9
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     1,
+     1
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Pular": {
+   "esquerda": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     56.3,
+     26.4
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     5,
+     5
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   },
+   "direita": {
+    "mao entra no corpo, pior (mm) [hoje, nova]": [
+     0.0,
+     0.0
+    ],
+    "quadros acima de 10 mm [hoje, nova]": [
+     0,
+     0
+    ],
+    "faces da mao muito esmagadas ou esticadas, pior quadro [hoje, nova]": [
+     0,
+     0
+    ]
+   }
+  }
+ }
+}

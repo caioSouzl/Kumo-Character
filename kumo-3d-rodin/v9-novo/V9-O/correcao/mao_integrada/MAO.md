@@ -1,6 +1,8 @@
 # Mão de cinco dedos, costurada e com ossos
 
-29/12. **Em avaliação.** Tudo está na cópia `experimental/kumo_v9_O_exp_e1e11_mao_integrada.blend` (md5 `67dd8ee759986191fab5ce99bd5ef69b`), feita do e1e11. O oficial e o estúdio não mudaram.
+29/12. **Descartada pelo Caio no mesmo dia:** o Kumo tem 3 dedos e polegar. A versão refeita está em [`mao_tres/MAO.md`](../mao_tres/MAO.md).
+
+Tudo está na cópia `experimental/kumo_v9_O_exp_e1e11_mao_integrada.blend` (md5 `67dd8ee759986191fab5ce99bd5ef69b`), feita do e1e11. O oficial e o estúdio não mudaram.
 
 "Cinco dedos" quer dizer **4 dedos e o polegar**, iguais nas duas mãos.
 

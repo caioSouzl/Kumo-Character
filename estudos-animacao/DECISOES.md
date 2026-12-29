@@ -47,6 +47,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | O agachar novo (`O_Agachar_2`) está **aprovado** e entra no oficial. A nova referência é `kumo_v9_O_corrigido_e1e11.blend`, com o e1e10 guardado ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/incorporacao/REGISTRO_E1E11.md)), e o estúdio passa a mostrá-la | 28/12 |
 | Seguir para as próximas animações | 28/12 |
 | Animar as seis poses do Comemorar numa **cópia experimental** do e1e11, sem mexer no oficial, e apresentar o vídeo ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/POSES.md)) | 28/12 |
+| O Kumo tem **3 dedos e um polegar** em cada mão, como na versão antiga. A mão de 4 dedos e polegar foi descartada | 29/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -69,7 +70,7 @@ Reduzir interseções não basta para aprovar uma candidata.
 | Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |
 | Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
-| A mão de 4 dedos e polegar entra no oficial? Em 29/12 o Caio autorizou só a cópia experimental ([relatório](../kumo-3d-rodin/v9-novo/V9-O/correcao/mao_integrada/MAO.md)) | Sim, se a forma agradar, depois de acertar a cor da emenda e as mãos do agachar |
+| A mão esquerda refeita, com 3 dedos e polegar, entra no oficial? Está só numa cópia experimental ([relatório](../kumo-3d-rodin/v9-novo/V9-O/correcao/mao_tres/MAO.md)) | Sim, se a forma agradar, depois de acertar a cor da emenda |
 | O Comemorar novo entra no oficial? ([animação](../kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/ANIMACAO.md)) | Sim, se o vídeo agradar |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
