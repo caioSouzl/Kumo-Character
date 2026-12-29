@@ -168,3 +168,10 @@ No v9: o piscar (régua e "Piscar os dois") mistura o repouso das pálpebras com
 - **Modelo:** `kumo_v9_O_e1e11.wasm` = `../../v9-novo/central/kumo_v9_O_e1e11.glb`. As regras do `V9` no `index.html` são as mesmas do e1e10.
 - **Animação:** entrou a `O_Agachar_2`, com a marca "novo" no botão. A antiga continua na lista.
 - **Testes:** os mesmos do e1e10, contra o Blender, até 0,03 mm.
+
+## Oficial e1e12 no v9 (29/12)
+
+- **Modelo:** `kumo_v9_O_e1e12.wasm` = `../../v9-novo/central/kumo_v9_O_e1e12.glb`. As regras do `V9` no `index.html` são as mesmas do e1e11.
+- **Animações:** `Comemorar` e `Cair` têm a marca "corrigido" no botão.
+- **Testes:** contra o Blender, até 0,012 mm.
+- **Defeito conhecido:** na aba Mãos, "Abrir" junta os dedos da mão direita em vez de afastar. Já era assim.

@@ -1,6 +1,6 @@
 # Mão de 3 dedos e polegar, igual dos dois lados
 
-29/12. **Em avaliação.** Tudo está na cópia `experimental/kumo_v9_O_exp_e1e11_mao_tres.blend` (md5 `619965a9c82818570d38747944a8ba40`), feita do e1e11. O oficial e o estúdio não mudaram.
+29/12. **Aprovada:** entrou no oficial como e1e12, junto com o braço ([registro](../braco_espelho/incorporacao/REGISTRO_E1E12.md)). O texto abaixo é o do teste. Tudo está na cópia `experimental/kumo_v9_O_exp_e1e11_mao_tres.blend` (md5 `619965a9c82818570d38747944a8ba40`), feita do e1e11. O oficial e o estúdio não mudaram.
 
 O Caio viu a mão de 4 dedos e polegar e pediu: "Refaça, o Kumo tem quatro dedos, 3 dedos e um polegar. como na versão antiga". A cópia `mao_integrada` fica guardada, mas foi **descartada**.
 

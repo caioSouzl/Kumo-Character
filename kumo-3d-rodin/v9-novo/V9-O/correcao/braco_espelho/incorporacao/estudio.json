@@ -1,0 +1,40 @@
+{
+ "como": "distancia maxima (mm) entre a pele da pagina e a do Blender; pontos no mesmo lugar em repouso (labios) valem pelo mais proximo. A pose Comemorar:12 fica de fora: a ferramenta de pose nao recebe a altura do pulo (root)",
+ "modelo": "kumo_v9_O_corrigido_e1e12.blend",
+ "animacoes": {
+  "O_Agachar:24": 0.012,
+  "O_Agachar_2:30": 0.008,
+  "O_Agachar_2:10": 0.009,
+  "Comemorar:12": 0.003,
+  "Comemorar:4": 0.003,
+  "Cair:2": 0.005,
+  "Pular:8": 0.004,
+  "KQ_Pousar:6": 0.007,
+  "O_Correr:5": 0.004
+ },
+ "poses": {
+  "Agachado": 0.004,
+  "Cair:2": 0.005,
+  "O_Agachar:24": 0.012,
+  "Pular:8": 0.004,
+  "O_Correr:5": 0.004
+ },
+ "botoes de animacao [total, tocam]": [
+  44,
+  44
+ ],
+ "controle Abrir, distancia dedo1-dedo3 (mm) [repouso, aberta]": {
+  "esquerda": [
+   105.8,
+   137.1
+  ],
+  "direita": [
+   105.8,
+   67.0
+  ],
+  "direita no e1e11": [
+   105.8,
+   67.0
+  ]
+ }
+}

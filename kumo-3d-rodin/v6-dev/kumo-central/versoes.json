@@ -455,14 +455,40 @@
    "origem_imagem": "kumo-3d-rodin/v6-dev/movimento/folha_animacoes.png"
   },
   {
-   "id": "v9-e1e11",
-   "nome": "Kumo v9 oficial (e1e11)",
+   "id": "v9-e1e12",
+   "nome": "Kumo v9 oficial (e1e12)",
    "grupo": "Kumo 3D",
    "situacao": "oficial",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e12.blend",
+   "data": "2026-12-29",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/braco_espelho/incorporacao/REGISTRO_E1E12.md",
+   "descricao": "O modelo oficial, aprovado pelo Caio em 29/12: o e1e11 com a mão esquerda nova e o braço esquerdo corrigido. É o v9 que esta página mostra.",
+   "mudancas": [
+    "Mão esquerda com 3 dedos e polegar, igual à direita",
+    "Braço esquerdo com o gesto do direito em Comemorar e Cair",
+    "As outras 42 animações, sem mudança nas curvas"
+   ],
+   "testes": [
+    "Cotovelo esquerdo no Comemorar: até 57° → até 20°",
+    "Mão e antebraço no corpo, no Comemorar: 65 → 0 mm",
+    "Blender e Godot iguais, até 0,08 mm",
+    "Ainda incomoda: a emenda de cor na mão esquerda, de perto"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e12.blend"
+   ],
+   "imagem": "versoes/v9-e1e12.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/braco_espelho/1_braco.jpg"
+  },
+  {
+   "id": "v9-e1e11",
+   "nome": "Kumo v9 (e1e11)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
    "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e11.blend",
    "data": "2026-12-28",
    "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/incorporacao/REGISTRO_E1E11.md",
-   "descricao": "O modelo oficial, aprovado pelo Caio em 28/12: o e1e10 com a animação nova de agachar. É o v9 que esta página mostra.",
+   "descricao": "O oficial de 28 a 29/12, guardado: o e1e10 com a animação nova de agachar.",
    "mudancas": [
     "Animação nova: O_Agachar_2",
     "As 43 animações de antes, sem mudança",

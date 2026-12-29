@@ -612,10 +612,11 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_integrada.blend`, md5 `67dd8ee759986191fab5ce99bd5ef69b`.
 - **Relatório, imagens e vídeo:** `mao_integrada/MAO.md`.
 
-## Mão de 3 dedos e polegar, igual dos dois lados (em avaliação)
+## Mão de 3 dedos e polegar, igual dos dois lados (aprovada em 29/12, entrou no oficial como e1e12)
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_tres.blend`, md5 `619965a9c82818570d38747944a8ba40`.
 - **Relatório, imagens e vídeo:** `mao_tres/MAO.md`.
 
-## Braço esquerdo com o gesto do direito, em Comemorar e Cair (em avaliação)
+## Braço esquerdo com o gesto do direito, em Comemorar e Cair (aprovado em 29/12, entrou no oficial como e1e12)
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_tres_braco.blend`, md5 `ce9a97271215d00563063fc59b770e76`.
 - **Relatório, imagem e vídeo:** `braco_espelho/BRACO.md`.
+- **Entrou no oficial:** `kumo_v9_O_corrigido_e1e12.blend`, idêntico à cópia. Registro: `braco_espelho/incorporacao/REGISTRO_E1E12.md`.

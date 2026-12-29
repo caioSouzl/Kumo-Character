@@ -1,6 +1,6 @@
 # Braço esquerdo com o mesmo gesto do direito
 
-29/12. **Em avaliação.** Tudo está na cópia `experimental/kumo_v9_O_exp_e1e11_mao_tres_braco.blend` (md5 `ce9a97271215d00563063fc59b770e76`), feita da cópia da mão de 3 dedos. O oficial e o estúdio não mudaram.
+29/12. **Aprovado:** entrou no oficial como e1e12 ([registro](incorporacao/REGISTRO_E1E12.md)). O texto abaixo é o do teste. Tudo está na cópia `experimental/kumo_v9_O_exp_e1e11_mao_tres_braco.blend` (md5 `ce9a97271215d00563063fc59b770e76`), feita da cópia da mão de 3 dedos. O oficial e o estúdio não mudaram.
 
 O Caio circulou numa foto o braço que aparece à direita da tela (o esquerdo do Kumo): "uma deformidade que não acompanha o gesto natural". A foto é do `Comemorar`.
 
