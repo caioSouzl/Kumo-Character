@@ -607,3 +607,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Mão de cinco dedos, montagem visual (em avaliação)
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_montagem.blend`, md5 `69d24d30022dfdf66e0b09e1ca4a8903`. É o e1e11 com quatro objetos soltos a mais.
 - **Relatório e imagens:** `mao_montagem/MONTAGEM.md`. O teste de 28/12, em `mao_espelho/`, foi descartado.
+
+## Mão de cinco dedos, costurada e com ossos (em avaliação)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_integrada.blend`, md5 `67dd8ee759986191fab5ce99bd5ef69b`.
+- **Relatório, imagens e vídeo:** `mao_integrada/MAO.md`.

@@ -36,7 +36,25 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 29/12: montagem visual da mão de cinco dedos (em avaliação)
+### 29/12: mão de cinco dedos costurada e com ossos, numa cópia (em avaliação)
+
+- **O que o Caio autorizou:** depois de ver a montagem, respondeu "Sim, pode costurar e criar os ossos na cópia experimental". Incorporar **não** está autorizado.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e11_mao_integrada.blend` (na pasta `experimental`, md5 `67dd8ee759986191fab5ce99bd5ef69b`), feita do e1e11. Na esquerda, os dois dedos juntados se separaram. Na direita, entrou a mesma mão, espelhada e costurada no antebraço.
+- **Ossos:** entrou o `dedo4` (duas partes por mão), que fica entre o `dedo2` e o `dedo3`. Ele tem curvas próprias, copiadas do `dedo2`, nas 14 ações que mexem os dedos.
+- **O que não mudou:** o e1e11, o estúdio e tudo que não é mão (50.751 itens comparados; só 10 ossos de dedos mudaram de lugar).
+- **Godot:** as 44 ações batem com o Blender em até 0,08 mm.
+- **O que ainda incomoda:** a emenda de cor na mão direita, a ponta que o primeiro dedo faz com o punho bem fechado e a mão entrando mais no corpo em algumas ações (O_Agachar_2: 10 → 17 mm; Cair: 0 → 18; Pose_Apresentacao: 17 → 37).
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/mao_integrada/MAO.md`, com imagens e vídeo na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/mao_integrada/`.
+
+Codex, vale a pena revisar:
+
+1. **Escrita (`integrar.py`):** ele só grava numa cópia nova? Muda algo fora das mãos que o `conferir.py` não veria?
+2. **Ossos da direita:** o espelho deles mantém o mesmo lado de dobra dos da esquerda?
+3. **Pesos na costura (`costura.py`):** a passagem do braço para a mão pode prender algum ponto ao osso errado?
+4. **Números:** os do `MAO.md` batem com os de `medidas/*.json`?
+
+### 29/12: montagem visual da mão de cinco dedos (aprovada para costurar numa cópia)
 
 - **O que o Caio pediu:** enviou a sua revisão do `4925b3b`, com o teste que você recomendou: duplicar a malha completa da mão esquerda, espelhar, alinhar pelo pulso direito e mostrar como objeto separado. Nada mais está autorizado.
 - **Você estava certo:** o teste de 28/12 só empurrava os pontos da direita. Ele não prova nada contra copiar a mão.
