@@ -39,12 +39,16 @@ O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avali
 
 ### 30/12: a cabeça acompanha os olhos, num teste (em avaliação)
 
-- **O que o Caio pediu:** "Sim, por gentileza e traga o grok para analisar", em resposta a: quer um teste com a cabeça acompanhando os olhos? Incorporar **não** está autorizado.
+- **O que o Caio pediu:** "Sim, por gentileza", em resposta a: quer um teste com a cabeça acompanhando os olhos? Pediu também uma análise do Codex (escreveu "grok" por engano e corrigiu). Incorporar **não** está autorizado.
 - **O que foi feito:** uma cópia do e1e14 em `experimental`, com duas ações de teste, e `cabeca.py`. O oficial e o estúdio não mudaram.
 - **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/olhar_vivo/CABECA.md`, com vídeo na mesma pasta.
-- **Grok:** foi chamado para analisar. A análise ainda não chegou.
 
-Codex, vale a pena revisar: a conta que desfaz o giro da cabeça em cada olho e o desligamento de `cabeca_estavel`.
+Codex, vale a pena revisar, em `kumo-3d-rodin/v9-novo/src/olhar_vivo/`:
+
+1. **A conta que desfaz o giro da cabeça em cada olho** (`cabeca.py`): há erro de eixo ou de sinal?
+2. **`cabeca_estavel` desligado:** o que isso estraga se o olhar for usado junto com andar ou correr?
+3. **As medidas** (`testar_cabeca.py`): elas provam o que o `CABECA.md` afirma?
+4. **Comportamento:** você mudaria o corte de 8°, os 75% ou o atraso de 2 quadros? Por quê?
 
 ### 30/12: olhos que se movem no oficial (e1e14) e no estúdio, com o olhar humano (aprovado)
 
