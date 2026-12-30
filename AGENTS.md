@@ -16,27 +16,51 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 ## O que está congelado
 
-- **Modelo oficial (e1e12):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e12.blend`, md5 `ce9a97271215d00563063fc59b770e76`.
-- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e11.blend`, md5 `227e64d64007f1b7341c12524e50d42b`, `kumo_v9_O_corrigido_e1e10.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`, `kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`, `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
+- **Modelo oficial (e1e13):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e13.blend`, md5 `2576ec09f8ea9a7f8c27df78012a42f7`.
+- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e12.blend`, md5 `ce9a97271215d00563063fc59b770e76`, `kumo_v9_O_corrigido_e1e11.blend`, md5 `227e64d64007f1b7341c12524e50d42b`, `kumo_v9_O_corrigido_e1e10.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`, `kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`, `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
 - **G25, guardada:** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. A pele dela entrou no e1e8, mas o arquivo **não** é o oficial.
 - **Cópia do vídeo, guardada:** `kumo_v9_O_exp_e1e7_pele_G25.blend`, na pasta da G25. É idêntica ao e1e8 e tem o mesmo md5.
 - **Arquivos antigos:** na raiz, `sha256sum -c kumo-3d-rodin/auditoria/hashes-antes.sha256` precisa dar 27 OK.
 - **Cauda:** os pesos da cauda e os 15 vértices de `thigh.L` não são alterados.
 - **Aparência:** nenhuma animação muda o Kumo parado.
 - **Passo 2 dos braços:** não começou e só começa com autorização do Caio. Não confundir com o passo 2 do joelho, que já está no oficial.
-- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. **Cópia da virilha, guardada na mesma pasta:** `kumo_v9_O_exp_e1e9_virilha.blend`, idêntica ao e1e10. **Cópia do agachar, guardada na mesma pasta:** `kumo_v9_O_exp_e1e10_agachar.blend`, idêntica ao e1e11. **Cópias da mão e do braço, guardadas na mesma pasta:** `kumo_v9_O_exp_e1e11_mao_tres.blend`, md5 `619965a9c82818570d38747944a8ba40`, e `kumo_v9_O_exp_e1e11_mao_tres_braco.blend`, idêntica ao e1e12. Cada passo novo grava outro arquivo.
+- **Cópias do joelho, guardadas na pasta `experimental`:** a do passo 1, `kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`, a do passo 2, `kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`, e a do passo 3, `kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, idêntica ao e1e9. **Cópia da virilha, guardada na mesma pasta:** `kumo_v9_O_exp_e1e9_virilha.blend`, idêntica ao e1e10. **Cópia do agachar, guardada na mesma pasta:** `kumo_v9_O_exp_e1e10_agachar.blend`, idêntica ao e1e11. **Cópias da mão e do braço, guardadas na mesma pasta:** `kumo_v9_O_exp_e1e11_mao_tres.blend`, md5 `619965a9c82818570d38747944a8ba40`, e `kumo_v9_O_exp_e1e11_mao_tres_braco.blend`, idêntica ao e1e12. **Cópia da cor da mão, guardada na mesma pasta:** `kumo_v9_O_exp_e1e12_cor_mao.blend`, idêntica ao e1e13. Cada passo novo grava outro arquivo.
 
 ## Onde ler antes de opinar
 
 1. `estudos-animacao/DECISOES.md`: o que o Caio aprovou e o que está em aberto.
 2. `estudos-animacao/MANUAL-KUMO.md`: o padrão técnico. O manual não autoriza nenhuma mudança.
 3. `kumo-3d-rodin/v9-novo/V9-O/correcao/LEIAME.md`: o histórico das correções.
+4. `estudos-animacao/FERRAMENTAS-CLAUDE.md`: o que o Claude consegue construir, fotografar e medir.
 
 ## Registro de mudanças
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 30/12: cor da emenda na mão esquerda, numa cópia, e controle "Abrir" no estúdio (em avaliação)
+### 30/12: olhos que se movem, protótipo numa cópia (em avaliação)
+
+- **O que o Caio pediu:** mover o olho por todo o globo sem mudar a pupila nem a íris, com a pontinha branca como reflexo da luz. Pediu também para chamar você, analisar e criticar, e para os dois acharem juntos a melhor solução. Incorporar **não** está autorizado.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e13_olhos_giro.blend` (na pasta `experimental`, md5 `4fff63289ba697e9efccb171072ebba9`). A íris com a pupila virou uma peça fina que gira no centro do globo; o reflexo é outra peça, presa à cabeça.
+- **O que não mudou:** o e1e13, o estúdio, os pesos, as animações e tudo que não é olho.
+- **O que não foi testado:** Godot, a página do estúdio e as 9 animações que já têm olhar gravado.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/OLHOS.md`, com imagem e vídeo na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/olhos_giro/`.
+
+Codex, aqui a sua opinião vale mais que a conferência:
+
+1. **Caminho:** a peça que gira é a melhor escolha, ou a pintura calculada na tela (shader) compensa?
+2. **Reflexo:** parado, seguindo um pouco ou colado na pupila? O que lê melhor num desenho animado?
+3. **Olhares separados:** cada olho com o seu controle, como num camaleão? Com que limites?
+4. **Borda facetada:** mais malha na borda, ou um recorte na textura?
+5. **Contas (`desenrolar.py`, `pintar.py`, `montar.py`):** há erro de lado, unidade ou escrita fora do olho?
+
+### 30/12: cor da mão esquerda no oficial (e1e13) e estúdio atualizado (aprovado)
+
+- **O que o Caio respondeu** à pergunta se a cor ficou boa e se podia salvar no oficial e atualizar no estúdio: "Perfeito, agora vamos trabalhar nos olhos do kumo". O Claude entendeu como aprovação e avisou isso a ele.
+- **O que foi feito:** o e1e13, idêntico byte a byte à cópia da cor. O estúdio mostra o e1e13 e bate com o Blender em até 0,012 mm.
+- **Registro:** `kumo-3d-rodin/v9-novo/V9-O/correcao/cor_emenda/incorporacao/REGISTRO_E1E13.md`.
+
+### 30/12: cor da emenda na mão esquerda, numa cópia, e controle "Abrir" no estúdio (aprovado, a cor entrou no e1e13)
 
 - **O que o Caio autorizou:** respondeu "Ok pode dar continuidade" à pergunta sobre acertar a cor da emenda numa cópia do e1e12 e corrigir o controle "Abrir" da mão direita no estúdio. Incorporar a cor **não** está autorizado.
 - **O que foi feito no modelo:** a cópia `kumo_v9_O_exp_e1e12_cor_mao.blend` (na pasta `experimental`, md5 `2576ec09f8ea9a7f8c27df78012a42f7`). A mão esquerda ganhou pintura própria, num espaço livre da textura, e a cor dela vira a do braço na emenda.

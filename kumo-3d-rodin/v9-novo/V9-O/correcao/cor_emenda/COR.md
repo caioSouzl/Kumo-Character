@@ -1,6 +1,6 @@
 # Cor da emenda na mão esquerda
 
-30/12. **Em avaliação.** Tudo está na cópia `experimental/kumo_v9_O_exp_e1e12_cor_mao.blend` (md5 `2576ec09f8ea9a7f8c27df78012a42f7`), feita do e1e12. O oficial não mudou, e o estúdio ainda mostra a cor antiga.
+30/12. **Aprovado:** entrou no oficial como e1e13 ([registro](incorporacao/REGISTRO_E1E13.md)). O texto abaixo é o do teste. Tudo está na cópia `experimental/kumo_v9_O_exp_e1e12_cor_mao.blend` (md5 `2576ec09f8ea9a7f8c27df78012a42f7`), feita do e1e12. O oficial não mudou, e o estúdio ainda mostra a cor antiga.
 
 ![Antes e depois](1_antes_depois.jpg)
 

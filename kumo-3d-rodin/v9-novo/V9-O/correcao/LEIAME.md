@@ -1,6 +1,6 @@
 # Correção do V9-O, etapas 1 a 6 (cópia experimental)
 
-**Referência atual: `kumo_v9_O_corrigido_e1e10.blend`** (o e1e9 com a virilha direita corrigida, aprovado em 27/12: `virilha/incorporacao/REGISTRO_E1E10.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
+**Referência atual: `kumo_v9_O_corrigido_e1e13.blend`** (o e1e12 com a cor da mão esquerda acertada, aprovado em 30/12: `cor_emenda/incorporacao/REGISTRO_E1E13.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
 
 **G25: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (candidata preferida de 22/12 até 24/12, quando a pele dela entrou no oficial). Fica guardada. Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
 
@@ -621,6 +621,10 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - **Relatório, imagem e vídeo:** `braco_espelho/BRACO.md`.
 - **Entrou no oficial:** `kumo_v9_O_corrigido_e1e12.blend`, idêntico à cópia. Registro: `braco_espelho/incorporacao/REGISTRO_E1E12.md`.
 
-## Cor da emenda na mão esquerda (em avaliação)
+## Cor da emenda na mão esquerda (aprovada em 30/12, entrou no oficial como e1e13)
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e12_cor_mao.blend`, md5 `2576ec09f8ea9a7f8c27df78012a42f7`. É o e1e12 com pintura própria na mão esquerda.
 - **Relatório e imagem:** `cor_emenda/COR.md`.
+
+## Olhos que se movem (protótipo, em avaliação)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e13_olhos_giro.blend`, md5 `4fff63289ba697e9efccb171072ebba9`.
+- **Relatório, imagem e vídeo:** `olhos_giro/OLHOS.md`.

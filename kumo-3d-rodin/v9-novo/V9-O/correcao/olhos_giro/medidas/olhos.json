@@ -1,0 +1,49 @@
+{
+ "L": {
+  "eixo da pupila em repouso": [
+   0.1286,
+   -0.9704,
+   0.2042
+  ],
+  "pupila [largura, altura] (graus)": [
+   33.4,
+   51.7
+  ],
+  "largura do anel (graus)": 8.1,
+  "pupila dentro da abertura em repouso (%)": 100,
+  "faixa do olhar com a pupila inteira [lados, altura] (graus)": [
+   50,
+   30
+  ],
+  "faixa com pelo menos 60% dela à mostra [lados, altura] (graus)": [
+   75,
+   70
+  ],
+  "globo mais alto que a esfera, longe da borda (mm)": 5.0
+ },
+ "R": {
+  "eixo da pupila em repouso": [
+   -0.4775,
+   -0.8651,
+   0.1538
+  ],
+  "pupila [largura, altura] (graus)": [
+   35.2,
+   52.6
+  ],
+  "largura do anel (graus)": 5.7,
+  "pupila dentro da abertura em repouso (%)": 100,
+  "faixa do olhar com a pupila inteira [lados, altura] (graus)": [
+   60,
+   40
+  ],
+  "faixa com pelo menos 60% dela à mostra [lados, altura] (graus)": [
+   80,
+   75
+  ],
+  "globo mais alto que a esfera, longe da borda (mm)": 5.9
+ },
+ "pontos do globo abaixados": 106,
+ "quanto desce o que mais desce (mm)": 7.5,
+ "pixels pintados na textura do Kumo": 58022
+}

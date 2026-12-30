@@ -175,3 +175,8 @@ No v9: o piscar (régua e "Piscar os dois") mistura o repouso das pálpebras com
 - **Animações:** `Comemorar` e `Cair` têm a marca "corrigido" no botão.
 - **Testes:** contra o Blender, até 0,012 mm.
 - **Corrigido em 30/12:** na aba Mãos, "Abrir" juntava os dedos da mão direita. No v9, agora afasta igual nas duas mãos. O v8 continua como era.
+
+## Oficial e1e13 no v9 (30/12)
+
+- **Modelo:** `kumo_v9_O_e1e13.wasm` = `../../v9-novo/central/kumo_v9_O_e1e13.glb`. Só muda a pintura da mão esquerda.
+- **Testes:** contra o Blender, até 0,012 mm.

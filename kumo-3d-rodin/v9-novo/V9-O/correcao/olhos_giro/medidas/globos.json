@@ -1,0 +1,42 @@
+{
+ "L": {
+  "centro do globo (m)": [
+   0.0561,
+   -0.0858,
+   1.455
+  ],
+  "raio (mm)": 257.7,
+  "erro da esfera [médio, 95% até, pior] (mm)": [
+   2.1,
+   5.2,
+   19.9
+  ],
+  "mais alto que a esfera, 99% até (mm)": 7.9,
+  "abertura [largura, altura] (graus)": [
+   92.0,
+   82.0
+  ],
+  "osso olho até o centro (mm)": 49.6,
+  "osso da pálpebra até o centro (mm)": 13.6
+ },
+ "R": {
+  "centro do globo (m)": [
+   -0.2723,
+   -0.0406,
+   1.449
+  ],
+  "raio (mm)": 247.6,
+  "erro da esfera [médio, 95% até, pior] (mm)": [
+   2.2,
+   6.0,
+   19.9
+  ],
+  "mais alto que a esfera, 99% até (mm)": 10.1,
+  "abertura [largura, altura] (graus)": [
+   96.3,
+   88.2
+  ],
+  "osso olho até o centro (mm)": 137.4,
+  "osso da pálpebra até o centro (mm)": 12.5
+ }
+}

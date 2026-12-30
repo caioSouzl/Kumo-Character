@@ -455,14 +455,39 @@
    "origem_imagem": "kumo-3d-rodin/v6-dev/movimento/folha_animacoes.png"
   },
   {
-   "id": "v9-e1e12",
-   "nome": "Kumo v9 oficial (e1e12)",
+   "id": "v9-e1e13",
+   "nome": "Kumo v9 oficial (e1e13)",
    "grupo": "Kumo 3D",
    "situacao": "oficial",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e13.blend",
+   "data": "2026-12-30",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/cor_emenda/incorporacao/REGISTRO_E1E13.md",
+   "descricao": "O modelo oficial, aprovado pelo Caio em 30/12: o e1e12 com a cor da mão esquerda combinando com o braço. É o v9 que esta página mostra.",
+   "mudancas": [
+    "Mão esquerda com pintura própria",
+    "A linha entre a mão e o braço sumiu",
+    "Forma, ossos, pesos e as 44 animações, sem mudança"
+   ],
+   "testes": [
+    "Diferença média de cor na emenda: 17,7 → 2,1 (de 255)",
+    "Nenhum pixel do resto do corpo mudou",
+    "50.537 itens comparados: só as três imagens mudaram"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e13.blend"
+   ],
+   "imagem": "versoes/v9-e1e13.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/cor_emenda/1_antes_depois.jpg"
+  },
+  {
+   "id": "v9-e1e12",
+   "nome": "Kumo v9 (e1e12)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
    "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e12.blend",
    "data": "2026-12-29",
    "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/braco_espelho/incorporacao/REGISTRO_E1E12.md",
-   "descricao": "O modelo oficial, aprovado pelo Caio em 29/12: o e1e11 com a mão esquerda nova e o braço esquerdo corrigido. É o v9 que esta página mostra.",
+   "descricao": "O oficial de 29 a 30/12, guardado: o e1e11 com a mão esquerda nova e o braço esquerdo corrigido.",
    "mudancas": [
     "Mão esquerda com 3 dedos e polegar, igual à direita",
     "Braço esquerdo com o gesto do direito em Comemorar e Cair",
