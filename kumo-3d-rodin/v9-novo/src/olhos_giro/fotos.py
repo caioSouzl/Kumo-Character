@@ -10,7 +10,7 @@ for o in list(bpy.data.objects):
 s.render.engine = 'CYCLES'; s.cycles.samples = int(os.environ.get('AMOSTRAS', 12)); s.cycles.use_denoising = False; s.cycles.max_bounces = 2; s.view_settings.view_transform = 'Standard'; s.render.resolution_x = 520; s.render.resolution_y = 440; s.render.film_transparent = True
 w = s.world or bpy.data.worlds.new('w'); s.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (1, 1, 1, 1); w.node_tree.nodes['Background'].inputs[1].default_value = .75
 L = bpy.data.objects.new('sol', bpy.data.lights.new('sol', 'SUN')); L.data.energy = 1.6; L.data.angle = .3; L.rotation_euler = (math.radians(50), 0, math.radians(25)); s.collection.objects.link(L)
-cd = bpy.data.cameras.new('c'); c = bpy.data.objects.new('c', cd); s.collection.objects.link(c); s.camera = c; cd.type = 'ORTHO'; cd.ortho_scale = .98; a = math.radians(float(VI)); d = Vector((math.sin(a), -math.cos(a), .04)).normalized(); c.location = Vector((-.1, -.1, 1.47)) + d * 4; c.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler()
+cd = bpy.data.cameras.new('c'); c = bpy.data.objects.new('c', cd); s.collection.objects.link(c); s.camera = c; cd.type = 'ORTHO'; cd.ortho_scale = .98 * float(os.environ.get("ZOOM", 1)); a = math.radians(float(VI)); d = Vector((math.sin(a), -math.cos(a), .04)).normalized(); c.location = Vector(eval(os.environ.get("ALVO", "(-.1, -.1, 1.47)"))) + d * 4; c.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler()
 sys.path.insert(0, 'src/agachar/animar'); from luz import fabrica; jogo = fabrica(bpy.data.objects['Kumo'], r)                              # luz da pálpebra como no jogo
 for q in Q:
     for b in r.pose.bones: b.rotation_quaternion = (1, 0, 0, 0); b.location = (0, 0, 0); b.scale = (1, 1, 1)

@@ -9,8 +9,8 @@ for fr in range(int(a.frame_range[0]), int(a.frame_range[1]) + 1):
     for q, m in M.items(): r.pose.bones[q].matrix_basis = m
     for x, y in OLHAR:
         r.pose.bones['controle_olhar'].location = (x, y, 0); bpy.context.view_layer.update(); d = bpy.context.evaluated_depsgraph_get(); e = k.evaluated_get(d).to_mesh(); bv = BVHTree.FromPolygons([v.co for v in e.vertices], fp)
-        for ob in ('Kumo_Iris', 'Kumo_Brilho'):
-            O = bpy.data.objects[ob]; i = O.evaluated_get(d).to_mesh(); g = {n.index: n.name[-1] for n in O.vertex_groups}; w, n = 0, 0; P = np.array([v.co for v in i.vertices]); lado = np.array([g[v.groups[0].group] for v in O.data.vertices])
+        for ob in [n for n in ('Kumo_Iris', 'Kumo_Brilho', 'Kumo_Cornea') if n in bpy.data.objects]:
+            O = bpy.data.objects[ob]; i = O.evaluated_get(d).to_mesh(); g = {n.index: n.name[-1] for n in O.vertex_groups}; w, n = 0, 0; P = np.array([v.co for v in i.vertices]); lado = np.array([g[v.groups[0].group] if g[v.groups[0].group] in 'LR' else ('L' if v.co.x > -.108 else 'R') for v in O.data.vertices])
             for v, sd in zip(i.vertices, lado):
                 c = r.pose.bones['olho.' + sd].head; u = v.co - c; h = bv.ray_cast(c, u.normalized(), .5)
                 if h[0] and (f := u.length - (h[0] - c).length) > 1e-4: w = max(w, f * 1000); n += 1

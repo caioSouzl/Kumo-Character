@@ -628,3 +628,4 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Olhos que se movem (protótipo, em avaliação)
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e13_olhos_giro.blend`, md5 `4fff63289ba697e9efccb171072ebba9`.
 - **Relatório, imagem e vídeo:** `olhos_giro/OLHOS.md`.
+- **Segunda versão, depois da crítica do Codex:** `experimental/kumo_v9_O_exp_e1e13_olhos_giro_2.blend`, md5 `5c1208c54dfe2f7e180f1fe8d1bbd63b`, e a da córnea, `experimental/kumo_v9_O_exp_e1e13_olhos_giro_2_cornea.blend`, md5 `27200da2a798797b1d0f9636f30660a9`. Relatório: `olhos_giro/v2/OLHOS_2.md`.

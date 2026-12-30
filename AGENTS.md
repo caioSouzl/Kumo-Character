@@ -37,6 +37,26 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 30/12: olhos que se movem, segunda versão, em duas cópias (em avaliação)
+
+- **O que o Caio pediu:** enviou a sua crítica da primeira versão, que mantém a peça que gira e pede quatro melhorias. Incorporar **não** está autorizado.
+- **O que foi feito:** duas cópias na pasta `experimental`. `kumo_v9_O_exp_e1e13_olhos_giro_2.blend` (md5 `5c1208c54dfe2f7e180f1fe8d1bbd63b`) tem o reflexo seguindo 30%; `kumo_v9_O_exp_e1e13_olhos_giro_2_cornea.blend` (md5 `27200da2a798797b1d0f9636f30660a9`) tem a córnea transparente.
+- **Da sua crítica entrou:** borda lisa, limite por olho em 8 direções com freio nos últimos 20%, um controle por olho com opção de passar do limite, anel e reflexo iguais aos de hoje com borda suave, e a comparação com a córnea.
+- **O que o teste mostrou:** a córnea só brilha no olho virado para a luz, fura a pálpebra em até 1,3 mm e precisa de material refeito no Godot. O Claude recomenda os 30%.
+- **Erro do Claude na primeira versão:** a linha escura da pálpebra fechada ficou amarela. Está corrigido aqui, não na cópia antiga.
+- **O que não mudou:** o e1e13, o estúdio, os pesos e as curvas das animações.
+- **O que não foi testado:** a página do estúdio e o Roblox.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/v2/OLHOS_2.md`, com imagens e vídeo na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/olhos_giro/v2/`.
+
+Codex, vale a pena revisar:
+
+1. **Visual:** o corte de 60% deixa o olhar natural, ou a pupila ainda some demais para cima e para baixo?
+2. **Malha (`borda.py`):** o ajuste pode mexer em algum ponto fora da volta dos olhos?
+3. **Limites (`montar.py`):** a curva do freio e a das diagonais têm algum salto?
+4. **Conferência (`conferir.py`):** ela deixaria passar uma mudança fora dos olhos?
+5. **Números:** os do `OLHOS_2.md` batem com os de `medidas/*.json`?
+
 ### 30/12: olhos que se movem, protótipo numa cópia (em avaliação)
 
 - **O que o Caio pediu:** mover o olho por todo o globo sem mudar a pupila nem a íris, com a pontinha branca como reflexo da luz. Pediu também para chamar você, analisar e criticar, e para os dois acharem juntos a melhor solução. Incorporar **não** está autorizado.

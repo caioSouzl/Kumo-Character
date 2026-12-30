@@ -1,0 +1,110 @@
+{
+ "O_Acenar": {
+  "giro máximo [esquerdo, direito] (graus)": [
+   2.4,
+   2.4
+  ],
+  "menor parte da pupila fora da pele [esquerdo, direito] (%)": [
+   100,
+   100
+  ],
+  "pontos da íris ou do reflexo que furam a pálpebra": 0,
+  "quadros": 25
+ },
+ "O_Agachar": {
+  "giro máximo [esquerdo, direito] (graus)": [
+   6.4,
+   6.4
+  ],
+  "menor parte da pupila fora da pele [esquerdo, direito] (%)": [
+   97,
+   100
+  ],
+  "pontos da íris ou do reflexo que furam a pálpebra": 0,
+  "quadros": 25
+ },
+ "O_Agachar_2": {
+  "giro máximo [esquerdo, direito] (graus)": [
+   3.8,
+   3.8
+  ],
+  "menor parte da pupila fora da pele [esquerdo, direito] (%)": [
+   100,
+   100
+  ],
+  "pontos da íris ou do reflexo que furam a pálpebra": 0,
+  "quadros": 31
+ },
+ "O_Andar": {
+  "giro máximo [esquerdo, direito] (graus)": [
+   0.6,
+   0.6
+  ],
+  "menor parte da pupila fora da pele [esquerdo, direito] (%)": [
+   100,
+   100
+  ],
+  "pontos da íris ou do reflexo que furam a pálpebra": 0,
+  "quadros": 13
+ },
+ "O_Apontar": {
+  "giro máximo [esquerdo, direito] (graus)": [
+   6.7,
+   6.7
+  ],
+  "menor parte da pupila fora da pele [esquerdo, direito] (%)": [
+   100,
+   90
+  ],
+  "pontos da íris ou do reflexo que furam a pálpebra": 0,
+  "quadros": 19
+ },
+ "O_Correr": {
+  "giro máximo [esquerdo, direito] (graus)": [
+   0.6,
+   0.6
+  ],
+  "menor parte da pupila fora da pele [esquerdo, direito] (%)": [
+   100,
+   100
+  ],
+  "pontos da íris ou do reflexo que furam a pálpebra": 0,
+  "quadros": 9
+ },
+ "O_Duvida": {
+  "giro máximo [esquerdo, direito] (graus)": [
+   5.5,
+   5.5
+  ],
+  "menor parte da pupila fora da pele [esquerdo, direito] (%)": [
+   94,
+   100
+  ],
+  "pontos da íris ou do reflexo que furam a pálpebra": 0,
+  "quadros": 25
+ },
+ "O_Mostrar": {
+  "giro máximo [esquerdo, direito] (graus)": [
+   6.7,
+   6.7
+  ],
+  "menor parte da pupila fora da pele [esquerdo, direito] (%)": [
+   84,
+   100
+  ],
+  "pontos da íris ou do reflexo que furam a pálpebra": 0,
+  "quadros": 23
+ },
+ "O_Pensando": {
+  "giro máximo [esquerdo, direito] (graus)": [
+   8.9,
+   8.9
+  ],
+  "menor parte da pupila fora da pele [esquerdo, direito] (%)": [
+   90,
+   91
+  ],
+  "pontos da íris ou do reflexo que furam a pálpebra": 0,
+  "quadros": 31
+ }
+}

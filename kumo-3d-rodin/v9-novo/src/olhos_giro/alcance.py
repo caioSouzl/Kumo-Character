@@ -1,13 +1,15 @@
 """Até onde cada olho pode olhar, medido com os ossos da cópia. Só leitura.
-  blender -b <copia.blend> --python src/olhos_giro/alcance.py -- <pasta com pecas.npz> <saida.json>
+  blender -b <copia.blend> --python src/olhos_giro/alcance.py -- <pasta com pecas.npz, ou o v2.npz> <saida.json>
   Move controle_olhar, lê a rotação de olho.L/R e conta quanto da pupila fica à mostra: um ponto está escondido se há pele por cima dele, na linha que sai do centro do globo."""
 import bpy, sys, json, numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-D, OUT = sys.argv[sys.argv.index('--') + 1:]; z = np.load(D + '/pecas.npz'); r = bpy.data.objects['Kumo_Rig']; k = bpy.data.objects['Kumo']; SOBE = .0013
+D, OUT = sys.argv[sys.argv.index('--') + 1:]; z = np.load(D if D.endswith('.npz') else D + '/pecas.npz'); r = bpy.data.objects['Kumo_Rig']; k = bpy.data.objects['Kumo']; SOBE = .0013
 if r.animation_data: r.animation_data.action = None
 for b in r.pose.bones: b.matrix_basis.identity()
-bpy.context.view_layer.update(); e = k.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh(); bv = BVHTree.FromPolygons([v.co.copy() for v in e.vertices], [tuple(p.vertices) for p in e.polygons])
+for s in 'LR':                                                                                      # mede sem o freio da segunda versão
+    if 'controle_olho.' + s in r.pose.bones: r.pose.bones['controle_olho.' + s]['sem_limite'] = 1.
+r.update_tag(); bpy.context.view_layer.update(); e = k.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh(); bv = BVHTree.FromPolygons([v.co.copy() for v in e.vertices], [tuple(p.vertices) for p in e.polygons])
 t = np.radians(np.arange(0, 360, 6)); P = {}
 for s in 'LR':                                                                                      # pontos espalhados por igual na pupila, em repouso
     I = z[s + '_I']; rp = z[s + '_rp'][np.arange(0, 360, 6)]; a = (np.sqrt((np.arange(12) + .5) / 12)[:, None] * rp).ravel(); f = np.tile(t, 12); peso = np.tile(rp ** 2, 12); P[s] = (np.cos(a)[:, None] * I[0] + (np.sin(a) * np.cos(f))[:, None] * I[1] + (np.sin(a) * np.sin(f))[:, None] * I[2], peso / peso.sum())

@@ -74,8 +74,8 @@ Reduzir interseções não basta para aprovar uma candidata.
 | Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |
 | Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
-| Qual jeito de mover os olhos? ([protótipo](../kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/OLHOS.md)) | A peça que gira, depois da crítica do Codex |
-| O reflexo do olho fica parado, segue um pouco ou fica colado na pupila? | Seguir um pouco |
+| Os olhos que se movem vão para o oficial? ([segunda versão](../kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/v2/OLHOS_2.md)) | Sim, com a peça que gira. O Codex também recomenda manter a peça |
+| O reflexo do olho segue 30% ou vem de uma córnea transparente? | Seguir 30% |
 | O Comemorar novo entra no oficial? ([animação](../kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/ANIMACAO.md)) | Sim, se o vídeo agradar |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |
