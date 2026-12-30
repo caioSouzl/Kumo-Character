@@ -37,6 +37,15 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 30/12: a cabeça acompanha os olhos, num teste (em avaliação)
+
+- **O que o Caio pediu:** "Sim, por gentileza e traga o grok para analisar", em resposta a: quer um teste com a cabeça acompanhando os olhos? Incorporar **não** está autorizado.
+- **O que foi feito:** uma cópia do e1e14 em `experimental`, com duas ações de teste, e `cabeca.py`. O oficial e o estúdio não mudaram.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/olhar_vivo/CABECA.md`, com vídeo na mesma pasta.
+- **Grok:** foi chamado para analisar. A análise ainda não chegou.
+
+Codex, vale a pena revisar: a conta que desfaz o giro da cabeça em cada olho e o desligamento de `cabeca_estavel`.
+
 ### 30/12: olhos que se movem no oficial (e1e14) e no estúdio, com o olhar humano (aprovado)
 
 - **O que o Caio disse:** "Sim, pode salvar no oficial e atualizar no estúdio", em resposta a: aprova os olhos novos com reflexo de 30%, já com essa velocidade?

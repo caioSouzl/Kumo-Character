@@ -1,0 +1,44 @@
+{
+ "cabeça estável do rig antes do teste": 0.8,
+ "só olhos": {
+  "olho fora do alvo com tudo parado: maior e média (graus)": [
+   16.5,
+   3.5
+  ],
+  "olho fora do alvo depois de chegar: maior e média (graus)": [
+   16.5,
+   3.6
+  ],
+  "olho fora do meio: maior e média (graus)": [
+   28.8,
+   14.9
+  ]
+ },
+ "com cabeça": {
+  "olho fora do alvo com tudo parado: maior e média (graus)": [
+   1.8,
+   0.2
+  ],
+  "olho fora do alvo depois de chegar: maior e média (graus)": [
+   20.5,
+   0.5
+  ],
+  "olho fora do meio: maior e média (graus)": [
+   41.1,
+   10.5
+  ]
+ },
+ "maior giro da cabeça (graus): para o lado, para cima ou baixo": [
+  15.5,
+  11.5
+ ],
+ "cabeça pedida x obtida: maior diferença (graus)": 0.0,
+ "piscadas nos quadros": [
+  14,
+  46,
+  98,
+  122
+ ],
+ "ações antigas que mudaram": 0,
+ "ações antigas conferidas": 44
+}
