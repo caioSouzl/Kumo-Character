@@ -1,4 +1,4 @@
-"""Fotos do olhar. blender -b <copia.blend> --python src/olhos_giro/fotos.py -- <pasta> <vista> <nome:x,y,brilho> ...   x, y = controle_olhar (1 = 11 graus); brilho = quanto ele segue o olho (0 a 1)
+"""Fotos do olhar. blender -b <copia.blend> --python src/olhos_giro/fotos.py -- <pasta> <vista> <nome:x,y,brilho> ...   x, y = controle_olhar (1 = 11 graus; x positivo = direita do Kumo); brilho = quanto ele segue o olho (0 a 1)
   Num arquivo sem o olho novo, use "nome:0,0,0". Com "nome:x,y,brilho,acao,quadro", a cabeça e as pálpebras vêm da animação."""
 import bpy, sys, os, math
 from mathutils import Vector

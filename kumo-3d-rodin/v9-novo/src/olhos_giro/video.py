@@ -19,8 +19,8 @@ else:
         for f in range(FIM): im = Image.new('RGB', (1040, 440), FU); cola(im, f'{A}/q{f:03d}.png', 0, 0); cola(im, f'{B}/q{f:03d}.png', 520, 0); p.stdin.write(im.tobytes())
         p.stdin.close(); p.wait()
     else:
-        P = [sys.argv[2:4], sys.argv[4:6]]; T = ['Hoje (pintado)', 'Novo, parado', 'Olha para a esquerda dele', 'Olha para a direita dele', 'Para cima', 'Para baixo']; im = Image.new('RGB', (520 * 6, 40 + 880), FU); d = ImageDraw.Draw(im)
+        P = [sys.argv[2:4], sys.argv[4:6]]; T = ['Hoje (pintado)', 'Novo, parado', 'Olha para a direita dele', 'Olha para a esquerda dele', 'Para cima', 'Para baixo']; im = Image.new('RGB', (520 * 6, 40 + 880), FU); d = ImageDraw.Draw(im)
         for i, t in enumerate(T):
             d.text((520 * i + 260, 20), t, (28, 34, 44), fo, 'mm')
-            for j in (0, 1): cola(im, P[j][0] + '/hoje.png' if i == 0 else P[j][1] + '/' + ('meio', 'esq', 'dir', 'cima', 'baixo')[i - 1] + '.png', 520 * i, 40 + 440 * j)
+            for j in (0, 1): cola(im, P[j][0] + '/hoje.png' if i == 0 else P[j][1] + '/' + ('meio', 'dir', 'esq', 'cima', 'baixo')[i - 1] + '.png', 520 * i, 40 + 440 * j)
         im.save(sys.argv[6], quality=92)

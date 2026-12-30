@@ -10,15 +10,6 @@
    51.7
   ],
   "largura do anel (graus)": 8.1,
-  "pupila dentro da abertura em repouso (%)": 100,
-  "faixa do olhar com a pupila inteira [lados, altura] (graus)": [
-   50,
-   30
-  ],
-  "faixa com pelo menos 60% dela à mostra [lados, altura] (graus)": [
-   75,
-   70
-  ],
   "globo mais alto que a esfera, longe da borda (mm)": 5.0
  },
  "R": {
@@ -32,15 +23,6 @@
    52.6
   ],
   "largura do anel (graus)": 5.7,
-  "pupila dentro da abertura em repouso (%)": 100,
-  "faixa do olhar com a pupila inteira [lados, altura] (graus)": [
-   60,
-   40
-  ],
-  "faixa com pelo menos 60% dela à mostra [lados, altura] (graus)": [
-   80,
-   75
-  ],
   "globo mais alto que a esfera, longe da borda (mm)": 5.9
  },
  "pontos do globo abaixados": 106,

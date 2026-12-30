@@ -6,7 +6,7 @@
 
 ![Hoje e novo](1_olhar.jpg)
 
-O vídeo `olhar.mp4` mostra a frente e o lado esquerdo: esquerda, direita, cima, baixo e uma piscada.
+O vídeo `olhar.mp4` mostra a frente e o lado esquerdo: direita, esquerda, cima, baixo e uma piscada. Esquerda e direita são sempre as do Kumo.
 
 ## Como é hoje
 
@@ -30,16 +30,30 @@ O vídeo `olhar.mp4` mostra a frente e o lado esquerdo: esquerda, direita, cima,
 |---|---|
 | Mudança na forma da íris ao girar | 0,0005 mm |
 | Íris ou reflexo furando a pálpebra na piscada (15 olhares, 7 quadros) | 0 pontos |
-| Olhar com a pupila inteira à mostra, de um extremo ao outro | esquerdo: 50° de lado e 30° de altura; direito: 60° e 40° |
-| Olhar com pelo menos 60% da pupila à mostra | esquerdo: 75° e 70°; direito: 80° e 75° |
+| Pupila à mostra com o Kumo parado | esquerdo: 95%; direito: 100% |
 | Pixels pintados na textura do Kumo, só nos olhos | 58.022 |
+
+**Quanto cada olho gira antes de esconder a pupila** (medido com os ossos; o controle vai até 44°):
+
+| Olho | Direção | 60% à mostra | 30% à mostra |
+|---|---|---|---|
+| Esquerdo | Para o nariz | 9° | 18° |
+| Esquerdo | Para fora | 44° ou mais | 44° ou mais |
+| Esquerdo | Cima / baixo | 24° / 27° | 39° / 42° |
+| Direito | Para o nariz | 13° | 23° |
+| Direito | Para fora | 44° ou mais | 44° ou mais |
+| Direito | Cima / baixo | 28° / 30° | 42° / 44° ou mais |
+
+As diagonais estão em `medidas/alcance.json`. A pupila já fica perto do nariz com o Kumo parado, e por isso some rápido para esse lado.
+
+**Correção (30/12):** a primeira versão trazia faixas calculadas por uma conta aproximada, e não pelo osso. O Codex apontou o erro. Na mesma revisão, o Claude viu que a imagem trazia esquerda e direita trocadas. Os dois foram corrigidos; o modelo não mudou.
 
 Contra o e1e13, mudam as três imagens, os quatro ossos do olhar, o limite de dois deles e 106 pontos do globo. Entram as duas peças, quatro imagens da íris e dois ossos do reflexo. Pesos, animações e os outros pontos são iguais.
 
 ## O que ainda incomoda
 
-- **Borda facetada:** perto da pele, o recorte da pupila mostra as quinas da malha.
-- **Os dois olhos giram o mesmo ângulo.** Olhando muito para um lado, a pupila de um deles quase some.
+- **Borda facetada:** perto da pele, o recorte da pupila mostra as quinas da malha. No olho esquerdo parado, até 5 mm de malha cobrem 5% da pupila.
+- **Os dois olhos giram o mesmo ângulo.** Olhando muito para um lado, a pupila de um deles quase some. A tabela acima serve de base para limites separados.
 - **Reflexo parado:** quando a pupila se afasta, ele fica sobre a parte clara.
 - **Kumo parado muda um pouco:** o contorno da íris perto do nariz ficou mais visível.
 - **Não testado:** Godot, a página do estúdio, as 9 animações com olhar e a distância mínima entre a íris (1,3 mm acima do globo) e o globo vista de longe.
@@ -55,5 +69,5 @@ Contra o e1e13, mudam as três imagens, os quatro ossos do olhar, o limite de do
 
 ## Arquivos
 
-- Números em `medidas/`: `globos.json`, `olhos.json`, `piscada.json` e `conferencia.json`.
-- Scripts em `kumo-3d-rodin/v9-novo/src/olhos_giro/`: `desenrolar.py`, `pintar.py`, `montar.py`, `medir.py`, `fotos.py` e `video.py`.
+- Números em `medidas/`: `globos.json`, `olhos.json`, `alcance.json`, `piscada.json` e `conferencia.json`.
+- Scripts em `kumo-3d-rodin/v9-novo/src/olhos_giro/`: `desenrolar.py`, `pintar.py`, `montar.py`, `medir.py`, `alcance.py`, `fotos.py` e `video.py`.

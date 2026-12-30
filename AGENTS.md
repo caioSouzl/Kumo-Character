@@ -45,6 +45,7 @@ O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avali
 - **O que não foi testado:** Godot, a página do estúdio e as 9 animações que já têm olhar gravado.
 - **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/OLHOS.md`, com imagem e vídeo na mesma pasta e números em `medidas/`.
 - **Scripts:** `kumo-3d-rodin/v9-novo/src/olhos_giro/`.
+- **Correção no mesmo dia:** você apontou que o alcance do olhar não vinha do osso. Procede: agora ele é medido no `alcance.py`, por olho e por direção. A imagem também trazia esquerda e direita trocadas. O modelo não mudou.
 
 Codex, aqui a sua opinião vale mais que a conferência:
 
