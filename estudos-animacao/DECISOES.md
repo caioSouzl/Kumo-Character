@@ -76,6 +76,7 @@ Reduzir interseções não basta para aprovar uma candidata.
 | Usar o método do aceno em outra animação? | Sim, em Comemorar, Cair e O_Pensando, uma de cada vez e com vídeo antes de salvar |
 | Os olhos que se movem vão para o oficial? ([segunda versão](../kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/v2/OLHOS_2.md)) | Sim, com a peça que gira. O Codex também recomenda manter a peça |
 | O reflexo do olho segue 30% ou vem de uma córnea transparente? | Seguir 30% |
+| O olhar passa a ter velocidade humana, automática? ([teste](../kumo-3d-rodin/v9-novo/V9-O/correcao/olhar_vivo/OLHAR.md)) | Sim. Depois, a cabeça acompanhar os olhos |
 | O Comemorar novo entra no oficial? ([animação](../kumo-3d-rodin/v9-novo/V9-O/correcao/comemorar/ANIMACAO.md)) | Sim, se o vídeo agradar |
 | O jeito dele (manual, seção 5) | Aprovar os quatro itens como ponto de partida |
 | Ver as poses antes da animação completa | Sim, sempre |

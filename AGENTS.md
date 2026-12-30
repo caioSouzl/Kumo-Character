@@ -37,6 +37,23 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 30/12: olhar com velocidade humana (em avaliação)
+
+- **O que o Caio pediu:** desenvolver a velocidade do olhar, mais próxima da humana, para não gastar tanto tempo nas animações. Incorporar **não** está autorizado. Ele ainda não respondeu se os olhos da segunda versão vão para o oficial.
+- **O que foi feito:** código novo, sem modelo novo. `olhar.py` grava no Blender o salto do olho a partir de "quadro e para onde"; `olhar.gd` faz o mesmo no jogo, com piscada, olhadinhas, limite por olho e reflexo.
+- **Regra:** duração de 21 ms + 2,2 ms por grau.
+- **O que não mudou:** todos os `.blend`, o estúdio e as animações.
+- **O que foi testado:** Godot contra Blender (até 0,056°) e a gravação no Blender numa cópia só na memória.
+- **O que não foi feito:** a cabeça não acompanha o olhar.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/olhar_vivo/OLHAR.md`, com vídeo na mesma pasta.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/olhar_vivo/`.
+
+Codex, vale a pena revisar:
+
+1. **Contas (`olhar.gd` contra `montar.py`):** o limite e o freio são os mesmos em qualquer direção?
+2. **Alvo (`olhar_para`):** há erro de lado ou de sinal com a cabeça virada?
+3. **Jogo:** o nó atrapalha a animação da pálpebra ou a troca entre animações?
+
 ### 30/12: olhos que se movem, segunda versão, em duas cópias (em avaliação)
 
 - **O que o Caio pediu:** enviou a sua crítica da primeira versão, que mantém a peça que gira e pede quatro melhorias. Incorporar **não** está autorizado.

@@ -1,0 +1,104 @@
+{
+ "quadros por segundo": 24,
+ "movimentos de 1 grau ou mais: menor e maior": {
+  "graus": [
+   1.0,
+   8.9
+  ],
+  "quadros": [
+   3,
+   18
+  ],
+  "pico (graus/s)": [
+   5,
+   64
+  ]
+ },
+ "ações": {
+  "O_Acenar": [],
+  "O_Agachar": [
+   {
+    "graus": 5.5,
+    "quadros": 18,
+    "pico (graus/s)": 28
+   },
+   {
+    "graus": 5.5,
+    "quadros": 13,
+    "pico (graus/s)": 25
+   }
+  ],
+  "O_Agachar_2": [
+   {
+    "graus": 3.6,
+    "quadros": 8,
+    "pico (graus/s)": 27
+   },
+   {
+    "graus": 3.7,
+    "quadros": 10,
+    "pico (graus/s)": 13
+   },
+   {
+    "graus": 1.1,
+    "quadros": 4,
+    "pico (graus/s)": 9
+   },
+   {
+    "graus": 1.0,
+    "quadros": 6,
+    "pico (graus/s)": 5
+   }
+  ],
+  "O_Andar": [],
+  "O_Apontar": [
+   {
+    "graus": 6.1,
+    "quadros": 16,
+    "pico (graus/s)": 45
+   }
+  ],
+  "O_Correr": [],
+  "O_Duvida": [
+   {
+    "graus": 5.1,
+    "quadros": 17,
+    "pico (graus/s)": 27
+   },
+   {
+    "graus": 4.9,
+    "quadros": 10,
+    "pico (graus/s)": 18
+   }
+  ],
+  "O_Mostrar": [
+   {
+    "graus": 6.6,
+    "quadros": 6,
+    "pico (graus/s)": 38
+   },
+   {
+    "graus": 6.6,
+    "quadros": 6,
+    "pico (graus/s)": 38
+   }
+  ],
+  "O_Pensando": [
+   {
+    "graus": 8.9,
+    "quadros": 16,
+    "pico (graus/s)": 34
+   },
+   {
+    "graus": 5.5,
+    "quadros": 3,
+    "pico (graus/s)": 64
+   },
+   {
+    "graus": 5.5,
+    "quadros": 3,
+    "pico (graus/s)": 64
+   }
+  ]
+ }
+}
