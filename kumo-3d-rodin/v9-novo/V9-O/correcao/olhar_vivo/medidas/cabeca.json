@@ -5,9 +5,14 @@
    16.5,
    3.5
   ],
-  "olho fora do alvo depois de chegar: maior e média (graus)": [
+  "olho fora do alvo depois de chegar, com a cabeça ainda girando: maior e média (graus)": [
    16.5,
-   3.6
+   3.8
+  ],
+  "quadros: depois de chegar, cabeça girando, tudo parado": [
+   150,
+   38,
+   110
   ],
   "olho fora do meio: maior e média (graus)": [
    28.8,
@@ -19,9 +24,14 @@
    1.8,
    0.2
   ],
-  "olho fora do alvo depois de chegar: maior e média (graus)": [
+  "olho fora do alvo depois de chegar, com a cabeça ainda girando: maior e média (graus)": [
    20.5,
-   0.5
+   1.5
+  ],
+  "quadros: depois de chegar, cabeça girando, tudo parado": [
+   150,
+   38,
+   110
   ],
   "olho fora do meio: maior e média (graus)": [
    41.1,

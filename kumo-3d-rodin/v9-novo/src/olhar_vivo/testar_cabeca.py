@@ -12,8 +12,9 @@ A, _ = olhar.gravar(r, 'Olhar_so_olhos', M, FIM); B, pisc = cabeca.gravar(r, 'Ol
 G, _ = olhar.trajeto(M, FIM, 24); H = cabeca.trajeto_cabeca(M, FIM, 24); E = {k: r.data.bones['olho.' + k].matrix_local.to_3x3() for k in 'LR'}
 assentado = [f for f in range(FIM + 1) if all(math.dist(G[f], G[g]) < 1e-3 for g in range(max(0, f - 2), f + 1))]      # o olho já chegou
 parado = [f for f in assentado if all(math.dist(H[f], H[g]) < .2 for g in range(max(0, f - 2), f + 1))]                     # olho e cabeça já pararam
+indo = [f for f in assentado if f and math.dist(H[f], H[f - 1]) > .05]                                                        # olho chegou e a cabeça ainda gira
 def medir(a):
-    r.animation_data.action = a; r.animation_data.action_slot = a.slots[0]; erro, fora, cab, fim_ = [], [], [], []
+    r.animation_data.action = a; r.animation_data.action_slot = a.slots[0]; erro, fora, cab, fim_, meio = [], [], [], [], []
     for f in range(FIM + 1):
         s.frame_set(f); h = r.pose.bones['head']; q = (h.matrix.to_quaternion() @ h.bone.matrix_local.to_quaternion().inverted()); frente = q @ Vector((0, -1, 0))
         cab.append((math.degrees(math.atan2(-frente.x, -frente.y)), math.degrees(math.asin(max(-1, min(1, frente.z))))))
@@ -22,8 +23,9 @@ def medir(a):
             alvo = (E[k] @ Vector((olhar.T11 * G[f][0], 1, olhar.T11 * G[f][1]))).normalized()
             if f in assentado: erro.append(math.degrees(d.angle(alvo)))
             if f in parado: fim_.append(math.degrees(d.angle(alvo)))
+            if f in indo: meio.append(math.degrees(d.angle(alvo)))
             fora.append(math.degrees(d.angle((q @ (E[k] @ Vector((0, 1, 0)))).normalized())))                        # quanto o olho está fora do meio
-    return {'olho fora do alvo com tudo parado: maior e média (graus)': [round(max(fim_), 1), round(sum(fim_) / len(fim_), 1)], 'olho fora do alvo depois de chegar: maior e média (graus)': [round(max(erro), 1), round(sum(erro) / len(erro), 1)], 'olho fora do meio: maior e média (graus)': [round(max(fora), 1), round(sum(fora) / len(fora), 1)]}, cab
+    return {'olho fora do alvo com tudo parado: maior e média (graus)': [round(max(fim_), 1), round(sum(fim_) / len(fim_), 1)], 'olho fora do alvo depois de chegar, com a cabeça ainda girando: maior e média (graus)': [round(max(meio), 1), round(sum(meio) / len(meio), 1)], 'quadros: depois de chegar, cabeça girando, tudo parado': [len(assentado), len(indo), len(parado)], 'olho fora do meio: maior e média (graus)': [round(max(fora), 1), round(sum(fora) / len(fora), 1)]}, cab
 ra, _ = medir(A); rb, cab = medir(B)
 ped = max(max(abs(c[0] - h[0]), abs(c[1] - h[1])) for c, h in zip(cab, H))
 r.animation_data.action = None

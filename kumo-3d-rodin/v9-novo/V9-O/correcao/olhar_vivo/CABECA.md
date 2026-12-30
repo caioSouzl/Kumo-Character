@@ -26,9 +26,10 @@ Os estudos com medida clara são em macacos, onde a cabeça quase não ajuda aba
 | Quanto o olhar erra o alvo | Só os olhos | Com a cabeça |
 |---|---|---|
 | Com tudo parado: média / maior | 3,5° / 16,5° | 0,2° / 1,8° |
-| Depois que o olho chega, cabeça ainda indo: média / maior | 3,6° / 16,5° | 0,5° / 20,5° |
+| Depois que o olho chega, só nos 38 quadros com a cabeça ainda girando: média / maior | 3,8° / 16,5° | 1,5° / 20,5° |
 | Olho fora do meio: média / maior | 14,9° / 28,8° | 10,5° / 41,1° |
 
+- Corrigido depois da revisão do Codex: a linha da cabeça girando misturava quadros com a cabeça parada e mostrava 0,5°.
 - A cabeça gira no máximo 15,5° para o lado e 11,5° para cima neste teste.
 - As 44 animações antigas não mudaram.
 
