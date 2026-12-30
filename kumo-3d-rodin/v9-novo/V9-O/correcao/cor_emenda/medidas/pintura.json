@@ -1,0 +1,40 @@
+{
+ "alcance (mm)": 20.0,
+ "faces da mão com pintura própria": 407,
+ "pedaços": 4,
+ "andam (pixels) [direita, baixo]": [
+  [
+   -776,
+   170
+  ],
+  [
+   1710,
+   754
+  ],
+  [
+   35,
+   1911
+  ],
+  [
+   44,
+   77
+  ]
+ ],
+ "pixels escritos (cópia e folga)": 71092,
+ "pixels da cópia com mais de 8 de mudança de cor (de 255)": 6516,
+ "pixels da cópia": 48152,
+ "emenda antes": {
+  "arestas": 33,
+  "comprimento (mm)": 856,
+  "salto médio de cor (0 a 255)": 17.7,
+  "salto na pior aresta, média dela": 49.9,
+  "mm de emenda com salto acima de 10": 528
+ },
+ "emenda depois": {
+  "arestas": 33,
+  "comprimento (mm)": 856,
+  "salto médio de cor (0 a 255)": 2.1,
+  "salto na pior aresta, média dela": 7.8,
+  "mm de emenda com salto acima de 10": 0
+ }
+}

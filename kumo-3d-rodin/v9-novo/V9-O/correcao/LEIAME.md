@@ -620,3 +620,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_tres_braco.blend`, md5 `ce9a97271215d00563063fc59b770e76`.
 - **Relatório, imagem e vídeo:** `braco_espelho/BRACO.md`.
 - **Entrou no oficial:** `kumo_v9_O_corrigido_e1e12.blend`, idêntico à cópia. Registro: `braco_espelho/incorporacao/REGISTRO_E1E12.md`.
+
+## Cor da emenda na mão esquerda (em avaliação)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e12_cor_mao.blend`, md5 `2576ec09f8ea9a7f8c27df78012a42f7`. É o e1e12 com pintura própria na mão esquerda.
+- **Relatório e imagem:** `cor_emenda/COR.md`.

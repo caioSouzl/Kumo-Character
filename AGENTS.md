@@ -36,6 +36,22 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 30/12: cor da emenda na mão esquerda, numa cópia, e controle "Abrir" no estúdio (em avaliação)
+
+- **O que o Caio autorizou:** respondeu "Ok pode dar continuidade" à pergunta sobre acertar a cor da emenda numa cópia do e1e12 e corrigir o controle "Abrir" da mão direita no estúdio. Incorporar a cor **não** está autorizado.
+- **O que foi feito no modelo:** a cópia `kumo_v9_O_exp_e1e12_cor_mao.blend` (na pasta `experimental`, md5 `2576ec09f8ea9a7f8c27df78012a42f7`). A mão esquerda ganhou pintura própria, num espaço livre da textura, e a cor dela vira a do braço na emenda.
+- **O que melhora:** a diferença média de cor na emenda vai de 17,7 para 2,1 (de 255).
+- **O que não mudou:** o e1e12, a forma, os ossos, os pesos, as animações e todo pixel usado pelo resto do corpo.
+- **O que foi feito no estúdio:** no v9, "Abrir" agora afasta os dedos das duas mãos igual. O modelo mostrado continua o e1e12, com a cor antiga. O v8 tem o mesmo defeito e não foi mexido.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/cor_emenda/COR.md`, com imagem na mesma pasta e números em `medidas/`.
+- **Scripts:** `kumo-3d-rodin/v9-novo/src/cor_emenda/`.
+
+Codex, vale a pena revisar:
+
+1. **Espaço livre (`pintura.py`):** a cópia da pintura pode encostar em pixels de outra parte do corpo?
+2. **Conferência (`conferir.py`):** ela deixaria passar uma mudança fora da mão esquerda?
+3. **Números:** os do `COR.md` batem com os de `medidas/*.json`?
+
 ### 29/12: mão esquerda nova e braço corrigido no oficial (e1e12) e estúdio atualizado (aprovado)
 
 - **O que o Caio respondeu,** depois de receber o vídeo do braço: "Sim, pode salvar no oficial e atualizar no estúdio". A cor da emenda da mão ficou para depois.

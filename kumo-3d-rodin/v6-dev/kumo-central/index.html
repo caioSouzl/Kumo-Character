@@ -1589,14 +1589,14 @@ ${fila}`;
   // mãos: valores guardados por mão e reaplicados juntos
   const HAND = { L: { fechar: 0, d1: 0, d2: 0, d3: 0, pol: 0, abrir: 0 }, R: { fechar: 0, d1: 0, d2: 0, d3: 0, pol: 0, abrir: 0 } };
   function applyHand(sd) {
-    const h = HAND[sd], has = (n) => bones[n];
+    const h = HAND[sd], has = (n) => bones[n], lado = MODELO === 'v9' && sd === 'R' ? -1 : 1;   // 30/12: no v9 os dedos da direita são o espelho dos da esquerda; o v8 fica como era
     for (const n of order.filter((n) => isFinger(n) && n.endsWith('.' + sd))) bones[n].quaternion.copy(rest[n]);
     const curl = (k) => Math.min(95, h.fechar * 0.7 + h['d' + k]) - h.abrir * 10;
     if (has(`metacarpo.${sd}`)) addLocal(`metacarpo.${sd}`, 'X', h.fechar * 0.2);
     for (const k of [1, 2, 3]) for (const j of [1, 2]) if (has(`dedo${k}_${j}.${sd}`)) addLocal(`dedo${k}_${j}.${sd}`, 'X', curl(k));
-    if (has(`dedo1_1.${sd}`)) addLocal(`dedo1_1.${sd}`, 'Z', h.abrir * 15);
-    if (has(`dedo3_1.${sd}`)) addLocal(`dedo3_1.${sd}`, 'Z', -h.abrir * 15);
-    if (has(`polegar_1.${sd}`)) { addLocal(`polegar_1.${sd}`, 'Z', h.abrir * 20); addLocal(`polegar_1.${sd}`, 'X', h.pol * 0.8 - h.abrir * 10); }
+    if (has(`dedo1_1.${sd}`)) addLocal(`dedo1_1.${sd}`, 'Z', lado * h.abrir * 15);
+    if (has(`dedo3_1.${sd}`)) addLocal(`dedo3_1.${sd}`, 'Z', -lado * h.abrir * 15);
+    if (has(`polegar_1.${sd}`)) { addLocal(`polegar_1.${sd}`, 'Z', lado * h.abrir * 20); addLocal(`polegar_1.${sd}`, 'X', h.pol * 0.8 - h.abrir * 10); }
     if (has(`polegar_2.${sd}`)) addLocal(`polegar_2.${sd}`, 'X', h.pol - h.abrir * 10);
     updateMorphs(); syncSliders();
   }

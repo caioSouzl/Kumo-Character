@@ -1,0 +1,11 @@
+{
+ "o que e": "aba Maos da Central, v9, regua Abrir em 100%: distancia entre os dedos (mm)",
+ "repouso, nas duas maos": {"dedo 1 a dedo 3": 105.8, "polegar a dedo 1": 93.5},
+ "esquerda aberta": {"dedo 1 a dedo 3": 137.1, "polegar a dedo 1": 130.2},
+ "direita aberta, antes": {"dedo 1 a dedo 3": 67.0, "polegar a dedo 1": 143.8},
+ "direita aberta, depois": {"dedo 1 a dedo 3": 137.1, "polegar a dedo 1": 130.2},
+ "pagina contra o Blender, pior diferenca (mm)": 0.012,
+ "botoes de animacao que tocam": "44 de 44",
+ "v8 antes e depois, em todas as poses prontas": "igual",
+ "erros no console": 0
+}

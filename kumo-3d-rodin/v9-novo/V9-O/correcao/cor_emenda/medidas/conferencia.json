@@ -1,0 +1,34 @@
+{
+ "geral (src/mao_integrada/conferir.py)": {
+  "itens comparados": 50537,
+  "mudaram": [
+   "imagem texture_diffuse",
+   "imagem texture_metallic-texture_roughness",
+   "imagem texture_normal"
+  ],
+  "sumiram": [],
+  "novos": {}
+ },
+ "corpo inteiro, com a mão, igual": {
+  "pontos": true,
+  "luz (normais)": true,
+  "faces": true,
+  "pesos": true,
+  "formas": true
+ },
+ "cantos com outro lugar na textura [mudaram, fora da mão esquerda]": [
+  1221,
+  0
+ ],
+ "pixels usados pelo resto do corpo (com 2 de folga)": 2850066,
+ "desses, quantos mudaram": {
+  "texture_diffuse": 0,
+  "texture_metallic-texture_roughness": 0,
+  "texture_normal": 0
+ },
+ "pixels que mudaram ao todo": {
+  "texture_diffuse": 70953,
+  "texture_metallic-texture_roughness": 69646,
+  "texture_normal": 52865
+ }
+}
