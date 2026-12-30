@@ -54,6 +54,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | Trabalhar nos olhos: a pupila e a íris se movem por todo o globo sem mudar de forma, e a pontinha branca é o reflexo da luz. O Codex é chamado para criticar e ajudar a achar a solução | 30/12 |
 | Os olhos que se movem, com reflexo seguindo 30% e olhar na velocidade humana, estão **aprovados**: o oficial é o `kumo_v9_O_corrigido_e1e14.blend`, com o e1e13 guardado, e o estúdio foi atualizado ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/incorporacao/REGISTRO_E1E14.md)) | 30/12 |
 | A cabeça acompanha os olhos, do jeito do [teste](../kumo-3d-rodin/v9-novo/V9-O/correcao/olhar_vivo/CABECA.md), e vai para o estúdio | 30/12 |
+| O contorno de desenho e a troca de cor ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/estilo/ESTILO.md)) vão para o estúdio, como botões que começam desligados | 30/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
@@ -72,7 +73,6 @@ Reduzir interseções não basta para aprovar uma candidata.
 
 | Pergunta | Minha recomendação |
 |---|---|
-| O contorno de desenho e a troca de cor, testados [numa cópia do v9](../kumo-3d-rodin/v9-novo/V9-O/correcao/estilo/ESTILO.md), vão para o estúdio? | Sim, se as imagens agradarem, como botões que começam desligados |
 | Joelho acima de 22 cm no agachar: pede calcanhar erguido ou canela mais comprida | Só se a altura de hoje não agradar |
 | Qual agachar, enquanto o joelho não muda? Na perna de hoje cabem o Leve, com 5 cm, e o Médio A, com 12 ([poses](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/AGACHAR.md)), além dos [pés mais abertos](../kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/abertura/ABERTURA.md), que ficaram de lado a pedido dele | Esperar o joelho novo |
 | Regra visual do agachar, da orientação que o Caio enviou: ele fica mais baixinho, sem parecer que cai para a frente | Adotar |

@@ -314,6 +314,12 @@ button:disabled { opacity: 0.45; cursor: default; }
     </div>
 
     <div class="pane" data-pane="pose">
+      <div class="group so-v9">
+        <div class="group-label">Visual</div>
+        <div class="chips"><button class="chip" id="csContorno" aria-pressed="false">Contorno de desenho</button></div>
+        <div class="chips" id="csCores" aria-label="Cor da pele"><button class="chip" data-cor="verde" aria-pressed="true">Verde</button><button class="chip" data-cor="cibernetico" aria-pressed="false">Cibernético</button><button class="chip" data-cor="vulcanico" aria-pressed="false">Vulcânico</button><button class="chip" data-cor="fantasma" aria-pressed="false">Fantasma</button><button class="chip" data-cor="cristal" aria-pressed="false">Cristal</button></div>
+        <p class="hint" id="csAviso" hidden>Não consegui carregar o contorno e a troca de cor. Recarregue a página.</p>
+      </div>
       <p class="hint">Toque numa articulação aqui embaixo (ou num ponto âmbar sobre o Kumo) e ajuste o ângulo: arraste a régua, digite o número ou use os passos de 1° e 5°. Um dedo gira a câmera, dois dedos aproximam.</p>
       <div class="row"><button id="undo" disabled>↶ Desfazer</button><button id="redo" disabled>↷ Refazer</button><button id="resetAll">Zerar tudo</button></div>
       <div class="group">
@@ -2060,6 +2066,130 @@ ${fila}`;
     const b = botoes.find((x) => x.tecla === k); if (b) usarBotao(b);
   });
 
+  // ---------- v9: contorno de desenho e troca de cor (aprovado em 30/12; contas de v9-novo/src/estilo, dados de exportar_estilo.py).
+  // São camadas por cima do modelo, feitas no primeiro uso: com os botões desligados, o Kumo é o de sempre.
+  const ESTILO = { contorno: false, cor: 'verde', desce: false, t: -1, dados: null, pedido: null };
+  const PALETAS = { cibernetico: [[0, .1, .32], [0, .62, .95], [.35, .95, 1], [.78, .95, 1]], vulcanico: [[.42, .03, .02], [.95, .22, .04], [1, .72, .1], [1, .84, .52]],
+    fantasma: [[.16, .03, .32], [.55, .12, .85], [1, .28, .78], [.93, .8, 1]], cristal: [[.22, .42, .66], [.58, .84, 1], [.95, .98, 1], [1, 1, 1]] };      // escuro, médio, manchas, barriga (linear)
+  const CS_U = { csP: { value: 0 }, csAt: { value: 0 }, csAg: { value: 0 }, csDark: { value: new THREE.Vector3() }, csMid: { value: new THREE.Vector3() }, csAccent: { value: new THREE.Vector3() }, csBelly: { value: new THREE.Vector3() } };
+  const CS_VERT = 'attribute vec4 csA; attribute float csOlho; varying vec4 vCs; varying float vOlho;\n';
+  const CS_FRAG = `uniform float csP, csAt, csAg, csModoOlho; uniform vec3 csDark, csMid, csAccent, csBelly; varying vec4 vCs; varying float vOlho;
+vec3 csBrilho = vec3(0.0);
+float csMr(float v, float a, float b) { return clamp((v - a) / (b - a), 0.0, 1.0); }
+float csSm(float v, float a, float b) { float t = csMr(v, a, b); return t * t * (3.0 - 2.0 * t); }
+vec3 csHsv(vec3 c) { float mx = max(c.r, max(c.g, c.b)), mn = min(c.r, min(c.g, c.b)), d = mx - mn, h = 0.0;
+  if (d > 0.0) { h = mx == c.r ? (c.g - c.b) / d : mx == c.g ? 2.0 + (c.b - c.r) / d : 4.0 + (c.r - c.g) / d; h = fract(h / 6.0); }
+  return vec3(h, mx > 0.0 ? d / mx : 0.0, mx); }
+vec3 csTroca(vec3 base) {
+  vec3 hsv = csHsv(base); float H = hsv.x, S = hsv.y, V = hsv.z, cab = step(0.5, vOlho);
+  float belly = csMr(H, .17, .14) * csMr(V, .45, .65) * (1.0 - cab);
+  vec3 target = mix(mix(csDark, csMid, csMr(V, .15, .65)), csAccent, csSm(H, .29, .25)); target = mix(target, csBelly, belly);
+  float eye = cab * csMr(H, .19, .16) * csMr(S, .30, .45) * csMr(V, .04, .09) * csModoOlho;
+  target = mix(target, mix(csMid, csAccent, csMr(V, .5, 1.0) * .6), eye);
+  const float W = .18, FM = .9; float front = csP * (W + 1.0);
+  float df = vCs.z + (vCs.w - .5) * .5 * W, dv = vCs.x + (vCs.y - .5) * .08, d = dv * (1.0 - FM) + df * FM;
+  float local = csSm(front - d, 0.0, W * (1.0 - FM * .7)), bell = local * (1.0 - local) * 4.0;
+  float skin = csMr(H, .13, .16) * csMr(H, .58, .52) * (1.0 - belly);
+  skin *= 1.0 - cab * csMr(H, .19, .16); skin = max(skin, eye);
+  vec3 cor = mix(base, target, local * skin); cor = mix(cor, vec3(.62, .30, 1.0), bell * .45 * skin);
+  vec3 energia = vec3(.15, 1.0, 1.0); float x = (front - dv) / (W * .18), faixa = exp(-x * x) * csMr(csP, 0.0, .03) * skin;
+  csBrilho = energia * faixa * .8 + mix(energia, target, .45) * bell * .9 * skin;
+  csBrilho += energia * csMr(vCs.z, .12, 0.0) * step(.72, vCs.w) * csAt * .9;
+  csBrilho += csAccent * step(.93, vCs.w) * local * csAg;
+  return cor; }
+`;
+  function csPerto(tab, passo) {            // vizinho mais próximo, com os pontos separados em caixas de 1 cm
+    const g = new Map(), k = (x, y, z) => x + ',' + y + ',' + z, n = tab.length / passo;
+    for (let i = 0; i < n; i++) { const c = k(Math.floor(tab[i * passo] * 100), Math.floor(tab[i * passo + 1] * 100), Math.floor(tab[i * passo + 2] * 100)); if (!g.has(c)) g.set(c, []); g.get(c).push(i); }
+    return (x, y, z) => { let m = 1e9, q = 0;
+      for (let a = -1; a < 2; a++) for (let b = -1; b < 2; b++) for (let c = -1; c < 2; c++) for (const i of g.get(k(Math.floor(x * 100) + a, Math.floor(y * 100) + b, Math.floor(z * 100) + c)) || []) {
+        const d = (tab[i * passo] - x) ** 2 + (tab[i * passo + 1] - y) ** 2 + (tab[i * passo + 2] - z) ** 2; if (d < m) { m = d; q = i; } }
+      return [q * passo, Math.sqrt(m)]; };
+  }
+  function csCamada(o, geo, mat) {          // malha irmã, no mesmo esqueleto e com as mesmas formas; não entra em `meshes` nem responde a toque
+    const c = new THREE.SkinnedMesh(geo, mat); c.bind(o.skeleton, o.bindMatrix); c.position.copy(o.position); c.quaternion.copy(o.quaternion); c.scale.copy(o.scale);
+    if (o.morphTargetInfluences) { c.morphTargetInfluences = o.morphTargetInfluences; c.morphTargetDictionary = o.morphTargetDictionary; }
+    c.frustumCulled = false; c.renderOrder = o.renderOrder; c.visible = false; c.raycast = () => {}; o.parent.add(c); return c;
+  }
+  function csContornoDe(o, V, pertoV) {
+    const geo = o.geometry.clone(), P = geo.attributes.position, idx = geo.index, soma = new Map(), chave = (i) => Math.round(P.getX(i) * 1e4) + ',' + Math.round(P.getY(i) * 1e4) + ',' + Math.round(P.getZ(i) * 1e4);
+    const a = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()], n = new THREE.Vector3(), e1 = new THREE.Vector3(), e2 = new THREE.Vector3(), total = idx ? idx.count : P.count;
+    for (let t = 0; t < total; t += 3) {      // normal de cada ponto: média das faces em volta, pesada pelo ângulo (como o Solidify)
+      const I = [0, 1, 2].map((j) => idx ? idx.getX(t + j) : t + j); I.forEach((i, j) => a[j].fromBufferAttribute(P, i));
+      n.crossVectors(e1.subVectors(a[1], a[0]), e2.subVectors(a[2], a[0])).normalize();
+      I.forEach((i, j) => { const w = e1.subVectors(a[(j + 1) % 3], a[j]).angleTo(e2.subVectors(a[(j + 2) % 3], a[j])), c = chave(i); if (!soma.has(c)) soma.set(c, new THREE.Vector3()); soma.get(c).addScaledVector(n, w || 0); });
+    }
+    const N = new Float32Array(P.count * 3), E = new Float32Array(P.count);
+    for (let i = 0; i < P.count; i++) { const v = soma.get(chave(i)); if (v) v.clone().normalize().toArray(N, i * 3); E[i] = V[pertoV(P.getX(i), P.getY(i), P.getZ(i))[0] + 5]; }
+    geo.setAttribute('csN', new THREE.BufferAttribute(N, 3)); geo.setAttribute('csE', new THREE.BufferAttribute(E, 1));
+    const mat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0x5b3a2e).convertSRGBToLinear(), side: THREE.BackSide });
+    mat.onBeforeCompile = (sh) => { sh.vertexShader = 'attribute vec3 csN; attribute float csE;\n' + sh.vertexShader.replace('#include <morphtarget_vertex>', '#include <morphtarget_vertex>\n  transformed += csN * csE * 0.007;'); };
+    mat.customProgramCacheKey = () => 'csContorno';
+    return csCamada(o, geo, mat);
+  }
+  function csCorDe(o, D, pertoV, pertoT) {
+    const geo = o.geometry.toNonIndexed(), P = geo.attributes.position, A = new Float32Array(P.count * 4), olho = new Float32Array(P.count), iris = o.userData.nome === 'Kumo_Iris';
+    let longe = 0;
+    for (let i = 0; i < P.count; i += 3) {
+      let tri = null;
+      if (!iris) { const q = [0, 0, 0]; for (let j = 0; j < 3; j++) { q[0] += P.getX(i + j) / 3; q[1] += P.getY(i + j) / 3; q[2] += P.getZ(i + j) / 3; } const [k, d] = pertoT(q[0], q[1], q[2]); tri = k; longe = Math.max(longe, d); }
+      for (let j = 0; j < 3; j++) {
+        if (iris) { A.set([D.iris, .5, D.iris, 0], (i + j) * 4); olho[i + j] = 1; continue; }
+        const [k, d] = pertoV(P.getX(i + j), P.getY(i + j), P.getZ(i + j)); longe = Math.max(longe, d);
+        A.set([D.v[k + 3], D.v[k + 4], D.t[tri + 3], D.t[tri + 4]], (i + j) * 4); olho[i + j] = D.t[tri + 5];
+      }
+    }
+    ESTILO.longe = Math.max(ESTILO.longe || 0, longe);
+    geo.setAttribute('csA', new THREE.BufferAttribute(A, 4)); geo.setAttribute('csOlho', new THREE.BufferAttribute(olho, 1));
+    const mat = o.userData.matOrig.clone(), modo = { value: iris ? 1 : 0 };
+    mat.onBeforeCompile = (sh) => {
+      Object.assign(sh.uniforms, CS_U, { csModoOlho: modo });
+      sh.vertexShader = CS_VERT + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n  vCs = csA; vOlho = csOlho;');
+      sh.fragmentShader = sh.fragmentShader.replace('void main() {', CS_FRAG + 'void main() {')
+        .replace('#include <map_fragment>', '#include <map_fragment>\n  diffuseColor.rgb = csTroca(diffuseColor.rgb);')
+        .replace('#include <output_fragment>', 'outgoingLight += csBrilho * 1.4;\n  #include <output_fragment>');
+    };
+    mat.customProgramCacheKey = () => 'csCor';
+    return csCamada(o, geo, mat);
+  }
+  async function csPreparar() {
+    if (!ESTILO.dados) { if (!ESTILO.pedido) ESTILO.pedido = fetch('estilo_v9.json').then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+      try { ESTILO.dados = await ESTILO.pedido; } catch (e) { ESTILO.pedido = null; $('csAviso').hidden = false; return false; } }
+    if (MODELO !== 'v9') return false;
+    const D = ESTILO.dados, novas = meshes.filter((o) => o.isSkinnedMesh && /^Kumo(_Iris)?$/.test(o.userData.nome || '') && !o.userData.csCor);
+    if (!novas.length) return true;
+    const pertoV = csPerto(D.v, 6), pertoT = csPerto(D.t, 6);
+    for (const o of novas) { o.userData.csCor = csCorDe(o, D, pertoV, pertoT); if (o.userData.nome === 'Kumo') o.userData.csLinha = csContornoDe(o, D.v, pertoV); }
+    return true;
+  }
+  function csQuadro(dt) {
+    if (MODELO !== 'v9') return;
+    const E = ESTILO, liso = (x) => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); };
+    if (E.t >= 0) {                                             // a onda leva 2,5 s: olhos acendem, a cor desce e sobram faíscas
+      E.t += dt; const f = E.t * 24, p = liso((f - 8) / 38);
+      CS_U.csP.value = E.desce ? 1 - p : p;
+      CS_U.csAt.value = E.desce ? 0 : Math.max(0, Math.min(1, f / 8)) * (p < .3 ? 1 : Math.max(0, 1 - (p - .3) * 5));
+      CS_U.csAg.value = !E.desce && f >= 44 ? Math.max(0, 1 - Math.abs(f - 50) / 6) : 0;
+      if (f >= 60) { E.t = -1; if (E.desce) { E.desce = false; E.cor = 'verde'; } }
+    }
+    const material = $('modo').value === 'material', colorido = E.cor !== 'verde' || E.t >= 0;
+    for (const o of meshes) {
+      const c = o.userData.csCor, l = o.userData.csLinha;
+      if (c) { const usa = colorido && material; c.visible = usa && o.visible; o.userData.matOrig.visible = !usa; }
+      if (l) l.visible = E.contorno && material && o.visible;
+    }
+  }
+  async function csEscolher(cor) {
+    for (const b of $('csCores').children) b.setAttribute('aria-pressed', String(b.dataset.cor === cor));
+    const E = ESTILO;
+    if (cor === 'verde') { if (E.cor !== 'verde' && !E.desce) { E.desce = true; E.t = 0; } return; }
+    if (!(await csPreparar())) return;
+    PALETAS[cor].forEach((c, i) => CS_U[['csDark', 'csMid', 'csAccent', 'csBelly'][i]].value.set(...c));
+    E.cor = cor; E.desce = false; E.t = 0; CS_U.csP.value = 0;
+  }
+  $('csCores').onclick = (e) => { const b = e.target.closest('button[data-cor]'); if (b) csEscolher(b.dataset.cor); };
+  $('csContorno').onclick = async () => { const liga = !ESTILO.contorno; $('csContorno').setAttribute('aria-pressed', String(liga)); ESTILO.contorno = liga && await csPreparar(); };
+
   // ---------- laço
   let last = performance.now();
   function frame(now) {
@@ -2074,13 +2204,14 @@ ${fila}`;
     if (window.__v9tick) window.__v9tick(dt);
     const giroCabeca = cabecaPoe();
     if (bones.head) { bones.head.updateWorldMatrix(true, false); OLHAR9.headM = bones.head.matrixWorld.clone(); }
+    csQuadro(dt);
     orbit.update(); updateDots(); renderer.render(scene, camera); cabecaTira(giroCabeca);
     requestAnimationFrame(frame);
   }
   resize(); requestAnimationFrame(frame);
   window.__camera = camera;
   window.__kumo = { modelo: () => MODELO, escolherModelo, meshes: () => meshes, scene, orbit, canvas, camera: () => camera, raizV8: () => raizV8, abrirAba, el, OLHOS, olhoRest, restPos, CORRETIVOS, corretivos, aplicaCauda, tocarArquivo, pararArquivo, mixer: () => mixer, clipes: () => clipes, ctrlSet, olharOlhos, bones, rest, select, PRESETS, afterPose, pose: () => pose(), keys, dots: () => dots, mirrorAll, setAxis, histGo, applyPoseExt: (p) => applyPose(p),
-    olhar9: () => OLHAR9, olharV9, cabecaPoe, cabecaTira, morphs: () => { const o = {}; for (const [ob, ms] of Object.entries(morphAlvos)) for (const [k, i] of Object.entries(ms[0].morphTargetDictionary)) o[ob + '|' + k] = ms[0].morphTargetInfluences[i]; return o; } };   // usado pelos testes
+    estilo: () => ESTILO, csU: CS_U, csQuadro, olhar9: () => OLHAR9, olharV9, cabecaPoe, cabecaTira, morphs: () => { const o = {}; for (const [ob, ms] of Object.entries(morphAlvos)) for (const [k, i] of Object.entries(ms[0].morphTargetDictionary)) o[ob + '|' + k] = ms[0].morphTargetInfluences[i]; return o; } };   // usado pelos testes
 })();
 </script>
 

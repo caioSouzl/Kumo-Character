@@ -7,6 +7,7 @@ O modelo é o GLB do Kumo em movimento (`../movimento/central/kumo_central.glb`,
 ## O v9 oficial (e1e14)
 Os olhos giram por dentro e o olhar salta como o humano (`olharV9`, mesmas contas de `v9-novo/src/olhar_vivo/olhar.gd`). Se os limites dos olhos mudarem no `.blend`, atualizar `OLHAR9` na página.
 A cabeça acompanha os olhos (`cabecaPara`, mesmos números de `v9-novo/src/olhar_vivo/cabeca.py`): o giro entra só na hora de desenhar, e o botão "Cabeça acompanha" desliga.
+Contorno e troca de cor (aba Pose, `ESTILO`): camadas por cima do modelo, com `estilo_v9.json`, gerado por `v9-novo/src/estilo/exportar_estilo.py`. Se a malha do v9 mudar, refazer o arquivo.
 
 ## Fase 1 (feita): reorganização visual e navegação
 - **Barra de visualização:**

@@ -37,6 +37,12 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 30/12: contorno e troca de cor no estúdio (aprovado)
+
+- **O que o Caio disse:** "Sim, pode colocar no estúdio", em resposta a: aprova o contorno e a troca de cor como botões que começam desligados?
+- **O que foi feito:** botões na aba Pose; camadas por cima do v9, dados em `estilo_v9.json`. O oficial não mudou.
+- **O que foi testado:** desligado, imagem idêntica à anterior; computador e celular; sem erros. A cor da página não foi medida contra o Blender, que usa luz.
+
 ### 30/12: contorno de desenho e Chromatic Shift no v9, numa cópia (em avaliação)
 
 - **O que o Caio pediu:** "Contorno estilo desenho como na V9. Chromatic Shift do V9". Incorporar **não** está autorizado.
