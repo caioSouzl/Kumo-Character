@@ -37,6 +37,13 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 30/12: a cabeça acompanha os olhos no estúdio (aprovado)
+
+- **O que o Caio disse:** "Sim, gostei do resultado e pode atualizar o estúdio."
+- **O que foi feito:** a página refaz as contas de `cabeca.py` e gira pescoço e cabeça só na hora de desenhar. Botão para desligar. O oficial não mudou.
+- **O que foi testado:** página contra Blender em 9 posições (no máximo 0,08 mm), pose guardada, linha do tempo, animação gravada, computador e celular.
+- **Fica de fora:** Godot, animações gravadas, "Copiar animação".
+
 ### 30/12: a cabeça acompanha os olhos, num teste (em avaliação)
 
 - **O que o Caio pediu:** "Sim, por gentileza", em resposta a: quer um teste com a cabeça acompanhando os olhos? Pediu também uma análise do Codex (escreveu "grok" por engano e corrigiu). Incorporar **não** está autorizado.

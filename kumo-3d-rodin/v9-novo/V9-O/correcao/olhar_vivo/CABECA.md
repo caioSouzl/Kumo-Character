@@ -42,9 +42,16 @@ Os estudos com medida clara são em macacos, onde a cabeça quase não ajuda aba
 
 - Numa troca grande, de um lado para o outro, o olho chega ao limite e só alcança o alvo quando a cabeça chega (os 20,5° da tabela).
 - A olhada é uma direção, não um ponto: não há correção para alvo muito perto.
-- Só funciona na gravação do Blender. O Godot e o estúdio não têm a cabeça acompanhando.
+- Funciona na gravação do Blender e no estúdio. O Godot ainda não tem a cabeça acompanhando.
 - O tronco não ajuda em olhadas grandes.
 - Não testado em cima de uma animação (andando, por exemplo).
+
+## No estúdio (aprovado em 30/12)
+
+- Mesmos números, ao mexer nos olhos (losangos, réguas ou linha do tempo). O botão "Cabeça acompanha" desliga.
+- O giro entra só na hora de desenhar: a pose montada não muda.
+- Conferido contra o Blender em 9 posições do olhar: pele, íris e reflexo diferem no máximo 0,08 mm.
+- Não entra nas animações gravadas do arquivo nem no "Copiar animação".
 
 ## Arquivos
 

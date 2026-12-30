@@ -253,7 +253,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     <p class="sub">Escolha a versão do Kumo para trabalhar. Todas as abas (pose, mãos, rosto, animação, componentes…) passam a usar o modelo escolhido. Para trocar depois, use o botão “Trocar modelo” no alto do palco.</p>
     <div class="modelos" id="modelos">
       <button class="modelo" data-modelo="v9"><span class="tag">Oficial</span><b>Kumo v9 · e1e14</b><span>O modelo oficial, com os olhos que se mexem.</span>
-        <ul><li>Olhos que se mexem, na velocidade do olhar humano (losangos ou aba Rosto)</li><li>Mãos iguais: 3 dedos e polegar em cada uma, sem emenda de cor</li><li>Braço esquerdo corrigido (veja em Animação, “Comemorar” e “Cair”)</li><li>Agachar novo (“O_Agachar_2”)</li><li>Joelhos redondos quando ele agacha</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos</li><li>44 animações</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
+        <ul><li>Olhos que se mexem na velocidade do olhar humano, com a cabeça atrás (aba Rosto)</li><li>Mãos iguais: 3 dedos e polegar em cada uma, sem emenda de cor</li><li>Braço esquerdo corrigido (veja em Animação, “Comemorar” e “Cair”)</li><li>Agachar novo (“O_Agachar_2”)</li><li>Joelhos redondos quando ele agacha</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos</li><li>44 animações</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
       <button class="modelo" data-modelo="v8"><span class="tag">Anterior</span><b>Kumo v8 · em movimento</b><span>O Kumo que a Central sempre usou.</span>
         <ul><li>Olhos em calota (olhar com losangos)</li><li>Boca e língua em peças</li><li>Corretivas das mãos e contorno de jogo</li><li>6 animações</li></ul><span class="abrir">Trabalhar no v8</span></button>
     </div>
@@ -357,14 +357,14 @@ button:disabled { opacity: 0.45; cursor: default; }
     </div>
 
     <div class="pane" data-pane="rosto" hidden>
-      <p class="hint"><span class="so-v8">Olhos, boca e língua. Os losangos âmbar sobre os olhos também movem o olhar.</span><span class="so-v9">Olhos, pálpebras e boca do v9. Nesta aba, os losangos âmbar sobre os olhos movem o olhar, que salta como o de verdade. Para marcar onde cortar a boca, use a aba <b>Marcar boca</b>.</span></p>
+      <p class="hint"><span class="so-v8">Olhos, boca e língua. Os losangos âmbar sobre os olhos também movem o olhar.</span><span class="so-v9">Olhos, pálpebras e boca do v9. Nesta aba, os losangos âmbar sobre os olhos movem o olhar, que salta como o de verdade, e a cabeça vai atrás. Para marcar onde cortar a boca, use a aba <b>Marcar boca</b>.</span></p>
       <div class="group">
         <div class="group-label">Olhos</div>
         <div class="slider"><label for="pisE">Piscar esquerdo</label><input type="range" id="pisE" min="0" max="1" step="0.01" value="0"><output id="opisE">0%</output></div>
         <div class="slider"><label for="pisD">Piscar direito</label><input type="range" id="pisD" min="0" max="1" step="0.01" value="0"><output id="opisD">0%</output></div>
         <div class="slider"><label for="olhX">Olhar ← →</label><input type="range" id="olhX" min="-1" max="1" step="0.01" value="0"><output id="oolhX">0</output></div>
         <div class="slider"><label for="olhY">Olhar ↓ ↑</label><input type="range" id="olhY" min="-1" max="1" step="0.01" value="0"><output id="oolhY">0</output></div>
-        <div class="chips"><button class="chip" id="olhAbrir">Olhos abertos</button><button class="chip" id="olhPiscar">Piscar os dois</button><button class="chip" id="olhCentro">Olhar para frente</button></div>
+        <div class="chips"><button class="chip" id="olhAbrir">Olhos abertos</button><button class="chip" id="olhPiscar">Piscar os dois</button><button class="chip so-v9" id="olhSeguir" aria-pressed="true">Cabeça acompanha</button><button class="chip" id="olhCentro">Olhar para frente</button></div>
       </div>
       <div class="group">
         <div class="group-label">Boca e língua</div>
@@ -866,7 +866,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   // ---------- olhar do v9 (e1e14): as mesmas contas do rig e de v9-novo/src/olhar_vivo/olhar.gd (limite e freio por olho,
   // reflexo seguindo 30%). O olho salta como o humano: 21 ms + 2,2 ms por grau; salto de 25 graus ou mais pisca junto.
   const T11 = Math.tan(11 * Math.PI / 180);
-  const OLHAR9 = { atual: [0, 0], de: [0, 0], para: null, t: 0, dur: 1e-4, pisca: -1, k: 0, curva: [], centro: {}, lim: {} };
+  const OLHAR9 = { atual: [0, 0], de: [0, 0], para: null, t: 0, dur: 1e-4, pisca: -1, k: 0, curva: [], centro: {}, lim: {}, seguir: true, headM: null, cab: { atual: [0, 0], de: [0, 0], para: [0, 0], alvo: [0, 0], espera: -1, t: 1, dur: 1 } };
   // graus por olho: direita, direita e cima, cima, esquerda e cima, esquerda, esquerda e baixo, baixo, direita e baixo
   for (const [s, g] of [['L', [12.1, 14.2, 25.9, 44, 44, 44, 26.8, 15.2]], ['R', [44, 44, 27.7, 17.3, 15.2, 19.3, 31.1, 44]]]) {
     const l = g.map((v) => Math.tan(v * Math.PI / 180) / T11);
@@ -890,8 +890,12 @@ button:disabled { opacity: 0.45; cursor: default; }
     }
     O.t += dt; const u = Math.min(1, O.t / O.dur), m = u * u * u * (10 - 15 * u + 6 * u * u);
     O.atual = [O.de[0] + (O.para[0] - O.de[0]) * m, O.de[1] + (O.para[1] - O.de[1]) * m];
+    cabeca9(dt);
+    const inv = cabecaGiro(O.cab.atual).invert();
     for (const s of ['L', 'R']) {
-      const q = giro9(s, O.atual); bones['olho.' + s].quaternion.copy(rest['olho.' + s]).multiply(q);
+      // o olho desfaz o giro da cabeça sem largar o alvo (mesma conta de v9-novo/src/olhar_vivo/cabeca.py)
+      const W = olhoRest[s], d = new THREE.Vector3(T11 * O.atual[0], 1, T11 * O.atual[1]).applyQuaternion(W).applyQuaternion(inv).applyQuaternion(W.clone().invert());
+      const q = giro9(s, [d.x / d.y / T11, d.z / d.y / T11]); bones['olho.' + s].quaternion.copy(rest['olho.' + s]).multiply(q);
       if (bones['brilho.' + s]) bones['brilho.' + s].quaternion.copy(rest['brilho.' + s]).multiply(new THREE.Quaternion().slerp(q, 0.3));
     }
     if (O.pisca >= 0 && dt > 0) {
@@ -900,6 +904,35 @@ button:disabled { opacity: 0.45; cursor: default; }
       pisca9();
     }
   }
+  // ---------- a cabeça acompanha os olhos (aprovado em 30/12; mesmos números de cabeca.py): olhada até 8 graus é só dos olhos;
+  // do que passa, a cabeça faz 75%, sai 2 quadros depois, e o pescoço leva 30% do giro
+  function cabecaPara(v) {
+    const a = Math.atan(T11 * v[0]) * 180 / Math.PI, e = Math.atan(T11 * v[1]) * 180 / Math.PI, g = Math.hypot(a, e), k = g ? 0.75 * Math.max(0, g - 8) / g : 0;
+    return [Math.max(-35, Math.min(35, k * a)), Math.max(-15, Math.min(20, k * e))];
+  }
+  const cabecaGiro = (h) => new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), -h[0] * Math.PI / 180).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), -h[1] * Math.PI / 180));
+  function cabeca9(dt) {
+    const C = OLHAR9.cab, h = OLHAR9.seguir && !window.__v9ativo ? cabecaPara(OLHAR9.para) : [0, 0];
+    if (Math.abs(h[0] - C.alvo[0]) + Math.abs(h[1] - C.alvo[1]) > 1e-9) { C.alvo = h; if (C.espera < 0) C.espera = 2 / 24; }
+    if (C.espera >= 0) {
+      C.espera -= dt;
+      if (C.espera < 0) { C.de = C.atual.slice(); C.para = C.alvo.slice(); C.t = 0; C.dur = 0.2 + 0.008 * Math.hypot(C.para[0] - C.de[0], C.para[1] - C.de[1]); }
+    }
+    C.t += dt; const u = Math.min(1, C.t / C.dur), m = u * u * u * (10 - 15 * u + 6 * u * u);
+    C.atual = [C.de[0] + (C.para[0] - C.de[0]) * m, C.de[1] + (C.para[1] - C.de[1]) * m];
+  }
+  // o giro da cabeça entra só na hora de desenhar e sai em seguida: a pose que o Caio montou não muda
+  function cabecaPoe() {
+    const h = OLHAR9.cab.atual, n = bones.neck, c = bones.head;
+    if (MODELO !== 'v9' || tocandoArquivo || window.__v9ativo || !n || !c || Math.abs(h[0]) + Math.abs(h[1]) < 1e-4) return null;
+    const antes = [n.quaternion.clone(), c.quaternion.clone()], R = cabecaGiro(h), N = new THREE.Quaternion().slerp(R, 0.3);
+    for (const [b, Q] of [[n, N], [c, R.clone().multiply(N.clone().invert())]]) {
+      b.parent.updateWorldMatrix(true, false); const p = b.parent.getWorldQuaternion(new THREE.Quaternion());
+      b.quaternion.premultiply(p.clone().invert().multiply(Q).multiply(p)); b.updateWorldMatrix(false, true);
+    }
+    corretivos(); updateMorphs(); return antes;
+  }
+  function cabecaTira(antes) { if (!antes) return; bones.neck.quaternion.copy(antes[0]); bones.head.quaternion.copy(antes[1]); corretivos(); updateMorphs(); }
   // ---------- ossos corretivos (kumo-3d-rodin/v6-dev/movimento): fora das animações do arquivo a página refaz a conta
   // do Blender. Giro = cabeça (ou peito) em relação ao peito (ou quadril), em euler XYZ do Blender (ZYX no three.js);
   // o osso corr_* anda de para_min a para_max no próprio espaço enquanto o giro no eixo vai de de_graus[0] a de_graus[1].
@@ -1372,7 +1405,7 @@ ${fila}`;
   let headRest = null, headRestQ = new THREE.Quaternion();
   function centroOlhoNovo(side) {     // centro da pupila em repouso (P, na superfície do globo), levado pela pose da cabeça
     const p = MODELO === 'v9' ? { P: OLHAR9.centro[side] } : OLHOS[side]; if (!p || !p.P || !bones.head || !headRest || !bones['olho.' + side]) return null;
-    return new THREE.Vector3(...p.P).applyMatrix4(new THREE.Matrix4().multiplyMatrices(bones.head.matrixWorld, headRest.clone().invert()));
+    return new THREE.Vector3(...p.P).applyMatrix4(new THREE.Matrix4().multiplyMatrices((MODELO === 'v9' && OLHAR9.headM) || bones.head.matrixWorld, headRest.clone().invert()));
   }
   function gazeCentro(side) {
     const novo = centroOlhoNovo(side);
@@ -1595,6 +1628,7 @@ ${fila}`;
     const olhos = (pe, pd, x, y) => { ctrlSet('controle_olhos', [pe, pd]); ctrlSet('controle_olhar', [x, y]); afterPose(); onPoseEdited(); };
     $('olhAbrir').onclick = () => { const g = ctrlGet('controle_olhar'); olhos(0, 0, g[0], g[1]); };
     $('olhPiscar').onclick = () => { const g = ctrlGet('controle_olhar'); olhos(1, 1, g[0], g[1]); };
+    $('olhSeguir').onclick = () => { OLHAR9.seguir = !OLHAR9.seguir; $('olhSeguir').setAttribute('aria-pressed', String(OLHAR9.seguir)); };
     $('olhCentro').onclick = () => { const p = ctrlGet('controle_olhos'); olhos(p[0], p[1], 0, 0); };
     $('limitesCorpo').onchange = () => { LIM.on = $('limitesCorpo').checked; if (LIM.on) { afterPose(); onPoseEdited(); } };
     $('ombroAuto').onchange = () => {
@@ -2038,13 +2072,15 @@ ${fila}`;
     if (tocandoArquivo && mixer) { mixer.update(dt); updateMorphs(); }
     olharV9(dt);
     if (window.__v9tick) window.__v9tick(dt);
-    orbit.update(); updateDots(); renderer.render(scene, camera);
+    const giroCabeca = cabecaPoe();
+    if (bones.head) { bones.head.updateWorldMatrix(true, false); OLHAR9.headM = bones.head.matrixWorld.clone(); }
+    orbit.update(); updateDots(); renderer.render(scene, camera); cabecaTira(giroCabeca);
     requestAnimationFrame(frame);
   }
   resize(); requestAnimationFrame(frame);
   window.__camera = camera;
   window.__kumo = { modelo: () => MODELO, escolherModelo, meshes: () => meshes, scene, orbit, canvas, camera: () => camera, raizV8: () => raizV8, abrirAba, el, OLHOS, olhoRest, restPos, CORRETIVOS, corretivos, aplicaCauda, tocarArquivo, pararArquivo, mixer: () => mixer, clipes: () => clipes, ctrlSet, olharOlhos, bones, rest, select, PRESETS, afterPose, pose: () => pose(), keys, dots: () => dots, mirrorAll, setAxis, histGo, applyPoseExt: (p) => applyPose(p),
-    olhar9: () => OLHAR9, olharV9, morphs: () => { const o = {}; for (const [ob, ms] of Object.entries(morphAlvos)) for (const [k, i] of Object.entries(ms[0].morphTargetDictionary)) o[ob + '|' + k] = ms[0].morphTargetInfluences[i]; return o; } };   // usado pelos testes
+    olhar9: () => OLHAR9, olharV9, cabecaPoe, cabecaTira, morphs: () => { const o = {}; for (const [ob, ms] of Object.entries(morphAlvos)) for (const [k, i] of Object.entries(ms[0].morphTargetDictionary)) o[ob + '|' + k] = ms[0].morphTargetInfluences[i]; return o; } };   // usado pelos testes
 })();
 </script>
 
