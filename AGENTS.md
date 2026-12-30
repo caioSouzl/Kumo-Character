@@ -16,8 +16,8 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 ## O que está congelado
 
-- **Modelo oficial (e1e13):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e13.blend`, md5 `2576ec09f8ea9a7f8c27df78012a42f7`.
-- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e12.blend`, md5 `ce9a97271215d00563063fc59b770e76`, `kumo_v9_O_corrigido_e1e11.blend`, md5 `227e64d64007f1b7341c12524e50d42b`, `kumo_v9_O_corrigido_e1e10.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`, `kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`, `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
+- **Modelo oficial (e1e14):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e14.blend`, md5 `5c1208c54dfe2f7e180f1fe8d1bbd63b`.
+- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e13.blend`, md5 `2576ec09f8ea9a7f8c27df78012a42f7`, `kumo_v9_O_corrigido_e1e12.blend`, md5 `ce9a97271215d00563063fc59b770e76`, `kumo_v9_O_corrigido_e1e11.blend`, md5 `227e64d64007f1b7341c12524e50d42b`, `kumo_v9_O_corrigido_e1e10.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`, `kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`, `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
 - **G25, guardada:** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. A pele dela entrou no e1e8, mas o arquivo **não** é o oficial.
 - **Cópia do vídeo, guardada:** `kumo_v9_O_exp_e1e7_pele_G25.blend`, na pasta da G25. É idêntica ao e1e8 e tem o mesmo md5.
 - **Arquivos antigos:** na raiz, `sha256sum -c kumo-3d-rodin/auditoria/hashes-antes.sha256` precisa dar 27 OK.
@@ -36,6 +36,16 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 ## Registro de mudanças
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
+
+### 30/12: olhos que se movem no oficial (e1e14) e no estúdio, com o olhar humano (aprovado)
+
+- **O que o Caio disse:** "Sim, pode salvar no oficial e atualizar no estúdio", em resposta a: aprova os olhos novos com reflexo de 30%, já com essa velocidade?
+- **O que foi feito:** o e1e14, idêntico byte a byte à cópia `giro_2`. O estúdio mostra o e1e14, com as contas do `olhar.gd` refeitas na página.
+- **O que foi testado:** página contra Blender (íris até 0,007 mm), salto, piscada, linha do tempo, computador e celular.
+- **O que não mudou:** as 44 animações, que continuam com o olhar lento.
+- **Registro:** `kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/incorporacao/REGISTRO_E1E14.md`.
+
+Codex, vale a pena revisar: a função `olharV9` em `kumo-3d-rodin/v6-dev/kumo-central/index.html` (salto, piscada, troca de animação).
 
 ### 30/12: olhar com velocidade humana (em avaliação)
 

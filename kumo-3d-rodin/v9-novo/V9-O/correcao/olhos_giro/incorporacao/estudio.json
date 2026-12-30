@@ -1,0 +1,13 @@
+{
+ "íris: maior diferença entre a página e o Blender (mm)": 0.0066,
+ "reflexo: maior diferença (mm)": 0.0024,
+ "olhares conferidos": 9,
+ "salto na página (ms) para 5,6 / 11 / 21 / 38 graus": [
+  33,
+  45,
+  67,
+  103
+ ],
+ "piscada no salto de 38 graus": true,
+ "erros de script (computador e celular)": 0
+}

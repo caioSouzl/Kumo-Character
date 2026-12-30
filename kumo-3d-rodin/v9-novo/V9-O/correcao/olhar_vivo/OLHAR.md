@@ -1,6 +1,6 @@
 # Olhar com velocidade humana
 
-30/12. **Em avaliação: experimento, nada foi para o oficial nem para o estúdio.** Funciona em cima da cópia `experimental/kumo_v9_O_exp_e1e13_olhos_giro_2.blend` ([olhos, segunda versão](../olhos_giro/v2/OLHOS_2.md)).
+30/12. **Aprovado pelo Caio: a velocidade entrou no estúdio** ([registro](../olhos_giro/incorporacao/REGISTRO_E1E14.md)). O texto abaixo é o de antes da aprovação. Funciona em cima da cópia `experimental/kumo_v9_O_exp_e1e13_olhos_giro_2.blend` ([olhos, segunda versão](../olhos_giro/v2/OLHOS_2.md)).
 
 **O pedido do Caio:** olhar com velocidade mais próxima da humana, para não gastar tanto tempo nas animações.
 

@@ -1,6 +1,6 @@
 # Olhos que se movem, segunda versão
 
-30/12. **Em avaliação: experimento, nada foi para o oficial nem para o estúdio.** Esta versão segue a crítica do Codex à [primeira](../OLHOS.md). São duas cópias, feitas do e1e13, na pasta `experimental`:
+30/12. **Aprovado pelo Caio: a versão do reflexo a 30% entrou no oficial como e1e14** ([registro](../incorporacao/REGISTRO_E1E14.md)). O texto abaixo é o de antes da aprovação. Esta versão segue a crítica do Codex à [primeira](../OLHOS.md). São duas cópias, feitas do e1e13, na pasta `experimental`:
 
 | Cópia | Reflexo | md5 |
 |---|---|---|

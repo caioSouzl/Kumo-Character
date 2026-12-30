@@ -455,14 +455,40 @@
    "origem_imagem": "kumo-3d-rodin/v6-dev/movimento/folha_animacoes.png"
   },
   {
-   "id": "v9-e1e13",
-   "nome": "Kumo v9 oficial (e1e13)",
+   "id": "v9-e1e14",
+   "nome": "Kumo v9 oficial (e1e14)",
    "grupo": "Kumo 3D",
    "situacao": "oficial",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e14.blend",
+   "data": "2026-12-30",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/incorporacao/REGISTRO_E1E14.md",
+   "descricao": "O modelo oficial, aprovado pelo Caio em 30/12: o e1e13 com os olhos que se mexem. É o v9 que esta página mostra, com o olhar na velocidade humana.",
+   "mudancas": [
+    "A íris e a pupila giram por dentro do olho, sem deformar",
+    "Reflexo de luz seguindo 30%",
+    "Limite próprio para cada olho",
+    "Borda da pálpebra refeita"
+   ],
+   "testes": [
+    "44 animações sem mudança",
+    "Pupila parada igual à de antes",
+    "Página e Blender: diferença máxima de 0,007 mm na íris"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e14.blend"
+   ],
+   "imagem": "versoes/v9-e1e14.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/v2/1_olhar_2.jpg"
+  },
+  {
+   "id": "v9-e1e13",
+   "nome": "Kumo v9 (e1e13)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
    "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e13.blend",
    "data": "2026-12-30",
    "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/cor_emenda/incorporacao/REGISTRO_E1E13.md",
-   "descricao": "O modelo oficial, aprovado pelo Caio em 30/12: o e1e12 com a cor da mão esquerda combinando com o braço. É o v9 que esta página mostra.",
+   "descricao": "O oficial de 30/12, guardado: o e1e12 com a cor da mão esquerda combinando com o braço.",
    "mudancas": [
     "Mão esquerda com pintura própria",
     "A linha entre a mão e o braço sumiu",
