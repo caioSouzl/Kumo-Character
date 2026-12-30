@@ -37,6 +37,12 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 30/12: contorno de desenho e Chromatic Shift no v9, numa cópia (em avaliação)
+
+- **O que o Caio pediu:** "Contorno estilo desenho como na V9. Chromatic Shift do V9". Incorporar **não** está autorizado.
+- **O que foi feito:** cópia `experimental/kumo_v9_O_exp_e1e14_estilo.blend` com contorno por casca invertida e o efeito do v8 ajustado às cores novas. Oficial e estúdio não mudaram.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/estilo/ESTILO.md`.
+
 ### 30/12: a cabeça acompanha os olhos no estúdio (aprovado)
 
 - **O que o Caio disse:** "Sim, gostei do resultado e pode atualizar o estúdio."
