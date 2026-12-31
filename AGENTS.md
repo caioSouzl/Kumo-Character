@@ -33,16 +33,36 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 3. `kumo-3d-rodin/v9-novo/V9-O/correcao/LEIAME.md`: o histórico das correções.
 4. `estudos-animacao/FERRAMENTAS-CLAUDE.md`: o que o Claude consegue construir, fotografar e medir.
 
+## Antes de construir
+
+Vale para qualquer mudança de forma, pele ou animação do Kumo. Nasceu do julgamento de 31/12.
+
+1. **Desenho fechado:** o Claude escreve em uma ou duas frases o que vai mudar e mostra uma imagem de referência. Só constrói depois do "sim" do Caio.
+2. **Uma frente visual por vez:** não abre outra enquanto a anterior espera a resposta dele, a não ser que ele peça.
+3. **Antes de entrar no oficial:** `src/conferir_tudo.py` passa, incluindo as trocas da animação que mudou.
+
 ## Registro de mudanças
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
+
+### 31/12: correções do julgamento
+
+- **O que o Caio pediu:** "iremos corrigir e dar atenção as pontuações do julgamento. Por gentileza liste e comece a fazer o que precisa. Quando precisa da minha opinião é só falar."
+- **Nenhum modelo, peso, osso ou animação mudou.** O oficial segue o e1e14.
+- **Animações separadas** em cinco grupos, no estúdio e em `V9-O/ANIMACOES.md`. Nada foi apagado.
+- **Trocas do `Comemorar` e do `Cair` medidas** com o braço novo: `V9-O/correcao/trocas/TROCAS.md`.
+- **Conferidor:** ganhou `avisos`, com o que passa pela tolerância e a piscada fora do manual. Os alertas antigos não mudaram.
+- **Um comando só:** `src/conferir_tudo.py` confere arquivos congelados, ações, trocas e estúdio, e falha se algo piorar.
+- **Cabeça que segue o olhar** testada em cima das animações: `V9-O/correcao/olhar_vivo/CABECA.md`.
+- **Entrada do projeto:** os README apontam para o e1e14.
+- **Em avaliação:** os cortes de 100 e 25 cm² são escolha do Claude.
 
 ### 31/12: julgamento do trabalho inteiro
 
 - **O que o Caio pediu:** apresentar ao Codex tudo o que foi feito e pensado, para ele julgar com três personalidades: acusador, analítico e juiz.
 - **O que foi feito:** `julgamento/DOSSIE.md`, com a história, os acertos e os erros, e `julgamento/CONVOCACAO.md`, com o pedido. Nenhum modelo, animação ou página mudou.
 
-- **Resultado:** nota 6,5, com a biblioteca de animações reprovada como conjunto. Registro em `julgamento/SENTENCA.md`. O Caio ainda não decidiu o que fazer com ela.
+- **Resultado:** nota 6,5, com a biblioteca de animações reprovada como conjunto. Registro em `julgamento/SENTENCA.md`.
 
 ### 30/12: contorno e troca de cor no estúdio (aprovado)
 

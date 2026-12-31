@@ -1,0 +1,65 @@
+{
+ "como": "Situação de cada animação de corpo do oficial. src/conferir_tudo.py confere se bate com as medidas.",
+ "modelo": "kumo_v9_O_corrigido_e1e14.blend",
+ "grupos": [
+  {
+   "id": "aprovadas",
+   "titulo": "Aprovadas pelo Caio",
+   "acoes": {
+    "O_Acenar": "aprovada em 24/12",
+    "O_Agachar_2": "aprovada em 28/12"
+   }
+  },
+  {
+   "id": "limpas",
+   "titulo": "Sem defeito nas medidas, à espera da sua aprovação",
+   "acoes": {
+    "Parado": "",
+    "Acenar": "",
+    "Apontar": "",
+    "O_Andar": "",
+    "O_Correr": "",
+    "Comemorar": "braço esquerdo aprovado em 29/12; há uma versão nova em avaliação"
+   }
+  },
+  {
+   "id": "ressalva",
+   "titulo": "Com ressalva: o braço esquerdo entra um pouco na lateral do corpo",
+   "acoes": {
+    "O_Agachar": "trocada pela O_Agachar_2",
+    "O_Apontar": "",
+    "O_Duvida": "",
+    "O_Mostrar": "",
+    "Pular": "a que mais aparece"
+   }
+  },
+  {
+   "id": "defeito",
+   "titulo": "Com defeito",
+   "acoes": {
+    "Cair": "braço esquerdo aprovado em 29/12; os dois braços se movem em espelho e o caminho da mão tem uma quina",
+    "Caminhar": "o Kumo flutua em parte do passo; use O_Andar",
+    "Correr": "a mão entra no corpo e o ciclo não emenda; use O_Correr",
+    "O_Pensando": "a mão entra na cabeça"
+   }
+  },
+  {
+   "id": "refazer",
+   "titulo": "KQ: para refazer (o joelho dobra para o lado errado)",
+   "acoes": {
+    "KQ_Andar": "",
+    "KQ_Conversar": "",
+    "KQ_Dancar": "",
+    "KQ_Levantar": "",
+    "KQ_Levar_Golpe": "",
+    "KQ_Mexer": "",
+    "KQ_No_Ar": "",
+    "KQ_Parado": "",
+    "KQ_Pousar": "",
+    "KQ_Sentado": "",
+    "KQ_Sentar": "",
+    "KQ_Trotar": ""
+   }
+  }
+ ]
+}

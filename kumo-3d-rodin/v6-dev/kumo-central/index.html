@@ -253,7 +253,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     <p class="sub">Escolha a versão do Kumo para trabalhar. Todas as abas (pose, mãos, rosto, animação, componentes…) passam a usar o modelo escolhido. Para trocar depois, use o botão “Trocar modelo” no alto do palco.</p>
     <div class="modelos" id="modelos">
       <button class="modelo" data-modelo="v9"><span class="tag">Oficial</span><b>Kumo v9 · e1e14</b><span>O modelo oficial, com os olhos que se mexem.</span>
-        <ul><li>Olhos que se mexem na velocidade do olhar humano, com a cabeça atrás (aba Rosto)</li><li>Mãos iguais: 3 dedos e polegar em cada uma, sem emenda de cor</li><li>Braço esquerdo corrigido (veja em Animação, “Comemorar” e “Cair”)</li><li>Agachar novo (“O_Agachar_2”)</li><li>Joelhos redondos quando ele agacha</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos</li><li>44 animações</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
+        <ul><li>Olhos que se mexem na velocidade do olhar humano, com a cabeça atrás (aba Rosto)</li><li>Mãos iguais: 3 dedos e polegar em cada uma, sem emenda de cor</li><li>Braço esquerdo corrigido (veja em Animação, “Comemorar” e “Cair”)</li><li>Agachar novo (“O_Agachar_2”)</li><li>Joelhos redondos quando ele agacha</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos</li><li>44 animações, separadas entre aprovadas, à espera e com defeito</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
       <button class="modelo" data-modelo="v8"><span class="tag">Anterior</span><b>Kumo v8 · em movimento</b><span>O Kumo que a Central sempre usou.</span>
         <ul><li>Olhos em calota (olhar com losangos)</li><li>Boca e língua em peças</li><li>Corretivas das mãos e contorno de jogo</li><li>6 animações</li></ul><span class="abrir">Trabalhar no v8</span></button>
     </div>
@@ -394,6 +394,7 @@ button:disabled { opacity: 0.45; cursor: default; }
       <div class="group">
         <div class="group-label">Animações do Kumo (do arquivo do jogo)</div>
         <div class="chips" id="animsArquivo"></div>
+        <p class="hint" id="animNota" aria-live="polite"></p>
         <div class="row"><button id="pararArquivo" disabled>■ Parar e voltar à pose</button></div>
       </div>
       <div class="group">
@@ -503,6 +504,7 @@ button:disabled { opacity: 0.45; cursor: default; }
 
     <div class="pane" data-pane="arq" hidden>
       <p class="hint">Copie a pose ou a animação e aplique no Blender com o script <code>aplicar_no_blender.py</code> desta pasta. Os ossos têm os mesmos nomes e eixos do rig do Blender; os olhos vão junto (posição dos ossos de controle).</p>
+      <p class="hint so-v9">Não vão na cópia: a cabeça que acompanha o olhar, o contorno de desenho e a troca de cor. Eles só existem aqui no estúdio.</p>
       <div class="row">
         <button id="copyPose" class="primary">Copiar pose</button>
         <button id="copyAnim">Copiar animação</button>
@@ -991,17 +993,19 @@ button:disabled { opacity: 0.45; cursor: default; }
   }
   function buildAnimsArquivo() {
     const box = $('animsArquivo'); if (!box) return; box.innerHTML = '';
-    const NOMES = { Caminhar: 'Caminhar', Correr: 'Correr', Pular: 'Pular', Boca_Abrir: 'Abrir a boca', Lingua_Lancar: 'Lançar a língua', Piscar: 'Piscar', Cauda_Esticar: 'Esticar a cauda', Cauda_Onda: 'Cauda em onda', Cauda_Curva: 'Cauda em curva', Pose_Apresentacao: 'Pose de apresentação', O_Agachar: 'Agachar (o de antes)', O_Agachar_2: 'Agachar (novo, aprovado em 28/12)', Comemorar: 'Comemorar (braço esquerdo corrigido em 29/12)', Cair: 'Cair (braço esquerdo corrigido em 29/12)' };
-    const GRUPOS = MODELO === 'v9' ? [['Corpo', /^(?!KQ_|Cauda_|Boca_|Lingua_|Piscar|Pose_)/], ['Rosto e apresentação', /^(Boca_|Lingua_|Piscar|Pose_)/], ['Cauda', /^Cauda_/], ['KQ (nestas o joelho ainda dobra para o lado errado)', /^KQ_/]] : [['', /./]];
-    for (const [titulo, re] of GRUPOS) {
-      const lista = clipes.filter((c) => re.test(c.name) && (MODELO === 'v9' || NOMES[c.name])); if (!lista.length) continue;
-      if (titulo) { const h = document.createElement('span'); h.className = 'hint'; h.style.flexBasis = '100%'; h.textContent = titulo; box.appendChild(h); }
+    const NOMES = { Caminhar: 'Caminhar', Correr: 'Correr', Pular: 'Pular', Boca_Abrir: 'Abrir a boca', Lingua_Lancar: 'Lançar a língua', Piscar: 'Piscar', Cauda_Esticar: 'Esticar a cauda', Cauda_Onda: 'Cauda em onda', Cauda_Curva: 'Cauda em curva', Pose_Apresentacao: 'Pose de apresentação', O_Agachar: 'Agachar (o de antes)', O_Agachar_2: 'Agachar (novo)' };
+    const SITUACAO9 = [['aprovadas', 'Aprovadas', { O_Acenar: 'aprovada em 24/12', O_Agachar_2: 'aprovada em 28/12' }], ['limpas', 'Sem defeito medido, à espera da sua aprovação', { Parado: '', Acenar: '', Apontar: '', O_Andar: '', O_Correr: '', Comemorar: 'braço esquerdo aprovado em 29/12; há uma versão nova em avaliação' }], ['ressalva', 'Com ressalva: o braço esquerdo entra um pouco na lateral do corpo', { O_Agachar: 'trocada pela O_Agachar_2', O_Apontar: '', O_Duvida: '', O_Mostrar: '', Pular: 'a que mais aparece' }], ['defeito', 'Com defeito', { Cair: 'braço esquerdo aprovado em 29/12; os dois braços se movem em espelho e o caminho da mão tem uma quina', Caminhar: 'o Kumo flutua em parte do passo; use O_Andar', Correr: 'a mão entra no corpo e o ciclo não emenda; use O_Correr', O_Pensando: 'a mão entra na cabeça' }], ['refazer', 'KQ, para refazer: o joelho dobra para o lado errado', { KQ_Andar: '', KQ_Conversar: '', KQ_Dancar: '', KQ_Levantar: '', KQ_Levar_Golpe: '', KQ_Mexer: '', KQ_No_Ar: '', KQ_Parado: '', KQ_Pousar: '', KQ_Sentado: '', KQ_Sentar: '', KQ_Trotar: '' }]];   // igual a v9-novo/V9-O/animacoes.json (src/conferir_tudo.py confere)
+    const NOTA9 = Object.assign({}, ...SITUACAO9.map((g) => g[2]));
+    const GRUPOS = MODELO === 'v9' ? [...SITUACAO9.map(([id, tit, a]) => [tit, (n) => n in a, id]), ['Rosto e apresentação', (n) => /^(Boca_|Lingua_|Piscar|Pose_)/.test(n), 'rosto'], ['Cauda', (n) => /^Cauda_/.test(n), 'cauda']] : [['', () => true, 'todas']];
+    for (const [titulo, cabe, id] of GRUPOS) {
+      const lista = clipes.filter((c) => cabe(c.name) && (MODELO === 'v9' || NOMES[c.name])); if (!lista.length) continue;
+      if (titulo) { const h = document.createElement('span'); h.className = 'hint'; h.dataset.grupo = id; h.style.flexBasis = '100%'; h.textContent = titulo; box.appendChild(h); }
       for (const c of lista) {
-        const b = document.createElement('button'); b.className = 'chip'; b.dataset.nome = c.name; b.textContent = c.name + ({ O_Agachar_2: ' · novo', Comemorar: ' · corrigido', Cair: ' · corrigido' }[c.name] || ''); b.title = NOMES[c.name] || c.name.replace(/^(O|KQ)_/, '').replace(/_/g, ' '); b.setAttribute('aria-pressed', 'false');
-        b.onclick = () => tocarArquivo(c.name); box.appendChild(b);
+        const b = document.createElement('button'); b.className = 'chip'; b.dataset.nome = c.name; b.textContent = c.name; b.title = (NOMES[c.name] || c.name.replace(/^(O|KQ)_/, '').replace(/_/g, ' ')) + (MODELO === 'v9' && NOTA9[c.name] ? ' · ' + NOTA9[c.name] : ''); b.setAttribute('aria-pressed', 'false');
+        b.onclick = () => { tocarArquivo(c.name); $('animNota').textContent = MODELO === 'v9' && NOTA9[c.name] ? `${c.name}: ${NOTA9[c.name]}.` : ''; }; box.appendChild(b);
       }
     }
-    $('pararArquivo').onclick = pararArquivo;
+    $('pararArquivo').onclick = () => { pararArquivo(); $('animNota').textContent = ''; };
   }
   let raizV8 = null;
   function montar(gltf) {

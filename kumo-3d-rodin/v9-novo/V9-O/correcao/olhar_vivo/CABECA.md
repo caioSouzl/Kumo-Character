@@ -44,7 +44,15 @@ Os estudos com medida clara são em macacos, onde a cabeça quase não ajuda aba
 - A olhada é uma direção, não um ponto: não há correção para alvo muito perto.
 - Funciona na gravação do Blender e no estúdio. O Godot ainda não tem a cabeça acompanhando.
 - O tronco não ajuda em olhadas grandes.
-- Não testado em cima de uma animação (andando, por exemplo).
+- O tronco e os braços não reagem ao olhar durante uma animação.
+
+## Em cima das animações (31/12)
+
+Medido na memória, com o olhar para a direita, a esquerda, cima e baixo, em 8 animações e 410 poses (`medidas/cabeca_andando.json`). Nada foi gravado.
+
+- **Andar, caminhar e correr:** a dobra que o olhar soma no pescoço é praticamente a mesma do Kumo parado (até uns 90 cm² a mais). Nenhuma pele estica mais do que a própria animação já esticava.
+- **Comemorar:** olhar para cima com os braços erguidos é o que mais dobra, 242 cm² contra 146 sem olhar.
+- **Falta:** ligar isso às animações gravadas, no estúdio e no Godot. O teste mostra que cabe, não que está pronto.
 
 ## No estúdio (aprovado em 30/12)
 

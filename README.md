@@ -12,8 +12,15 @@ A folha técnica oficial do Kumo, montada com a arte da própria referência, es
 
 ## Modelo 3D oficial
 
-O modelo 3D oficial do Kumo é o gerado no Hyper3D/Rodin, em [`kumo-3d-rodin/`](kumo-3d-rodin/): GLB para jogos e web, e cena do Blender com contorno estilo desenho.
+| O que você quer | Onde está |
+|---|---|
+| Ver e posar o Kumo no navegador | Central do Kumo, em [`kumo-central/`](kumo-3d-rodin/v6-dev/kumo-central/) |
+| Abrir o modelo no Blender | [`kumo_v9_O_corrigido_e1e14.blend`](kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e14.blend), para fotos e vídeos |
+| Usar num jogo (GLB) | [`kumo_v9_O_e1e14.wasm`](kumo-3d-rodin/v6-dev/kumo-central/kumo_v9_O_e1e14.wasm): é um GLB com outra terminação, basta renomear para `.glb` |
+| Saber quais animações estão prontas | [Lista das animações](kumo-3d-rodin/v9-novo/V9-O/ANIMACOES.md) |
+| Saber o que foi aprovado | [Decisões](estudos-animacao/DECISOES.md) |
+| Conferir tudo de uma vez | `python3 src/conferir_tudo.py <pasta de trabalho>`, de dentro de `kumo-3d-rodin/v9-novo` |
 
-![Kumo 3D](kumo-3d-rodin/renders/turnaround.png)
+![Da primeira versão até a de hoje](julgamento/evolucao.jpg)
 
-O modelo procedural anterior está arquivado em [`kumo-3d-toon/`](kumo-3d-toon/ARQUIVADO.md).
+Versões antigas, guardadas para consulta: o modelo original do Rodin em [`kumo-3d-rodin/`](kumo-3d-rodin/) e o modelo por código em [`kumo-3d-toon/`](kumo-3d-toon/ARQUIVADO.md).

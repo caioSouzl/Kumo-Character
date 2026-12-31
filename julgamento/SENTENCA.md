@@ -58,3 +58,20 @@ Exagero, segundo ele: dizer que tudo é inútil, que a mão de cinco dedos foi f
 3. Atualizar a entrada do projeto e juntar as conferências numa execução só.
 
 **Parar:** abrir outra frente visual antes de encerrar a anterior. O `Comemorar` novo continua sem resposta.
+
+## O que foi feito depois (31/12)
+
+O Caio decidiu corrigir os pontos do julgamento em vez de começar um vídeo.
+
+| Ponto | Situação |
+|---|---|
+| Animações prontas misturadas com as que não estão | Separadas em cinco grupos ([lista](../kumo-3d-rodin/v9-novo/V9-O/ANIMACOES.md)). As com defeito ainda **não** foram corrigidas |
+| Conferidor calado sobre a tolerância e a piscada | Agora avisa. A piscada em si não mudou |
+| Trocas do `Comemorar` e do `Cair` | Medidas ([resultado](../kumo-3d-rodin/v9-novo/V9-O/correcao/trocas/TROCAS.md)) |
+| Construir antes de fechar o desenho | Regra "Antes de construir" no `AGENTS.md` |
+| Entrada do projeto no modelo antigo | Corrigida |
+| Conferências espalhadas | Juntas em `src/conferir_tudo.py` |
+| Cabeça não testada com andar e correr | Testada; falta ligar às animações |
+| Estúdio mostra coisas que não são copiadas | O aviso está na aba do Blender |
+| Recorte dos olhos visível na vertical | Não mexido |
+| `Comemorar` novo, piscada, `KQ_` e destino do Kumo | Esperam o Caio |

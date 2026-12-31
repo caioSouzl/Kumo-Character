@@ -17,6 +17,8 @@ Mede, quadro a quadro:
 - quinas                trocas bruscas de direção no caminho do quadril e da mão (arco quebrado).
 - passa_do_ponto_mm     quanto a mão passa da pose final e volta (gestos que seguram uma pose).
 - limites               ossos que a ação manda além do limite da junta (o limite corta o movimento).
+- avisos                o que passa na tolerância e antes não aparecia: piscada fora do manual, piscada a 1 quadro da Piscar, mão que
+                        encosta de leve. Não reprova a ação; o antebraço no corpo e as trocas ficam em src/trocas/ (src/conferir_tudo.py roda tudo).
 - gemeos_pct            % dos quadros com os dois braços erguidos em espelho (pose dura).
 """
 import bpy, sys, json, math
@@ -93,7 +95,8 @@ def piscadas(p):
             out.append([i - a - 1, j - i, b - j + 1]); i = j
         else: i += 1
     return out
-PISCA_REF = piscadas(REF_P)[0] if 'Piscar' in bpy.data.actions else [2, 1, 3]
+PISCA_MANUAL = [2, 1, 3]   # estudos-animacao/MANUAL-KUMO.md
+PISCA_REF = piscadas(REF_P)[0] if 'Piscar' in bpy.data.actions else PISCA_MANUAL
 
 # para cada mão: as faces do corpo sem essa mão e sem os braços, e quais encostam numa borda (buraco do recorte)
 def _sub(s_):
@@ -134,7 +137,7 @@ def quinas(pts):
     v = [pts[i + 1] - pts[i] for i in range(len(pts) - 1)]; vmax = max((x.length for x in v), default=0)
     return sum(1 for i in range(1, len(v)) if min(v[i].length, v[i - 1].length) > 0.3 * vmax and ang(v[i], v[i - 1]) > 75)
 
-REP = {'altura_m': round(H, 3), 'piscar_referencia': PISCA_REF, 'acoes': {}}
+REP = {'altura_m': round(H, 3), 'piscar_referencia': PISCA_REF, 'piscar_manual': PISCA_MANUAL, 'acoes': {}}
 for nome in ACOES:
     ac = bpy.data.actions.get(nome)
     if not ac: REP['acoes'][nome] = 'não existe'; continue
@@ -245,6 +248,12 @@ for nome in ACOES:
     if corte and max(corte.values()) > 5: al.append('limite de junta cortando')
     if r['gemeos_pct'] > 30: al.append('braços em espelho')
     r['alertas'] = al
+    av = []
+    if any(p_ != PISCA_MANUAL for p_ in pis): av.append('piscada fora do manual (2/1/3)')
+    if any(0 < max(abs(x - y) for x, y in zip(p_, PISCA_REF)) <= 1 for p_ in pis): av.append('piscada a 1 quadro da Piscar')
+    if 0 < r['mao_na_cabeca_mm'] <= 5: av.append('mão encosta na cabeça')
+    if 0 < r['mao_no_tronco_mm'] <= 10: av.append('mão encosta no tronco')
+    r['avisos'] = av
     REP['acoes'][nome] = r
     print('CONF', nome, json.dumps(r, ensure_ascii=False))
 rig.animation_data.action = None; sc.frame_set(0)
