@@ -1,0 +1,97 @@
+{
+ "conta de hoje refeita, maior diferença fora do tail_17 (graus)": {
+  "Cauda_Extensao": [
+   0.0,
+   "tail_26",
+   24
+  ],
+  "Cauda_Contracao": [
+   0.0,
+   "tail_26",
+   12
+  ]
+ },
+ "ações": {
+  "Cauda_Extensao": {
+   "maior mudança na primeira e na última pose (graus)": 0.0,
+   "maior giro de um osso entre dois quadros [antes, depois]": [
+    [
+     91.1,
+     "tail_17",
+     9
+    ],
+    [
+     12.9,
+     "tail_22",
+     10
+    ]
+   ],
+   "maior dobra numa junta [antes, depois]": [
+    [
+     151.4,
+     "tail_17",
+     9
+    ],
+    [
+     51.3,
+     "tail_22",
+     3
+    ]
+   ]
+  },
+  "Cauda_Contracao": {
+   "maior mudança na primeira e na última pose (graus)": 0.0,
+   "maior giro de um osso entre dois quadros [antes, depois]": [
+    [
+     163.2,
+     "tail_17",
+     3
+    ],
+    [
+     32.3,
+     "tail_22",
+     2
+    ]
+   ],
+   "maior dobra numa junta [antes, depois]": [
+    [
+     186.7,
+     "tail_17",
+     2
+    ],
+    [
+     51.7,
+     "tail_22",
+     5
+    ]
+   ]
+  },
+  "Cauda_Curva": {
+   "maior mudança na primeira e na última pose (graus)": 0.0,
+   "maior giro de um osso entre dois quadros [antes, depois]": [
+    [
+     137.0,
+     "tail_13",
+     8
+    ],
+    [
+     6.0,
+     "tail_22",
+     22
+    ]
+   ],
+   "maior dobra numa junta [antes, depois]": [
+    [
+     158.7,
+     "tail_13",
+     7
+    ],
+    [
+     51.3,
+     "tail_22",
+     64
+    ]
+   ]
+  }
+ }
+}

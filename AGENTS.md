@@ -45,6 +45,15 @@ Vale para qualquer mudança de forma, pele ou animação do Kumo. Nasceu do julg
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 31/12: cauda sem saltos em três animações, numa cópia (em avaliação)
+
+- **O que o Caio autorizou:** "Sim, pode corrigir a cauda numa cópia", em resposta à pergunta sobre `Cauda_Contracao`, `Cauda_Curva` e `Cauda_Extensao`.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e14_cauda_sem_salto.blend` (pasta `experimental`, md5 `3e8e5e13a3aaed20ac4f9a54adf0ee7e`). Só mudam as 312 curvas de giro da cauda nessas três ações; a primeira e a última pose são iguais.
+- **Causa:** a mistura de poses levava o `tail_17` quase uma volta inteira, e a curva-guia da `Cauda_Curva` ficava mais curta que a cauda.
+- **Medida:** o maior giro de um osso entre dois quadros cai de 163° para 32°, de 137° para 6° e de 91° para 13°.
+- **Fora da cópia:** `Cauda_Irritada` e `Cauda_Alegre` têm o mesmo defeito; só há uma prévia no vídeo. Faltam o Godot e a conferência completa.
+- **Relatório:** [CAUDA_SALTO.md](kumo-3d-rodin/v9-novo/V9-O/correcao/cauda_salto/CAUDA_SALTO.md).
+
 ### 31/12: auditoria das 45 animações (só leitura)
 
 - **Pedido:** o Caio enviou uma análise externa do vídeo com todas as animações. Conferi no Blender. Nenhum modelo mudou.
