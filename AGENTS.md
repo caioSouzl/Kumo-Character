@@ -45,6 +45,14 @@ Vale para qualquer mudança de forma, pele ou animação do Kumo. Nasceu do julg
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 31/12: auditoria das 45 animações (só leitura)
+
+- **Pedido:** o Caio enviou uma análise externa do vídeo com todas as animações. Conferi no Blender. Nenhum modelo mudou.
+- **Relatório:** [AUDITORIA.md](kumo-3d-rodin/v9-novo/V9-O/correcao/auditoria_45/AUDITORIA.md); scripts em `src/auditoria_45/`.
+- **Achados:** a ponta do calcanhar vem do joelho dobrando para trás em 8 ações `KQ_`; a mão entra na barriga em 8 das 12 `KQ_`; o V9-O não tem malha de língua; ossos da cauda saltam até 163° num quadro em `Cauda_Contracao`, `Cauda_Curva` e `Cauda_Extensao`.
+- **Teste:** a correção de joelho de 22/12, repetida numa cópia temporária, tira a ponta, mas ainda piora a virilha e a cauda.
+- **Nada foi decidido:** o que corrigir primeiro depende do Caio.
+
 ### 31/12: braço sem torção à toa em quatro gestos, numa cópia (em avaliação)
 
 - **O que o Caio autorizou:** respondeu "sim, pode" à pergunta sobre tirar a torção à toa de `O_Apontar`, `O_Duvida`, `O_Mostrar` e `O_Pensando` numa cópia, com as mesmas poses e um vídeo de antes e depois. Incorporar **não** está autorizado.
