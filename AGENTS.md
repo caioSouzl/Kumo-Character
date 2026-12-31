@@ -45,6 +45,13 @@ Vale para qualquer mudança de forma, pele ou animação do Kumo. Nasceu do julg
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 31/12: a língua que faltava, numa cópia (em avaliação)
+
+- **O que o Caio autorizou:** "Sim, pode seguir corrigindo os outros problemas". A língua entra só numa cópia até ele aprovar o vídeo.
+- **Causa:** o v9 tinha os ossos da língua, mas não a peça. Os ossos estavam abaixo do chão da boca e fora do meio, e a mira não tinha efeito.
+- **O que mudou na cópia:** peça `Kumo_Lingua`, 14 ossos `lingua_*` recolocados e `lingua_mira` em Euler. Pele, pesos, outros ossos e animações iguais.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/lingua/LINGUA.md`.
+
 ### 31/12: a cauda sem saltos entrou no oficial (e1e15)
 
 - **O que o Caio autorizou:** "Sim, pode seguir corrigindo os outros problemas", em resposta à pergunta sobre aprovar a cauda nas três animações, incluir `Cauda_Irritada` e `Cauda_Alegre`, salvar no oficial e atualizar o estúdio.

@@ -637,3 +637,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Cauda sem saltos (aprovada em 31/12, entrou no oficial como e1e15)
 - **Cópias:** `experimental/kumo_v9_O_exp_e1e14_cauda_sem_salto.blend` (três animações), md5 `3e8e5e13a3aaed20ac4f9a54adf0ee7e`, e `experimental/kumo_v9_O_exp_e1e14_cauda_5.blend` (cinco), md5 `0d7dd5117c98a1a1c3565a873ab77d3c`.
 - **Relatório e vídeo:** `cauda_salto/CAUDA_SALTO.md`.
+
+## Língua (cópia, em avaliação)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e15_lingua.blend`, md5 `204a2a11f01582d9503b059a08f03f85`.
+- **Relatório e vídeo:** `lingua/LINGUA.md`.
