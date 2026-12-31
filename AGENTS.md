@@ -552,6 +552,7 @@ O e1e7 virou o oficial, até o e1e8 entrar: é o e1e6 com só `O_Acenar` trocada
 - **Conta errada é P1.** Procure unidade trocada (metro e milímetro), lado trocado (a direita do Kumo é o −x e ele olha para −y), quadro pulado, média ou porcentagem calculada errado e medida que não mede o que o nome diz.
 - **Relatório diferente da medida é P1.** Os números do `.md` precisam bater com os `.json` da pasta `medidas/`.
 - **Proposta apresentada como decisão é P1.** Só é "aprovado" o que está assim em `DECISOES.md`. Números de corte são propostas.
+- **Braço reto:** quando o pedido citar o braço reto, o escopo é `kumo-3d-rodin/v9-novo/V9-O/correcao/braco_reto/` e `kumo-3d-rodin/v9-novo/src/braco_reto/`. Responda às cinco perguntas do `BRACO_RETO.md`, em comentários de linha nele, mesmo quando concordar.
 - **Rigidez:** quando o pedido citar a rigidez, o escopo é `kumo-3d-rodin/v9-novo/V9-O/correcao/rigidez/`, `kumo-3d-rodin/v9-novo/src/rigidez/` e a função `braco_alvo`. Responda às cinco perguntas do `RIGIDEZ.md`, em comentários de linha nele, mesmo quando concordar.
 - **Julgamento:** quando o pedido citar o julgamento, o escopo é o projeto inteiro e vale o `julgamento/CONVOCACAO.md`. Se só puder comentar em linhas, comente no `julgamento/DOSSIE.md` e comece cada comentário com "Acusador:", "Analítico:" ou "Juiz:".
 

@@ -59,3 +59,13 @@ Da pasta `v9-novo`:
 2. `src/braco_reto/medir.py`, `faixas.py` e `video.py`, com o uso no começo de cada um.
 
 Números em `medidas/`.
+
+## Perguntas para o Codex
+
+O Claude tem o Blender e o Codex não. Então o Codex propõe os testes e o Claude roda, numa cópia, e traz fotos e números. Só entra no oficial o que o Caio aprovar.
+
+1. **Conta (`reto.py`):** trocar o giro do braço e devolver a diferença no antebraço mantém mesmo cotovelo e punho no lugar? Há erro de eixo, sinal ou ordem?
+2. **Ritmo:** o giro segue 60% o movimento do braço e 40% uma curva suave. Que valores você testaria, e por quê?
+3. **Escrita (`aplicar.py`):** ele só muda as curvas de giro dos braços nas quatro ações, numa cópia nova?
+4. **Imagem (`braco_reto.jpg`):** em algum quadro o braço novo ainda parece torcido ou mole?
+5. **Próximo teste no Blender:** descreva um teste para o corpo participar do `O_Apontar`: quais ossos, quantos graus, em que quadros e o que medir. O Claude só o constrói depois do "sim" do Caio.
