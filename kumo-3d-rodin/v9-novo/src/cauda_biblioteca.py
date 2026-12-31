@@ -42,7 +42,8 @@ F = {'enrolada': forma('Cauda_Curva', 1), 'meia': forma('Cauda_Curva', 16), 'ret
 def pot(q, t):
     a = q.angle
     return Quaternion(q.axis, a * t) if a > 1e-9 else Quaternion()
-def mix(a, b, t): return a @ pot(a.inverted() @ b, t)          # t fora de 0..1 exagera
+def mix(a, b, t):                                               # t fora de 0..1 exagera
+    r = a.inverted() @ b; return a @ pot(r if r.w >= 0 else -r, t)   # caminho curto: sem isso um osso dava quase a volta inteira (corrigido em 31/12)
 def caminho(s, i=None):
     """s: 0 enrolada, 1 meia, 2 reta (abaixo de 0 aperta, acima de 2 passa)."""
     E, M, R = F['enrolada'], F['meia'], F['reta']

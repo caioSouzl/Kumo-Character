@@ -1,9 +1,9 @@
 """Tira os saltos da cauda em Cauda_Contracao, Cauda_Curva e Cauda_Extensao, numa cópia nova do e1e14.
-  blender -b V9-O/correcao/kumo_v9_O_corrigido_e1e14.blend --python src/cauda_salto/aplicar.py -- <saida.blend> <medidas.json> [previa]
+  blender -b V9-O/correcao/kumo_v9_O_corrigido_e1e14.blend --python src/cauda_salto/aplicar.py -- <saida.blend> <medidas.json> [cinco]
   Só mudam os valores das curvas de giro dos 26 ossos da cauda nessas três ações: mesmos quadros, mesmas pontas. Recusa saída que já existe.
-  previa: mostra também como Cauda_Irritada e Cauda_Alegre ficariam (mesmo defeito). Só para vídeo, fora do repositório."""
+  cinco: também em Cauda_Irritada e Cauda_Alegre, que têm o mesmo defeito (autorizado pelo Caio em 31/12 depois da prévia)."""
 import bpy, sys, os, json, math, hashlib; sys.path.insert(0, 'src/cauda_salto'); sys.dont_write_bytecode = True; from passagem import *; from mathutils import Matrix
-A = sys.argv[sys.argv.index('--') + 1:]; SAI, REL = A[:2]; PREV = 'previa' in A; BASE = bpy.data.filepath; md5 = lambda: hashlib.md5(open(BASE, 'rb').read()).hexdigest(); assert md5() == '5c1208c54dfe2f7e180f1fe8d1bbd63b', 'a base tem de ser o e1e14'; assert not os.path.exists(SAI) and (PREV or 'experimental' in SAI)
+A = sys.argv[sys.argv.index('--') + 1:]; SAI, REL = A[:2]; PREV = 'cinco' in A; BASE = bpy.data.filepath; md5 = lambda: hashlib.md5(open(BASE, 'rb').read()).hexdigest(); assert md5() == '5c1208c54dfe2f7e180f1fe8d1bbd63b', 'a base tem de ser o e1e14'; assert not os.path.exists(SAI) and 'experimental' in SAI
 rig = bpy.data.objects['Kumo_Rig']; C = [f'tail_{i:02d}' for i in range(1, 27)]; B = rig.data.bones; rep = [0.] + [(B[a].tail_local - B[a].head_local).angle(B[b].tail_local - B[b].head_local) for a, b in zip(C, C[1:])]
 curvas = lambda a: bpy.data.actions[a].layers[0].strips[0].channelbags[0].fcurves; fc = lambda a, o: [curvas(a).find(f'pose.bones["{o}"].rotation_quaternion', index=j) for j in range(4)]
 def ler(a): return {round(k.co[0]): [vet(Quaternion([f.keyframe_points[n].co[1] for f in fc(a, o)]).normalized()) for o in C] for n, k in enumerate(fc(a, C[0])[0].keyframe_points)}

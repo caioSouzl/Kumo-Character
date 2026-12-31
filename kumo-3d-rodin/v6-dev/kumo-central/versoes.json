@@ -455,14 +455,38 @@
    "origem_imagem": "kumo-3d-rodin/v6-dev/movimento/folha_animacoes.png"
   },
   {
-   "id": "v9-e1e14",
-   "nome": "Kumo v9 oficial (e1e14)",
+   "id": "v9-e1e15",
+   "nome": "Kumo v9 oficial (e1e15)",
    "grupo": "Kumo 3D",
    "situacao": "oficial",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e15.blend",
+   "data": "2026-12-31",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/cauda_salto/incorporacao/REGISTRO_E1E15.md",
+   "descricao": "O modelo oficial, aprovado pelo Caio em 31/12: o e1e14 com a cauda sem saltos. É o v9 que esta página mostra.",
+   "mudancas": [
+    "A cauda enrola e desenrola sem formar um nó em Contração, Curva e Extensão",
+    "Ponta da cauda sem quebra em Irritada e Alegre",
+    "As outras 39 animações, sem mudança"
+   ],
+   "testes": [
+    "Maior giro de um osso entre dois quadros: 163° → 32°",
+    "21.763 itens comparados: só a cauda dessas cinco mudou"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e15.blend"
+   ],
+   "imagem": "versoes/v9-e1e15.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/cauda_salto/quadros_1.jpg"
+  },
+  {
+   "id": "v9-e1e14",
+   "nome": "Kumo v9 (e1e14)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
    "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e14.blend",
    "data": "2026-12-30",
    "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/incorporacao/REGISTRO_E1E14.md",
-   "descricao": "O modelo oficial, aprovado pelo Caio em 30/12: o e1e13 com os olhos que se mexem. É o v9 que esta página mostra, com o olhar na velocidade humana.",
+   "descricao": "O oficial de 30 a 31/12, guardado: o e1e13 com os olhos que se mexem, com o olhar na velocidade humana.",
    "mudancas": [
     "A íris e a pupila giram por dentro do olho, sem deformar",
     "Reflexo de luz seguindo 30%",

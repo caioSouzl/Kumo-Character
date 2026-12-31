@@ -252,8 +252,8 @@ button:disabled { opacity: 0.45; cursor: default; }
     <h1 id="entradaTit">Central do Kumo</h1>
     <p class="sub">Escolha a versão do Kumo para trabalhar. Todas as abas (pose, mãos, rosto, animação, componentes…) passam a usar o modelo escolhido. Para trocar depois, use o botão “Trocar modelo” no alto do palco.</p>
     <div class="modelos" id="modelos">
-      <button class="modelo" data-modelo="v9"><span class="tag">Oficial</span><b>Kumo v9 · e1e14</b><span>O modelo oficial, com os olhos que se mexem.</span>
-        <ul><li>Olhos que se mexem na velocidade do olhar humano, com a cabeça atrás (aba Rosto)</li><li>Mãos iguais: 3 dedos e polegar em cada uma, sem emenda de cor</li><li>Braço esquerdo corrigido (veja em Animação, “Comemorar” e “Cair”)</li><li>Agachar novo (“O_Agachar_2”)</li><li>Joelhos redondos quando ele agacha</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos</li><li>44 animações, separadas entre aprovadas, à espera e com defeito</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
+      <button class="modelo" data-modelo="v9"><span class="tag">Oficial</span><b>Kumo v9 · e1e15</b><span>O modelo oficial, com os olhos que se mexem.</span>
+        <ul><li>Olhos que se mexem na velocidade do olhar humano, com a cabeça atrás (aba Rosto)</li><li>Mãos iguais: 3 dedos e polegar em cada uma, sem emenda de cor</li><li>Braço esquerdo corrigido (veja em Animação, “Comemorar” e “Cair”)</li><li>Agachar novo (“O_Agachar_2”)</li><li>Cauda sem saltos em 5 animações (veja em Animação, “Cauda”)</li><li>Joelhos redondos quando ele agacha</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos</li><li>44 animações, separadas entre aprovadas, à espera e com defeito</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
       <button class="modelo" data-modelo="v8"><span class="tag">Anterior</span><b>Kumo v8 · em movimento</b><span>O Kumo que a Central sempre usou.</span>
         <ul><li>Olhos em calota (olhar com losangos)</li><li>Boca e língua em peças</li><li>Corretivas das mãos e contorno de jogo</li><li>6 animações</li></ul><span class="abrir">Trabalhar no v8</span></button>
     </div>
@@ -835,7 +835,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   // o modelo: publicado como kumo.wasm; no computador, o GLB da pasta dos olhos novos (ou o do Estúdio, com os olhos antigos)
   const MODELOS = {
     v8: { nome: 'v8 · em movimento', fontes: ['kumo.wasm', '../movimento/central/kumo_central.glb', '../olhos-novos/calota/central/kumo_central.glb', '../kumo-studio/kumo.glb'] },
-    v9: { nome: 'v9 · oficial e1e14', fontes: ['kumo_v9_O_e1e14.wasm', '../../v9-novo/central/kumo_v9_O_e1e14.glb'] } };
+    v9: { nome: 'v9 · oficial e1e15', fontes: ['kumo_v9_O_e1e15.wasm', '../../v9-novo/central/kumo_v9_O_e1e15.glb'] } };
   let MODELO = null, FONTES = [];
   let fonteUsada = 0;
   function carregar(i) {
@@ -847,7 +847,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     if (MODELO || !MODELOS[id]) return;
     MODELO = id; FONTES = MODELOS[id].fontes; document.body.classList.add('m-' + id);
     $('modeloNome').textContent = 'Kumo ' + MODELOS[id].nome; $('entrada').hidden = true; $('loading').hidden = false;
-    if (id === 'v9') { regrasDoV9(); ORIGEM.corpo = ['Kumo v9 oficial (e1e14): os olhos que se mexem, a mão esquerda nova, o braço esquerdo corrigido, o joelho novo e o agachar novo', 'kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/incorporacao/REGISTRO_E1E14.md'];
+    if (id === 'v9') { regrasDoV9(); ORIGEM.corpo = ['Kumo v9 oficial (e1e15): a cauda sem saltos, os olhos que se mexem, a mão esquerda nova, o braço esquerdo corrigido, o joelho novo e o agachar novo', 'kumo-3d-rodin/v9-novo/V9-O/correcao/cauda_salto/incorporacao/REGISTRO_E1E15.md'];
       for (const id of ['olhX', 'olhY']) { $(id).min = -5; $(id).max = 5; $(id).step = 0.05; } }
     if (id === 'v8') { $('bocaAbrir').max = 35; LIMITES.jaw = [[-40, 2], [-3, 3], [-3, 3]]; }   // o v9 abre até 50° (mandíbula em cunha)
     carregar(0); resize();

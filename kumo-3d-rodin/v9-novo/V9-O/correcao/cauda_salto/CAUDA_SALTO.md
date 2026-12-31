@@ -1,6 +1,6 @@
 # Cauda sem saltos (31/12)
 
-**Em avaliação. Só uma cópia; o oficial não mudou.** O Caio respondeu "Sim, pode corrigir a cauda numa cópia" à pergunta sobre `Cauda_Contracao`, `Cauda_Curva` e `Cauda_Extensao`.
+**Aprovada em 31/12: entrou no oficial como e1e15, com a `Cauda_Irritada` e a `Cauda_Alegre` junto ([registro](incorporacao/REGISTRO_E1E15.md)).** O texto abaixo é o da cópia de três animações, que o Caio viu antes. Ele respondeu "Sim, pode corrigir a cauda numa cópia" à pergunta sobre `Cauda_Contracao`, `Cauda_Curva` e `Cauda_Extensao`.
 
 Cópia: `experimental/kumo_v9_O_exp_e1e14_cauda_sem_salto.blend`, md5 `3e8e5e13a3aaed20ac4f9a54adf0ee7e`, feita a partir do e1e14 (não tem o braço reto).
 
@@ -31,8 +31,8 @@ Só os valores das 312 curvas de giro dos 26 ossos da cauda nas três ações. M
 ## Mesmo defeito em outras duas
 `Cauda_Irritada` e `Cauda_Alegre` nasceram da mesma conta: o `tail_17` fica torto a ação inteira (102° e 79° de dobra). **Não estão na cópia**, porque o pedido era sobre três. O vídeo mostra uma prévia de como ficariam (16° e 44°).
 
-## Não feito
-Teste no Godot e conferência completa do projeto. Vêm antes de entrar no oficial. O script antigo `cauda_biblioteca.py` não foi corrigido: rodá-lo de novo traria o defeito de volta.
+## Depois da aprovação
+O Godot e a conferência completa passaram (registro acima). O script antigo `cauda_biblioteca.py` foi corrigido: não traz mais o defeito de volta.
 
 ## Arquivos
 `cauda_antes_depois.mp4`, `quadros_1.jpg`, `quadros_2.jpg`, `medidas/`. Scripts em `src/cauda_salto/`.

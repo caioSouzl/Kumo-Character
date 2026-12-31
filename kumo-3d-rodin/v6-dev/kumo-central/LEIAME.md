@@ -4,7 +4,8 @@ Evolução do Estúdio do Kumo para uma central de desenvolvimento, feita em fas
 
 O modelo é o GLB do Kumo em movimento (`../movimento/central/kumo_central.glb`, publicado como `kumo.wasm`), com os olhos em calota, a cauda nova, os corretivos e as animações. Sem ele, a página usa o do Estúdio (`../kumo-studio/kumo.glb`), com os olhos antigos.
 
-## O v9 oficial (e1e14)
+## O v9 oficial (e1e15)
+O e1e15 é o e1e14 com o giro da cauda corrigido em cinco animações (`../../v9-novo/V9-O/correcao/cauda_salto/incorporacao/REGISTRO_E1E15.md`).
 Os olhos giram por dentro e o olhar salta como o humano (`olharV9`, mesmas contas de `v9-novo/src/olhar_vivo/olhar.gd`). Se os limites dos olhos mudarem no `.blend`, atualizar `OLHAR9` na página.
 A cabeça acompanha os olhos (`cabecaPara`, mesmos números de `v9-novo/src/olhar_vivo/cabeca.py`): o giro entra só na hora de desenhar, e o botão "Cabeça acompanha" desliga.
 Contorno e troca de cor (aba Pose, `ESTILO`): camadas por cima do modelo, com `estilo_v9.json`, gerado por `v9-novo/src/estilo/exportar_estilo.py`. Se a malha do v9 mudar, refazer o arquivo.

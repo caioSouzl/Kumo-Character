@@ -8,7 +8,7 @@ def um(t):
     return {'cauda na cauda cm²': float(c.aq[fu & tq & (o == ti)].sum() * 1e4), 'cauda no corpo cm²': float(c.aq[fu & ((tq & (o >= 0) & (o != ti)) | (~tq & (o == ti)))].sum() * 1e4), 'arestas dobradas de tamanho': int((g > 2 * l0).sum()), 'altura mínima cm': float(-100 * x[T][:, 2].min())}
 if __name__ == '__main__':
     fac = LB['antes'].fac.astype(str); R = {}
-    for a in ('Cauda_Contracao', 'Cauda_Curva', 'Cauda_Extensao'):
+    for a in ('Cauda_Contracao', 'Cauda_Curva', 'Cauda_Extensao', 'Cauda_Irritada', 'Cauda_Alegre'):
         J = np.where(fac == a)[0]
         with ProcessPoolExecutor(4) as ex: X = list(ex.map(um, [(k, int(j)) for k in LB for j in J], chunksize=4))
         n = len(J); R[a] = {m: {k: [round(r[m], 1) for r in X[i * n:(i + 1) * n]] for i, k in enumerate(LB)} for m in X[0]}
