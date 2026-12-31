@@ -1,0 +1,226 @@
+{
+ "curvas mudadas": 64,
+ "ações": {
+  "O_Apontar": {
+   "esquerdo": {
+    "poses paradas (quadros)": [
+     [
+      0,
+      3
+     ],
+     [
+      21,
+      36
+     ]
+    ],
+    "quadros em que o giro cedeu por causa do limite do cotovelo [quadro, quanto]": [],
+    "giro do braço percorrido (graus) [antes, depois]": [
+     264,
+     86
+    ],
+    "giro do antebraço percorrido (graus) [antes, depois]": [
+     28,
+     12
+    ]
+   },
+   "direito": {
+    "poses paradas (quadros)": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      36
+     ]
+    ],
+    "quadros em que o giro cedeu por causa do limite do cotovelo [quadro, quanto]": [],
+    "giro do braço percorrido (graus) [antes, depois]": [
+     89,
+     32
+    ],
+    "giro do antebraço percorrido (graus) [antes, depois]": [
+     21,
+     15
+    ]
+   }
+  },
+  "O_Duvida": {
+   "esquerdo": {
+    "poses paradas (quadros)": [
+     [
+      0,
+      0
+     ],
+     [
+      19,
+      23
+     ],
+     [
+      28,
+      33
+     ],
+     [
+      48,
+      48
+     ]
+    ],
+    "quadros em que o giro cedeu por causa do limite do cotovelo [quadro, quanto]": [],
+    "giro do braço percorrido (graus) [antes, depois]": [
+     283,
+     38
+    ],
+    "giro do antebraço percorrido (graus) [antes, depois]": [
+     145,
+     94
+    ]
+   },
+   "direito": {
+    "poses paradas (quadros)": [
+     [
+      0,
+      0
+     ],
+     [
+      17,
+      24
+     ],
+     [
+      28,
+      34
+     ],
+     [
+      48,
+      48
+     ]
+    ],
+    "quadros em que o giro cedeu por causa do limite do cotovelo [quadro, quanto]": [],
+    "giro do braço percorrido (graus) [antes, depois]": [
+     187,
+     7
+    ],
+    "giro do antebraço percorrido (graus) [antes, depois]": [
+     142,
+     117
+    ]
+   }
+  },
+  "O_Mostrar": {
+   "esquerdo": {
+    "poses paradas (quadros)": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      44
+     ]
+    ],
+    "quadros em que o giro cedeu por causa do limite do cotovelo [quadro, quanto]": [],
+    "giro do braço percorrido (graus) [antes, depois]": [
+     154,
+     28
+    ],
+    "giro do antebraço percorrido (graus) [antes, depois]": [
+     60,
+     30
+    ]
+   },
+   "direito": {
+    "poses paradas (quadros)": [
+     [
+      0,
+      3
+     ],
+     [
+      22,
+      44
+     ]
+    ],
+    "quadros em que o giro cedeu por causa do limite do cotovelo [quadro, quanto]": [],
+    "giro do braço percorrido (graus) [antes, depois]": [
+     196,
+     94
+    ],
+    "giro do antebraço percorrido (graus) [antes, depois]": [
+     14,
+     9
+    ]
+   }
+  },
+  "O_Pensando": {
+   "esquerdo": {
+    "poses paradas (quadros)": [
+     [
+      0,
+      3
+     ],
+     [
+      19,
+      60
+     ]
+    ],
+    "quadros em que o giro cedeu por causa do limite do cotovelo [quadro, quanto]": [],
+    "giro do braço percorrido (graus) [antes, depois]": [
+     195,
+     12
+    ],
+    "giro do antebraço percorrido (graus) [antes, depois]": [
+     36,
+     28
+    ]
+   },
+   "direito": {
+    "poses paradas (quadros)": [
+     [
+      0,
+      0
+     ],
+     [
+      20,
+      60
+     ]
+    ],
+    "quadros em que o giro cedeu por causa do limite do cotovelo [quadro, quanto]": [
+     [
+      6,
+      0.07
+     ],
+     [
+      7,
+      0.22
+     ],
+     [
+      8,
+      0.37
+     ],
+     [
+      9,
+      0.44
+     ],
+     [
+      10,
+      0.39
+     ],
+     [
+      11,
+      0.23
+     ],
+     [
+      12,
+      0.07
+     ]
+    ],
+    "giro do braço percorrido (graus) [antes, depois]": [
+     80,
+     32
+    ],
+    "giro do antebraço percorrido (graus) [antes, depois]": [
+     54,
+     43
+    ]
+   }
+  }
+ }
+}

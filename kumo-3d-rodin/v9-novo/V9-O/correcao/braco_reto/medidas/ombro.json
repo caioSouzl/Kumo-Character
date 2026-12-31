@@ -1,0 +1,90 @@
+{
+ "O_Apontar": {
+  "esquerdo": {
+   "menor seção do ombro (1 = repouso) [antes, depois]": [
+    0.63,
+    0.81
+   ],
+   "maior giro entre fatias vizinhas (graus) [antes, depois]": [
+    34.9,
+    15.1
+   ]
+  },
+  "direito": {
+   "menor seção do ombro (1 = repouso) [antes, depois]": [
+    0.74,
+    0.75
+   ],
+   "maior giro entre fatias vizinhas (graus) [antes, depois]": [
+    17.4,
+    18.5
+   ]
+  }
+ },
+ "O_Duvida": {
+  "esquerdo": {
+   "menor seção do ombro (1 = repouso) [antes, depois]": [
+    0.63,
+    0.92
+   ],
+   "maior giro entre fatias vizinhas (graus) [antes, depois]": [
+    33.9,
+    10.4
+   ]
+  },
+  "direito": {
+   "menor seção do ombro (1 = repouso) [antes, depois]": [
+    0.82,
+    0.93
+   ],
+   "maior giro entre fatias vizinhas (graus) [antes, depois]": [
+    26.1,
+    11.2
+   ]
+  }
+ },
+ "O_Mostrar": {
+  "esquerdo": {
+   "menor seção do ombro (1 = repouso) [antes, depois]": [
+    0.75,
+    0.76
+   ],
+   "maior giro entre fatias vizinhas (graus) [antes, depois]": [
+    21.9,
+    11.4
+   ]
+  },
+  "direito": {
+   "menor seção do ombro (1 = repouso) [antes, depois]": [
+    0.8,
+    0.89
+   ],
+   "maior giro entre fatias vizinhas (graus) [antes, depois]": [
+    29.6,
+    23.3
+   ]
+  }
+ },
+ "O_Pensando": {
+  "esquerdo": {
+   "menor seção do ombro (1 = repouso) [antes, depois]": [
+    0.76,
+    0.95
+   ],
+   "maior giro entre fatias vizinhas (graus) [antes, depois]": [
+    23.8,
+    7.3
+   ]
+  },
+  "direito": {
+   "menor seção do ombro (1 = repouso) [antes, depois]": [
+    0.84,
+    0.84
+   ],
+   "maior giro entre fatias vizinhas (graus) [antes, depois]": [
+    11.9,
+    11.4
+   ]
+  }
+ }
+}

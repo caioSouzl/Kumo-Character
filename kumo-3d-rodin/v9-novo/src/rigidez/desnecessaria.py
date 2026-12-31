@@ -17,6 +17,7 @@ for a in Z.files:
         if P[-1][1] < n - 7: P.append((n - 1, n - 1))
         tot = float(np.abs(np.diff(v)).sum())
         if tot < 30 or len(P) < 2: continue
+        P = ([(0, 0)] if P[0][0] > 0 else []) + P + ([(n - 1, n - 1)] if P[-1][1] < n - 1 else [])   # as pontas contam nas duas contas (achado do Codex, 31/12)
         nec = sum(abs(float(v[c[0]] - v[b[1]])) for b, c in zip(P, P[1:])); teto = int(((np.abs(np.diff(v)) > 13) & (np.abs(np.diff(v)) < 17.5)).sum())
         R.setdefault(a, {})[l] = {'paradas (quadros)': [list(map(int, p)) for p in P], 'percorrido (graus)': round(tot), 'necessário (graus)': round(nec), 'à toa (graus)': round(tot - nec), 'inversões acima de 10 graus': int(sum(1 for b, c in zip(P, P[1:]) if (lambda s: s.max() - max(s[0], s[-1]) > 10 or min(s[0], s[-1]) - s.min() > 10)(v[b[1]:c[0] + 1]))), 'quadros no teto de 15 graus': teto}
 json.dump(R, open(sys.argv[2], 'w'), ensure_ascii=False, indent=1)

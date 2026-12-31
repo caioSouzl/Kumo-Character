@@ -1,0 +1,61 @@
+# Braço sem torção à toa, em quatro gestos
+
+O Caio respondeu "sim, pode" à pergunta: posso tirar a torção à toa de `O_Apontar`, `O_Duvida`, `O_Mostrar` e `O_Pensando` numa cópia, mantendo as mesmas poses, e mandar um vídeo de antes e depois?
+
+**Situação: em avaliação.** O oficial (e1e14) e o estúdio não mudaram.
+
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e14_braco_reto.blend`, md5 `9b68271609fbb9dbc8acb7a19d42195b`.
+- **Vídeo:** `braco_reto.mp4`, nesta pasta. Em cima o Kumo, embaixo o braço com faixas pintadas. Se a cor da frente muda e depois volta, o braço torceu à toa.
+
+![Hoje e novo](braco_reto.jpg)
+
+## O que mudou
+
+O braço passa pelos mesmos lugares: ombro, cotovelo e punho saem do caminho antigo no máximo 0,0 mm. Só mudou o giro dele em volta de si mesmo. Antes ia para um lado e voltava; agora vai direto de uma pose à outra, junto com o movimento.
+
+| Gesto | Braço | O braço girava | Agora gira | Grossura do ombro no pior quadro (antes → agora) |
+|---|---|---|---|---|
+| `O_Pensando` | esquerdo | 195° | 12° | 76% → 95% |
+| `O_Pensando` | direito | 80° | 32° | 84% → 84% |
+| `O_Apontar` | esquerdo | 264° | 86° | 63% → 81% |
+| `O_Apontar` | direito | 89° | 32° | 74% → 75% |
+| `O_Mostrar` | esquerdo | 154° | 28° | 75% → 76% |
+| `O_Mostrar` | direito | 196° | 94° | 80% → 89% |
+| `O_Duvida` | esquerdo | 283° | 38° | 63% → 92% |
+| `O_Duvida` | direito | 187° | 7° | 82% → 93% |
+
+O giro é o do osso `upper_arm`. No `RIGIDEZ.md` os números são um pouco menores (189° em vez de 195°) porque lá a conta é feita na pele do ombro.
+
+## Uma pose mudou
+
+No fim do `O_Duvida`, o braço já estava de volta ao lado do corpo, mas ainda torcido: o esquerdo até 63° e o direito até 90° fora da posição do começo. Agora os dois terminam como começaram. As outras poses paradas são as mesmas (até 0,1° de diferença).
+
+## Dois cuidados
+
+- **`O_Apontar`:** o braço esquerdo só começa a girar no quadro 10, depois de passar pela barriga. Girando antes, ele entrava mais nela.
+- **`O_Pensando`:** entre os quadros 6 e 12, o giro do braço direito cede um pouco, para o cotovelo não passar do limite dele.
+
+## O que foi conferido
+
+- **Nada mais mudou:** 503.776 itens comparados com o e1e14. Só mudaram as 64 curvas de giro dos braços nas quatro ações.
+- **Braço dentro do corpo:** o pior quadro melhora em `O_Mostrar` (142 → 100 cm²), `O_Pensando` esquerdo (152 → 101) e `O_Apontar` (129 → 113). Piora em `O_Duvida` esquerdo (114 → 123) e `O_Pensando` direito (125 → 128).
+- **Conferidor de animação:** nenhum alerta novo.
+- **O que piora:** no `O_Mostrar`, a mão passa 44 mm da pose final e volta (eram 33).
+
+## O que não foi feito
+
+- As trocas com outras animações e o jogo (Godot) não foram medidos. Isso vem antes de entrar no oficial.
+- O corpo ainda não participa do gesto: só o braço se mexe. Era o segundo passo da proposta e depende do Caio.
+
+## O que o Codex disse da análise
+
+Ele concorda em começar por aqui, antes de mexer em pesos ou ossos. Recomendou testar só o `O_Apontar` primeiro; a cópia já trazia os quatro, porque foi isso que o Caio autorizou. Achou um erro na conta do `desnecessaria.py`, já corrigido: muda `Comemorar` e `KQ_Trotar`, e não muda nenhuma conclusão. Pede para tratar a falta de participação do corpo como hipótese.
+
+## Como refazer
+
+Da pasta `v9-novo`:
+
+1. `blender -b V9-O/correcao/kumo_v9_O_corrigido_e1e14.blend --python src/braco_reto/aplicar.py -- <saida em experimental> <medidas.json>`
+2. `src/braco_reto/medir.py`, `faixas.py` e `video.py`, com o uso no começo de cada um.
+
+Números em `medidas/`.

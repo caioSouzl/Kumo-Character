@@ -60,6 +60,10 @@
   "esquerdo": {
    "paradas (quadros)": [
     [
+     0,
+     0
+    ],
+    [
      5,
      8
     ],
@@ -73,13 +77,17 @@
     ]
    ],
    "percorrido (graus)": 48,
-   "necessário (graus)": 28,
-   "à toa (graus)": 20,
+   "necessário (graus)": 40,
+   "à toa (graus)": 9,
    "inversões acima de 10 graus": 0,
    "quadros no teto de 15 graus": 1
   },
   "direito": {
    "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
     [
      5,
      8
@@ -94,8 +102,8 @@
     ]
    ],
    "percorrido (graus)": 86,
-   "necessário (graus)": 71,
-   "à toa (graus)": 15,
+   "necessário (graus)": 85,
+   "à toa (graus)": 1,
    "inversões acima de 10 graus": 0,
    "quadros no teto de 15 graus": 2
   }
@@ -180,6 +188,10 @@
   "direito": {
    "paradas (quadros)": [
     [
+     0,
+     0
+    ],
+    [
      6,
      10
     ],
@@ -189,8 +201,8 @@
     ]
    ],
    "percorrido (graus)": 35,
-   "necessário (graus)": 17,
-   "à toa (graus)": 18,
+   "necessário (graus)": 34,
+   "à toa (graus)": 1,
    "inversões acima de 10 graus": 0,
    "quadros no teto de 15 graus": 0
   }
@@ -436,6 +448,10 @@
   },
   "direito": {
    "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
     [
      4,
      7

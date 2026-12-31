@@ -1,0 +1,126 @@
+{
+ "O_Apontar": {
+  "cotovelo e pulso saem do caminho antigo, no máximo (mm)": 0.0,
+  "esquerdo": {
+   "braço dentro do corpo, pior quadro (cm²) [antes, depois]": [
+    128.7,
+    112.6
+   ],
+   "soma nos quadros (cm²) [antes, depois]": [
+    685,
+    679
+   ],
+   "maior piora num quadro (cm²)": [
+    34.6,
+    7
+   ]
+  },
+  "direito": {
+   "braço dentro do corpo, pior quadro (cm²) [antes, depois]": [
+    0.0,
+    0.0
+   ],
+   "soma nos quadros (cm²) [antes, depois]": [
+    0,
+    0
+   ],
+   "maior piora num quadro (cm²)": [
+    0.0,
+    0
+   ]
+  }
+ },
+ "O_Duvida": {
+  "cotovelo e pulso saem do caminho antigo, no máximo (mm)": 0.0,
+  "esquerdo": {
+   "braço dentro do corpo, pior quadro (cm²) [antes, depois]": [
+    114.3,
+    122.8
+   ],
+   "soma nos quadros (cm²) [antes, depois]": [
+    930,
+    814
+   ],
+   "maior piora num quadro (cm²)": [
+    36.0,
+    4
+   ]
+  },
+  "direito": {
+   "braço dentro do corpo, pior quadro (cm²) [antes, depois]": [
+    0.0,
+    0.0
+   ],
+   "soma nos quadros (cm²) [antes, depois]": [
+    0,
+    0
+   ],
+   "maior piora num quadro (cm²)": [
+    0.0,
+    0
+   ]
+  }
+ },
+ "O_Mostrar": {
+  "cotovelo e pulso saem do caminho antigo, no máximo (mm)": 0.0,
+  "esquerdo": {
+   "braço dentro do corpo, pior quadro (cm²) [antes, depois]": [
+    141.6,
+    99.5
+   ],
+   "soma nos quadros (cm²) [antes, depois]": [
+    658,
+    574
+   ],
+   "maior piora num quadro (cm²)": [
+    22.6,
+    7
+   ]
+  },
+  "direito": {
+   "braço dentro do corpo, pior quadro (cm²) [antes, depois]": [
+    0.0,
+    0.0
+   ],
+   "soma nos quadros (cm²) [antes, depois]": [
+    0,
+    0
+   ],
+   "maior piora num quadro (cm²)": [
+    0.0,
+    0
+   ]
+  }
+ },
+ "O_Pensando": {
+  "cotovelo e pulso saem do caminho antigo, no máximo (mm)": 0.0,
+  "esquerdo": {
+   "braço dentro do corpo, pior quadro (cm²) [antes, depois]": [
+    152.2,
+    101.3
+   ],
+   "soma nos quadros (cm²) [antes, depois]": [
+    874,
+    703
+   ],
+   "maior piora num quadro (cm²)": [
+    2.9,
+    10
+   ]
+  },
+  "direito": {
+   "braço dentro do corpo, pior quadro (cm²) [antes, depois]": [
+    124.7,
+    127.7
+   ],
+   "soma nos quadros (cm²) [antes, depois]": [
+    3713,
+    3723
+   ],
+   "maior piora num quadro (cm²)": [
+    7.2,
+    16
+   ]
+  }
+ }
+}

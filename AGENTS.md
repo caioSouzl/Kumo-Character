@@ -45,6 +45,16 @@ Vale para qualquer mudança de forma, pele ou animação do Kumo. Nasceu do julg
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 31/12: braço sem torção à toa em quatro gestos, numa cópia (em avaliação)
+
+- **O que o Caio autorizou:** respondeu "sim, pode" à pergunta sobre tirar a torção à toa de `O_Apontar`, `O_Duvida`, `O_Mostrar` e `O_Pensando` numa cópia, com as mesmas poses e um vídeo de antes e depois. Incorporar **não** está autorizado.
+- **O que foi feito:** a cópia `kumo_v9_O_exp_e1e14_braco_reto.blend` (na pasta `experimental`, md5 `9b68271609fbb9dbc8acb7a19d42195b`). Cotovelo e punho fazem o mesmo caminho; só o giro do braço em volta dele mesmo vai direto de uma pose à outra.
+- **Uma pose mudou:** no fim do `O_Duvida`, os braços agora terminam como começaram. Antes terminavam torcidos.
+- **O que não mudou:** o e1e14, o estúdio e tudo que não é curva de giro dos braços nas quatro ações (503.776 itens comparados).
+- **O que não foi medido:** trocas entre animações e Godot.
+- **Da sua revisão do `8ac5508`:** a conta do `desnecessaria.py` foi corrigida; muda só `Comemorar` e `KQ_Trotar`. O painel do `O_Mostrar` estava certo: mostra o braço direito, que é o de apoio.
+- **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/braco_reto/BRACO_RETO.md`. Scripts em `kumo-3d-rodin/v9-novo/src/braco_reto/`.
+
 ### 31/12: por que o Kumo parece não ter osso por dentro (em avaliação)
 
 - **O que o Caio pediu:** entender por que "é como se ele não tivesse rigidez no corpo, como se ele torcesse e continuasse torcendo sem parar". Pediu para analisar todas as animações com você e pesquisar juntos.

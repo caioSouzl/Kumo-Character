@@ -10,6 +10,8 @@ O tronco quase não torce. **Quem torce são os braços**, e o motivo principal 
 
 ![Braço torcendo](braco_torcendo.jpg)
 
+No terceiro painel, o braço de apoio do `O_Mostrar` é o direito.
+
 No `O_Apontar`, o braço que nem está apontando roda para um lado (−16° a −85°), inverte e roda para o outro (até +73°).
 
 ## As causas
@@ -112,3 +114,10 @@ Só no `KQ_Trotar`: a cintura varia 48°. Nas outras, no máximo 15°.
 5. **Pesquisa:** falta alguma técnica de animação ou de esqueleto para dar sensação de estrutura?
 
 Medidas em `medidas/`, scripts em `src/rigidez/`.
+
+## Depois da revisão do Codex (31/12)
+
+- **Conta corrigida:** o giro "necessário" não incluía os primeiros quadros quando a primeira parada vinha logo depois. Muda só `Comemorar` (à toa: esquerdo 20° → 9°, direito 15° → 1°) e `KQ_Trotar` (direito 18° → 1°), que já ficavam fora da tabela. Nenhuma conclusão muda.
+- **Causa C é hipótese:** a distância do quadril não prova sozinha que falta sustentação. O teste certo é comparar o mesmo gesto com e sem participação do tronco.
+- **Osso de torção:** resolve a pele, não a sensação de estrutura. Os 50% citados são o padrão da Unity, não um valor testado no Kumo.
+- **Primeiro passo feito numa cópia:** `../braco_reto/BRACO_RETO.md`.

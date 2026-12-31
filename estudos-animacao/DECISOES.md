@@ -56,6 +56,7 @@ Só entra em "aprovado" o que o Caio respondeu. Proposta sem resposta fica em "e
 | A cabeça acompanha os olhos, do jeito do [teste](../kumo-3d-rodin/v9-novo/V9-O/correcao/olhar_vivo/CABECA.md), e vai para o estúdio | 30/12 |
 | O contorno de desenho e a troca de cor ([registro](../kumo-3d-rodin/v9-novo/V9-O/correcao/estilo/ESTILO.md)) vão para o estúdio, como botões que começam desligados | 30/12 |
 | Corrigir os pontos do [julgamento](../julgamento/SENTENCA.md) antes de começar qualquer vídeo. O Claude lista, faz o que não depende dele e pergunta quando precisar | 31/12 |
+| Tirar a torção à toa do braço em `O_Apontar`, `O_Duvida`, `O_Mostrar` e `O_Pensando` numa **cópia experimental** do e1e14, com as mesmas poses ([relatório](../kumo-3d-rodin/v9-novo/V9-O/correcao/braco_reto/BRACO_RETO.md)). A cópia ainda não está aprovada | 31/12 |
 
 As de 24/12 vieram nas mensagens que o Caio enviou nesse dia. Aceitar o manual como documentação não aprova os números de corte nem os módulos 06 a 09: eles continuam propostas.
 
