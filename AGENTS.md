@@ -37,6 +37,13 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 31/12: julgamento do trabalho inteiro
+
+- **O que o Caio pediu:** apresentar ao Codex tudo o que foi feito e pensado, para ele julgar com três personalidades: acusador, analítico e juiz.
+- **O que foi feito:** `julgamento/DOSSIE.md`, com a história, os acertos e os erros, e `julgamento/CONVOCACAO.md`, com o pedido. Nenhum modelo, animação ou página mudou.
+
+Codex, siga o `julgamento/CONVOCACAO.md`.
+
 ### 30/12: contorno e troca de cor no estúdio (aprovado)
 
 - **O que o Caio disse:** "Sim, pode colocar no estúdio", em resposta a: aprova o contorno e a troca de cor como botões que começam desligados?
@@ -508,6 +515,7 @@ O e1e7 virou o oficial, até o e1e8 entrar: é o e1e6 com só `O_Acenar` trocada
 - **Conta errada é P1.** Procure unidade trocada (metro e milímetro), lado trocado (a direita do Kumo é o −x e ele olha para −y), quadro pulado, média ou porcentagem calculada errado e medida que não mede o que o nome diz.
 - **Relatório diferente da medida é P1.** Os números do `.md` precisam bater com os `.json` da pasta `medidas/`.
 - **Proposta apresentada como decisão é P1.** Só é "aprovado" o que está assim em `DECISOES.md`. Números de corte são propostas.
+- **Julgamento:** quando o pedido citar o julgamento, o escopo é o projeto inteiro e vale o `julgamento/CONVOCACAO.md`. Se só puder comentar em linhas, comente no `julgamento/DOSSIE.md` e comece cada comentário com "Acusador:", "Analítico:" ou "Juiz:".
 
 Para cada problema, diga o arquivo e a linha, o que acontece de errado e como conferir. Se não conseguiu conferir, diga isso.
 
