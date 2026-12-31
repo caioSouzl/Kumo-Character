@@ -42,7 +42,7 @@ O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avali
 - **O que o Caio pediu:** apresentar ao Codex tudo o que foi feito e pensado, para ele julgar com três personalidades: acusador, analítico e juiz.
 - **O que foi feito:** `julgamento/DOSSIE.md`, com a história, os acertos e os erros, e `julgamento/CONVOCACAO.md`, com o pedido. Nenhum modelo, animação ou página mudou.
 
-Codex, siga o `julgamento/CONVOCACAO.md`.
+- **Resultado:** nota 6,5, com a biblioteca de animações reprovada como conjunto. Registro em `julgamento/SENTENCA.md`. O Caio ainda não decidiu o que fazer com ela.
 
 ### 30/12: contorno e troca de cor no estúdio (aprovado)
 

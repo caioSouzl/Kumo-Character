@@ -50,7 +50,7 @@
 - 11 das 12 `KQ_`, com a mão até 161 mm dentro do tronco;
 - `Cair`, `Caminhar`, `Correr` e `O_Pensando`.
 
-Ele pode dar alarme falso: no `O_Agachar_2`, já errou uma vez (`correcao/agachar/animar/ANIMACAO.md`).
+Sem alerta não quer dizer dentro do manual (item 12 da seção 6). E ele pode dar alarme falso: no `O_Agachar_2`, já errou uma vez (`correcao/agachar/animar/ANIMACAO.md`).
 
 ## 4. No que acreditamos
 
@@ -66,7 +66,7 @@ Ele pode dar alarme falso: no `O_Agachar_2`, já errou uma vez (`correcao/agacha
 - Todo oficial desde o e1e5 está guardado; voltar atrás é trocar um arquivo.
 - **Agachar:** os joelhos mantêm 78% do volume ou mais; a sola anda 0,03 mm.
 - **Virilha direita, no agachar:** a pele que entra caiu de 62 para 30 mm.
-- **Comemorar e Cair:** a mão e o antebraço esquerdos entravam até 65 mm no corpo e não entram mais.
+- **Comemorar e Cair:** a mão e o antebraço esquerdos entravam até 65 mm no corpo e não entram mais. As trocas dessas duas com outras animações **não foram medidas** com o braço novo (achado do Codex).
 - **Olhos:** giram sem deformar pupila nem íris, com limite próprio em cada um.
 - **Estúdio:** o Caio posa, anima e testa pelo celular; bate com o Blender em até 0,08 mm nas posições testadas.
 - Os dois achados do Codex no PR 3 procediam e foram corrigidos.
@@ -92,7 +92,7 @@ Ele pode dar alarme falso: no `O_Agachar_2`, já errou uma vez (`correcao/agacha
 **Problemas do projeto**
 
 11. **O destino não está definido.** O V9-O é para mídia social, mas quase tudo é conferido no Godot. A pergunta "jogo em 3D ou em sprites?" está em aberto.
-12. **Regras que se contradizem:** `DECISOES.md` pede até 4 ossos por ponto; `V9-O/LEIAME.md` permite mais. A regra da piscada é 2/1/3, e quase todas as ações piscam em 1/2/3.
+12. **Regras que se contradizem:** `DECISOES.md` pede até 4 ossos por ponto; `V9-O/LEIAME.md` permite mais. O manual pede piscada 2/1/3, mas a ação `Piscar` é 1/2/3, e nove das dez ações do corpo que piscam a seguem. O conferidor compara com a `Piscar`, não com o manual, e por isso não avisa.
 13. **Portas de entrada velhas:** o `README.md` diz que o oficial é o modelo do Rodin em `kumo-3d-rodin/`, sem citar o v9. O `projetos/README.md` também está atrasado.
 14. **Peso:** o repositório tem 3.329 arquivos e o histórico ocupa 1,8 GB. São 28 `.blend` só em `experimental`.
 15. **`main` parada:** este ramo está 271 commits à frente, num pull request com 426 arquivos.
