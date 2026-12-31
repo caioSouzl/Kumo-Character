@@ -45,6 +45,13 @@ Vale para qualquer mudança de forma, pele ou animação do Kumo. Nasceu do julg
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 31/12: por que o Kumo parece não ter osso por dentro (em avaliação)
+
+- **O que o Caio pediu:** entender por que "é como se ele não tivesse rigidez no corpo, como se ele torcesse e continuasse torcendo sem parar". Pediu para analisar todas as animações com você e pesquisar juntos.
+- **O que foi feito:** só análise das 29 animações de corpo. Nenhum modelo, osso, peso ou animação mudou.
+- **O que apareceu:** o tronco quase não torce. Quem torce são os braços, por um erro do Claude em `braco_alvo` (`kumo-3d-rodin/v9-novo/src/animacoes_v9o.py`).
+- **Relatório, com as perguntas para você:** `kumo-3d-rodin/v9-novo/V9-O/correcao/rigidez/RIGIDEZ.md`. Scripts em `kumo-3d-rodin/v9-novo/src/rigidez/`.
+
 ### 31/12: correções do julgamento
 
 - **O que o Caio pediu:** "iremos corrigir e dar atenção as pontuações do julgamento. Por gentileza liste e comece a fazer o que precisa. Quando precisa da minha opinião é só falar."
@@ -535,6 +542,7 @@ O e1e7 virou o oficial, até o e1e8 entrar: é o e1e6 com só `O_Acenar` trocada
 - **Conta errada é P1.** Procure unidade trocada (metro e milímetro), lado trocado (a direita do Kumo é o −x e ele olha para −y), quadro pulado, média ou porcentagem calculada errado e medida que não mede o que o nome diz.
 - **Relatório diferente da medida é P1.** Os números do `.md` precisam bater com os `.json` da pasta `medidas/`.
 - **Proposta apresentada como decisão é P1.** Só é "aprovado" o que está assim em `DECISOES.md`. Números de corte são propostas.
+- **Rigidez:** quando o pedido citar a rigidez, o escopo é `kumo-3d-rodin/v9-novo/V9-O/correcao/rigidez/`, `kumo-3d-rodin/v9-novo/src/rigidez/` e a função `braco_alvo`. Responda às cinco perguntas do `RIGIDEZ.md`, em comentários de linha nele, mesmo quando concordar.
 - **Julgamento:** quando o pedido citar o julgamento, o escopo é o projeto inteiro e vale o `julgamento/CONVOCACAO.md`. Se só puder comentar em linhas, comente no `julgamento/DOSSIE.md` e comece cada comentário com "Acusador:", "Analítico:" ou "Juiz:".
 
 Para cada problema, diga o arquivo e a linha, o que acontece de errado e como conferir. Se não conseguiu conferir, diga isso.
