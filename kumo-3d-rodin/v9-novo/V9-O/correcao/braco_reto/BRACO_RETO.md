@@ -11,7 +11,7 @@ O Caio respondeu "sim, pode" à pergunta: posso tirar a torção à toa de `O_Ap
 
 ## O que mudou
 
-O braço passa pelos mesmos lugares: ombro, cotovelo e punho saem do caminho antigo no máximo 0,0 mm. Só mudou o giro dele em volta de si mesmo. Antes ia para um lado e voltava; agora vai direto de uma pose à outra, junto com o movimento.
+O braço passa pelos mesmos lugares: ombro, cotovelo e punho não saem do caminho antigo em nenhum quadro inteiro (0,0 mm). Entre um quadro e outro, o caminho difere até 10 mm, e nenhuma das duas versões é claramente mais lisa. Só mudou o giro dele em volta de si mesmo. Antes ia para um lado e voltava; agora vai direto de uma pose à outra, junto com o movimento.
 
 | Gesto | Braço | O braço girava | Agora gira | Grossura do ombro no pior quadro (antes → agora) |
 |---|---|---|---|---|
@@ -69,3 +69,13 @@ O Claude tem o Blender e o Codex não. Então o Codex propõe os testes e o Clau
 3. **Escrita (`aplicar.py`):** ele só muda as curvas de giro dos braços nas quatro ações, numa cópia nova?
 4. **Imagem (`braco_reto.jpg`):** em algum quadro o braço novo ainda parece torcido ou mole?
 5. **Próximo teste no Blender:** descreva um teste para o corpo participar do `O_Apontar`: quais ossos, quantos graus, em que quadros e o que medir. O Claude só o constrói depois do "sim" do Caio.
+
+## O que o Codex respondeu (31/12, commit `bc54393`)
+
+Ele não achou erro na conta nem na escrita, e não assistiu ao vídeo. O Claude rodou as três conferências pedidas:
+
+- **Meios de quadro:** a diferença chega a 10 mm no punho (`medidas/meio_quadro.json`, script `meio_quadro.py`). Contra um caminho liso, as duas versões erram parecido.
+- **Ritmo de 40, 60 ou 80%:** os 60% ficam. Com 40%, o pior contato com o corpo aumenta em `O_Mostrar` (100 → 112 cm²), `O_Pensando` esquerdo (101 → 117) e `O_Duvida` (123 → 126). Com 80%, o maior giro por quadro sobe em `O_Apontar` (16° → 20°) e o contato quase não muda (`medidas/ritmo.json`).
+- **Dobra do `O_Mostrar`, quadros 12 a 16:** não é torção. O cotovelo direito dobra de 11° para 32° em um quadro só, do 13 para o 14. No oficial é igual; a cópia não mudou isso. Não foi corrigido.
+
+**Teste proposto por ele, ainda não autorizado:** no `O_Apontar`, somar −2° em `spine` e −3° em `chest`, em volta do eixo vertical, no sentido do apontar. Começa no quadro 4, cresce até o 10, assenta até o 16 e fica até o 36. Quadril e pés não mudam.

@@ -52,6 +52,7 @@ O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avali
 - **Uma pose mudou:** no fim do `O_Duvida`, os braços agora terminam como começaram. Antes terminavam torcidos.
 - **O que não mudou:** o e1e14, o estúdio e tudo que não é curva de giro dos braços nas quatro ações (503.776 itens comparados).
 - **O que não foi medido:** trocas entre animações e Godot.
+- **Da sua revisão do `bc54393`:** as três conferências foram feitas e estão no fim do relatório. O teste do tronco no `O_Apontar` espera o Caio.
 - **Da sua revisão do `8ac5508`:** a conta do `desnecessaria.py` foi corrigida; muda só `Comemorar` e `KQ_Trotar`. O painel do `O_Mostrar` estava certo: mostra o braço direito, que é o de apoio.
 - **Relatório:** `kumo-3d-rodin/v9-novo/V9-O/correcao/braco_reto/BRACO_RETO.md`. Scripts em `kumo-3d-rodin/v9-novo/src/braco_reto/`.
 

@@ -1,0 +1,194 @@
+{
+ "O_Apontar": {
+  "esquerdo": {
+   "40%": {
+    "maior giro por quadro (graus)": 12.6,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     112.6,
+     679
+    ]
+   },
+   "60%": {
+    "maior giro por quadro (graus)": 16.2,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     112.6,
+     679
+    ]
+   },
+   "80%": {
+    "maior giro por quadro (graus)": 19.7,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     112.6,
+     679
+    ]
+   }
+  },
+  "direito": {
+   "40%": {
+    "maior giro por quadro (graus)": 4.6,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     0.0,
+     0
+    ]
+   },
+   "60%": {
+    "maior giro por quadro (graus)": 5.5,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     0.0,
+     0
+    ]
+   },
+   "80%": {
+    "maior giro por quadro (graus)": 6.3,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     0.0,
+     0
+    ]
+   }
+  }
+ },
+ "O_Duvida": {
+  "esquerdo": {
+   "40%": {
+    "maior giro por quadro (graus)": 2.0,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     125.5,
+     833
+    ]
+   },
+   "60%": {
+    "maior giro por quadro (graus)": 2.3,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     122.8,
+     814
+    ]
+   },
+   "80%": {
+    "maior giro por quadro (graus)": 2.6,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     122.8,
+     832
+    ]
+   }
+  },
+  "direito": {
+   "40%": {
+    "maior giro por quadro (graus)": 0.4,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     0.0,
+     0
+    ]
+   },
+   "60%": {
+    "maior giro por quadro (graus)": 0.5,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     0.0,
+     0
+    ]
+   },
+   "80%": {
+    "maior giro por quadro (graus)": 0.5,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     0.0,
+     0
+    ]
+   }
+  }
+ },
+ "O_Mostrar": {
+  "esquerdo": {
+   "40%": {
+    "maior giro por quadro (graus)": 3.8,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     112.3,
+     588
+    ]
+   },
+   "60%": {
+    "maior giro por quadro (graus)": 4.4,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     99.5,
+     574
+    ]
+   },
+   "80%": {
+    "maior giro por quadro (graus)": 5.0,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     99.5,
+     570
+    ]
+   }
+  },
+  "direito": {
+   "40%": {
+    "maior giro por quadro (graus)": 9.5,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     0.0,
+     0
+    ]
+   },
+   "60%": {
+    "maior giro por quadro (graus)": 10.6,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     0.0,
+     0
+    ]
+   },
+   "80%": {
+    "maior giro por quadro (graus)": 11.7,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     0.0,
+     0
+    ]
+   }
+  }
+ },
+ "O_Pensando": {
+  "esquerdo": {
+   "40%": {
+    "maior giro por quadro (graus)": 1.2,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     117.3,
+     738
+    ]
+   },
+   "60%": {
+    "maior giro por quadro (graus)": 1.3,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     101.3,
+     703
+    ]
+   },
+   "80%": {
+    "maior giro por quadro (graus)": 1.4,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     104.0,
+     680
+    ]
+   }
+  },
+  "direito": {
+   "40%": {
+    "maior giro por quadro (graus)": 9.7,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     127.7,
+     3709
+    ]
+   },
+   "60%": {
+    "maior giro por quadro (graus)": 9.7,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     127.7,
+     3723
+    ]
+   },
+   "80%": {
+    "maior giro por quadro (graus)": 9.7,
+    "braço no corpo: pior quadro e soma (cm²)": [
+     127.7,
+     3724
+    ]
+   }
+  }
+ }
+}

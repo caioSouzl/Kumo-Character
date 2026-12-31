@@ -1,0 +1,206 @@
+{
+ "diferença entre as versões": {
+  "O_Apontar": {
+   "inteiros (mm)": 0.0,
+   "meios (mm)": 7.98,
+   "pior": [
+    7.5,
+    "hand.R"
+   ]
+  },
+  "O_Duvida": {
+   "inteiros (mm)": 0.0,
+   "meios (mm)": 10.24,
+   "pior": [
+    9.5,
+    "hand.L"
+   ]
+  },
+  "O_Mostrar": {
+   "inteiros (mm)": 0.0,
+   "meios (mm)": 9.79,
+   "pior": [
+    6.5,
+    "hand.L"
+   ]
+  },
+  "O_Pensando": {
+   "inteiros (mm)": 0.0,
+   "meios (mm)": 6.55,
+   "pior": [
+    8.5,
+    "hand.R"
+   ]
+  }
+ },
+ "contra o caminho liso": {
+  "O_Apontar": {
+   "forearm.L": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     3.1,
+     5.0
+    ],
+    "soma (mm) [antes, depois]": [
+     17,
+     23
+    ]
+   },
+   "hand.L": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     6.6,
+     7.8
+    ],
+    "soma (mm) [antes, depois]": [
+     38,
+     36
+    ]
+   },
+   "forearm.R": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     7.2,
+     8.4
+    ],
+    "soma (mm) [antes, depois]": [
+     25,
+     30
+    ]
+   },
+   "hand.R": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     13.3,
+     12.0
+    ],
+    "soma (mm) [antes, depois]": [
+     48,
+     39
+    ]
+   }
+  },
+  "O_Duvida": {
+   "forearm.L": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     7.3,
+     6.2
+    ],
+    "soma (mm) [antes, depois]": [
+     39,
+     38
+    ]
+   },
+   "hand.L": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     14.8,
+     12.9
+    ],
+    "soma (mm) [antes, depois]": [
+     79,
+     63
+    ]
+   },
+   "forearm.R": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     2.2,
+     2.2
+    ],
+    "soma (mm) [antes, depois]": [
+     19,
+     22
+    ]
+   },
+   "hand.R": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     7.8,
+     8.4
+    ],
+    "soma (mm) [antes, depois]": [
+     40,
+     58
+    ]
+   }
+  },
+  "O_Mostrar": {
+   "forearm.L": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     22.7,
+     24.5
+    ],
+    "soma (mm) [antes, depois]": [
+     48,
+     51
+    ]
+   },
+   "hand.L": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     21.5,
+     28.6
+    ],
+    "soma (mm) [antes, depois]": [
+     78,
+     61
+    ]
+   },
+   "forearm.R": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     1.7,
+     1.3
+    ],
+    "soma (mm) [antes, depois]": [
+     10,
+     9
+    ]
+   },
+   "hand.R": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     2.8,
+     4.0
+    ],
+    "soma (mm) [antes, depois]": [
+     17,
+     18
+    ]
+   }
+  },
+  "O_Pensando": {
+   "forearm.L": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     3.1,
+     1.2
+    ],
+    "soma (mm) [antes, depois]": [
+     14,
+     10
+    ]
+   },
+   "hand.L": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     3.7,
+     2.7
+    ],
+    "soma (mm) [antes, depois]": [
+     29,
+     19
+    ]
+   },
+   "forearm.R": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     10.3,
+     10.0
+    ],
+    "soma (mm) [antes, depois]": [
+     29,
+     29
+    ]
+   },
+   "hand.R": {
+    "desvio máximo do caminho liso (mm) [antes, depois]": [
+     28.8,
+     30.1
+    ],
+    "soma (mm) [antes, depois]": [
+     77,
+     66
+    ]
+   }
+  }
+ }
+}
