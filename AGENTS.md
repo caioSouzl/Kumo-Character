@@ -45,6 +45,11 @@ Vale para qualquer mudança de forma, pele ou animação do Kumo. Nasceu do julg
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 01/01: duas poses para refazer o sentar (em avaliação)
+
+- **O que o Caio autorizou:** começar a refazer as KQ numa cópia ("sim aprovado").
+- **O que foi feito:** duas poses sentadas, num banquinho e no chão, para ele escolher antes da animação. Nenhum `.blend` mudou. Estudo: `kumo-3d-rodin/v9-novo/V9-O/correcao/kq/sentar/SENTAR.md`.
+
 ### 01/01: a língua entrou no oficial (e1e16)
 
 - **O que o Caio autorizou:** "sim aprovado", em resposta à pergunta sobre a língua, o oficial, o estúdio e começar as KQ numa cópia.
