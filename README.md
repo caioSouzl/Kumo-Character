@@ -15,8 +15,8 @@ A folha técnica oficial do Kumo, montada com a arte da própria referência, es
 | O que você quer | Onde está |
 |---|---|
 | Ver e posar o Kumo no navegador | Central do Kumo, em [`kumo-central/`](kumo-3d-rodin/v6-dev/kumo-central/) |
-| Abrir o modelo no Blender | [`kumo_v9_O_corrigido_e1e15.blend`](kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e15.blend), para fotos e vídeos |
-| Usar num jogo (GLB) | [`kumo_v9_O_e1e15.wasm`](kumo-3d-rodin/v6-dev/kumo-central/kumo_v9_O_e1e15.wasm): é um GLB com outra terminação, basta renomear para `.glb` |
+| Abrir o modelo no Blender | [`kumo_v9_O_corrigido_e1e16.blend`](kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e16.blend), para fotos e vídeos |
+| Usar num jogo (GLB) | [`kumo_v9_O_e1e16.wasm`](kumo-3d-rodin/v6-dev/kumo-central/kumo_v9_O_e1e16.wasm): é um GLB com outra terminação, basta renomear para `.glb` |
 | Saber quais animações estão prontas | [Lista das animações](kumo-3d-rodin/v9-novo/V9-O/ANIMACOES.md) |
 | Saber o que foi aprovado | [Decisões](estudos-animacao/DECISOES.md) |
 | Conferir tudo de uma vez | `python3 src/conferir_tudo.py <pasta de trabalho>`, de dentro de `kumo-3d-rodin/v9-novo` |

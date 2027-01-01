@@ -1,6 +1,6 @@
 # Kumo 3D
 
-- **Modelo oficial de hoje (v9, e1e15):** `../../kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e15.blend`
+- **Modelo oficial de hoje (v9, e1e16):** `../../kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e16.blend`
 - **Animações prontas e com defeito:** `../../kumo-3d-rodin/v9-novo/V9-O/ANIMACOES.md`
 - **Central do Kumo (estúdio):** `../../kumo-3d-rodin/v6-dev/kumo-central/`
 - **Versões anteriores (Rodin, olhos, boca v6):** `../../kumo-3d-rodin/`

@@ -16,8 +16,8 @@ Escreva em português do Brasil, curto e direto, em linguagem simples. O Caio n�
 
 ## O que está congelado
 
-- **Modelo oficial (e1e15):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e15.blend`, md5 `0d7dd5117c98a1a1c3565a873ab77d3c`.
-- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e14.blend`, md5 `5c1208c54dfe2f7e180f1fe8d1bbd63b`, `kumo_v9_O_corrigido_e1e13.blend`, md5 `2576ec09f8ea9a7f8c27df78012a42f7`, `kumo_v9_O_corrigido_e1e12.blend`, md5 `ce9a97271215d00563063fc59b770e76`, `kumo_v9_O_corrigido_e1e11.blend`, md5 `227e64d64007f1b7341c12524e50d42b`, `kumo_v9_O_corrigido_e1e10.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`, `kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`, `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
+- **Modelo oficial (e1e16):** `kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e16.blend`, md5 `204a2a11f01582d9503b059a08f03f85`.
+- **Oficiais anteriores, guardados na mesma pasta:** `kumo_v9_O_corrigido_e1e15.blend`, md5 `0d7dd5117c98a1a1c3565a873ab77d3c`, `kumo_v9_O_corrigido_e1e14.blend`, md5 `5c1208c54dfe2f7e180f1fe8d1bbd63b`, `kumo_v9_O_corrigido_e1e13.blend`, md5 `2576ec09f8ea9a7f8c27df78012a42f7`, `kumo_v9_O_corrigido_e1e12.blend`, md5 `ce9a97271215d00563063fc59b770e76`, `kumo_v9_O_corrigido_e1e11.blend`, md5 `227e64d64007f1b7341c12524e50d42b`, `kumo_v9_O_corrigido_e1e10.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`, `kumo_v9_O_corrigido_e1e9.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`, `kumo_v9_O_corrigido_e1e8.blend`, md5 `fe19bb85ae2c7acc3795669e5ae68849`, `kumo_v9_O_corrigido_e1e7.blend`, md5 `6eb22982257fb59bd491c80fd5915682`, e `kumo_v9_O_corrigido_e1e6.blend`, md5 `9ab48cd424d56030b1ed147b5b597e55`.
 - **G25, guardada:** `kumo-3d-rodin/v9-novo/V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`, md5 `ef2085e72428a078dbb2b30ddf81e57c`. A pele dela entrou no e1e8, mas o arquivo **não** é o oficial.
 - **Cópia do vídeo, guardada:** `kumo_v9_O_exp_e1e7_pele_G25.blend`, na pasta da G25. É idêntica ao e1e8 e tem o mesmo md5.
 - **Arquivos antigos:** na raiz, `sha256sum -c kumo-3d-rodin/auditoria/hashes-antes.sha256` precisa dar 27 OK.
@@ -45,7 +45,13 @@ Vale para qualquer mudança de forma, pele ou animação do Kumo. Nasceu do julg
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
-### 31/12: a língua que faltava, numa cópia (em avaliação)
+### 01/01: a língua entrou no oficial (e1e16)
+
+- **O que o Caio autorizou:** "sim aprovado", em resposta à pergunta sobre a língua, o oficial, o estúdio e começar as KQ numa cópia.
+- **O que mudou:** peça `Kumo_Lingua`, 14 ossos `lingua_*` e a mira. No estúdio, os controles de língua valem no v9 e o contorno passa por ela.
+- **Conferência:** Blender, Godot e página iguais (0,0 mm), e `conferir_tudo.py` passou inteiro. Registro: `kumo-3d-rodin/v9-novo/V9-O/correcao/lingua/incorporacao/REGISTRO_E1E16.md`.
+
+### 31/12: a língua que faltava, numa cópia (aprovada depois, entrada acima)
 
 - **O que o Caio autorizou:** "Sim, pode seguir corrigindo os outros problemas". A língua entra só numa cópia até ele aprovar o vídeo.
 - **Causa:** o v9 tinha os ossos da língua, mas não a peça. Os ossos estavam abaixo do chão da boca e fora do meio, e a mira não tinha efeito.

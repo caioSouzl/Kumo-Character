@@ -455,14 +455,39 @@
    "origem_imagem": "kumo-3d-rodin/v6-dev/movimento/folha_animacoes.png"
   },
   {
-   "id": "v9-e1e15",
-   "nome": "Kumo v9 oficial (e1e15)",
+   "id": "v9-e1e16",
+   "nome": "Kumo v9 oficial (e1e16)",
    "grupo": "Kumo 3D",
    "situacao": "oficial",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e16.blend",
+   "data": "2027-01-01",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/lingua/incorporacao/REGISTRO_E1E16.md",
+   "descricao": "O modelo oficial, aprovado pelo Caio em 01/01: o e1e15 com a língua que faltava. É o v9 que esta página mostra.",
+   "mudancas": [
+    "Língua que sai pelo meio da boca, estica cerca de 2,3 m e volta",
+    "Controles de língua na aba Rosto",
+    "Pele, pesos e as 44 animações, sem mudança"
+   ],
+   "testes": [
+    "Língua cortando a pele: zero",
+    "Boca fechada: fotos iguais, pixel a pixel",
+    "Blender, Godot e página comparados quadro a quadro"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e16.blend"
+   ],
+   "imagem": "versoes/v9-e1e16.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/lingua/quadros.jpg"
+  },
+  {
+   "id": "v9-e1e15",
+   "nome": "Kumo v9 (e1e15)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
    "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e15.blend",
    "data": "2026-12-31",
    "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/cauda_salto/incorporacao/REGISTRO_E1E15.md",
-   "descricao": "O modelo oficial, aprovado pelo Caio em 31/12: o e1e14 com a cauda sem saltos. É o v9 que esta página mostra.",
+   "descricao": "O oficial de 31/12 a 01/01, guardado: o e1e14 com a cauda sem saltos.",
    "mudancas": [
     "A cauda enrola e desenrola sem formar um nó em Contração, Curva e Extensão",
     "Ponta da cauda sem quebra em Irritada e Alegre",

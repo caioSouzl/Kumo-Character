@@ -1,6 +1,6 @@
 # Correção do V9-O, etapas 1 a 6 (cópia experimental)
 
-**Referência atual: `kumo_v9_O_corrigido_e1e15.blend`** (o e1e14 com a cauda sem saltos, aprovado em 31/12: `cauda_salto/incorporacao/REGISTRO_E1E15.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
+**Referência atual: `kumo_v9_O_corrigido_e1e16.blend`** (o e1e15 com a língua, aprovado em 01/01: `lingua/incorporacao/REGISTRO_E1E16.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
 
 **G25: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (candidata preferida de 22/12 até 24/12, quando a pele dela entrou no oficial). Fica guardada. Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
 
@@ -638,6 +638,6 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - **Cópias:** `experimental/kumo_v9_O_exp_e1e14_cauda_sem_salto.blend` (três animações), md5 `3e8e5e13a3aaed20ac4f9a54adf0ee7e`, e `experimental/kumo_v9_O_exp_e1e14_cauda_5.blend` (cinco), md5 `0d7dd5117c98a1a1c3565a873ab77d3c`.
 - **Relatório e vídeo:** `cauda_salto/CAUDA_SALTO.md`.
 
-## Língua (cópia, em avaliação)
+## Língua (aprovada em 01/01, entrou no oficial como e1e16)
 - **Cópia:** `experimental/kumo_v9_O_exp_e1e15_lingua.blend`, md5 `204a2a11f01582d9503b059a08f03f85`.
 - **Relatório e vídeo:** `lingua/LINGUA.md`.

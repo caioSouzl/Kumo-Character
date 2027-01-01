@@ -252,8 +252,8 @@ button:disabled { opacity: 0.45; cursor: default; }
     <h1 id="entradaTit">Central do Kumo</h1>
     <p class="sub">Escolha a versão do Kumo para trabalhar. Todas as abas (pose, mãos, rosto, animação, componentes…) passam a usar o modelo escolhido. Para trocar depois, use o botão “Trocar modelo” no alto do palco.</p>
     <div class="modelos" id="modelos">
-      <button class="modelo" data-modelo="v9"><span class="tag">Oficial</span><b>Kumo v9 · e1e15</b><span>O modelo oficial, com os olhos que se mexem.</span>
-        <ul><li>Olhos que se mexem na velocidade do olhar humano, com a cabeça atrás (aba Rosto)</li><li>Mãos iguais: 3 dedos e polegar em cada uma, sem emenda de cor</li><li>Braço esquerdo corrigido (veja em Animação, “Comemorar” e “Cair”)</li><li>Agachar novo (“O_Agachar_2”)</li><li>Cauda sem saltos em 5 animações (veja em Animação, “Cauda”)</li><li>Joelhos redondos quando ele agacha</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos</li><li>44 animações, separadas entre aprovadas, à espera e com defeito</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
+      <button class="modelo" data-modelo="v9"><span class="tag">Oficial</span><b>Kumo v9 · e1e16</b><span>O modelo oficial, com os olhos que se mexem.</span>
+        <ul><li>Olhos que se mexem na velocidade do olhar humano, com a cabeça atrás (aba Rosto)</li><li>Mãos iguais: 3 dedos e polegar em cada uma, sem emenda de cor</li><li>Braço esquerdo corrigido (veja em Animação, “Comemorar” e “Cair”)</li><li>Agachar novo (“O_Agachar_2”)</li><li>Língua que dispara (veja em Animação, “Lançar a língua”)</li><li>Cauda sem saltos em 5 animações (veja em Animação, “Cauda”)</li><li>Joelhos redondos quando ele agacha</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos</li><li>44 animações, separadas entre aprovadas, à espera e com defeito</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
       <button class="modelo" data-modelo="v8"><span class="tag">Anterior</span><b>Kumo v8 · em movimento</b><span>O Kumo que a Central sempre usou.</span>
         <ul><li>Olhos em calota (olhar com losangos)</li><li>Boca e língua em peças</li><li>Corretivas das mãos e contorno de jogo</li><li>6 animações</li></ul><span class="abrir">Trabalhar no v8</span></button>
     </div>
@@ -363,7 +363,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     </div>
 
     <div class="pane" data-pane="rosto" hidden>
-      <p class="hint"><span class="so-v8">Olhos, boca e língua. Os losangos âmbar sobre os olhos também movem o olhar.</span><span class="so-v9">Olhos, pálpebras e boca do v9. Nesta aba, os losangos âmbar sobre os olhos movem o olhar, que salta como o de verdade, e a cabeça vai atrás. Para marcar onde cortar a boca, use a aba <b>Marcar boca</b>.</span></p>
+      <p class="hint"><span class="so-v8">Olhos, boca e língua. Os losangos âmbar sobre os olhos também movem o olhar.</span><span class="so-v9">Olhos, pálpebras, boca e língua do v9. Nesta aba, os losangos âmbar sobre os olhos movem o olhar, que salta como o de verdade, e a cabeça vai atrás. Para marcar onde cortar a boca, use a aba <b>Marcar boca</b>.</span></p>
       <div class="group">
         <div class="group-label">Olhos</div>
         <div class="slider"><label for="pisE">Piscar esquerdo</label><input type="range" id="pisE" min="0" max="1" step="0.01" value="0"><output id="opisE">0%</output></div>
@@ -375,9 +375,9 @@ button:disabled { opacity: 0.45; cursor: default; }
       <div class="group">
         <div class="group-label">Boca e língua</div>
         <div class="slider"><label for="bocaAbrir">Abrir a boca</label><input type="range" id="bocaAbrir" min="0" max="50" step="1" value="0"><output id="obocaAbrir">0°</output></div>
-        <div class="slider so-v8"><label for="linguaAlc">Língua</label><input type="range" id="linguaAlc" min="0" max="2.4" step="0.02" value="0"><output id="olinguaAlc">0,00 m</output></div>
-        <div class="chips"><button class="chip" id="bocaFechar">Fechar a boca</button><button class="chip" class="chip so-v8" id="linguaMira">Mirar</button><button class="chip so-v8" id="linguaLancar">Lançar a língua</button></div>
-        <p class="hint so-v8">A língua fica guardada no chão da boca. Abra a boca antes de lançar.</p>
+        <div class="slider"><label for="linguaAlc">Língua</label><input type="range" id="linguaAlc" min="0" max="2.4" step="0.02" value="0"><output id="olinguaAlc">0,00 m</output></div>
+        <div class="chips"><button class="chip" id="bocaFechar">Fechar a boca</button><button class="chip" id="linguaMira">Mirar</button><button class="chip" id="linguaLancar">Lançar a língua</button></div>
+        <p class="hint">A língua fica guardada no chão da boca. Abra a boca antes de lançar.</p>
       </div>
     </div>
 
@@ -835,7 +835,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   // o modelo: publicado como kumo.wasm; no computador, o GLB da pasta dos olhos novos (ou o do Estúdio, com os olhos antigos)
   const MODELOS = {
     v8: { nome: 'v8 · em movimento', fontes: ['kumo.wasm', '../movimento/central/kumo_central.glb', '../olhos-novos/calota/central/kumo_central.glb', '../kumo-studio/kumo.glb'] },
-    v9: { nome: 'v9 · oficial e1e15', fontes: ['kumo_v9_O_e1e15.wasm', '../../v9-novo/central/kumo_v9_O_e1e15.glb'] } };
+    v9: { nome: 'v9 · oficial e1e16', fontes: ['kumo_v9_O_e1e16.wasm', '../../v9-novo/central/kumo_v9_O_e1e16.glb'] } };
   let MODELO = null, FONTES = [];
   let fonteUsada = 0;
   function carregar(i) {
@@ -847,7 +847,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     if (MODELO || !MODELOS[id]) return;
     MODELO = id; FONTES = MODELOS[id].fontes; document.body.classList.add('m-' + id);
     $('modeloNome').textContent = 'Kumo ' + MODELOS[id].nome; $('entrada').hidden = true; $('loading').hidden = false;
-    if (id === 'v9') { regrasDoV9(); ORIGEM.corpo = ['Kumo v9 oficial (e1e15): a cauda sem saltos, os olhos que se mexem, a mão esquerda nova, o braço esquerdo corrigido, o joelho novo e o agachar novo', 'kumo-3d-rodin/v9-novo/V9-O/correcao/cauda_salto/incorporacao/REGISTRO_E1E15.md'];
+    if (id === 'v9') { regrasDoV9(); ORIGEM.corpo = ['Kumo v9 oficial (e1e16): a língua, a cauda sem saltos, os olhos que se mexem, a mão esquerda nova, o braço esquerdo corrigido, o joelho novo e o agachar novo', 'kumo-3d-rodin/v9-novo/V9-O/correcao/lingua/incorporacao/REGISTRO_E1E16.md'];
       for (const id of ['olhX', 'olhY']) { $(id).min = -5; $(id).max = 5; $(id).step = 0.05; } }
     if (id === 'v8') { $('bocaAbrir').max = 35; LIMITES.jaw = [[-40, 2], [-3, 3], [-3, 3]]; }   // o v9 abre até 50° (mandíbula em cunha)
     carregar(0); resize();
@@ -1087,7 +1087,7 @@ button:disabled { opacity: 0.45; cursor: default; }
     for (const [lado, nomeL] of [['L', 'Olho esquerdo'], ['R', 'Olho direito']]) grupos.push([nomeL, PECA_OLHO.filter(([k]) => porNome[`KumoOlho_${k}.${lado}`]).map(([k, nome, nota]) => ({ nome, tipo: 'Malha', malhas: porNome[`KumoOlho_${k}.${lado}`], origem: ORIGEM.olho, ocultavel: true, nota }))
       .concat(Object.keys(CAMADA).filter((k) => porNome[`KumoJogo_${k}.${lado}`]).map((k) => ({ nome: CAMADA[k], tipo: 'Camada do olho', malhas: porNome[`KumoJogo_${k}.${lado}`], origem: ORIGEM.olho, ocultavel: true })))]);
     if (MODELO === 'v9') grupos.push(['Olhos', [['Kumo_Iris', 'Íris e pupilas'], ['Kumo_Brilho', 'Reflexos de luz']].filter(([k]) => porNome[k]).map(([k, nome]) => ({ nome, tipo: 'Malha', malhas: porNome[k], origem: ['Olhos que giram por dentro do olho', 'kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/v2/OLHOS_2.md'], ocultavel: true }))]);
-    grupos.push(['Boca e língua', [['Kumo_Boca', 'Interior da boca'], ['Kumo_Lingua', 'Língua']].filter(([k]) => porNome[k]).map(([k, nome]) => ({ nome, tipo: 'Malha', malhas: porNome[k], origem: ORIGEM.boca, ocultavel: true }))]);
+    grupos.push(['Boca e língua', [['Kumo_Boca', 'Interior da boca'], ['Kumo_Lingua', 'Língua']].filter(([k]) => porNome[k]).map(([k, nome]) => ({ nome, tipo: 'Malha', malhas: porNome[k], origem: MODELO === 'v9' ? ['Língua do v9', 'kumo-3d-rodin/v9-novo/V9-O/correcao/lingua/LINGUA.md'] : ORIGEM.boca, ocultavel: true }))]);
     grupos.push(['Contorno', porNome.Kumo_Contorno ? [{ nome: 'Contorno de jogo', tipo: 'Malha (casca invertida)', malhas: porNome.Kumo_Contorno, origem: ORIGEM.contorno, ocultavel: true }] : []]);
     grupos.push(['Esqueleto', [{ nome: 'Pontos das articulações', tipo: 'Controles da página', ossos: order.slice(), origem: ORIGEM.rig, pontos: true, ocultavel: true }]]);
     grupos.push(['Materiais e texturas', [{ nome: `Materiais (${info3d.materiais.length})`, tipo: 'Lista', lista: info3d.materiais }, { nome: `Texturas (${info3d.texturas.length})`, tipo: 'Lista', lista: info3d.texturas },
@@ -2115,7 +2115,7 @@ vec3 csTroca(vec3 base) {
     if (o.morphTargetInfluences) { c.morphTargetInfluences = o.morphTargetInfluences; c.morphTargetDictionary = o.morphTargetDictionary; }
     c.frustumCulled = false; c.renderOrder = o.renderOrder; c.visible = false; c.raycast = () => {}; o.parent.add(c); return c;
   }
-  function csContornoDe(o, V, pertoV) {
+  function csContornoDe(o, V, pertoV, peso) {   // peso: o mesmo em toda a peça (língua), sem procurar na tabela da pele
     const geo = o.geometry.clone(), P = geo.attributes.position, idx = geo.index, soma = new Map(), chave = (i) => Math.round(P.getX(i) * 1e4) + ',' + Math.round(P.getY(i) * 1e4) + ',' + Math.round(P.getZ(i) * 1e4);
     const a = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()], n = new THREE.Vector3(), e1 = new THREE.Vector3(), e2 = new THREE.Vector3(), total = idx ? idx.count : P.count;
     for (let t = 0; t < total; t += 3) {      // normal de cada ponto: média das faces em volta, pesada pelo ângulo (como o Solidify)
@@ -2124,7 +2124,7 @@ vec3 csTroca(vec3 base) {
       I.forEach((i, j) => { const w = e1.subVectors(a[(j + 1) % 3], a[j]).angleTo(e2.subVectors(a[(j + 2) % 3], a[j])), c = chave(i); if (!soma.has(c)) soma.set(c, new THREE.Vector3()); soma.get(c).addScaledVector(n, w || 0); });
     }
     const N = new Float32Array(P.count * 3), E = new Float32Array(P.count);
-    for (let i = 0; i < P.count; i++) { const v = soma.get(chave(i)); if (v) v.clone().normalize().toArray(N, i * 3); E[i] = V[pertoV(P.getX(i), P.getY(i), P.getZ(i))[0] + 5]; }
+    for (let i = 0; i < P.count; i++) { const v = soma.get(chave(i)); if (v) v.clone().normalize().toArray(N, i * 3); E[i] = peso || V[pertoV(P.getX(i), P.getY(i), P.getZ(i))[0] + 5]; }
     geo.setAttribute('csN', new THREE.BufferAttribute(N, 3)); geo.setAttribute('csE', new THREE.BufferAttribute(E, 1));
     const mat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0x5b3a2e).convertSRGBToLinear(), side: THREE.BackSide });
     mat.onBeforeCompile = (sh) => { sh.vertexShader = 'attribute vec3 csN; attribute float csE;\n' + sh.vertexShader.replace('#include <morphtarget_vertex>', '#include <morphtarget_vertex>\n  transformed += csN * csE * 0.007;'); };
@@ -2164,6 +2164,7 @@ vec3 csTroca(vec3 base) {
     if (!novas.length) return true;
     const pertoV = csPerto(D.v, 6), pertoT = csPerto(D.t, 6);
     for (const o of novas) { o.userData.csCor = csCorDe(o, D, pertoV, pertoT); if (o.userData.nome === 'Kumo') o.userData.csLinha = csContornoDe(o, D.v, pertoV); }
+    for (const o of meshes) if (o.isSkinnedMesh && o.userData.nome === 'Kumo_Lingua' && !o.userData.csLinha) o.userData.csLinha = csContornoDe(o, D.v, pertoV, 0.6);   // a língua tem contorno, mas não troca de cor
     return true;
   }
   function csQuadro(dt) {

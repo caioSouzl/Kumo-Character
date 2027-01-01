@@ -1,4 +1,4 @@
-# Animações do Kumo oficial (e1e15)
+# Animações do Kumo oficial (e1e16)
 
 31/12. São 44: as 29 de corpo estão abaixo, e as outras 15 são de cauda, boca, língua, piscada e pose fixa. Nada foi apagado. O estúdio mostra os mesmos grupos, na aba Animação.
 

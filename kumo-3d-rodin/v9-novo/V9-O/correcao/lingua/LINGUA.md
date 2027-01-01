@@ -1,6 +1,6 @@
 # Língua do Kumo v9 (31/12)
 
-**Em avaliação. Só uma cópia; o oficial (e1e15) não mudou.** O Caio respondeu "Sim, pode seguir corrigindo os outros problemas"; a língua era a segunda da lista.
+**Aprovada em 01/01: entrou no oficial como e1e16 ([registro](incorporacao/REGISTRO_E1E16.md)).** O texto abaixo é o da cópia. Em 31/12 o Caio tinha respondido "Sim, pode seguir corrigindo os outros problemas"; a língua era a segunda da lista.
 
 Cópia: `experimental/kumo_v9_O_exp_e1e15_lingua.blend`, md5 `204a2a11f01582d9503b059a08f03f85`, feita a partir do e1e15.
 
@@ -24,8 +24,8 @@ Em `Lingua_Lancar` só a boca abria. Eram três defeitos juntos:
 ## O que também muda
 Com a boca aberta, em `Boca_Abrir`, a ponta da língua aparece um pouco sobre o chão rosa.
 
-## Não feito
-Exportação, Godot, estúdio e contorno de desenho com a peça nova. Vêm antes de entrar no oficial. As dobras escuras no canto da boca já existiam e não foram mexidas.
+## Depois da aprovação
+Exportação, Godot, estúdio e contorno de desenho foram testados (registro acima). As dobras escuras no canto da boca já existiam e não foram mexidas.
 
 ## Arquivos
 `lingua_antes_depois.mp4`, `quadros.jpg`, `medidas/`. Scripts em `src/lingua/`.

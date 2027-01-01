@@ -1,7 +1,7 @@
 """Exporta o v9 para a Central (GLB com as ações). blender -b kumo_v9.blend --python central/exportar_central.py -- <saida.glb>"""
 import bpy, sys
 out = sys.argv[sys.argv.index('--') + 1]
-for o in bpy.context.scene.objects: o.select_set(o.name in ('Kumo', 'Kumo_Rig', 'Kumo_Iris', 'Kumo_Brilho'))
+for o in bpy.context.scene.objects: o.select_set(o.name in ('Kumo', 'Kumo_Rig', 'Kumo_Iris', 'Kumo_Brilho', 'Kumo_Lingua'))
 rig = bpy.data.objects['Kumo_Rig']
 if rig.animation_data: rig.animation_data.action = None
 for b in rig.pose.bones: b.rotation_quaternion = (1, 0, 0, 0); b.location = (0, 0, 0); b.scale = (1, 1, 1)
