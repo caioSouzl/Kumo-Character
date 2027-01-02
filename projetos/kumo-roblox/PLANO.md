@@ -17,7 +17,7 @@ A primeira versão está em `entrega/`. O `src/conferir.py` reabre os arquivos e
 | Cada braço / cada perna | 1.248 | 884 / 858 |
 | Tamanho da cabeça (studs) | 3 × 3 × 3 | 2,79 × 2,80 × 2,38 |
 | Expressões obrigatórias | 17 | 17, mais 3 do olhar e a neutra no quadro 0 |
-| Olho coberto na piscada | sem número oficial | 100% nos dois lados |
+| Olho à mostra na piscada, visto de 60 direções | sem número oficial | 0% nos dois lados, com as bordas |
 | Cauda: triângulos | 4.000 | 2.328 |
 | Cauda no encaixe da cintura | caixa de cada escala | cabe nas 3 escalas |
 
@@ -31,6 +31,8 @@ Imagens: [comparação com o oficial](imagens/comparacao.jpg), [expressões](ima
 1. **Ligação de cada quadro com a sua expressão:** feita. O arquivo leva os nomes dos quadros e o `RootFaceJoint`, e o conferidor checa.
 2. **Tamanho da cauda por encaixe:** medido. Ela vai na cintura.
 3. **"Qualquer jogo" era promessa demais:** objetivo corrigido acima.
+4. **A medida da piscada só olhava o centro do olho:** agora ela confere tudo que se vê com o olho aberto. A piscada já estava certa.
+5. **O `construir.sh` seguia em frente depois de um erro:** agora para, não toca na entrega e não reaproveita dados antigos.
 
 ## Caminho escolhido
 O Roblox Studio tem a ferramenta **Avatar Setup**. Ela recebe um corpo bem preparado e cria o que falta: as 15 peças, as tampas, os moldes de roupa e os encaixes de acessório. Então o trabalho aqui é entregar o corpo do jeito que ela exige, e levar prontos o esqueleto e as expressões.

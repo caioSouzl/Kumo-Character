@@ -43,15 +43,21 @@ fr = {o[k]: int(k[5:]) for k in o.keys() if k.startswith('Frame')}; regra('quadr
 ac = rig.animation_data.action; f0 = ac.frame_range[0]; fa = sc.render.fps / 30; dg = bpy.context.evaluated_depsgraph_get()
 def pose(n): x = f0 + fr[n] * fa; sc.frame_set(int(x), subframe=x % 1); e = o.evaluated_get(bpy.context.evaluated_depsgraph_get()); return np.array([v.co[:] for v in e.data.vertices])
 base = pose('Neutral'); esq = np.array([v.co[:] for v in me.vertices]); regra('neutro não mexe nada', np.abs(base - esq).max() < 2e-3, round(float(np.abs(base - esq).max()), 5)); mv = {n: float(np.linalg.norm(pose(n) - base, axis=1).max()) for n in fr if n != 'Neutral'}; regra('cada expressão mexe o rosto', min(mv.values()) > .03, {n: round(x, 2) for n, x in mv.items()}); fora = [i for i, d in enumerate(dom) if d != 'Head']; regra('expressões não mexem o corpo', max(np.linalg.norm((pose(n) - base)[fora], axis=1).max() for n in ('JawDrop', 'LeftEyeClosed', 'Pucker', 'ChinRaiser')) < .01, 'ok')
-# piscada: a pálpebra cobre o olho, e a normal dela aponta para fora quando fechada
+# piscada: o que se vê do olho aberto, de 60 direções em volta da cabeça, precisa sumir com ele fechado (bordas incluídas)
+from mathutils.bvhtree import BVHTree
+def visto(p, oi, tr, W3):   # matriz ponto do olho × direção: dá para ver?
+    arv = BVHTree.FromPolygons([tuple(x) for x in p], [t for t in tr if t[0] not in oi]); T_ = [t for t in tr if t[0] in oi]; cl = p[sorted(oi)].mean(0); P_, N_ = [], []
+    for t in T_:
+        a, b, c3 = (p[i] for i in t); n = np.cross(b - a, c3 - a); n /= np.linalg.norm(n); P_ += [w_ @ np.array([a, b, c3]) for w_ in W3]; N_ += [n] * len(W3)
+    P_, N_ = np.array(P_), np.array(N_); V = np.zeros((len(P_), len(DIR)), bool)
+    for k, d in enumerate(DIR):
+        for i in np.where(N_ @ d > .1)[0]: V[i, k] = arv.ray_cast(Vector(P_[i] + N_[i] * 1e-4), Vector(d), 6)[0] is None
+    return V
+inv = np.array(mw.to_3x3().inverted()); DIR = np.array([inv @ np.array([math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e)]) for a in np.radians(range(-110, 111, 20)) for e in np.radians((-40, -20, 0, 20, 40))]); DIR /= np.linalg.norm(DIR, axis=1)[:, None]
+W3 = np.random.default_rng(3).dirichlet((1, 1, 1), 24); tr = [tuple(t.vertices) for t in me.loop_triangles]
 for l in ('Left', 'Right'):
-    from mathutils.bvhtree import BVHTree
-    p = pose(l + 'EyeClosed'); ol = {i for i, x in enumerate(W) if x and x[0][0] == l + 'Eye'}; pa = [t.vertices[:] for t in me.loop_triangles if not any(i in ol for i in t.vertices)]; arv = BVHTree.FromPolygons([tuple(x) for x in p], pa); cc = np.array(rig.matrix_world @ B[l + 'Eye'].head_local); cl = np.array((mw.inverted() @ Vector(cc))[:]); oi = [i for i in ol if np.linalg.norm(p[i] - cl) > .9 * max(np.linalg.norm(p[j] - cl) for j in ol)]; ce = np.mean([p[i] - cl for i in oi], 0); ce /= np.linalg.norm(ce); rng = np.random.default_rng(1); cob = tot = 0; mau = 0
-    for _ in range(4000):
-        d = rng.normal(size=3); d /= np.linalg.norm(d)
-        if d @ ce < math.cos(math.radians(36)): continue
-        tot += 1; r = max(np.linalg.norm(p[j] - cl) for j in ol); hit = arv.ray_cast(Vector(cl + d * r), Vector(d), .2); cob += hit[0] is not None
-    regra(f'piscada {l} cobre o olho', cob / tot > .995, f'{100 * cob / tot:.1f}%')
+    oi = {i for i, x in enumerate(W) if x and x[0][0] == l + 'Eye'}; ab, fe = visto(pose('Neutral'), oi, tr, W3), visto(pose(l + 'EyeClosed'), oi, tr, W3); resto = fe.sum() / ab.sum()
+    regra(f'piscada {l}: olho some por inteiro, de {len(DIR)} direções', resto < .005, f'sobra {100 * resto:.2f}% do que se vê aberto ({int(fe.any(1).sum())} de {int(ab.any(1).sum())} pontos); frente {int(fe[:, [i for i, d in enumerate(DIR) if abs((mw.to_3x3() @ Vector(d)).normalized().x) < .2]].any(1).sum())}')
 # olho inteiro sem tinta verde de pele, também na parte que só aparece quando ele olha para os lados
 im = next(n.image for n in me.materials[0].node_tree.nodes if n.type == 'TEX_IMAGE' and 'ALB' in n.image.name); px = np.empty(len(im.pixels), np.float32); im.pixels.foreach_get(px); px = px.reshape(im.size[1], im.size[0], -1); u = np.zeros(len(me.uv_layers[0].data) * 2, np.float32); me.uv_layers[0].data.foreach_get('uv', u); u = u.reshape(-1, 2); w = np.random.default_rng(2).dirichlet((1, 1, 1), 200)
 ho = np.concatenate([w @ u[list(t.loops)] for t in me.loop_triangles if all(W[i][0][0].endswith('Eye') and len(W[i]) == 1 for i in t.vertices)]); c_ = px[(ho[:, 1] * im.size[1]).astype(int).clip(0, im.size[1] - 1), (ho[:, 0] * im.size[0]).astype(int).clip(0, im.size[0] - 1)]; vd = float((c_[:, 1] > c_[:, 0] * 1.05 + .02).mean()); regra('olho sem mancha verde', vd < .002, f'{100 * vd:.2f}% de {len(ho)} pontos')

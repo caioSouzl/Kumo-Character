@@ -21,8 +21,8 @@ CONF ok    17 expressões obrigatórias | 17 de 17; 21 quadros
 CONF ok    neutro não mexe nada | 0.0
 CONF ok    cada expressão mexe o rosto | {'EyesLookDown': 0.21, 'EyesLookUp': 0.19, 'EyesLookLeft': 0.21, 'EyesLookRight': 0.21, 'JawDrop': 0.35, 'Pucker': 0.15, 'ChinRaiser': 0.09, 'ChinRaiserUpperLip': 0.04, 'LeftEyeClosed': 0.79, 'LeftLipCornerPuller': 0.16, 'LeftLipCornerDown': 0.14, 'LeftCheekRaiser': 0.1, 'LeftInnerBrowRaiser': 0.12, 'LeftLowerLipDepressor': 0.05, 'RightEyeClosed': 0.79, 'RightLipCornerPuller': 0.16, 'RightLipCornerDown': 0.14, 'RightCheekRaiser': 0.1, 'RightInnerBrowRaiser': 0.12, 'RightLowerLipDepressor': 0.05}
 CONF ok    expressões não mexem o corpo | ok
-CONF ok    piscada Left cobre o olho | 100.0%
-CONF ok    piscada Right cobre o olho | 100.0%
+CONF ok    piscada Left: olho some por inteiro, de 60 direções | sobra 0.00% do que se vê aberto (0 de 2204 pontos); frente 0
+CONF ok    piscada Right: olho some por inteiro, de 60 direções | sobra 0.00% do que se vê aberto (0 de 2198 pontos); frente 0
 CONF ok    olho sem mancha verde | 0.00% de 57600 pontos
 CONF ok    UV sem sobreposição, dentro do quadro | (0, 0.003, 0.994)
 CONF ok    corpo: um material, texturas até 1024 | (1, [('Kumo_ALB', 1024), ('Kumo_NOR', 1024), ('Kumo_RGH', 1024), ('Kumo_MET', 1024)])
