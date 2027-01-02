@@ -45,6 +45,11 @@ Vale para qualquer mudança de forma, pele ou animação do Kumo. Nasceu do julg
 
 O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avaliação" quer dizer que o Caio ainda não aprovou.
 
+### 02/01: o Kumo para o Roblox, numa pasta separada (em avaliação)
+
+- **O que o Caio autorizou:** fazer a versão para usar como skin no Roblox, em pasta própria, e chamar o Codex. As animações de sentar esperam.
+- **O que mudou:** só `projetos/kumo-roblox/`. O oficial é apenas lido. Plano e perguntas: `projetos/kumo-roblox/PLANO.md`.
+
 ### 01/01: duas poses para refazer o sentar (em avaliação)
 
 - **O que o Caio autorizou:** começar a refazer as KQ numa cópia ("sim aprovado").
