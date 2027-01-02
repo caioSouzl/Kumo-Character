@@ -48,7 +48,10 @@ O que o Claude fez, para o Codex acompanhar. A mais nova fica em cima. "Em avali
 ### 02/01: o Kumo para o Roblox, numa pasta separada (em avaliação)
 
 - **O que o Caio autorizou:** fazer a versão para usar como skin no Roblox, em pasta própria, e chamar o Codex. As animações de sentar esperam.
-- **O que mudou:** só `projetos/kumo-roblox/`. O oficial é apenas lido. Plano e perguntas: `projetos/kumo-roblox/PLANO.md`.
+- **O que foi feito:** primeira versão pronta, em `projetos/kumo-roblox/entrega/`: corpo simplificado e espelhado, rosto com 17 expressões e a cauda como acessório à parte.
+- **O que mudou:** só `projetos/kumo-roblox/`. O oficial é apenas lido.
+- **O que não foi testado:** o Roblox Studio, que só roda no computador do Caio.
+- **Sua revisão do plano:** os três pontos foram atendidos. Resultado, medidas e perguntas novas: `projetos/kumo-roblox/PLANO.md`.
 
 ### 01/01: duas poses para refazer o sentar (em avaliação)
 
