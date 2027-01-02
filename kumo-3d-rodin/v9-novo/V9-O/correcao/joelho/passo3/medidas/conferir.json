@@ -1,0 +1,28 @@
+{
+ "md5 [base, cópia]": [
+  "0dded8bd6f58fdaf569669d8e955131d",
+  "3a3a5c2a5788f7e0ff32855234b162c0"
+ ],
+ "itens antigos comparados": 5645,
+ "itens antigos que mudaram": [],
+ "itens novos": [
+  "driver key_blocks[\"Corr_joelho_redondo_1.L\"].value",
+  "driver key_blocks[\"Corr_joelho_redondo_1.R\"].value",
+  "driver key_blocks[\"Corr_joelho_redondo_2.L\"].value",
+  "driver key_blocks[\"Corr_joelho_redondo_2.R\"].value",
+  "driver key_blocks[\"Corr_joelho_redondo_3.L\"].value",
+  "driver key_blocks[\"Corr_joelho_redondo_3.R\"].value",
+  "forma Corr_joelho_redondo_1.L",
+  "forma Corr_joelho_redondo_1.R",
+  "forma Corr_joelho_redondo_2.L",
+  "forma Corr_joelho_redondo_2.R",
+  "forma Corr_joelho_redondo_3.L",
+  "forma Corr_joelho_redondo_3.R"
+ ],
+ "vértices das formas": {
+  "L": 191,
+  "R": 180
+ },
+ "dos 15 travados": [],
+ "com peso da cauda": []
+}

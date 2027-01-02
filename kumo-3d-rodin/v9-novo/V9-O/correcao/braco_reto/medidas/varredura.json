@@ -1,0 +1,119 @@
+{
+ "itens comparados": 503776,
+ "itens diferentes": 256,
+ "canais": [
+  {
+   "osso": "forearm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "forearm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "forearm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "forearm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "forearm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "forearm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "forearm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "forearm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "upper_arm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "upper_arm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "upper_arm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "upper_arm.L",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "upper_arm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "upper_arm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].co_ui",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "upper_arm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_left",
+   "acoes": 4,
+   "curvas": 16
+  },
+  {
+   "osso": "upper_arm.R",
+   "canal": "rotation_quaternion",
+   "propriedade": "keyframe_points[*].handle_right",
+   "acoes": 4,
+   "curvas": 16
+  }
+ ],
+ "fora dos canais de osso": []
+}

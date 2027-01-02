@@ -1,0 +1,217 @@
+{
+ "lugar": {
+  "altura do começo (m)": 1.28,
+  "inclinação guardada (graus)": 10,
+  "meia largura, meia altura e raio da ponta (m)": [
+   0.038,
+   0.019,
+   0.028
+  ]
+ },
+ "vértices": 534,
+ "triângulos": 1064,
+ "ossos recolocados": [
+  "lingua_mira",
+  "lingua_00",
+  "lingua_01",
+  "lingua_02",
+  "lingua_03",
+  "lingua_04",
+  "lingua_05",
+  "lingua_06",
+  "lingua_07",
+  "lingua_08",
+  "lingua_09",
+  "lingua_10",
+  "lingua_ponta",
+  "lingua_controle"
+ ],
+ "triângulos da língua que cortam a pele, por quadro": {
+  "Acenar": {},
+  "Apontar": {},
+  "Boca_Abrir": {},
+  "Cair": {},
+  "Caminhar": {},
+  "Cauda_Alegre": {},
+  "Cauda_Balanco": {},
+  "Cauda_Contracao": {},
+  "Cauda_Curiosa": {},
+  "Cauda_Curva": {},
+  "Cauda_Esticar": {},
+  "Cauda_Extensao": {},
+  "Cauda_Irritada": {},
+  "Cauda_Medo": {},
+  "Cauda_Onda": {},
+  "Cauda_Repouso": {},
+  "Comemorar": {},
+  "Correr": {},
+  "KQ_Andar": {},
+  "KQ_Conversar": {},
+  "KQ_Dancar": {},
+  "KQ_Levantar": {},
+  "KQ_Levar_Golpe": {},
+  "KQ_Mexer": {},
+  "KQ_No_Ar": {},
+  "KQ_Parado": {},
+  "KQ_Pousar": {},
+  "KQ_Sentado": {},
+  "KQ_Sentar": {},
+  "KQ_Trotar": {},
+  "Lingua_Lancar": {},
+  "O_Acenar": {},
+  "O_Agachar": {},
+  "O_Agachar_2": {},
+  "O_Andar": {},
+  "O_Apontar": {},
+  "O_Correr": {},
+  "O_Duvida": {},
+  "O_Mostrar": {},
+  "O_Pensando": {},
+  "Parado": {},
+  "Piscar": {},
+  "Pose_Apresentacao": {},
+  "Pular": {}
+ },
+ "alcance": {
+  "1": [
+   -0.158,
+   -0.386,
+   1.305
+  ],
+  "2": [
+   -0.158,
+   -0.401,
+   1.304
+  ],
+  "3": [
+   -0.158,
+   -0.438,
+   1.298
+  ],
+  "4": [
+   -0.158,
+   -0.481,
+   1.285
+  ],
+  "5": [
+   -0.158,
+   -0.517,
+   1.268
+  ],
+  "6": [
+   -0.158,
+   -0.531,
+   1.259
+  ],
+  "7": [
+   -0.158,
+   -0.531,
+   1.259
+  ],
+  "8": [
+   -0.158,
+   -1.665,
+   1.14
+  ],
+  "9": [
+   -0.158,
+   -2.799,
+   1.021
+  ],
+  "10": [
+   -0.158,
+   -2.799,
+   1.021
+  ],
+  "11": [
+   -0.158,
+   -2.799,
+   1.021
+  ],
+  "12": [
+   -0.158,
+   -2.752,
+   1.026
+  ],
+  "13": [
+   -0.158,
+   -2.622,
+   1.04
+  ],
+  "14": [
+   -0.158,
+   -2.426,
+   1.06
+  ],
+  "15": [
+   -0.158,
+   -2.18,
+   1.086
+  ],
+  "16": [
+   -0.158,
+   -1.901,
+   1.115
+  ],
+  "17": [
+   -0.158,
+   -1.605,
+   1.147
+  ],
+  "18": [
+   -0.158,
+   -1.31,
+   1.178
+  ],
+  "19": [
+   -0.158,
+   -1.031,
+   1.207
+  ],
+  "20": [
+   -0.158,
+   -0.785,
+   1.233
+  ],
+  "21": [
+   -0.158,
+   -0.589,
+   1.253
+  ],
+  "22": [
+   -0.158,
+   -0.459,
+   1.267
+  ],
+  "23": [
+   -0.158,
+   -0.412,
+   1.272
+  ],
+  "24": [
+   -0.158,
+   -0.41,
+   1.276
+  ],
+  "25": [
+   -0.158,
+   -0.403,
+   1.285
+  ],
+  "26": [
+   -0.158,
+   -0.396,
+   1.295
+  ],
+  "27": [
+   -0.158,
+   -0.389,
+   1.303
+  ],
+  "28": [
+   -0.158,
+   -0.386,
+   1.305
+  ]
+ }
+}

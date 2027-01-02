@@ -1,0 +1,102 @@
+{
+ "kumo_v9.blend": {
+  "faces": 48,
+  "verde médio": [
+   51.0,
+   129.39999389648438,
+   66.0
+  ],
+  "variação do verde": [
+   4.0,
+   2.5999999046325684,
+   3.0
+  ],
+  "cantos pretos (o traço)": 64,
+  "quadro mais fechado": 4,
+  "luz x face, graus [mediana, maior]": [
+   9.8,
+   20.2
+  ],
+  "cantos acima de 90": 0
+ },
+ "kumo_v9_O_corrigido_e1e10.blend": {
+  "faces": 48,
+  "verde médio": [
+   51.0,
+   129.39999389648438,
+   66.0
+  ],
+  "variação do verde": [
+   4.0,
+   2.5999999046325684,
+   3.0
+  ],
+  "cantos pretos (o traço)": 64,
+  "quadro mais fechado": 4,
+  "luz x face, graus [mediana, maior]": [
+   9.8,
+   20.2
+  ],
+  "cantos acima de 90": 0
+ },
+ "kumo_v9_O_e1e10.glb": {
+  "faces": 96,
+  "verde médio": [
+   50.0,
+   129.5,
+   65.5
+  ],
+  "variação do verde": [
+   3.0,
+   2.5,
+   1.5
+  ],
+  "cantos pretos (o traço)": 96,
+  "quadro mais fechado": 4,
+  "luz x face, graus [mediana, maior]": [
+   10.8,
+   25.2
+  ],
+  "cantos acima de 90": 0
+ },
+ "kumo_v9_O_exp_e1e10_agachar.blend": {
+  "faces": 48,
+  "verde médio": [
+   51.0,
+   129.39999389648438,
+   66.0
+  ],
+  "variação do verde": [
+   4.0,
+   2.5999999046325684,
+   3.0
+  ],
+  "cantos pretos (o traço)": 64,
+  "quadro mais fechado": 4,
+  "luz x face, graus [mediana, maior]": [
+   9.8,
+   20.2
+  ],
+  "cantos acima de 90": 0
+ },
+ "t.glb": {
+  "faces": 96,
+  "verde médio": [
+   50.0,
+   129.5,
+   65.5
+  ],
+  "variação do verde": [
+   3.0,
+   2.5,
+   1.5
+  ],
+  "cantos pretos (o traço)": 96,
+  "quadro mais fechado": 4,
+  "luz x face, graus [mediana, maior]": [
+   10.8,
+   25.2
+  ],
+  "cantos acima de 90": 0
+ }
+}

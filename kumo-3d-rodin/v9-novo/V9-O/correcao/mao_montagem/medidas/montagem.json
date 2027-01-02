@@ -1,0 +1,143 @@
+{
+ "mm entre pontas vizinhas (sem o polegar)": {
+  "esquerda original": [
+   47.3,
+   61.8,
+   55.3
+  ],
+  "esquerda hoje": [
+   67.5,
+   26.6,
+   70.7
+  ],
+  "direita hoje": [
+   66.1,
+   58.4
+  ]
+ },
+ "pontas na malha (com o polegar)": {
+  "esquerda original": 5,
+  "esquerda hoje": 5,
+  "direita hoje": 4
+ },
+ "osso que move cada ponta (polegar primeiro)": {
+  "esquerda original": [
+   {
+    "polegar_2.L": 0.56,
+    "forearm.L": 0.28,
+    "polegar_1.L": 0.16
+   },
+   {
+    "dedo1_2.L": 0.8,
+    "dedo1_1.L": 0.2
+   },
+   {
+    "dedo2_2.L": 0.78,
+    "dedo2_1.L": 0.22
+   },
+   {
+    "hand.L": 1.0
+   },
+   {
+    "dedo3_2.L": 0.8,
+    "dedo3_1.L": 0.19
+   }
+  ],
+  "esquerda hoje": [
+   {
+    "polegar_2.L": 0.56,
+    "forearm.L": 0.28,
+    "polegar_1.L": 0.16
+   },
+   {
+    "dedo1_2.L": 0.8,
+    "dedo1_1.L": 0.2
+   },
+   {
+    "dedo2_2.L": 0.78,
+    "dedo2_1.L": 0.22
+   },
+   {
+    "hand.L": 1.0
+   },
+   {
+    "dedo3_2.L": 0.8,
+    "dedo3_1.L": 0.19
+   }
+  ],
+  "direita hoje": [
+   {
+    "polegar_2.R": 0.51,
+    "forearm.R": 0.37,
+    "polegar_1.R": 0.12
+   },
+   {
+    "dedo1_2.R": 0.72,
+    "dedo1_1.R": 0.28
+   },
+   {
+    "dedo2_2.R": 0.81,
+    "dedo2_1.R": 0.19
+   },
+   {
+    "dedo3_2.R": 0.81,
+    "dedo3_1.R": 0.19
+   }
+  ]
+ },
+ "punho ate a ponta, pela pele (mm)": {
+  "esquerda original": [
+   69,
+   166,
+   174,
+   147,
+   131
+  ],
+  "esquerda hoje": [
+   69,
+   166,
+   177,
+   150,
+   131
+  ],
+  "direita hoje": [
+   59,
+   165,
+   166,
+   125
+  ]
+ },
+ "dedos com ossos proprios": {
+  "esquerda": [
+   "dedo1",
+   "dedo2",
+   "dedo3",
+   "polegar"
+  ],
+  "direita": [
+   "dedo1",
+   "dedo2",
+   "dedo3",
+   "polegar"
+  ]
+ },
+ "pontos que a juncao de 17/12 moveu": 52,
+ "alinhamento: distancia que sobra (mm) [pulso, 3 cm acima, 6 cm acima, polegar, primeiro dedo, ultimo dedo]": [
+  0.0,
+  29.3,
+  17.2,
+  15.5,
+  27.2,
+  25.1
+ ],
+ "largura media no pulso (mm)": {
+  "copia": 178.0,
+  "direita hoje": 154.0
+ },
+ "largura media 6 cm acima (mm)": {
+  "copia": 201.6,
+  "direita hoje": 175.5
+ },
+ "pontos da copia": 290,
+ "pontos da mao direita hoje": 246
+}

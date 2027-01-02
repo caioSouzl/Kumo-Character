@@ -1,4 +1,6 @@
-# Kumo — modelo 3D oficial (Rodin Gen-2.5)
+# Kumo — modelo 3D original (Rodin Gen-2.5)
+
+> **Procurando o Kumo de hoje?** É o v9, versão e1e16: [`v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e16.blend`](v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e16.blend). A [página inicial](../README.md#modelo-3d-oficial) mostra o resto. O texto abaixo é de novembro e descreve o modelo de onde ele nasceu; os arquivos citados aqui ficam guardados e não são os que se usam agora.
 
 **Decisão do dono (2026-11-10):** o modelo gerado no Hyper3D/Rodin passa a ser o **modelo oficial do Kumo**. O trabalho com o modelo procedural (`kumo-3d-toon/`) foi **encerrado e arquivado**, sem nada apagado.
 

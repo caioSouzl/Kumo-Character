@@ -1,0 +1,8 @@
+{
+ "Em_pe": {"acao": "Parado:0"},
+ "Hoje": {"acao": "O_Agachar:14"},
+ "Leve": {"desce": 44, "recua": 36, "bacia": 7, "coluna": -2.3, "peito": -1.2, "pescoco": -2.0, "cabeca": 0, "joelhos": [6, 10], "bracos": {"E": [2, 2, 0], "D": [3, 2, 0]}, "antebracos": {"D": [4, 0, 0]}, "cauda": [4, 0]},
+ "Medio_A": {"desce": 96, "recua": 120, "bacia": 18, "coluna": -6, "peito": -3, "pescoco": -5, "cabeca": 0, "joelhos": [6, 10], "bracos": {"E": [5, 4, 0], "D": [7, 4, 0]}, "antebracos": {"D": [8, 0, 0]}, "cauda": [6, 0]},
+ "Medio_B": {"desce": 114, "recua": 40, "bacia": 7.5, "coluna": -2.5, "peito": -1.2, "pescoco": -2.1, "cabeca": 0, "joelhos": [6, 10], "bracos": {"E": [5, 4, 0], "D": [7, 4, 0]}, "antebracos": {"D": [8, 0, 0]}, "cauda": [6, 0]},
+ "Profundo": {"desce": 190, "recua": 100, "bacia": 15, "coluna": -5.0, "peito": -2.5, "pescoco": -4.2, "cabeca": 0, "joelhos": [6, 10], "bracos": {"E": [9, 7, 0], "D": [12, 8, 0]}, "antebracos": {"E": [2, 0, 0], "D": [12, 0, 0]}, "cauda": [10, 0]}
+}

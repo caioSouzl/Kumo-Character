@@ -1,0 +1,118 @@
+{
+ "Acenar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "Apontar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "Cair": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "Caminhar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": 0
+ },
+ "Comemorar": {
+  "estúdio contra Blender, pior osso (mm)": 0.01,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "Correr": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": 0
+ },
+ "KQ_Andar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": 0
+ },
+ "KQ_Conversar": {
+  "estúdio contra Blender, pior osso (mm)": 0.07,
+  "mudança depois de 20 voltas": 0
+ },
+ "KQ_Dancar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "KQ_Levantar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "KQ_Levar_Golpe": {
+  "estúdio contra Blender, pior osso (mm)": 0.04,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "KQ_Mexer": {
+  "estúdio contra Blender, pior osso (mm)": 0.03,
+  "mudança depois de 20 voltas": 0
+ },
+ "KQ_No_Ar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": 0
+ },
+ "KQ_Parado": {
+  "estúdio contra Blender, pior osso (mm)": 0.13,
+  "mudança depois de 20 voltas": 0
+ },
+ "KQ_Pousar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "KQ_Sentado": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": 0
+ },
+ "KQ_Sentar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "KQ_Trotar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": 0
+ },
+ "O_Acenar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "O_Agachar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "O_Agachar_2": {
+  "estúdio contra Blender, pior osso (mm)": 0.01,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "O_Andar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": 0
+ },
+ "O_Apontar": {
+  "estúdio contra Blender, pior osso (mm)": 0.01,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "O_Correr": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": 0
+ },
+ "O_Duvida": {
+  "estúdio contra Blender, pior osso (mm)": 0.01,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "O_Mostrar": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "O_Pensando": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ },
+ "Parado": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": 0
+ },
+ "Pular": {
+  "estúdio contra Blender, pior osso (mm)": 0.0,
+  "mudança depois de 20 voltas": "não repete"
+ }
+}

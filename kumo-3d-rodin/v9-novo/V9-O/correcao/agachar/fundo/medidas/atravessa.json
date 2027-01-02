@@ -1,0 +1,74 @@
+{
+ "hoje": {
+  "dobras das pernas": {
+   "pontos": 91,
+   "media_mm": 12.4,
+   "pior_mm": 35.9,
+   "passa_de_10mm_cm2": 657
+  },
+  "mãos": {
+   "pontos": 1,
+   "media_mm": 11.8,
+   "pior_mm": 11.8,
+   "passa_de_10mm_cm2": 3
+  },
+  "mao_ate_a_pele_da_perna_mm": {
+   "E": 30.7,
+   "D": 39.0
+  }
+ },
+ "novo": {
+  "dobras das pernas": {
+   "pontos": 74,
+   "media_mm": 10.2,
+   "pior_mm": 33.1,
+   "passa_de_10mm_cm2": 445
+  },
+  "mãos": {
+   "pontos": 1,
+   "media_mm": 11.8,
+   "pior_mm": 11.8,
+   "passa_de_10mm_cm2": 3
+  },
+  "mao_ate_a_pele_da_perna_mm": {
+   "E": 17.8,
+   "D": 10.0
+  }
+ },
+ "so_ossos": {
+  "dobras das pernas": {
+   "pontos": 54,
+   "media_mm": 13.9,
+   "pior_mm": 55.0,
+   "passa_de_10mm_cm2": 437
+  },
+  "mãos": {
+   "pontos": 2,
+   "media_mm": 76.4,
+   "pior_mm": 90.7,
+   "passa_de_10mm_cm2": 16
+  },
+  "mao_ate_a_pele_da_perna_mm": {
+   "E": 17.7,
+   "D": 4.4
+  }
+ },
+ "em_pe": {
+  "dobras das pernas": {
+   "pontos": 0,
+   "media_mm": 0,
+   "pior_mm": 0,
+   "passa_de_10mm_cm2": 0
+  },
+  "mãos": {
+   "pontos": 1,
+   "media_mm": 11.8,
+   "pior_mm": 11.8,
+   "passa_de_10mm_cm2": 3
+  },
+  "mao_ate_a_pele_da_perna_mm": {
+   "E": 148.3,
+   "D": 150.8
+  }
+ }
+}

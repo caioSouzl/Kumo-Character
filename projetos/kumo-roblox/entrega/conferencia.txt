@@ -1,0 +1,34 @@
+CONF ok    uma malha só | ['Body_Geo']
+CONF ok    total até 10.742 triângulos | 8592
+CONF ok    cabeça até 4.000, com folga de 100 para a tampa | 3834
+CONF ok    tronco até 1.750 | 1274
+CONF ok    braço e perna Left até 1.248 | (884, 858)
+CONF ok    braço e perna Right até 1.248 | (884, 858)
+CONF ok    15 partes com pele | 15
+CONF ok    malha fechada | 0
+CONF ok    corpo + 2 olhos + 2 gengivas + língua | [4038, 74, 74, 44, 44, 34]
+CONF ok    tamanho total (larg 1–8, prof 0,5–4, alt 4–10) | [3.44 2.8  5.39]
+CONF ok    cabeça até 3×3×3 | [2.79 2.8  2.38]
+CONF ok    simétrico | 0.0
+CONF ok    até 4 ossos por ponto, somando 1 | 4
+CONF ok    nada preso em Root | ok
+CONF ok    esqueleto R15 | 18 nomes e pais
+CONF ok    ossos do rosto dentro de DynamicHead | 26
+CONF ok    quadril na origem | [0. 0. 0.]
+CONF ok    olha para a frente do Roblox | bico em -Y do Blender
+CONF ok    quadro 0 = Neutral e RootFaceJoint | (0, 'DynamicHead')
+CONF ok    17 expressões obrigatórias | 17 de 17; 21 quadros
+CONF ok    neutro não mexe nada | 0.0
+CONF ok    cada expressão mexe o rosto | {'EyesLookDown': 0.21, 'EyesLookUp': 0.19, 'EyesLookLeft': 0.21, 'EyesLookRight': 0.21, 'JawDrop': 0.35, 'Pucker': 0.15, 'ChinRaiser': 0.09, 'ChinRaiserUpperLip': 0.04, 'LeftEyeClosed': 0.79, 'LeftLipCornerPuller': 0.16, 'LeftLipCornerDown': 0.14, 'LeftCheekRaiser': 0.1, 'LeftInnerBrowRaiser': 0.12, 'LeftLowerLipDepressor': 0.05, 'RightEyeClosed': 0.79, 'RightLipCornerPuller': 0.16, 'RightLipCornerDown': 0.14, 'RightCheekRaiser': 0.1, 'RightInnerBrowRaiser': 0.12, 'RightLowerLipDepressor': 0.05}
+CONF ok    expressões não mexem o corpo | ok
+CONF ok    piscada Left cobre o olho | 100.0%
+CONF ok    piscada Right cobre o olho | 100.0%
+CONF ok    olho sem mancha verde | 0.00% de 57600 pontos
+CONF ok    UV sem sobreposição, dentro do quadro | (0, 0.003, 0.994)
+CONF ok    corpo: um material, texturas até 1024 | (1, [('Kumo_ALB', 1024), ('Kumo_NOR', 1024), ('Kumo_RGH', 1024), ('Kumo_MET', 1024)])
+CONF ok    cauda: uma malha fechada até 4.000 | (2328, 0)
+CONF ok    cauda no lugar do encaixe | [0.0, 0.413, -0.096]
+CONF ok    cauda cabe no encaixe da cintura nas 3 escalas | (array([-0.27, -0.17, -0.63]), array([0.2 , 1.71, 0.72]))
+CONF ok    cauda: UV sem sobreposição | 0
+CONF ok    cauda: um material, texturas até 1024 | (1, [('Kumo_Cauda_ALB', 512), ('Kumo_Cauda_NOR', 512), ('Kumo_Cauda_RGH', 512), ('Kumo_Cauda_MET', 512)])
+CONF PASSOU

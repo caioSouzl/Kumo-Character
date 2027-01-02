@@ -1,0 +1,83 @@
+{
+ "arquivo": "kumo_v9_O_corrigido_e1e13.blend",
+ "md5": "2576ec09f8ea9a7f8c27df78012a42f7",
+ "sha256": "295f06bb4cdf085462cf95d5e7183d1fb966074a1c172f93d6ff9106858fb97a",
+ "sha256 do e1e12": "20631ff1daac3a889eaefd0f2ade6d5db729f3f42013b177aaa14e34b12b20a0",
+ "idêntico à cópia aprovada, byte a byte": true,
+ "contra o e1e12": {
+  "geral (src/mao_integrada/conferir.py)": {
+   "itens comparados": 50537,
+   "mudaram": [
+    "imagem texture_diffuse",
+    "imagem texture_metallic-texture_roughness",
+    "imagem texture_normal"
+   ],
+   "sumiram": [],
+   "novos": {}
+  },
+  "corpo inteiro, com a mão, igual": {
+   "pontos": true,
+   "luz (normais)": true,
+   "faces": true,
+   "pesos": true,
+   "formas": true
+  },
+  "cantos com outro lugar na textura [mudaram, fora da mão esquerda]": [
+   1221,
+   0
+  ],
+  "pixels usados pelo resto do corpo (com 2 de folga)": 2850066,
+  "desses, quantos mudaram": {
+   "texture_diffuse": 0,
+   "texture_metallic-texture_roughness": 0,
+   "texture_normal": 0
+  },
+  "pixels que mudaram ao todo": {
+   "texture_diffuse": 70953,
+   "texture_metallic-texture_roughness": 69646,
+   "texture_normal": 52865
+  }
+ },
+ "pesos por vértice": {
+  "md5": "2576ec09f8ea9a7f8c27df78012a42f7",
+  "vértices": 5394,
+  "vértices sem peso": 0,
+  "máximo de ossos com peso acima de 0,0001": 4,
+  "vértices com um 5º osso quase nulo": {
+   "974": 2e-05
+  },
+  "soma dos pesos [menor, maior]": [
+   0.999889,
+   1.000729
+  ],
+  "vértices com soma fora de 1 (mais de 0,0001)": {
+   "643": 1.000452,
+   "2316": 1.000729,
+   "5338": 0.999889
+  }
+ },
+ "arquivos guardados intactos": {
+  "kumo_v9_O_corrigido_e1e11.blend": true,
+  "kumo_v9_O_corrigido_e1e10.blend": true,
+  "kumo_v9_O_corrigido_e1e9.blend": true,
+  "kumo_v9_O_corrigido_e1e8.blend": true,
+  "kumo_v9_O_corrigido_e1e7.blend": true,
+  "kumo_v9_O_corrigido_e1e6.blend": true,
+  "kumo_v9_O_corrigido_e1e5.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_mao_tres_braco.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_mao_tres.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_mao_integrada.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_mao_espelho.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_mao_montagem.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_comemorar.blend": true,
+  "experimental/kumo_v9_O_exp_e1e10_agachar.blend": true,
+  "experimental/kumo_v9_O_exp_e1e9_virilha.blend": true,
+  "experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend": true,
+  "experimental/kumo_v9_O_exp_e1e7_pele_G25.blend": true,
+  "experimental/kumo_v9_O_exp_e1e8_joelho_1_osso.blend": true,
+  "experimental/kumo_v9_O_exp_e1e8_joelho_2_pe.blend": true,
+  "experimental/kumo_v9_O_exp_e1e8_joelho_3_redondo.blend": true,
+  "kumo_v9_O_corrigido_e1e12.blend": true,
+  "experimental/kumo_v9_O_exp_e1e12_cor_mao.blend": true
+ }
+}

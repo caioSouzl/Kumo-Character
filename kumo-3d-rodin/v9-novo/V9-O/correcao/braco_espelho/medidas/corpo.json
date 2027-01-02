@@ -1,0 +1,49 @@
+{
+ "como": "src/mao_integrada/medir.py, com o antebraco incluido, nas duas acoes que mudaram; antes = copia mao_tres",
+ "acoes": {
+  "Comemorar": {
+   "esquerdo": {
+    "antebraco e mao entram no corpo, pior (mm) [antes, depois]": [
+     64.9,
+     0.0
+    ],
+    "quadros em que entram [antes, depois]": [
+     16,
+     0
+    ]
+   },
+   "direito": {
+    "antebraco e mao entram no corpo, pior (mm) [antes, depois]": [
+     0.0,
+     0.0
+    ],
+    "quadros em que entram [antes, depois]": [
+     0,
+     0
+    ]
+   }
+  },
+  "Cair": {
+   "esquerdo": {
+    "antebraco e mao entram no corpo, pior (mm) [antes, depois]": [
+     58.6,
+     0.0
+    ],
+    "quadros em que entram [antes, depois]": [
+     11,
+     0
+    ]
+   },
+   "direito": {
+    "antebraco e mao entram no corpo, pior (mm) [antes, depois]": [
+     2.5,
+     2.5
+    ],
+    "quadros em que entram [antes, depois]": [
+     1,
+     1
+    ]
+   }
+  }
+ }
+}

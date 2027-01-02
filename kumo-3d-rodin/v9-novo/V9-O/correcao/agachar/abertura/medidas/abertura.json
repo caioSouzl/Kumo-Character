@@ -1,0 +1,290 @@
+{
+ "sobre": "Nome da pose: d = quanto a cabeça baixa (mm), a = pés mais afastados (% da distância entre os tornozelos), r = quadril para trás (mm), l = quadril para o lado direito dele (mm), t = ponta dos pés para fora (graus).\nEm todas, a coxa aponta para onde o pé aponta e o tronco inclina só o que mantém a cabeça sobre os pés, até 13 graus.\nPassa quem tem: os dois joelhos com 71% do volume ou mais (o pior joelho do Médio A), pele entrando até 40 mm (corte do manual), canela até 30 graus para o lado (a régua de volume não vê esse defeito: conferido de perto, o tornozelo direito começa a escapar do pé perto de 35 e a 40 é evidente), peso pelo menos 15 mm dentro dos pés, com a cabeça pesando 1, 1/2 ou 1/5 do que o volume dela indica, e a perna alcançando o pé.",
+ "quantas": 1890,
+ "cabeca_fora_do_pedido_mm": 0.0,
+ "por_abertura": {
+  "+0%": {
+   "joelho_mais_cheio (12 cm, quadril para trás como no Médio A)": null,
+   "tronco_mais_reto_a_12_cm": null,
+   "mais_fundo": null
+  },
+  "+10%": {
+   "joelho_mais_cheio (12 cm, quadril para trás como no Médio A)": {
+    "pose": "d119_a10_r120_l00_t25",
+    "cabeca_desce_mm": 119.0,
+    "quadril_recua_mm": 120,
+    "tronco_graus": 12.8,
+    "joelhos_pct": [
+     71.4,
+     75.5
+    ],
+    "canela_para_o_lado": [
+     -21.1,
+     15.0
+    ],
+    "pele_entra_mm": 35,
+    "peso_folga_mm": 26.0,
+    "entre_tornozelos_mm": 420.0,
+    "entre_joelhos_mm": 432.0
+   },
+   "tronco_mais_reto_a_12_cm": {
+    "pose": "d119_a10_r120_l00_t25",
+    "cabeca_desce_mm": 119.0,
+    "quadril_recua_mm": 120,
+    "tronco_graus": 12.8,
+    "joelhos_pct": [
+     71.4,
+     75.5
+    ],
+    "canela_para_o_lado": [
+     -21.1,
+     15.0
+    ],
+    "pele_entra_mm": 35,
+    "peso_folga_mm": 26.0,
+    "entre_tornozelos_mm": 420.0,
+    "entre_joelhos_mm": 432.0
+   },
+   "mais_fundo": {
+    "pose": "d119_a10_r120_l00_t25",
+    "cabeca_desce_mm": 119.0,
+    "quadril_recua_mm": 120,
+    "tronco_graus": 12.8,
+    "joelhos_pct": [
+     71.4,
+     75.5
+    ],
+    "canela_para_o_lado": [
+     -21.1,
+     15.0
+    ],
+    "pele_entra_mm": 35,
+    "peso_folga_mm": 26.0,
+    "entre_tornozelos_mm": 420.0,
+    "entre_joelhos_mm": 432.0
+   }
+  },
+  "+20%": {
+   "joelho_mais_cheio (12 cm, quadril para trás como no Médio A)": {
+    "pose": "d119_a20_r120_l15_t25",
+    "cabeca_desce_mm": 119.0,
+    "quadril_recua_mm": 120,
+    "tronco_graus": 12.8,
+    "joelhos_pct": [
+     75.5,
+     76.3
+    ],
+    "canela_para_o_lado": [
+     -6.4,
+     17.0
+    ],
+    "pele_entra_mm": 17,
+    "peso_folga_mm": 27.0,
+    "entre_tornozelos_mm": 458.0,
+    "entre_joelhos_mm": 433.0
+   },
+   "tronco_mais_reto_a_12_cm": {
+    "pose": "d119_a20_r110_l15_t25",
+    "cabeca_desce_mm": 119.0,
+    "quadril_recua_mm": 110,
+    "tronco_graus": 11.9,
+    "joelhos_pct": [
+     71.3,
+     71.0
+    ],
+    "canela_para_o_lado": [
+     -6.8,
+     16.3
+    ],
+    "pele_entra_mm": 18,
+    "peso_folga_mm": 30.0,
+    "entre_tornozelos_mm": 458.0,
+    "entre_joelhos_mm": 435.0
+   },
+   "mais_fundo": {
+    "pose": "d135_a20_r130_l15_t25",
+    "cabeca_desce_mm": 135.0,
+    "quadril_recua_mm": 130,
+    "tronco_graus": 12.9,
+    "joelhos_pct": [
+     72.8,
+     72.7
+    ],
+    "canela_para_o_lado": [
+     -7.8,
+     15.4
+    ],
+    "pele_entra_mm": 31,
+    "peso_folga_mm": 19.0,
+    "entre_tornozelos_mm": 458.0,
+    "entre_joelhos_mm": 440.0
+   }
+  },
+  "+30%": {
+   "joelho_mais_cheio (12 cm, quadril para trás como no Médio A)": {
+    "pose": "d119_a30_r120_l15_t25",
+    "cabeca_desce_mm": 119.0,
+    "quadril_recua_mm": 120,
+    "tronco_graus": 12.8,
+    "joelhos_pct": [
+     78.8,
+     80.5
+    ],
+    "canela_para_o_lado": [
+     2.0,
+     27.2
+    ],
+    "pele_entra_mm": 20,
+    "peso_folga_mm": 25.0,
+    "entre_tornozelos_mm": 496.0,
+    "entre_joelhos_mm": 431.0
+   },
+   "tronco_mais_reto_a_12_cm": {
+    "pose": "d119_a30_r105_l15_t25",
+    "cabeca_desce_mm": 119.0,
+    "quadril_recua_mm": 105,
+    "tronco_graus": 11.4,
+    "joelhos_pct": [
+     72.7,
+     72.6
+    ],
+    "canela_para_o_lado": [
+     2.0,
+     25.8
+    ],
+    "pele_entra_mm": 20,
+    "peso_folga_mm": 30.0,
+    "entre_tornozelos_mm": 496.0,
+    "entre_joelhos_mm": 433.0
+   },
+   "mais_fundo": {
+    "pose": "d145_a30_r130_l15_t25",
+    "cabeca_desce_mm": 145.0,
+    "quadril_recua_mm": 130,
+    "tronco_graus": 12.9,
+    "joelhos_pct": [
+     72.7,
+     72.5
+    ],
+    "canela_para_o_lado": [
+     -0.2,
+     23.7
+    ],
+    "pele_entra_mm": 20,
+    "peso_folga_mm": 18.0,
+    "entre_tornozelos_mm": 496.0,
+    "entre_joelhos_mm": 443.0
+   }
+  },
+  "+45%": {
+   "joelho_mais_cheio (12 cm, quadril para trás como no Médio A)": null,
+   "tronco_mais_reto_a_12_cm": {
+    "pose": "d119_a45_r085_l15_t35",
+    "cabeca_desce_mm": 119.0,
+    "quadril_recua_mm": 85,
+    "tronco_graus": 9.6,
+    "joelhos_pct": [
+     71.7,
+     71.2
+    ],
+    "canela_para_o_lado": [
+     2.6,
+     24.9
+    ],
+    "pele_entra_mm": 20,
+    "peso_folga_mm": 27.0,
+    "entre_tornozelos_mm": 553.0,
+    "entre_joelhos_mm": 491.0
+   },
+   "mais_fundo": {
+    "pose": "d160_a45_r126_l15_t30",
+    "cabeca_desce_mm": 160.0,
+    "quadril_recua_mm": 126,
+    "tronco_graus": 12.9,
+    "joelhos_pct": [
+     72.8,
+     72.8
+    ],
+    "canela_para_o_lado": [
+     5.1,
+     29.2
+    ],
+    "pele_entra_mm": 32,
+    "peso_folga_mm": 16.0,
+    "entre_tornozelos_mm": 553.0,
+    "entre_joelhos_mm": 477.0
+   }
+  },
+  "+60%": {
+   "joelho_mais_cheio (12 cm, quadril para trás como no Médio A)": null,
+   "tronco_mais_reto_a_12_cm": {
+    "pose": "d119_a60_r065_l15_t45",
+    "cabeca_desce_mm": 119.0,
+    "quadril_recua_mm": 65,
+    "tronco_graus": 7.7,
+    "joelhos_pct": [
+     73.7,
+     72.6
+    ],
+    "canela_para_o_lado": [
+     4.2,
+     25.5
+    ],
+    "pele_entra_mm": 16,
+    "peso_folga_mm": 20.0,
+    "entre_tornozelos_mm": 610.0,
+    "entre_joelhos_mm": 544.0
+   },
+   "mais_fundo": {
+    "pose": "d125_a60_r080_l15_t45",
+    "cabeca_desce_mm": 125.0,
+    "quadril_recua_mm": 80,
+    "tronco_graus": 9.2,
+    "joelhos_pct": [
+     75.7,
+     76.2
+    ],
+    "canela_para_o_lado": [
+     2.9,
+     25.1
+    ],
+    "pele_entra_mm": 27,
+    "peso_folga_mm": 16.0,
+    "entre_tornozelos_mm": 610.0,
+    "entre_joelhos_mm": 547.0
+   }
+  }
+ },
+ "o_que_abre_os_joelhos (12 cm, quadril 110 mm para trás): entre os joelhos, mm": {
+  "pés +0%": {
+   "ponta a 25°": 434.0,
+   "ponta a 35°": 484.0,
+   "ponta a 45°": 519.0
+  },
+  "pés +10%": {
+   "ponta a 25°": 435.0,
+   "ponta a 35°": 488.0,
+   "ponta a 45°": 528.0
+  },
+  "pés +20%": {
+   "ponta a 25°": 435.0,
+   "ponta a 35°": 490.0,
+   "ponta a 45°": 534.0
+  },
+  "pés +30%": {
+   "ponta a 25°": 433.0,
+   "ponta a 35°": 490.0,
+   "ponta a 45°": 538.0
+  },
+  "pés +45%": {
+   "ponta a 25°": 424.0,
+   "ponta a 35°": 487.0,
+   "ponta a 45°": 538.0
+  },
+  "pés +60%": {
+   "ponta a 25°": 462.0,
+   "ponta a 35°": 492.0,
+   "ponta a 45°": 529.0
+  }
+ }
+}

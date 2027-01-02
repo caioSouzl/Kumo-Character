@@ -1,0 +1,170 @@
+{
+ "Acenar": [
+  0.0,
+  0.0
+ ],
+ "Apontar": [
+  2.7,
+  2.7
+ ],
+ "Boca_Abrir": [
+  0.0,
+  0.0
+ ],
+ "Cair": [
+  2.2,
+  2.2
+ ],
+ "Caminhar": [
+  37.5,
+  37.5
+ ],
+ "Cauda_Alegre": [
+  0.0,
+  0.0
+ ],
+ "Cauda_Balanco": [
+  0.0,
+  0.0
+ ],
+ "Cauda_Contracao": [
+  0.0,
+  0.0
+ ],
+ "Cauda_Curiosa": [
+  0.0,
+  0.0
+ ],
+ "Cauda_Curva": [
+  0.0,
+  0.0
+ ],
+ "Cauda_Esticar": [
+  0.0,
+  0.0
+ ],
+ "Cauda_Extensao": [
+  0.0,
+  0.0
+ ],
+ "Cauda_Irritada": [
+  0.0,
+  0.0
+ ],
+ "Cauda_Medo": [
+  0.0,
+  0.0
+ ],
+ "Cauda_Onda": [
+  0.0,
+  0.0
+ ],
+ "Cauda_Repouso": [
+  0.0,
+  0.0
+ ],
+ "Comemorar": [
+  105.4,
+  105.4
+ ],
+ "Correr": [
+  71.1,
+  71.7
+ ],
+ "KQ_Andar": [
+  189.9,
+  190.7
+ ],
+ "KQ_Conversar": [
+  0.5,
+  0.5
+ ],
+ "KQ_Dancar": [
+  64.8,
+  64.8
+ ],
+ "KQ_Levantar": [
+  100.3,
+  100.3
+ ],
+ "KQ_Levar_Golpe": [
+  2.6,
+  2.6
+ ],
+ "KQ_Mexer": [
+  0.6,
+  0.6
+ ],
+ "KQ_No_Ar": [
+  0.4,
+  0.4
+ ],
+ "KQ_Parado": [
+  0.4,
+  0.4
+ ],
+ "KQ_Pousar": [
+  163.7,
+  163.7
+ ],
+ "KQ_Sentado": [
+  0.1,
+  0.1
+ ],
+ "KQ_Sentar": [
+  64.6,
+  64.6
+ ],
+ "KQ_Trotar": [
+  252.2,
+  252.2
+ ],
+ "Lingua_Lancar": [
+  0.0,
+  0.0
+ ],
+ "O_Acenar": [
+  0.0,
+  0.0
+ ],
+ "O_Agachar": [
+  50.9,
+  50.9
+ ],
+ "O_Andar": [
+  41.2,
+  41.2
+ ],
+ "O_Apontar": [
+  5.2,
+  5.2
+ ],
+ "O_Correr": [
+  112.2,
+  112.2
+ ],
+ "O_Duvida": [
+  3.3,
+  3.3
+ ],
+ "O_Mostrar": [
+  4.0,
+  4.0
+ ],
+ "O_Pensando": [
+  1.0,
+  1.0
+ ],
+ "Parado": [
+  0.4,
+  0.4
+ ],
+ "Piscar": [
+  0.0,
+  0.0
+ ],
+ "Pular": [
+  98.9,
+  99.0
+ ]
+}

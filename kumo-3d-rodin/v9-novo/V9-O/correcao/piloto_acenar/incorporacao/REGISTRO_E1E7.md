@@ -1,5 +1,7 @@
 # Registro da referência e1e7 (aceno novo no oficial)
 
+> **Substituído em 24/12 pelo e1e8**, que tem também a pele da G25: `../../pele_oficial/incorporacao/REGISTRO_E1E8.md`. O e1e7 fica guardado.
+
 **Aprovação:** em 24/12, o Caio aprovou o aceno do piloto e mandou salvar no oficial. O e1e7 é o e1e6 com **só** a ação `O_Acenar` trocada pela do piloto.
 
 | Arquivo | md5 | sha256 |

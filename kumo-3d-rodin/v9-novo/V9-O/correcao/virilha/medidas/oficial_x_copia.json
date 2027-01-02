@@ -1,0 +1,510 @@
+{
+ "animacoes": {
+  "ações": 43,
+  "quadros": 1546,
+  "maior diferença (mm)": 0.0,
+  "maior valor da forma nova": 0.0
+ },
+ "descida": [
+  {
+   "passo": 0,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 100.1
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 100.1
+   }
+  },
+  {
+   "passo": 1,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 100.1
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 100.1
+   }
+  },
+  {
+   "passo": 2,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 99.9
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 99.9
+   }
+  },
+  {
+   "passo": 3,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 99.5
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 99.5
+   }
+  },
+  {
+   "passo": 4,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 99.0
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 99.0
+   }
+  },
+  {
+   "passo": 5,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 98.4
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 98.4
+   }
+  },
+  {
+   "passo": 6,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 97.8
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 97.8
+   }
+  },
+  {
+   "passo": 7,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 97.2
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 97.2
+   }
+  },
+  {
+   "passo": 8,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 96.6
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 96.6
+   }
+  },
+  {
+   "passo": 9,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 95.9
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 0,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 95.9
+   }
+  },
+  {
+   "passo": 10,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 2,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 95.1
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 2,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 95.1
+   }
+  },
+  {
+   "passo": 11,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 3,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 94.3
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 3,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 94.3
+   }
+  },
+  {
+   "passo": 12,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 3,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 93.3
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 0,
+    "dobra da frente (mm)": 0,
+    "área que entra (cm2)": 0,
+    "esmagadas": 3,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 93.3
+   }
+  },
+  {
+   "passo": 13,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 9,
+    "dobra da frente (mm)": 9,
+    "área que entra (cm2)": 21,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 92.3
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 9,
+    "dobra da frente (mm)": 9,
+    "área que entra (cm2)": 21,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 92.3
+   }
+  },
+  {
+   "passo": 14,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 10,
+    "dobra da frente (mm)": 10,
+    "área que entra (cm2)": 14,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 91.2
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 10,
+    "dobra da frente (mm)": 10,
+    "área que entra (cm2)": 14,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 91.2
+   }
+  },
+  {
+   "passo": 15,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 11,
+    "dobra da frente (mm)": 11,
+    "área que entra (cm2)": 14,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 90.1
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 11,
+    "dobra da frente (mm)": 11,
+    "área que entra (cm2)": 14,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 90.1
+   }
+  },
+  {
+   "passo": 16,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 12,
+    "dobra da frente (mm)": 12,
+    "área que entra (cm2)": 14,
+    "esmagadas": 3,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 88.9
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 12,
+    "dobra da frente (mm)": 12,
+    "área que entra (cm2)": 14,
+    "esmagadas": 3,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 88.9
+   }
+  },
+  {
+   "passo": 17,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 14,
+    "dobra da frente (mm)": 14,
+    "área que entra (cm2)": 27,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 87.6
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 14,
+    "dobra da frente (mm)": 14,
+    "área que entra (cm2)": 27,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 87.6
+   }
+  },
+  {
+   "passo": 18,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 25,
+    "dobra da frente (mm)": 25,
+    "área que entra (cm2)": 35,
+    "esmagadas": 5,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 86.4
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 25,
+    "dobra da frente (mm)": 25,
+    "área que entra (cm2)": 35,
+    "esmagadas": 5,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 86.4
+   }
+  },
+  {
+   "passo": 19,
+   "muda (mm)": 0.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 27,
+    "dobra da frente (mm)": 27,
+    "área que entra (cm2)": 48,
+    "esmagadas": 5,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 85.1
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 27,
+    "dobra da frente (mm)": 27,
+    "área que entra (cm2)": 48,
+    "esmagadas": 5,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 85.1
+   }
+  },
+  {
+   "passo": 20,
+   "muda (mm)": 5.3,
+   "e1e9": {
+    "coxa D x tronco (mm)": 27,
+    "dobra da frente (mm)": 27,
+    "área que entra (cm2)": 70,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 83.8
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 26,
+    "dobra da frente (mm)": 26,
+    "área que entra (cm2)": 62,
+    "esmagadas": 5,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 83.7
+   }
+  },
+  {
+   "passo": 21,
+   "muda (mm)": 16.8,
+   "e1e9": {
+    "coxa D x tronco (mm)": 27,
+    "dobra da frente (mm)": 27,
+    "área que entra (cm2)": 109,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 82.5
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 10,
+    "dobra da frente (mm)": 15,
+    "área que entra (cm2)": 29,
+    "esmagadas": 6,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 82.4
+   }
+  },
+  {
+   "passo": 22,
+   "muda (mm)": 28.0,
+   "e1e9": {
+    "coxa D x tronco (mm)": 28,
+    "dobra da frente (mm)": 37,
+    "área que entra (cm2)": 133,
+    "esmagadas": 4,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 81.2
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 19,
+    "dobra da frente (mm)": 19,
+    "área que entra (cm2)": 29,
+    "esmagadas": 8,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 81.1
+   }
+  },
+  {
+   "passo": 23,
+   "muda (mm)": 33.3,
+   "e1e9": {
+    "coxa D x tronco (mm)": 63,
+    "dobra da frente (mm)": 63,
+    "área que entra (cm2)": 212,
+    "esmagadas": 4,
+    "esticadas 2x": 1,
+    "volume da bacia (%)": 80.0
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 17,
+    "dobra da frente (mm)": 17,
+    "área que entra (cm2)": 37,
+    "esmagadas": 8,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 79.8
+   }
+  },
+  {
+   "passo": 24,
+   "muda (mm)": 32.8,
+   "e1e9": {
+    "coxa D x tronco (mm)": 62,
+    "dobra da frente (mm)": 62,
+    "área que entra (cm2)": 283,
+    "esmagadas": 5,
+    "esticadas 2x": 2,
+    "volume da bacia (%)": 78.9
+   },
+   "cópia": {
+    "coxa D x tronco (mm)": 29,
+    "dobra da frente (mm)": 30,
+    "área que entra (cm2)": 114,
+    "esmagadas": 10,
+    "esticadas 2x": 0,
+    "volume da bacia (%)": 78.6
+   }
+  }
+ ]
+}

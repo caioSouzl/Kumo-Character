@@ -1,0 +1,92 @@
+{
+ "casos": {
+  "uso_normal": {
+   "esperado": "grava",
+   "passou": true,
+   "mensagem": "TROCAR_OK 105 vértices fe19bb85ae2c7acc3795669e5ae68849"
+  },
+  "saida_e_o_oficial": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: base.blend já existe; este script nunca grava por cima"
+  },
+  "saida_desvia_para_o_oficial": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: nada/../base.blend já existe; este script nunca grava por cima"
+  },
+  "saida_e_um_atalho_para_o_oficial": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: atalho.blend já existe; este script nunca grava por cima"
+  },
+  "registro_ja_existe": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: existe.json já existe; este script nunca grava por cima"
+  },
+  "registro_nao_da_para_gravar": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: não deu para gravar, nada foi entregue: [Errno 36] File name too long: 'nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+  },
+  "saida_sem_blend": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: n.txt precisa terminar em .blend"
+  },
+  "base_e_o_oficial_anterior": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: a base aberta não é o oficial e1e7"
+  },
+  "pesos_de_outra_versao": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: os pesos não vieram da G25"
+  },
+  "outra_malha": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: a malha não é igual nos dois arquivos"
+  },
+  "outros_grupos": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: os grupos de vértices não são os mesmos nos dois arquivos"
+  },
+  "outro_repouso": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: o repouso dos ossos não é igual nos dois arquivos"
+  },
+  "mexe_na_cabeca": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: a diferença passa dos grupos autorizados: ['neck']"
+  },
+  "mexe_nos_15_travados": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: vértice travado mudaria: [1629]"
+  },
+  "mexe_na_cauda": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: vértice travado mudaria: [374]"
+  },
+  "um_vertice_a_mais": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: mudariam 106 vértices, e o autorizado são 105"
+  },
+  "extrair_de_outro_arquivo": {
+   "esperado": "para",
+   "passou": true,
+   "mensagem": "PARADO: a fonte aberta não é a G25"
+  }
+ },
+ "passaram": 17,
+ "total": 17,
+ "arquivos lidos intactos": true
+}

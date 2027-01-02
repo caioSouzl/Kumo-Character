@@ -1,6 +1,7 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <meta charset="utf-8">
 <title>Central do Kumo</title>
+<meta name="claude:search" content="Central do Kumo: página 3D para ver, posar e animar o Kumo, um camaleão de desenho animado. Mostra o modelo oficial v9 e o v8, com abas de pose, mãos, rosto, animações, componentes, versões e etapas do projeto. É um estúdio de personagem no navegador, no computador ou no celular.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -42,14 +43,15 @@ body { background: var(--bg); color: var(--ink); font-family: var(--font-body); 
 .pisca-h { width: 20px; height: 20px; margin: -10px 0 0 -10px; background: #fff7e6; border-color: var(--amber, #f4b642); border-width: 3px; cursor: ns-resize; }
 .pisca-h.on { background: var(--amber, #f4b642); }
 .gaze-h:active { cursor: grabbing; }
-body.v9 .gaze-h, body.m-v9 .gaze-h { display: none !important; }
+body.v9 .gaze-h, body.m-v9 .pisca-h { display: none !important; }
+body.m-v9 .gaze-h { width: 16px; height: 16px; margin: -8px 0 0 -8px; opacity: .6; border-width: 1px; }
 body.m-v9 .so-v8, body.m-v8 .so-v9 { display: none !important; }
 .entrada { position: fixed; inset: 0; z-index: 50; background: var(--bg); overflow-y: auto; padding: max(20px, env(safe-area-inset-top, 0px)) 16px 24px; }
 .entrada-in { max-width: 760px; margin: 0 auto; display: grid; gap: 14px; }
 .entrada h1 { font-family: var(--font-display, inherit); font-size: 26px; margin: 8px 0 0; }
 .entrada .sub { color: var(--muted); margin: 0; }
 .modelos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
-.modelo { text-align: left; display: grid; gap: 6px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); font: inherit; cursor: pointer; }
+.modelo { align-content: start; text-align: left; display: grid; gap: 6px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); font: inherit; cursor: pointer; }
 .modelo:hover, .modelo:focus-visible { border-color: var(--leaf); outline: none; }
 .modelo b { font-size: 18px; }
 .modelo .tag { justify-self: start; font-size: 11.5px; padding: 2px 8px; border-radius: 99px; background: var(--leaf-soft); color: var(--ink); }
@@ -250,8 +252,8 @@ button:disabled { opacity: 0.45; cursor: default; }
     <h1 id="entradaTit">Central do Kumo</h1>
     <p class="sub">Escolha a versão do Kumo para trabalhar. Todas as abas (pose, mãos, rosto, animação, componentes…) passam a usar o modelo escolhido. Para trocar depois, use o botão “Trocar modelo” no alto do palco.</p>
     <div class="modelos" id="modelos">
-      <button class="modelo" data-modelo="v9"><span class="tag">Novo</span><b>Kumo v9</b><span>Modelo novo, numa malha só.</span>
-        <ul><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos (mão esquerda com 3 dedos)</li><li>Animações O_ (andar, correr, agachar, acenar, dúvida, pensando, apontar, mostrar), cauda e piscar</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
+      <button class="modelo" data-modelo="v9"><span class="tag">Oficial</span><b>Kumo v9 · e1e16</b><span>O modelo oficial, com os olhos que se mexem.</span>
+        <ul><li>Olhos que se mexem na velocidade do olhar humano, com a cabeça atrás (aba Rosto)</li><li>Mãos iguais: 3 dedos e polegar em cada uma, sem emenda de cor</li><li>Braço esquerdo corrigido (veja em Animação, “Comemorar” e “Cair”)</li><li>Agachar novo (“O_Agachar_2”)</li><li>Língua que dispara (veja em Animação, “Lançar a língua”)</li><li>Cauda sem saltos em 5 animações (veja em Animação, “Cauda”)</li><li>Joelhos redondos quando ele agacha</li><li>Pálpebras com ossos próprios</li><li>Boca cortada na própria cabeça</li><li>Esqueleto refeito: braços, pernas, pés e dedos</li><li>44 animações, separadas entre aprovadas, à espera e com defeito</li><li>Marcação do corte da boca</li></ul><span class="abrir">Trabalhar no v9</span></button>
       <button class="modelo" data-modelo="v8"><span class="tag">Anterior</span><b>Kumo v8 · em movimento</b><span>O Kumo que a Central sempre usou.</span>
         <ul><li>Olhos em calota (olhar com losangos)</li><li>Boca e língua em peças</li><li>Corretivas das mãos e contorno de jogo</li><li>6 animações</li></ul><span class="abrir">Trabalhar no v8</span></button>
     </div>
@@ -312,6 +314,12 @@ button:disabled { opacity: 0.45; cursor: default; }
     </div>
 
     <div class="pane" data-pane="pose">
+      <div class="group so-v9">
+        <div class="group-label">Visual</div>
+        <div class="chips"><button class="chip" id="csContorno" aria-pressed="false">Contorno de desenho</button></div>
+        <div class="chips" id="csCores" aria-label="Cor da pele"><button class="chip" data-cor="verde" aria-pressed="true">Verde</button><button class="chip" data-cor="cibernetico" aria-pressed="false">Cibernético</button><button class="chip" data-cor="vulcanico" aria-pressed="false">Vulcânico</button><button class="chip" data-cor="fantasma" aria-pressed="false">Fantasma</button><button class="chip" data-cor="cristal" aria-pressed="false">Cristal</button></div>
+        <p class="hint" id="csAviso" hidden>Não consegui carregar o contorno e a troca de cor. Recarregue a página.</p>
+      </div>
       <p class="hint">Toque numa articulação aqui embaixo (ou num ponto âmbar sobre o Kumo) e ajuste o ângulo: arraste a régua, digite o número ou use os passos de 1° e 5°. Um dedo gira a câmera, dois dedos aproximam.</p>
       <div class="row"><button id="undo" disabled>↶ Desfazer</button><button id="redo" disabled>↷ Refazer</button><button id="resetAll">Zerar tudo</button></div>
       <div class="group">
@@ -355,21 +363,21 @@ button:disabled { opacity: 0.45; cursor: default; }
     </div>
 
     <div class="pane" data-pane="rosto" hidden>
-      <p class="hint"><span class="so-v8">Olhos, boca e língua. Os losangos âmbar sobre os olhos também movem o olhar.</span><span class="so-v9">Pálpebras e boca do v9. Para marcar onde cortar a boca, use a aba <b>Marcar boca</b>.</span></p>
+      <p class="hint"><span class="so-v8">Olhos, boca e língua. Os losangos âmbar sobre os olhos também movem o olhar.</span><span class="so-v9">Olhos, pálpebras, boca e língua do v9. Nesta aba, os losangos âmbar sobre os olhos movem o olhar, que salta como o de verdade, e a cabeça vai atrás. Para marcar onde cortar a boca, use a aba <b>Marcar boca</b>.</span></p>
       <div class="group">
         <div class="group-label">Olhos</div>
         <div class="slider"><label for="pisE">Piscar esquerdo</label><input type="range" id="pisE" min="0" max="1" step="0.01" value="0"><output id="opisE">0%</output></div>
         <div class="slider"><label for="pisD">Piscar direito</label><input type="range" id="pisD" min="0" max="1" step="0.01" value="0"><output id="opisD">0%</output></div>
-        <div class="slider so-v8"><label for="olhX">Olhar ← →</label><input type="range" id="olhX" min="-1" max="1" step="0.01" value="0"><output id="oolhX">0</output></div>
-        <div class="slider so-v8"><label for="olhY">Olhar ↓ ↑</label><input type="range" id="olhY" min="-1" max="1" step="0.01" value="0"><output id="oolhY">0</output></div>
-        <div class="chips"><button class="chip" id="olhAbrir">Olhos abertos</button><button class="chip" id="olhPiscar">Piscar os dois</button><button class="chip so-v8" id="olhCentro">Olhar para frente</button></div>
+        <div class="slider"><label for="olhX">Olhar ← →</label><input type="range" id="olhX" min="-1" max="1" step="0.01" value="0"><output id="oolhX">0</output></div>
+        <div class="slider"><label for="olhY">Olhar ↓ ↑</label><input type="range" id="olhY" min="-1" max="1" step="0.01" value="0"><output id="oolhY">0</output></div>
+        <div class="chips"><button class="chip" id="olhAbrir">Olhos abertos</button><button class="chip" id="olhPiscar">Piscar os dois</button><button class="chip so-v9" id="olhSeguir" aria-pressed="true">Cabeça acompanha</button><button class="chip" id="olhCentro">Olhar para frente</button></div>
       </div>
       <div class="group">
         <div class="group-label">Boca e língua</div>
         <div class="slider"><label for="bocaAbrir">Abrir a boca</label><input type="range" id="bocaAbrir" min="0" max="50" step="1" value="0"><output id="obocaAbrir">0°</output></div>
-        <div class="slider so-v8"><label for="linguaAlc">Língua</label><input type="range" id="linguaAlc" min="0" max="2.4" step="0.02" value="0"><output id="olinguaAlc">0,00 m</output></div>
-        <div class="chips"><button class="chip" id="bocaFechar">Fechar a boca</button><button class="chip" class="chip so-v8" id="linguaMira">Mirar</button><button class="chip so-v8" id="linguaLancar">Lançar a língua</button></div>
-        <p class="hint so-v8">A língua fica guardada no chão da boca. Abra a boca antes de lançar.</p>
+        <div class="slider"><label for="linguaAlc">Língua</label><input type="range" id="linguaAlc" min="0" max="2.4" step="0.02" value="0"><output id="olinguaAlc">0,00 m</output></div>
+        <div class="chips"><button class="chip" id="bocaFechar">Fechar a boca</button><button class="chip" id="linguaMira">Mirar</button><button class="chip" id="linguaLancar">Lançar a língua</button></div>
+        <p class="hint">A língua fica guardada no chão da boca. Abra a boca antes de lançar.</p>
       </div>
     </div>
 
@@ -386,6 +394,7 @@ button:disabled { opacity: 0.45; cursor: default; }
       <div class="group">
         <div class="group-label">Animações do Kumo (do arquivo do jogo)</div>
         <div class="chips" id="animsArquivo"></div>
+        <p class="hint" id="animNota" aria-live="polite"></p>
         <div class="row"><button id="pararArquivo" disabled>■ Parar e voltar à pose</button></div>
       </div>
       <div class="group">
@@ -495,6 +504,7 @@ button:disabled { opacity: 0.45; cursor: default; }
 
     <div class="pane" data-pane="arq" hidden>
       <p class="hint">Copie a pose ou a animação e aplique no Blender com o script <code>aplicar_no_blender.py</code> desta pasta. Os ossos têm os mesmos nomes e eixos do rig do Blender; os olhos vão junto (posição dos ossos de controle).</p>
+      <p class="hint so-v9">Não vão na cópia: a cabeça que acompanha o olhar, o contorno de desenho e a troca de cor. Eles só existem aqui no estúdio.</p>
       <div class="row">
         <button id="copyPose" class="primary">Copiar pose</button>
         <button id="copyAnim">Copiar animação</button>
@@ -693,21 +703,47 @@ button:disabled { opacity: 0.45; cursor: default; }
     if (bones.lingua_ponta) { bones.lingua_ponta.position.copy(restPos.lingua_ponta).add(eixoY('lingua_ponta', E)); bones.lingua_ponta.scale.set(bulbo, 1, bulbo); }
     if (bones.lingua_mira && bones.jaw) setDelta('lingua_mira', new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), -0.5 * eulerOf('jaw').x));
   }
-  const pose = () => { const p = {}; for (const n of order) { const q = delta(n); p[n] = [q.w, q.x, q.y, q.z]; } p.__pos = {}; for (const n of CTRL) p.__pos[n] = ctrlGet(n); return p; };
-  function applyPose(p) { for (const n of order) { const v = p[n]; setDelta(n, v ? new THREE.Quaternion(v[1], v[2], v[3], v[0]) : new THREE.Quaternion()); } for (const n of CTRL) ctrlSet(n, p.__pos && p.__pos[n]); afterPose(); }
-  function resetPose() { for (const n of order) bones[n].quaternion.copy(rest[n]); for (const n of CTRL) ctrlSet(n, null); }
+  // o quadril também anda (a pose Agachado desce o corpo); guardado como distância do repouso, em metros
+  const quadrilGet = () => (bones.hips ? bones.hips.position.clone().sub(restPos.hips).toArray() : [0, 0, 0]);
+  const quadrilSet = (v) => { if (bones.hips) bones.hips.position.copy(restPos.hips).add(new THREE.Vector3(...(v || [0, 0, 0]))); };
+  const pose = () => { const p = {}; for (const n of order) { const q = delta(n); p[n] = [q.w, q.x, q.y, q.z]; } p.__pos = {}; for (const n of CTRL) p.__pos[n] = ctrlGet(n); p.__quadril = quadrilGet(); return p; };
+  function applyPose(p) { for (const n of order) { const v = p[n]; setDelta(n, v ? new THREE.Quaternion(v[1], v[2], v[3], v[0]) : new THREE.Quaternion()); } for (const n of CTRL) ctrlSet(n, p.__pos && p.__pos[n]); quadrilSet(p.__quadril); afterPose(); }
+  function resetPose() { for (const n of order) bones[n].quaternion.copy(rest[n]); for (const n of CTRL) ctrlSet(n, null); quadrilSet(null); }
 
   // ---------- correções da pele (os MESMOS drivers do .blend: mão fechada, ombros, piscar, olhar)
   // cada driver lê a rotação ou a posição local de um osso e devolve o peso de uma shape key
   const DRIVERS = [{"o":"Kumo","k":"Corretiva_MaoFechada.L","e":"smoothstep(0.70, 1.20, (a1+a2+a3)/3)","v":[["a1","dedo1_1.L","ROT_X","XYZ"],["a2","dedo2_1.L","ROT_X","XYZ"],["a3","dedo3_1.L","ROT_X","XYZ"]]},{"o":"Kumo","k":"Corretiva_MaoFechada.R","e":"smoothstep(0.70, 1.20, (a1+a2+a3)/3)","v":[["a1","dedo1_1.R","ROT_X","XYZ"],["a2","dedo2_1.R","ROT_X","XYZ"],["a3","dedo3_1.R","ROT_X","XYZ"]]},{"o":"Kumo","k":"Ombro_Erguer90.L","e":"max(0.0, min(((2*atan2(x*0.22993+y*0.00000+z*1.02105, w)*57.29578)-38.25)/(63.0-38.25), (79.5-(2*atan2(x*0.22993+y*0.00000+z*1.02105, w)*57.29578))/(79.5-63.0), 1.0))","v":[["w","upper_arm.L","ROT_W","QUATERNION"],["x","upper_arm.L","ROT_X","QUATERNION"],["y","upper_arm.L","ROT_Y","QUATERNION"],["z","upper_arm.L","ROT_Z","QUATERNION"]]},{"o":"Kumo","k":"Ombro_Erguer120.L","e":"max(0.0, min(((2*atan2(x*0.22993+y*0.00000+z*1.02105, w)*57.29578)-63.0)/(79.5-63.0), (96.0-(2*atan2(x*0.22993+y*0.00000+z*1.02105, w)*57.29578))/(96.0-79.5), 1.0))","v":[["w","upper_arm.L","ROT_W","QUATERNION"],["x","upper_arm.L","ROT_X","QUATERNION"],["y","upper_arm.L","ROT_Y","QUATERNION"],["z","upper_arm.L","ROT_Z","QUATERNION"]]},{"o":"Kumo","k":"Ombro_Erguer150.L","e":"max(0.0, min(((2*atan2(x*0.22993+y*0.00000+z*1.02105, w)*57.29578)-79.5)/(96.0-79.5), 1.0, 1.0))","v":[["w","upper_arm.L","ROT_W","QUATERNION"],["x","upper_arm.L","ROT_X","QUATERNION"],["y","upper_arm.L","ROT_Y","QUATERNION"],["z","upper_arm.L","ROT_Z","QUATERNION"]]},{"o":"Kumo","k":"Ombro_Frente90.L","e":"max(0.0, min(((2*atan2(x*0.90771+y*-0.00000+z*-0.52104, w)*57.29578)-33.5)/(51.0-33.5), 1.0, 1.0))","v":[["w","upper_arm.L","ROT_W","QUATERNION"],["x","upper_arm.L","ROT_X","QUATERNION"],["y","upper_arm.L","ROT_Y","QUATERNION"],["z","upper_arm.L","ROT_Z","QUATERNION"]]},{"o":"Kumo","k":"Ombro_Erguer90.R","e":"max(0.0, min(((2*atan2(x*0.29013+y*-0.00000+z*-1.38668, w)*57.29578)-38.25)/(63.0-38.25), (79.5-(2*atan2(x*0.29013+y*-0.00000+z*-1.38668, w)*57.29578))/(79.5-63.0), 1.0))","v":[["w","upper_arm.R","ROT_W","QUATERNION"],["x","upper_arm.R","ROT_X","QUATERNION"],["y","upper_arm.R","ROT_Y","QUATERNION"],["z","upper_arm.R","ROT_Z","QUATERNION"]]},{"o":"Kumo","k":"Ombro_Erguer120.R","e":"max(0.0, min(((2*atan2(x*0.29013+y*-0.00000+z*-1.38668, w)*57.29578)-63.0)/(79.5-63.0), (96.0-(2*atan2(x*0.29013+y*-0.00000+z*-1.38668, w)*57.29578))/(96.0-79.5), 1.0))","v":[["w","upper_arm.R","ROT_W","QUATERNION"],["x","upper_arm.R","ROT_X","QUATERNION"],["y","upper_arm.R","ROT_Y","QUATERNION"],["z","upper_arm.R","ROT_Z","QUATERNION"]]},{"o":"Kumo","k":"Ombro_Erguer150.R","e":"max(0.0, min(((2*atan2(x*0.29013+y*-0.00000+z*-1.38668, w)*57.29578)-79.5)/(96.0-79.5), 1.0, 1.0))","v":[["w","upper_arm.R","ROT_W","QUATERNION"],["x","upper_arm.R","ROT_X","QUATERNION"],["y","upper_arm.R","ROT_Y","QUATERNION"],["z","upper_arm.R","ROT_Z","QUATERNION"]]},{"o":"Kumo","k":"Ombro_Frente90.R","e":"max(0.0, min(((2*atan2(x*0.77329+y*0.00000+z*1.18705, w)*57.29578)-33.5)/(51.0-33.5), 1.0, 1.0))","v":[["w","upper_arm.R","ROT_W","QUATERNION"],["x","upper_arm.R","ROT_X","QUATERNION"],["y","upper_arm.R","ROT_Y","QUATERNION"],["z","upper_arm.R","ROT_Z","QUATERNION"]]},{"o":"Kumo_Contorno","k":"Corretiva_MaoFechada.L","e":"smoothstep(0.70, 1.20, (a1+a2+a3)/3)","v":[["a1","dedo1_1.L","ROT_X","XYZ"],["a2","dedo2_1.L","ROT_X","XYZ"],["a3","dedo3_1.L","ROT_X","XYZ"],["a1_001","dedo1_1.L","ROT_X","XYZ"],["a2_001","dedo2_1.L","ROT_X","XYZ"],["a3_001","dedo3_1.L","ROT_X","XYZ"]]},{"o":"Kumo_Contorno","k":"Corretiva_MaoFechada.R","e":"smoothstep(0.70, 1.20, (a1+a2+a3)/3)","v":[["a1","dedo1_1.R","ROT_X","XYZ"],["a2","dedo2_1.R","ROT_X","XYZ"],["a3","dedo3_1.R","ROT_X","XYZ"],["a1_001","dedo1_1.R","ROT_X","XYZ"],["a2_001","dedo2_1.R","ROT_X","XYZ"],["a3_001","dedo3_1.R","ROT_X","XYZ"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_dir","e":"max(0.0, min(1.0, (x - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_esq","e":"max(0.0, min(1.0, ((-x) - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_cima","e":"max(0.0, min(1.0, (y - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_baixo","e":"max(0.0, min(1.0, ((-y) - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_dir_25","e":"max(0.0, 1.0 - abs(x - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_dir_50","e":"max(0.0, 1.0 - abs(x - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_dir_75","e":"max(0.0, 1.0 - abs(x - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_dir_ergue","e":"4.0 * (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_esq_25","e":"max(0.0, 1.0 - abs((-x) - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_esq_50","e":"max(0.0, 1.0 - abs((-x) - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_esq_75","e":"max(0.0, 1.0 - abs((-x) - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_esq_ergue","e":"4.0 * (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_cima_25","e":"max(0.0, 1.0 - abs(y - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_cima_50","e":"max(0.0, 1.0 - abs(y - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_cima_75","e":"max(0.0, 1.0 - abs(y - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_cima_ergue","e":"4.0 * (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_baixo_25","e":"max(0.0, 1.0 - abs((-y) - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_baixo_50","e":"max(0.0, 1.0 - abs((-y) - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_baixo_75","e":"max(0.0, 1.0 - abs((-y) - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.L","k":"Olhar_baixo_ergue","e":"4.0 * (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_dir","e":"max(0.0, min(1.0, (x - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_esq","e":"max(0.0, min(1.0, ((-x) - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_cima","e":"max(0.0, min(1.0, (y - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_baixo","e":"max(0.0, min(1.0, ((-y) - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_dir_25","e":"max(0.0, 1.0 - abs(x - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_dir_50","e":"max(0.0, 1.0 - abs(x - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_dir_75","e":"max(0.0, 1.0 - abs(x - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_dir_ergue","e":"4.0 * (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_esq_25","e":"max(0.0, 1.0 - abs((-x) - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_esq_50","e":"max(0.0, 1.0 - abs((-x) - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_esq_75","e":"max(0.0, 1.0 - abs((-x) - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_esq_ergue","e":"4.0 * (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_cima_25","e":"max(0.0, 1.0 - abs(y - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_cima_50","e":"max(0.0, 1.0 - abs(y - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_cima_75","e":"max(0.0, 1.0 - abs(y - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_cima_ergue","e":"4.0 * (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_baixo_25","e":"max(0.0, 1.0 - abs((-y) - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_baixo_50","e":"max(0.0, 1.0 - abs((-y) - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_baixo_75","e":"max(0.0, 1.0 - abs((-y) - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Catchlight.R","k":"Olhar_baixo_ergue","e":"4.0 * (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_dir","e":"max(0.0, min(1.0, (x - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_esq","e":"max(0.0, min(1.0, ((-x) - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_cima","e":"max(0.0, min(1.0, (y - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_baixo","e":"max(0.0, min(1.0, ((-y) - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_dir_25","e":"max(0.0, 1.0 - abs(x - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_dir_50","e":"max(0.0, 1.0 - abs(x - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_dir_75","e":"max(0.0, 1.0 - abs(x - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_dir_ergue","e":"4.0 * (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_esq_25","e":"max(0.0, 1.0 - abs((-x) - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_esq_50","e":"max(0.0, 1.0 - abs((-x) - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_esq_75","e":"max(0.0, 1.0 - abs((-x) - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_esq_ergue","e":"4.0 * (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_cima_25","e":"max(0.0, 1.0 - abs(y - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_cima_50","e":"max(0.0, 1.0 - abs(y - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_cima_75","e":"max(0.0, 1.0 - abs(y - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_cima_ergue","e":"4.0 * (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_baixo_25","e":"max(0.0, 1.0 - abs((-y) - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_baixo_50","e":"max(0.0, 1.0 - abs((-y) - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_baixo_75","e":"max(0.0, 1.0 - abs((-y) - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.L","k":"Olhar_baixo_ergue","e":"4.0 * (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_dir","e":"max(0.0, min(1.0, (x - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_esq","e":"max(0.0, min(1.0, ((-x) - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_cima","e":"max(0.0, min(1.0, (y - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_baixo","e":"max(0.0, min(1.0, ((-y) - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_dir_25","e":"max(0.0, 1.0 - abs(x - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_dir_50","e":"max(0.0, 1.0 - abs(x - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_dir_75","e":"max(0.0, 1.0 - abs(x - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_dir_ergue","e":"4.0 * (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_esq_25","e":"max(0.0, 1.0 - abs((-x) - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_esq_50","e":"max(0.0, 1.0 - abs((-x) - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_esq_75","e":"max(0.0, 1.0 - abs((-x) - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_esq_ergue","e":"4.0 * (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_cima_25","e":"max(0.0, 1.0 - abs(y - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_cima_50","e":"max(0.0, 1.0 - abs(y - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_cima_75","e":"max(0.0, 1.0 - abs(y - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_cima_ergue","e":"4.0 * (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_baixo_25","e":"max(0.0, 1.0 - abs((-y) - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_baixo_50","e":"max(0.0, 1.0 - abs((-y) - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_baixo_75","e":"max(0.0, 1.0 - abs((-y) - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Iris.R","k":"Olhar_baixo_ergue","e":"4.0 * (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_inf.L","k":"Piscar_25","e":"max(0.0, min((p-0.0)/(0.25-0.0), (0.5-p)/(0.5-0.25), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_inf.L","k":"Piscar_50","e":"max(0.0, min((p-0.25)/(0.5-0.25), (0.75-p)/(0.75-0.5), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_inf.L","k":"Piscar_75","e":"max(0.0, min((p-0.5)/(0.75-0.5), (1.0-p)/(1.0-0.75), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_inf.L","k":"Piscar_100","e":"max(0.0, min((p-0.75)/(1.0-0.75), 1.0, 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_inf.R","k":"Piscar_25","e":"max(0.0, min((p-0.0)/(0.25-0.0), (0.5-p)/(0.5-0.25), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_inf.R","k":"Piscar_50","e":"max(0.0, min((p-0.25)/(0.5-0.25), (0.75-p)/(0.75-0.5), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_inf.R","k":"Piscar_75","e":"max(0.0, min((p-0.5)/(0.75-0.5), (1.0-p)/(1.0-0.75), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_inf.R","k":"Piscar_100","e":"max(0.0, min((p-0.75)/(1.0-0.75), 1.0, 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_inf_borda.L","k":"Piscar_25","e":"max(0.0, min((p-0.0)/(0.25-0.0), (0.5-p)/(0.5-0.25), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_inf_borda.L","k":"Piscar_50","e":"max(0.0, min((p-0.25)/(0.5-0.25), (0.75-p)/(0.75-0.5), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_inf_borda.L","k":"Piscar_75","e":"max(0.0, min((p-0.5)/(0.75-0.5), (1.0-p)/(1.0-0.75), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_inf_borda.L","k":"Piscar_100","e":"max(0.0, min((p-0.75)/(1.0-0.75), 1.0, 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_inf_borda.R","k":"Piscar_25","e":"max(0.0, min((p-0.0)/(0.25-0.0), (0.5-p)/(0.5-0.25), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_inf_borda.R","k":"Piscar_50","e":"max(0.0, min((p-0.25)/(0.5-0.25), (0.75-p)/(0.75-0.5), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_inf_borda.R","k":"Piscar_75","e":"max(0.0, min((p-0.5)/(0.75-0.5), (1.0-p)/(1.0-0.75), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_inf_borda.R","k":"Piscar_100","e":"max(0.0, min((p-0.75)/(1.0-0.75), 1.0, 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_sup.L","k":"Piscar_25","e":"max(0.0, min((p-0.0)/(0.25-0.0), (0.5-p)/(0.5-0.25), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_sup.L","k":"Piscar_50","e":"max(0.0, min((p-0.25)/(0.5-0.25), (0.75-p)/(0.75-0.5), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_sup.L","k":"Piscar_75","e":"max(0.0, min((p-0.5)/(0.75-0.5), (1.0-p)/(1.0-0.75), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_sup.L","k":"Piscar_100","e":"max(0.0, min((p-0.75)/(1.0-0.75), 1.0, 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_sup.R","k":"Piscar_25","e":"max(0.0, min((p-0.0)/(0.25-0.0), (0.5-p)/(0.5-0.25), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_sup.R","k":"Piscar_50","e":"max(0.0, min((p-0.25)/(0.5-0.25), (0.75-p)/(0.75-0.5), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_sup.R","k":"Piscar_75","e":"max(0.0, min((p-0.5)/(0.75-0.5), (1.0-p)/(1.0-0.75), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_sup.R","k":"Piscar_100","e":"max(0.0, min((p-0.75)/(1.0-0.75), 1.0, 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_sup_borda.L","k":"Piscar_25","e":"max(0.0, min((p-0.0)/(0.25-0.0), (0.5-p)/(0.5-0.25), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_sup_borda.L","k":"Piscar_50","e":"max(0.0, min((p-0.25)/(0.5-0.25), (0.75-p)/(0.75-0.5), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_sup_borda.L","k":"Piscar_75","e":"max(0.0, min((p-0.5)/(0.75-0.5), (1.0-p)/(1.0-0.75), 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_sup_borda.L","k":"Piscar_100","e":"max(0.0, min((p-0.75)/(1.0-0.75), 1.0, 1.0))","v":[["p","controle_olhos","LOC_X","AUTO"]]},{"o":"KumoJogo_Palpebra_sup_borda.R","k":"Piscar_25","e":"max(0.0, min((p-0.0)/(0.25-0.0), (0.5-p)/(0.5-0.25), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_sup_borda.R","k":"Piscar_50","e":"max(0.0, min((p-0.25)/(0.5-0.25), (0.75-p)/(0.75-0.5), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_sup_borda.R","k":"Piscar_75","e":"max(0.0, min((p-0.5)/(0.75-0.5), (1.0-p)/(1.0-0.75), 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Palpebra_sup_borda.R","k":"Piscar_100","e":"max(0.0, min((p-0.75)/(1.0-0.75), 1.0, 1.0))","v":[["p","controle_olhos","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_dir","e":"max(0.0, min(1.0, (x - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_esq","e":"max(0.0, min(1.0, ((-x) - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_cima","e":"max(0.0, min(1.0, (y - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_baixo","e":"max(0.0, min(1.0, ((-y) - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_dir_25","e":"max(0.0, 1.0 - abs(x - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_dir_50","e":"max(0.0, 1.0 - abs(x - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_dir_75","e":"max(0.0, 1.0 - abs(x - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_dir_ergue","e":"4.0 * (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_esq_25","e":"max(0.0, 1.0 - abs((-x) - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_esq_50","e":"max(0.0, 1.0 - abs((-x) - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_esq_75","e":"max(0.0, 1.0 - abs((-x) - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_esq_ergue","e":"4.0 * (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_cima_25","e":"max(0.0, 1.0 - abs(y - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_cima_50","e":"max(0.0, 1.0 - abs(y - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_cima_75","e":"max(0.0, 1.0 - abs(y - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_cima_ergue","e":"4.0 * (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_baixo_25","e":"max(0.0, 1.0 - abs((-y) - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_baixo_50","e":"max(0.0, 1.0 - abs((-y) - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_baixo_75","e":"max(0.0, 1.0 - abs((-y) - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.L","k":"Olhar_baixo_ergue","e":"4.0 * (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_dir","e":"max(0.0, min(1.0, (x - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_esq","e":"max(0.0, min(1.0, ((-x) - 0.75) / 0.25))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_cima","e":"max(0.0, min(1.0, (y - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_baixo","e":"max(0.0, min(1.0, ((-y) - 0.75) / 0.25))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_dir_25","e":"max(0.0, 1.0 - abs(x - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_dir_50","e":"max(0.0, 1.0 - abs(x - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_dir_75","e":"max(0.0, 1.0 - abs(x - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_dir_ergue","e":"4.0 * (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(x, 0.0), 1.0) * 4.0 - floor(min(max(x, 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_esq_25","e":"max(0.0, 1.0 - abs((-x) - 0.25) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_esq_50","e":"max(0.0, 1.0 - abs((-x) - 0.5) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_esq_75","e":"max(0.0, 1.0 - abs((-x) - 0.75) / 0.25)","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_esq_ergue","e":"4.0 * (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-x), 0.0), 1.0) * 4.0 - floor(min(max((-x), 0.0), 1.0) * 4.0)))","v":[["x","controle_olhar","LOC_X","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_cima_25","e":"max(0.0, 1.0 - abs(y - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_cima_50","e":"max(0.0, 1.0 - abs(y - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_cima_75","e":"max(0.0, 1.0 - abs(y - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_cima_ergue","e":"4.0 * (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)) * (1.0 - (min(max(y, 0.0), 1.0) * 4.0 - floor(min(max(y, 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_baixo_25","e":"max(0.0, 1.0 - abs((-y) - 0.25) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_baixo_50","e":"max(0.0, 1.0 - abs((-y) - 0.5) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_baixo_75","e":"max(0.0, 1.0 - abs((-y) - 0.75) / 0.25)","v":[["y","controle_olhar","LOC_Y","AUTO"]]},{"o":"KumoJogo_Pupil.R","k":"Olhar_baixo_ergue","e":"4.0 * (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)) * (1.0 - (min(max((-y), 0.0), 1.0) * 4.0 - floor(min(max((-y), 0.0), 1.0) * 4.0)))","v":[["y","controle_olhar","LOC_Y","AUTO"]]}];
   const sstep = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
   const restPos = {};
-  for (const d of DRIVERS) d.f = new Function('max', 'min', 'atan2', 'smoothstep', 'abs', 'floor', ...d.v.map((v) => v[0]), 'return (' + d.e + ');');
+  // regras do v9 oficial, geradas de v9-novo/central/dados_da_pagina.py; entram no lugar das do v8 quando o v9 é escolhido
+  const V9 = {"formas":[{"o":"Kumo","k":"Corr_cabeca_frente","e":"clamp(1 * a / 0.698132, 0, 1.25)","v":[["a","head","ROT_X","SWING_TWIST_Y"]]},{"o":"Kumo","k":"Corr_cabeca_tras","e":"clamp(-1 * a / 0.698132, 0, 1.25)","v":[["a","head","ROT_X","SWING_TWIST_Y"]]},{"o":"Kumo","k":"Corr_cabeca_lado_E","e":"clamp(-1 * a / 0.698132, 0, 1.25)","v":[["a","head","ROT_Z","SWING_TWIST_Y"]]},{"o":"Kumo","k":"Corr_cabeca_lado_D","e":"clamp(1 * a / 0.698132, 0, 1.25)","v":[["a","head","ROT_Z","SWING_TWIST_Y"]]},{"o":"Kumo","k":"Corr_cabeca_giro_E","e":"clamp(1 * a / 0.698132, 0, 1.25)","v":[["a","head","ROT_Y","SWING_TWIST_Y"]]},{"o":"Kumo","k":"Corr_cabeca_giro_D","e":"clamp(-1 * a / 0.698132, 0, 1.25)","v":[["a","head","ROT_Y","SWING_TWIST_Y"]]},{"o":"Kumo","k":"Corr_joelho_em_pe_1.L","e":"degrees(2 * atan2(-0.9321783 * x + -0.0000001 * y + -0.3619992 * z, w))","v":[["x","shin.L","ROT_X","QUATERNION"],["y","shin.L","ROT_Y","QUATERNION"],["z","shin.L","ROT_Z","QUATERNION"],["w","shin.L","ROT_W","QUATERNION"]],"c":[[0.0,0.0],[1.0,-0.0326],[2.0,-0.06521],[3.0,-0.09784],[4.0,-0.1305],[5.0,-0.1632],[6.0,-0.19592],[7.0,-0.22869],[8.0,-0.2615],[9.0,-0.29435],[10.0,-0.32726],[11.0,-0.36022],[12.0,-0.39325],[13.0,-0.42633],[14.0,-0.45948],[15.0,-0.49269],[16.0,-0.52597],[17.0,-0.55933],[18.0,-0.59276],[19.0,-0.62627],[20.0,-0.65986],[21.0,-0.69352],[22.0,-0.72726],[23.0,-0.76108],[24.0,-0.79498],[25.0,-0.82896],[26.0,-0.86302],[27.0,-0.89715],[28.0,-0.93137],[29.0,-0.96565],[30.0,-1.0],[35.0,-0.972],[40.0,-0.896],[45.0,-0.784],[50.0,-0.648],[55.0,-0.5],[60.0,-0.352],[65.0,-0.216],[70.0,-0.104],[75.0,-0.028],[80.0,-0.0]]},{"o":"Kumo","k":"Corr_joelho_em_pe_2.L","e":"degrees(2 * atan2(-0.9321783 * x + -0.0000001 * y + -0.3619992 * z, w))","v":[["x","shin.L","ROT_X","QUATERNION"],["y","shin.L","ROT_Y","QUATERNION"],["z","shin.L","ROT_Z","QUATERNION"],["w","shin.L","ROT_W","QUATERNION"]],"c":[[0.0,0.0],[1.0,-0.07866],[2.0,-0.1506],[3.0,-0.2157],[4.0,-0.27382],[5.0,-0.32485],[6.0,-0.36866],[7.0,-0.40513],[8.0,-0.43414],[9.0,-0.45559],[10.0,-0.46937],[11.0,-0.47536],[12.0,-0.47346],[13.0,-0.46358],[14.0,-0.44563],[15.0,-0.4195],[16.0,-0.38512],[17.0,-0.34241],[18.0,-0.29128],[19.0,-0.23166],[20.0,-0.16349],[21.0,-0.0867],[22.0,-0.00123],[23.0,0.09296],[24.0,0.19593],[25.0,0.30771],[26.0,0.42836],[27.0,0.55788],[28.0,0.69632],[29.0,0.84369],[30.0,1.0],[35.0,0.972],[40.0,0.896],[45.0,0.784],[50.0,0.648],[55.0,0.5],[60.0,0.352],[65.0,0.216],[70.0,0.104],[75.0,0.028],[80.0,0.0]]},{"o":"Kumo","k":"Corr_joelho_em_pe_1.R","e":"degrees(2 * atan2(-0.9995003 * x + -0.0000001 * y + 0.0316158 * z, w))","v":[["x","shin.R","ROT_X","QUATERNION"],["y","shin.R","ROT_Y","QUATERNION"],["z","shin.R","ROT_Z","QUATERNION"],["w","shin.R","ROT_W","QUATERNION"]],"c":[[0.0,0.0],[1.0,-0.03318],[2.0,-0.06634],[3.0,-0.09949],[4.0,-0.13263],[5.0,-0.16576],[6.0,-0.19889],[7.0,-0.23202],[8.0,-0.26515],[9.0,-0.29829],[10.0,-0.33145],[11.0,-0.36461],[12.0,-0.3978],[13.0,-0.431],[14.0,-0.46423],[15.0,-0.49748],[16.0,-0.53076],[17.0,-0.56406],[18.0,-0.5974],[19.0,-0.63077],[20.0,-0.66417],[21.0,-0.69761],[22.0,-0.73108],[23.0,-0.76459],[24.0,-0.79812],[25.0,-0.8317],[26.0,-0.8653],[27.0,-0.89893],[28.0,-0.9326],[29.0,-0.96629],[30.0,-1.0],[35.0,-0.972],[40.0,-0.896],[45.0,-0.784],[50.0,-0.648],[55.0,-0.5],[60.0,-0.352],[65.0,-0.216],[70.0,-0.104],[75.0,-0.028],[80.0,-0.0]]},{"o":"Kumo","k":"Corr_joelho_em_pe_2.R","e":"degrees(2 * atan2(-0.9995003 * x + -0.0000001 * y + 0.0316158 * z, w))","v":[["x","shin.R","ROT_X","QUATERNION"],["y","shin.R","ROT_Y","QUATERNION"],["z","shin.R","ROT_Z","QUATERNION"],["w","shin.R","ROT_W","QUATERNION"]],"c":[[0.0,0.0],[1.0,-0.09821],[2.0,-0.18841],[3.0,-0.27046],[4.0,-0.34422],[5.0,-0.40956],[6.0,-0.46636],[7.0,-0.51448],[8.0,-0.55381],[9.0,-0.58422],[10.0,-0.60561],[11.0,-0.61785],[12.0,-0.62085],[13.0,-0.61449],[14.0,-0.59869],[15.0,-0.57335],[16.0,-0.53838],[17.0,-0.49368],[18.0,-0.4392],[19.0,-0.37485],[20.0,-0.30056],[21.0,-0.21626],[22.0,-0.12192],[23.0,-0.01746],[24.0,0.09716],[25.0,0.22197],[26.0,0.35702],[27.0,0.50233],[28.0,0.65792],[29.0,0.8238],[30.0,1.0],[35.0,0.972],[40.0,0.896],[45.0,0.784],[50.0,0.648],[55.0,0.5],[60.0,0.352],[65.0,0.216],[70.0,0.104],[75.0,0.028],[80.0,0.0]]},{"o":"Kumo","k":"Corr_pe_em_pe.L","e":"clamp(degrees(2*atan2(-0.279075*x+-0.518291*y+-0.808388*z,w))/10.6886,-1,1)*(1-smoothstep(30,80,degrees(2*atan2(-0.932178*a+-0.000000*b+-0.361999*c,d))))","v":[["x","foot.L","ROT_X","QUATERNION"],["y","foot.L","ROT_Y","QUATERNION"],["z","foot.L","ROT_Z","QUATERNION"],["w","foot.L","ROT_W","QUATERNION"],["a","shin.L","ROT_X","QUATERNION"],["b","shin.L","ROT_Y","QUATERNION"],["c","shin.L","ROT_Z","QUATERNION"],["d","shin.L","ROT_W","QUATERNION"]]},{"o":"Kumo","k":"Corr_pe_em_pe.R","e":"clamp(degrees(2*atan2(0.621169*x+-0.628074*y+-0.468693*z,w))/3.9274,-1,1)*(1-smoothstep(30,80,degrees(2*atan2(-0.999500*a+-0.000000*b+0.031616*c,d))))","v":[["x","foot.R","ROT_X","QUATERNION"],["y","foot.R","ROT_Y","QUATERNION"],["z","foot.R","ROT_Z","QUATERNION"],["w","foot.R","ROT_W","QUATERNION"],["a","shin.R","ROT_X","QUATERNION"],["b","shin.R","ROT_Y","QUATERNION"],["c","shin.R","ROT_Z","QUATERNION"],["d","shin.R","ROT_W","QUATERNION"]]},{"o":"Kumo","k":"Corr_joelho_redondo_1.L","e":"degrees(2 * atan2(-0.9321783 * x + -0.0000001 * y + -0.3619992 * z, w))","v":[["x","shin.L","ROT_X","QUATERNION"],["y","shin.L","ROT_Y","QUATERNION"],["z","shin.L","ROT_Z","QUATERNION"],["w","shin.L","ROT_W","QUATERNION"]],"c":[[40.0,-0.0],[44.951,0.0376],[49.903,0.07821],[54.854,0.12443],[59.805,0.17741],[64.757,0.23687],[69.708,0.3017],[74.659,0.37036],[79.61,0.44167],[84.562,0.51518],[89.513,0.59084],[94.464,0.6687],[99.416,0.74883],[104.367,0.83112],[109.318,0.91511],[114.27,1.0]]},{"o":"Kumo","k":"Corr_joelho_redondo_2.L","e":"degrees(2 * atan2(-0.9321783 * x + -0.0000001 * y + -0.3619992 * z, w))","v":[["x","shin.L","ROT_X","QUATERNION"],["y","shin.L","ROT_Y","QUATERNION"],["z","shin.L","ROT_Z","QUATERNION"],["w","shin.L","ROT_W","QUATERNION"]],"c":[[40.0,0.0],[44.951,-0.0415],[49.903,-0.08657],[54.854,-0.13824],[59.805,-0.19777],[64.757,-0.26401],[69.708,-0.33353],[74.659,-0.40016],[79.61,-0.45457],[84.562,-0.48338],[89.513,-0.46832],[94.464,-0.38636],[99.416,-0.21181],[104.367,0.07843],[109.318,0.49203],[114.27,1.0]]},{"o":"Kumo","k":"Corr_joelho_redondo_3.L","e":"degrees(2 * atan2(-0.9321783 * x + -0.0000001 * y + -0.3619992 * z, w))","v":[["x","shin.L","ROT_X","QUATERNION"],["y","shin.L","ROT_Y","QUATERNION"],["z","shin.L","ROT_Z","QUATERNION"],["w","shin.L","ROT_W","QUATERNION"]],"c":[[40.0,-0.0],[44.951,0.29684],[49.903,0.57187],[54.854,0.80118],[59.805,0.95465],[64.757,1.0],[69.708,0.91067],[74.659,0.67622],[79.61,0.3166],[84.562,-0.10741],[89.513,-0.49277],[94.464,-0.7267],[99.416,-0.75521],[104.367,-0.55528],[109.318,-0.07362],[114.27,0.69999]]},{"o":"Kumo","k":"Corr_joelho_redondo_1.R","e":"degrees(2 * atan2(-0.9995003 * x + -0.0000001 * y + 0.0316158 * z, w))","v":[["x","shin.R","ROT_X","QUATERNION"],["y","shin.R","ROT_Y","QUATERNION"],["z","shin.R","ROT_Z","QUATERNION"],["w","shin.R","ROT_W","QUATERNION"]],"c":[[40.0,-0.0],[45.127,0.03556],[50.255,0.07549],[55.382,0.12302],[60.509,0.18005],[65.637,0.24701],[70.764,0.32312],[75.891,0.40726],[81.019,0.49864],[86.146,0.59632],[91.273,0.69823],[96.401,0.80122],[101.528,0.90213],[106.655,1.0]]},{"o":"Kumo","k":"Corr_joelho_redondo_2.R","e":"degrees(2 * atan2(-0.9995003 * x + -0.0000001 * y + 0.0316158 * z, w))","v":[["x","shin.R","ROT_X","QUATERNION"],["y","shin.R","ROT_Y","QUATERNION"],["z","shin.R","ROT_Z","QUATERNION"],["w","shin.R","ROT_W","QUATERNION"]],"c":[[40.0,0.0],[45.127,-0.0525],[50.255,-0.11429],[55.382,-0.19245],[60.509,-0.29031],[65.637,-0.40484],[70.764,-0.52305],[75.891,-0.61756],[81.019,-0.64277],[86.146,-0.55183],[91.273,-0.32066],[96.401,0.04113],[101.528,0.49602],[106.655,1.0]]},{"o":"Kumo","k":"Corr_joelho_redondo_3.R","e":"degrees(2 * atan2(-0.9995003 * x + -0.0000001 * y + 0.0316158 * z, w))","v":[["x","shin.R","ROT_X","QUATERNION"],["y","shin.R","ROT_Y","QUATERNION"],["z","shin.R","ROT_Z","QUATERNION"],["w","shin.R","ROT_W","QUATERNION"]],"c":[[40.0,-0.0],[45.127,0.33788],[50.255,0.64481],[55.382,0.88113],[60.509,1.0],[65.637,0.95265],[70.764,0.70521],[75.891,0.27038],[81.019,-0.25207],[86.146,-0.68748],[91.273,-0.83606],[96.401,-0.59673],[101.528,-0.03151],[106.655,0.70351]]},{"o":"Kumo","k":"Corr_virilha.R","e":"degrees(2 * atan2(0.9252316 * x + 0.3112699 * y + -0.2169290 * z, w))","v":[["x","thigh.R","ROT_X","QUATERNION"],["y","thigh.R","ROT_Y","QUATERNION"],["z","thigh.R","ROT_Z","QUATERNION"],["w","thigh.R","ROT_W","QUATERNION"]],"c":[[83.0,0.0],[85.667,0.07407],[88.333,0.25926],[91.0,0.5],[93.667,0.74074],[96.333,0.92593],[99.0,1.0]]}],"limites":{"spine":[[-30.0,45.0],[-30.0,30.0],[-30.0,30.0]],"chest":[[-30.0,45.0],[-30.0,30.0],[-30.0,30.0]],"neck":[[-40.0,45.0],[-50.0,50.0],[-35.0,35.0]],"jaw":[[-50.0,5.0],[-5.0,5.0],[-5.0,5.0]],"upper_arm.L":[[-102.3,170.0],[-126.3,118.6],[-97.9,150.0]],"forearm.L":[[-33.0,145.0],[-80.0,80.0],[-54.3,87.6]],"hand.L":[[-70.0,70.0],[-60.0,60.0],[-40.0,53.8]],"metacarpo.L":[[-15.0,30.0],[-15.0,15.0],[-15.0,15.0]],"dedo3_1.L":[[-35.0,100.0],[-10.0,10.0],[-25.0,25.0]],"dedo3_2.L":[[-35.0,110.0],[-10.0,10.0],[-15.0,15.0]],"dedo1_1.L":[[-35.0,100.0],[-10.0,10.0],[-25.0,25.0]],"dedo1_2.L":[[-35.0,110.0],[-10.0,10.0],[-15.0,15.0]],"dedo2_1.L":[[-35.0,100.0],[-10.0,10.0],[-25.0,25.0]],"dedo2_2.L":[[-35.0,110.0],[-10.0,10.0],[-15.0,15.0]],"polegar_1.L":[[-35.0,70.0],[-30.0,30.0],[-30.0,40.0]],"polegar_2.L":[[-35.0,80.0],[-15.0,15.0],[-15.0,15.0]],"upper_arm.R":[[-102.3,170.0],[-118.6,126.3],[-150.0,97.9]],"forearm.R":[[-33.0,145.0],[-80.0,80.0],[-87.6,54.3]],"hand.R":[[-70.0,70.0],[-60.0,60.0],[-53.8,40.0]],"metacarpo.R":[[-15.0,30.0],[-15.0,15.0],[-15.0,15.0]],"dedo3_1.R":[[-35.0,100.0],[-10.0,10.0],[-25.0,25.0]],"dedo3_2.R":[[-35.0,110.0],[-10.0,10.0],[-15.0,15.0]],"dedo1_1.R":[[-35.0,100.0],[-10.0,10.0],[-25.0,25.0]],"dedo1_2.R":[[-35.0,110.0],[-10.0,10.0],[-15.0,15.0]],"dedo2_1.R":[[-35.0,100.0],[-10.0,10.0],[-25.0,25.0]],"dedo2_2.R":[[-35.0,110.0],[-10.0,10.0],[-15.0,15.0]],"polegar_1.R":[[-35.0,70.0],[-30.0,30.0],[-30.0,40.0]],"polegar_2.R":[[-35.0,80.0],[-15.0,15.0],[-15.0,15.0]],"thigh.L":[[-44.6,120.0],[-40.0,40.0],[-25.0,70.0]],"thigh.R":[[-45.9,120.0],[-40.0,40.0],[-70.0,25.0]],"shin.L":[[-150,34],[-30,34],[-28,15]],"shin.R":[[-150,24],[-30,30],[-15,15]],"foot.L":[[-50,76],[-25,30],[-30,31]],"foot.R":[[-50,60],[-25,44],[-30,42]]},"corretivos":{"corr_borda.L":{"fonte":"head","ref":"chest","eixo":"Z","de_graus":[0.0,45.0],"para_min":[0.0,0.0,0.0],"para_max":[8.526512638538789e-16,0.029999999329447746,-1.2116903233360843e-29]},"corr_borda.R":{"fonte":"head","ref":"chest","eixo":"Z","de_graus":[0.0,45.0],"para_min":[0.0,0.0,0.0],"para_max":[8.526512638538789e-16,0.029999999329447746,-1.2116903233360843e-29]},"corr_borda_tras":{"fonte":"head","ref":"chest","eixo":"X","de_graus":[-45.0,0.0],"para_min":[0.0,0.1149391457438469,-0.03448174148797989],"para_max":[0.0,0.0,0.0]},"corr_trapezio.L":{"fonte":"head","ref":"chest","eixo":"Z","de_graus":[-45.0,0.0],"para_min":[0.017597336322069168,-0.08825226873159409,0.0013682568678632379],"para_max":[0.0,0.0,0.0]},"corr_trapezio.R":{"fonte":"head","ref":"chest","eixo":"Z","de_graus":[0.0,45.0],"para_min":[0.0,0.0,0.0],"para_max":[-0.023463115096092224,-0.11766967922449112,0.0018243422964587808]},"corr_nuca":{"fonte":"head","ref":"chest","eixo":"X","de_graus":[0.0,45.0],"para_min":[0.0,0.0,0.0],"para_max":[0.0,-0.0,-0.0]},"corr_garganta":{"fonte":"head","ref":"chest","eixo":"X","de_graus":[0.0,45.0],"para_min":[0.0,0.0,0.0],"para_max":[0.0,-0.051449574530124664,-0.030869746580719948]},"corr_lombar":{"fonte":"chest","ref":"hips","eixo":"X","de_graus":[0.0,45.0],"para_min":[0.0,0.0,0.0],"para_max":[0.0,0.0,0.05999999865889549]}}};
+  const FUNCOES = { max: Math.max, min: Math.min, atan2: Math.atan2, smoothstep: sstep, abs: Math.abs, floor: Math.floor, clamp: (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), degrees: (x) => x * 180 / Math.PI };
+  function compilar(d) { d.f = new Function(...Object.keys(FUNCOES), ...d.v.map((v) => v[0]), 'return (' + d.e + ');'); }
+  DRIVERS.forEach(compilar);
+  function regrasDoV9() {
+    DRIVERS.length = 0; DRIVERS.push(...V9.formas); DRIVERS.forEach(compilar); Object.assign(LIMITES, V9.limites);
+    for (const n in CORRETIVOS) delete CORRETIVOS[n]; Object.assign(CORRETIVOS, V9.corretivos);
+  }
+  function naCurva(c, x) {   // curva do driver: retas entre os pontos, e o último valor para fora deles
+    if (x <= c[0][0]) return c[0][1];
+    for (let i = 1; i < c.length; i++) if (x <= c[i][0]) { const [x0, y0] = c[i - 1], [x1, y1] = c[i]; return y0 + (y1 - y0) * (x - x0) / (x1 - x0); }
+    return c[c.length - 1][1];
+  }
+  // osso extra do joelho (v9): metade do giro da canela, como o Copy Rotation do .blend
+  function joelhoExtra() {
+    for (const sd of ['L', 'R']) if (bones['joelho_extra.' + sd]) setDelta('joelho_extra.' + sd, new THREE.Quaternion().slerp(delta('shin.' + sd), 0.5));
+  }
   const morphAlvos = {};      // nome do objeto no Blender -> malhas (o GLB parte uma malha por material)
   function lerVar([, osso, canal, modo]) {
     const b = bones[osso]; if (!b) return 0;
     if (canal.startsWith('LOC_')) { const k = canal[4].toLowerCase(); return b.position[k] - restPos[osso][k]; }
     if (modo === 'QUATERNION') { const q = delta(osso), sg = q.w < 0 ? -1 : 1; return sg * { W: q.w, X: q.x, Y: q.y, Z: q.z }[canal[4]]; }   // q e −q são o mesmo giro; o Blender usa w ≥ 0
+    if (modo === 'SWING_TWIST_Y') {   // separa o giro em volta do próprio osso (Y) do tombo (X e Z), como o Blender
+      const q = delta(osso); if (q.w < 0) q.set(-q.x, -q.y, -q.z, -q.w);
+      const y = 2 * Math.atan2(q.y, q.w); if (canal[4] === 'Y') return y;
+      q.multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, -1, 0), y));
+      return 2 * Math.asin(Math.min(1, Math.max(-1, q[canal[4].toLowerCase()])));
+    }
     return eulerOf(osso)[canal[4].toLowerCase()];
   }
   // v9: as pálpebras são ossos. A pose fechada vem da ação Piscar do arquivo; o controle_olhos (x = esquerdo, y = direito) mistura repouso e fechado
@@ -716,11 +752,12 @@ button:disabled { opacity: 0.45; cursor: default; }
     const clip = clipes.find((c) => c.name === 'Piscar'); if (!clip) return;
     const nomes = order.filter((n) => /^palpebra_/.test(n)); if (!nomes.length) return;
     const a = mixer.clipAction(clip); a.play(); a.paused = true;
-    let melhor = 0, tMax = 0;
+    let melhor = 0, tMax = 0; const passos = [];
     for (let t = 0; t <= clip.duration + 1e-6; t += 1 / 24) {
       a.time = t; mixer.update(0); const d = 1 - Math.abs(bones[nomes[0]].quaternion.dot(rest[nomes[0]])) + bones[nomes[0]].position.distanceTo(restPos[nomes[0]]);
-      if (d > melhor) { melhor = d; tMax = t; }
+      passos.push(d); if (d > melhor) { melhor = d; tMax = t; }
     }
+    OLHAR9.curva = passos.map((d) => d / melhor);
     a.time = tMax; mixer.update(0);
     for (const n of nomes) PISCA9[n] = { q: bones[n].quaternion.clone(), p: bones[n].position.clone(), s: n.slice(-1) };
     mixer.stopAllAction();
@@ -730,15 +767,15 @@ button:disabled { opacity: 0.45; cursor: default; }
     if (tocandoArquivo || !bones.controle_olhos) return;
     const [pe, pd] = ctrlGet('controle_olhos');
     for (const [n, f] of Object.entries(PISCA9)) {
-      const k = Math.max(0, Math.min(1, f.s === 'L' ? pe : pd));
+      const k = Math.max(0, Math.min(1, Math.max(OLHAR9.k, f.s === 'L' ? pe : pd)));
       bones[n].quaternion.copy(rest[n]).slerp(f.q, k); bones[n].position.copy(restPos[n]).lerp(f.p, k);
     }
   }
   function updateMorphs() {
-    if (MODELO === 'v9') pisca9();
+    if (MODELO === 'v9') { if (tocandoArquivo) return; pisca9(); joelhoExtra(); }   // nas animações do arquivo já vem tudo gravado
     for (const d of DRIVERS) {
       const ms = morphAlvos[d.o]; if (!ms) continue;
-      let w = d.f(Math.max, Math.min, Math.atan2, sstep, Math.abs, Math.floor, ...d.v.map(lerVar));
+      let w = d.f(...Object.values(FUNCOES), ...d.v.map(lerVar)); if (d.c) w = naCurva(d.c, w);
       if (!Number.isFinite(w)) w = 0;
       for (const m of ms) { const i = m.morphTargetDictionary[d.k]; if (i !== undefined) m.morphTargetInfluences[i] = w; }
     }
@@ -798,7 +835,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   // o modelo: publicado como kumo.wasm; no computador, o GLB da pasta dos olhos novos (ou o do Estúdio, com os olhos antigos)
   const MODELOS = {
     v8: { nome: 'v8 · em movimento', fontes: ['kumo.wasm', '../movimento/central/kumo_central.glb', '../olhos-novos/calota/central/kumo_central.glb', '../kumo-studio/kumo.glb'] },
-    v9: { nome: 'v9 · novo', fontes: ['kumo_v9_O.wasm', '../../v9-novo/central/kumo_v9_O.glb'] } };
+    v9: { nome: 'v9 · oficial e1e16', fontes: ['kumo_v9_O_e1e16.wasm', '../../v9-novo/central/kumo_v9_O_e1e16.glb'] } };
   let MODELO = null, FONTES = [];
   let fonteUsada = 0;
   function carregar(i) {
@@ -810,7 +847,8 @@ button:disabled { opacity: 0.45; cursor: default; }
     if (MODELO || !MODELOS[id]) return;
     MODELO = id; FONTES = MODELOS[id].fontes; document.body.classList.add('m-' + id);
     $('modeloNome').textContent = 'Kumo ' + MODELOS[id].nome; $('entrada').hidden = true; $('loading').hidden = false;
-    if (id === 'v9') ORIGEM.corpo = ['Kumo v9: modelo novo, malha única com pálpebras e boca', 'kumo-3d-rodin/v9-novo/LEIAME.md'];
+    if (id === 'v9') { regrasDoV9(); ORIGEM.corpo = ['Kumo v9 oficial (e1e16): a língua, a cauda sem saltos, os olhos que se mexem, a mão esquerda nova, o braço esquerdo corrigido, o joelho novo e o agachar novo', 'kumo-3d-rodin/v9-novo/V9-O/correcao/lingua/incorporacao/REGISTRO_E1E16.md'];
+      for (const id of ['olhX', 'olhY']) { $(id).min = -5; $(id).max = 5; $(id).step = 0.05; } }
     if (id === 'v8') { $('bocaAbrir').max = 35; LIMITES.jaw = [[-40, 2], [-3, 3], [-3, 3]]; }   // o v9 abre até 50° (mandíbula em cunha)
     carregar(0); resize();
   }
@@ -833,6 +871,76 @@ button:disabled { opacity: 0.45; cursor: default; }
       b.quaternion.copy(rest['olho.' + side]).multiply(W.clone().invert().multiply(q).multiply(W));  // levado para o espaço do osso
     }
   }
+  // ---------- olhar do v9 (e1e14): as mesmas contas do rig e de v9-novo/src/olhar_vivo/olhar.gd (limite e freio por olho,
+  // reflexo seguindo 30%). O olho salta como o humano: 21 ms + 2,2 ms por grau; salto de 25 graus ou mais pisca junto.
+  const T11 = Math.tan(11 * Math.PI / 180);
+  const OLHAR9 = { atual: [0, 0], de: [0, 0], para: null, t: 0, dur: 1e-4, pisca: -1, k: 0, curva: [], centro: {}, lim: {}, seguir: true, headM: null, cab: { atual: [0, 0], de: [0, 0], para: [0, 0], alvo: [0, 0], espera: -1, t: 1, dur: 1 } };
+  // graus por olho: direita, direita e cima, cima, esquerda e cima, esquerda, esquerda e baixo, baixo, direita e baixo
+  for (const [s, g] of [['L', [12.1, 14.2, 25.9, 44, 44, 44, 26.8, 15.2]], ['R', [44, 44, 27.7, 17.3, 15.2, 19.3, 31.1, 44]]]) {
+    const l = g.map((v) => Math.tan(v * Math.PI / 180) / T11);
+    const canto = (x, y, d) => { const m = Math.min(d / Math.SQRT2, 0.97 * Math.min(x, y)); let melhor = 0.6, erro = 1e9;
+      for (let i = 0; i < 4000; i++) { const n = 0.6 + i * 11.4 / 3999, e = Math.abs((m / x) ** n + (m / y) ** n - 1); if (e < erro) { erro = e; melhor = n; } } return melhor; };
+    OLHAR9.lim[s] = { l, n: [canto(l[0], l[2], l[1]), canto(l[4], l[2], l[3]), canto(l[4], l[6], l[5]), canto(l[0], l[6], l[7])] };
+  }
+  function giro9(s, v) {
+    const { l, n } = OLHAR9.lim[s], q = v[0] > 0 ? (v[1] > 0 ? 0 : 3) : (v[1] > 0 ? 1 : 2), lx = v[0] > 0 ? l[0] : l[4], ly = v[1] > 0 ? l[2] : l[6];
+    const r = ((Math.abs(v[0]) / lx) ** n[q] + (Math.abs(v[1]) / ly) ** n[q]) ** (1 / n[q]), f = r < 0.8 ? 1 : (1 - 0.2 * Math.exp(4 - 5 * r)) / r;
+    return new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(T11 * f * v[0], 1, T11 * f * v[1]).normalize());
+  }
+  const angulo9 = (a, b) => new THREE.Vector3(T11 * a[0], 1, T11 * a[1]).angleTo(new THREE.Vector3(T11 * b[0], 1, T11 * b[1])) * 180 / Math.PI;
+  function olharV9(dt) {
+    if (MODELO !== 'v9' || tocandoArquivo || !bones.controle_olhar || !bones['olho.L']) return;
+    const O = OLHAR9, v = ctrlGet('controle_olhar');
+    if (!O.para) { O.atual = v.slice(); O.de = v.slice(); O.para = v.slice(); O.t = O.dur; }
+    if (Math.abs(v[0] - O.para[0]) + Math.abs(v[1] - O.para[1]) > 1e-9) {
+      const g = angulo9(O.atual, v); O.de = O.atual.slice(); O.para = v.slice(); O.t = 0; O.dur = 0.021 + 0.0022 * g;
+      if (g >= 25 && O.pisca < 0 && O.curva.length) O.pisca = 0;
+    }
+    O.t += dt; const u = Math.min(1, O.t / O.dur), m = u * u * u * (10 - 15 * u + 6 * u * u);
+    O.atual = [O.de[0] + (O.para[0] - O.de[0]) * m, O.de[1] + (O.para[1] - O.de[1]) * m];
+    cabeca9(dt);
+    const inv = cabecaGiro(O.cab.atual).invert();
+    for (const s of ['L', 'R']) {
+      // o olho desfaz o giro da cabeça sem largar o alvo (mesma conta de v9-novo/src/olhar_vivo/cabeca.py)
+      const W = olhoRest[s], d = new THREE.Vector3(T11 * O.atual[0], 1, T11 * O.atual[1]).applyQuaternion(W).applyQuaternion(inv).applyQuaternion(W.clone().invert());
+      const q = giro9(s, [d.x / d.y / T11, d.z / d.y / T11]); bones['olho.' + s].quaternion.copy(rest['olho.' + s]).multiply(q);
+      if (bones['brilho.' + s]) bones['brilho.' + s].quaternion.copy(rest['brilho.' + s]).multiply(new THREE.Quaternion().slerp(q, 0.3));
+    }
+    if (O.pisca >= 0 && dt > 0) {
+      O.pisca += dt; const i = O.pisca * 24, a = Math.floor(i);
+      if (a >= O.curva.length - 1) { O.pisca = -1; O.k = 0; } else O.k = O.curva[a] + (O.curva[a + 1] - O.curva[a]) * (i - a);
+      pisca9();
+    }
+  }
+  // ---------- a cabeça acompanha os olhos (aprovado em 30/12; mesmos números de cabeca.py): olhada até 8 graus é só dos olhos;
+  // do que passa, a cabeça faz 75%, sai 2 quadros depois, e o pescoço leva 30% do giro
+  function cabecaPara(v) {
+    const a = Math.atan(T11 * v[0]) * 180 / Math.PI, e = Math.atan(T11 * v[1]) * 180 / Math.PI, g = Math.hypot(a, e), k = g ? 0.75 * Math.max(0, g - 8) / g : 0;
+    return [Math.max(-35, Math.min(35, k * a)), Math.max(-15, Math.min(20, k * e))];
+  }
+  const cabecaGiro = (h) => new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), -h[0] * Math.PI / 180).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), -h[1] * Math.PI / 180));
+  function cabeca9(dt) {
+    const C = OLHAR9.cab, h = OLHAR9.seguir && !window.__v9ativo ? cabecaPara(OLHAR9.para) : [0, 0];
+    if (Math.abs(h[0] - C.alvo[0]) + Math.abs(h[1] - C.alvo[1]) > 1e-9) { C.alvo = h; if (C.espera < 0) C.espera = 2 / 24; }
+    if (C.espera >= 0) {
+      C.espera -= dt;
+      if (C.espera < 0) { C.de = C.atual.slice(); C.para = C.alvo.slice(); C.t = 0; C.dur = 0.2 + 0.008 * Math.hypot(C.para[0] - C.de[0], C.para[1] - C.de[1]); }
+    }
+    C.t += dt; const u = Math.min(1, C.t / C.dur), m = u * u * u * (10 - 15 * u + 6 * u * u);
+    C.atual = [C.de[0] + (C.para[0] - C.de[0]) * m, C.de[1] + (C.para[1] - C.de[1]) * m];
+  }
+  // o giro da cabeça entra só na hora de desenhar e sai em seguida: a pose que o Caio montou não muda
+  function cabecaPoe() {
+    const h = OLHAR9.cab.atual, n = bones.neck, c = bones.head;
+    if (MODELO !== 'v9' || tocandoArquivo || window.__v9ativo || !n || !c || Math.abs(h[0]) + Math.abs(h[1]) < 1e-4) return null;
+    const antes = [n.quaternion.clone(), c.quaternion.clone()], R = cabecaGiro(h), N = new THREE.Quaternion().slerp(R, 0.3);
+    for (const [b, Q] of [[n, N], [c, R.clone().multiply(N.clone().invert())]]) {
+      b.parent.updateWorldMatrix(true, false); const p = b.parent.getWorldQuaternion(new THREE.Quaternion());
+      b.quaternion.premultiply(p.clone().invert().multiply(Q).multiply(p)); b.updateWorldMatrix(false, true);
+    }
+    corretivos(); updateMorphs(); return antes;
+  }
+  function cabecaTira(antes) { if (!antes) return; bones.neck.quaternion.copy(antes[0]); bones.head.quaternion.copy(antes[1]); corretivos(); updateMorphs(); }
   // ---------- ossos corretivos (kumo-3d-rodin/v6-dev/movimento): fora das animações do arquivo a página refaz a conta
   // do Blender. Giro = cabeça (ou peito) em relação ao peito (ou quadril), em euler XYZ do Blender (ZYX no three.js);
   // o osso corr_* anda de para_min a para_max no próprio espaço enquanto o giro no eixo vai de de_graus[0] a de_graus[1].
@@ -872,10 +980,10 @@ button:disabled { opacity: 0.45; cursor: default; }
     const clip = clipes.find((c) => c.name === nome); if (!clip || !mixer) return;
     if (!tocandoArquivo) poseAntesArquivo = pose();
     playing = false; updatePlay(); mixer.stopAllAction();
-    const a = mixer.clipAction(clip); const loop = /Caminhar|Correr|Onda/.test(nome);
+    const a = mixer.clipAction(clip); const loop = /Caminhar|Correr|Onda|Andar|Trotar|Parado|Repouso|Balanco|Alegre|Curiosa|Irritada|Conversar|Mexer|Sentado|No_Ar/.test(nome);
     a.reset(); a.setLoop(loop ? THREE.LoopRepeat : THREE.LoopOnce, Infinity); a.clampWhenFinished = true; a.play();
     tocandoArquivo = nome; $('pararArquivo').disabled = false;
-    document.querySelectorAll('#animsArquivo .chip').forEach((b) => b.setAttribute('aria-pressed', String(b.textContent === nome)));
+    document.querySelectorAll('#animsArquivo .chip').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.nome === nome)));
   }
   function pararArquivo() {
     if (!mixer) return; mixer.stopAllAction(); tocandoArquivo = null; $('pararArquivo').disabled = true;
@@ -885,13 +993,19 @@ button:disabled { opacity: 0.45; cursor: default; }
   }
   function buildAnimsArquivo() {
     const box = $('animsArquivo'); if (!box) return; box.innerHTML = '';
-    const NOMES = { Caminhar: 'Caminhar', Correr: 'Correr', Pular: 'Pular', Boca_Abrir: 'Abrir a boca', Lingua_Lancar: 'Lançar a língua', Piscar: 'Piscar', Cauda_Esticar: 'Esticar a cauda', Cauda_Onda: 'Cauda em onda', Cauda_Curva: 'Cauda em curva', Pose_Apresentacao: 'Pose de apresentação' };
-    for (const c of clipes) {
-      if (!NOMES[c.name]) continue;
-      const b = document.createElement('button'); b.className = 'chip'; b.textContent = c.name; b.title = NOMES[c.name]; b.setAttribute('aria-pressed', 'false');
-      b.onclick = () => tocarArquivo(c.name); box.appendChild(b);
+    const NOMES = { Caminhar: 'Caminhar', Correr: 'Correr', Pular: 'Pular', Boca_Abrir: 'Abrir a boca', Lingua_Lancar: 'Lançar a língua', Piscar: 'Piscar', Cauda_Esticar: 'Esticar a cauda', Cauda_Onda: 'Cauda em onda', Cauda_Curva: 'Cauda em curva', Pose_Apresentacao: 'Pose de apresentação', O_Agachar: 'Agachar (o de antes)', O_Agachar_2: 'Agachar (novo)' };
+    const SITUACAO9 = [['aprovadas', 'Aprovadas', { O_Acenar: 'aprovada em 24/12', O_Agachar_2: 'aprovada em 28/12' }], ['limpas', 'Sem defeito medido, à espera da sua aprovação', { Parado: '', Acenar: '', Apontar: '', O_Andar: '', O_Correr: '', Comemorar: 'braço esquerdo aprovado em 29/12; há uma versão nova em avaliação' }], ['ressalva', 'Com ressalva: o braço esquerdo entra um pouco na lateral do corpo', { O_Agachar: 'trocada pela O_Agachar_2', O_Apontar: '', O_Duvida: '', O_Mostrar: '', Pular: 'a que mais aparece' }], ['defeito', 'Com defeito', { Cair: 'braço esquerdo aprovado em 29/12; os dois braços se movem em espelho e o caminho da mão tem uma quina', Caminhar: 'o Kumo flutua em parte do passo; use O_Andar', Correr: 'a mão entra no corpo e o ciclo não emenda; use O_Correr', O_Pensando: 'a mão entra na cabeça' }], ['refazer', 'KQ, para refazer: o joelho dobra para o lado errado', { KQ_Andar: '', KQ_Conversar: '', KQ_Dancar: '', KQ_Levantar: '', KQ_Levar_Golpe: '', KQ_Mexer: '', KQ_No_Ar: '', KQ_Parado: '', KQ_Pousar: '', KQ_Sentado: '', KQ_Sentar: '', KQ_Trotar: '' }]];   // igual a v9-novo/V9-O/animacoes.json (src/conferir_tudo.py confere)
+    const NOTA9 = Object.assign({}, ...SITUACAO9.map((g) => g[2]));
+    const GRUPOS = MODELO === 'v9' ? [...SITUACAO9.map(([id, tit, a]) => [tit, (n) => n in a, id]), ['Rosto e apresentação', (n) => /^(Boca_|Lingua_|Piscar|Pose_)/.test(n), 'rosto'], ['Cauda', (n) => /^Cauda_/.test(n), 'cauda']] : [['', () => true, 'todas']];
+    for (const [titulo, cabe, id] of GRUPOS) {
+      const lista = clipes.filter((c) => cabe(c.name) && (MODELO === 'v9' || NOMES[c.name])); if (!lista.length) continue;
+      if (titulo) { const h = document.createElement('span'); h.className = 'hint'; h.dataset.grupo = id; h.style.flexBasis = '100%'; h.textContent = titulo; box.appendChild(h); }
+      for (const c of lista) {
+        const b = document.createElement('button'); b.className = 'chip'; b.dataset.nome = c.name; b.textContent = c.name; b.title = (NOMES[c.name] || c.name.replace(/^(O|KQ)_/, '').replace(/_/g, ' ')) + (MODELO === 'v9' && NOTA9[c.name] ? ' · ' + NOTA9[c.name] : ''); b.setAttribute('aria-pressed', 'false');
+        b.onclick = () => { tocarArquivo(c.name); $('animNota').textContent = MODELO === 'v9' && NOTA9[c.name] ? `${c.name}: ${NOTA9[c.name]}.` : ''; }; box.appendChild(b);
+      }
     }
-    $('pararArquivo').onclick = pararArquivo;
+    $('pararArquivo').onclick = () => { pararArquivo(); $('animNota').textContent = ''; };
   }
   let raizV8 = null;
   function montar(gltf) {
@@ -920,7 +1034,9 @@ button:disabled { opacity: 0.45; cursor: default; }
         // Por isso ele não escreve profundidade, e cada camada do olho é desenhada na ordem certa, por cima da anterior.
         // só para os olhos antigos em camadas (modelo do Estúdio). Os olhos em calota usam a profundidade normal:
         // com esta regra, a íris e as pálpebras eram desenhadas por cima da pele e apareciam embaixo da mandíbula.
-        const olhosAntigos = !temCalota;
+        const olhosAntigos = !temCalota && MODELO !== 'v9';
+        if (MODELO === 'v9' && nmo === 'Kumo_Iris') { o.renderOrder = 1; o.geometry.computeBoundingBox(); const c = o.geometry.boundingBox.getCenter(new THREE.Vector3()); OLHAR9.centro[c.x > 0 ? 'L' : 'R'] = c.toArray(); }
+        if (MODELO === 'v9' && nmo === 'Kumo_Brilho') o.renderOrder = 2;
         if (olhosAntigos) for (const [k, r] of [['OlhoBase', 1], ['Iris', 2], ['Pupil', 3], ['Catchlight', 4], ['Moldura', 5], ['Palpebra', 6]]) if (nmo.includes(k)) { o.renderOrder = r + (/borda/.test(nmo) ? 0.5 : 0); o.material.polygonOffset = true; o.material.polygonOffsetFactor = -4 * o.renderOrder; o.material.polygonOffsetUnits = -4 * o.renderOrder; o.material.depthWrite = false; o.material.transparent = true; }
       }
     });
@@ -943,7 +1059,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   const REGIOES = [['Cabeça', /^(head|neck)$/, 'head'], ['Mandíbula', /^jaw$/, 'jaw'], ['Tronco', /^(hips|spine|chest)$/, 'chest'],
     ['Braço esquerdo', /^(shoulder|upper_arm|forearm)\.L$/, 'upper_arm.L'], ['Braço direito', /^(shoulder|upper_arm|forearm)\.R$/, 'upper_arm.R'],
     ['Mão esquerda', /^(hand|metacarpo|dedo\d_\d|polegar_\d)\.L$/, 'hand.L'], ['Mão direita', /^(hand|metacarpo|dedo\d_\d|polegar_\d)\.R$/, 'hand.R'],
-    ['Perna esquerda', /^(thigh|shin)\.L$/, 'thigh.L'], ['Perna direita', /^(thigh|shin)\.R$/, 'thigh.R'], ['Pé esquerdo', /^foot\.L$/, 'foot.L'], ['Pé direito', /^foot\.R$/, 'foot.R'], ['Cauda', /^tail_/, 'tail_01']];
+    ['Perna esquerda', /^(thigh|shin|joelho_extra)\.L$/, 'thigh.L'], ['Perna direita', /^(thigh|shin|joelho_extra)\.R$/, 'thigh.R'], ['Pé esquerdo', /^foot\.L$/, 'foot.L'], ['Pé direito', /^foot\.R$/, 'foot.R'], ['Cauda', /^tail_/, 'tail_01']];
   const CAMADA = { OlhoBase: 'Globo (branco)', Iris: 'Íris', Pupil: 'Pupila', Catchlight: 'Brilho', Moldura: 'Moldura de pele', Palpebra_sup: 'Pálpebra de cima', Palpebra_sup_borda: 'Pálpebra de cima (borda)', Palpebra_inf: 'Pálpebra de baixo', Palpebra_inf_borda: 'Pálpebra de baixo (borda)' };
   let compSel = null;
   function contar(ms) { let v = 0, t = 0; for (const m of ms) { const g = m.geometry; v += g.attributes.position.count; t += (g.index ? g.index.count : g.attributes.position.count) / 3; } return [v, Math.round(t)]; }
@@ -970,7 +1086,8 @@ button:disabled { opacity: 0.45; cursor: default; }
       ['Tampa', 'Tampa da boca', 'Fica atrás da fenda da boca, na cor de dentro da boca: esconde o globo quando o olho olha para baixo.']];
     for (const [lado, nomeL] of [['L', 'Olho esquerdo'], ['R', 'Olho direito']]) grupos.push([nomeL, PECA_OLHO.filter(([k]) => porNome[`KumoOlho_${k}.${lado}`]).map(([k, nome, nota]) => ({ nome, tipo: 'Malha', malhas: porNome[`KumoOlho_${k}.${lado}`], origem: ORIGEM.olho, ocultavel: true, nota }))
       .concat(Object.keys(CAMADA).filter((k) => porNome[`KumoJogo_${k}.${lado}`]).map((k) => ({ nome: CAMADA[k], tipo: 'Camada do olho', malhas: porNome[`KumoJogo_${k}.${lado}`], origem: ORIGEM.olho, ocultavel: true })))]);
-    grupos.push(['Boca e língua', [['Kumo_Boca', 'Interior da boca'], ['Kumo_Lingua', 'Língua']].filter(([k]) => porNome[k]).map(([k, nome]) => ({ nome, tipo: 'Malha', malhas: porNome[k], origem: ORIGEM.boca, ocultavel: true }))]);
+    if (MODELO === 'v9') grupos.push(['Olhos', [['Kumo_Iris', 'Íris e pupilas'], ['Kumo_Brilho', 'Reflexos de luz']].filter(([k]) => porNome[k]).map(([k, nome]) => ({ nome, tipo: 'Malha', malhas: porNome[k], origem: ['Olhos que giram por dentro do olho', 'kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/v2/OLHOS_2.md'], ocultavel: true }))]);
+    grupos.push(['Boca e língua', [['Kumo_Boca', 'Interior da boca'], ['Kumo_Lingua', 'Língua']].filter(([k]) => porNome[k]).map(([k, nome]) => ({ nome, tipo: 'Malha', malhas: porNome[k], origem: MODELO === 'v9' ? ['Língua do v9', 'kumo-3d-rodin/v9-novo/V9-O/correcao/lingua/LINGUA.md'] : ORIGEM.boca, ocultavel: true }))]);
     grupos.push(['Contorno', porNome.Kumo_Contorno ? [{ nome: 'Contorno de jogo', tipo: 'Malha (casca invertida)', malhas: porNome.Kumo_Contorno, origem: ORIGEM.contorno, ocultavel: true }] : []]);
     grupos.push(['Esqueleto', [{ nome: 'Pontos das articulações', tipo: 'Controles da página', ossos: order.slice(), origem: ORIGEM.rig, pontos: true, ocultavel: true }]]);
     grupos.push(['Materiais e texturas', [{ nome: `Materiais (${info3d.materiais.length})`, tipo: 'Lista', lista: info3d.materiais }, { nome: `Texturas (${info3d.texturas.length})`, tipo: 'Lista', lista: info3d.texturas },
@@ -1157,7 +1274,7 @@ ${fila}`;
       { name: 'rosto', description: 'Ajusta olhos, boca e língua só na tela. boca 0 a 35 graus; lingua 0 a 2.4 (alcance); piscar 0 a 1; olhar -1 a 1. Os não informados ficam como estão.',
         inputSchema: { type: 'object', properties: { boca: { type: 'number' }, lingua: { type: 'number' }, piscar_esq: { type: 'number' }, piscar_dir: { type: 'number' }, olhar_x: { type: 'number' }, olhar_y: { type: 'number' } } },
         execute(inp) { const mapa = [['boca', 'bocaAbrir', 0, 35], ['lingua', 'linguaAlc', 0, 2.4], ['piscar_esq', 'pisE', 0, 1], ['piscar_dir', 'pisD', 0, 1], ['olhar_x', 'olhX', -1, 1], ['olhar_y', 'olhY', -1, 1]]; const feitos = [];
-          for (const [k, id, a, b] of mapa) if (inp[k] !== undefined && inp[k] !== null) { const x = $(id); x.value = String(num(inp[k], a, b, Number(x.value))); x.dispatchEvent(new Event('input')); feitos.push(k + ' ' + x.value); }
+          for (const [k, id, a, b] of mapa) if (inp[k] !== undefined && inp[k] !== null) { const x = $(id), e = MODELO === 'v9' && id.startsWith('olh') ? 3 : 1; x.value = String(e * num(inp[k], a, b, Number(x.value) / e)); x.dispatchEvent(new Event('input')); feitos.push(k + ' ' + x.value); }
           onPoseEdited(); if (feitos.length) registro.push('rosto: ' + feitos.join(', ')); return feitos.length ? feitos : 'nada mudou'; } },
       { name: 'usar_botao', description: 'Aperta um dos botões criados pelo Caio (pose, vista ou animação), só na tela. Retorna ok.',
         inputSchema: { type: 'object', properties: { nome: { type: 'string', description: 'nome exato do botão' } }, required: ['nome'] },
@@ -1291,13 +1408,14 @@ ${fila}`;
     const r = canvas.getBoundingClientRect(); const c = gazeCentro(side); if (!c) return;
     const dx = (e.clientX - r.left) - c.x, dy = (e.clientY - r.top) - c.y;
     const R = Math.max(40, c.r);
-    const gx = Math.max(-1, Math.min(1, dx / R)), gy = Math.max(-1, Math.min(1, -dy / R));
+    const E = MODELO === 'v9' ? 2.5 : 1, lim = MODELO === 'v9' ? 5 : 1;
+    const gx = Math.max(-lim, Math.min(lim, E * dx / R)), gy = Math.max(-lim, Math.min(lim, -E * dy / R));
     ctrlSet('controle_olhar', [gx, gy]); afterPose();
   }
   let headRest = null, headRestQ = new THREE.Quaternion();
   function centroOlhoNovo(side) {     // centro da pupila em repouso (P, na superfície do globo), levado pela pose da cabeça
-    const p = OLHOS[side]; if (!p || !p.P || !bones.head || !headRest || !bones['olho.' + side]) return null;
-    return new THREE.Vector3(...p.P).applyMatrix4(new THREE.Matrix4().multiplyMatrices(bones.head.matrixWorld, headRest.clone().invert()));
+    const p = MODELO === 'v9' ? { P: OLHAR9.centro[side] } : OLHOS[side]; if (!p || !p.P || !bones.head || !headRest || !bones['olho.' + side]) return null;
+    return new THREE.Vector3(...p.P).applyMatrix4(new THREE.Matrix4().multiplyMatrices((MODELO === 'v9' && OLHAR9.headM) || bones.head.matrixWorld, headRest.clone().invert()));
   }
   function gazeCentro(side) {
     const novo = centroOlhoNovo(side);
@@ -1320,12 +1438,12 @@ ${fila}`;
     const r = canvas.getBoundingClientRect(); const host = canvas.parentElement;
     const hr = host.getBoundingClientRect();
     for (const side of ['L', 'R']) {
-      const c = gazeCentro(side); const d = gazeH[side]; if (!d) continue;
+      const c = MODELO === 'v9' && document.querySelector('[data-pane="rosto"]').hidden ? null : gazeCentro(side); const d = gazeH[side]; if (!d) continue;
       if (!c) { d.style.display = 'none'; continue; }
       d.style.display = '';
       const [gx, gy] = ctrlGet('controle_olhar');
       // o losango fica no centro do olho mais o deslocamento do olhar
-      const px = r.left - hr.left + c.x + gx * c.r, py = r.top - hr.top + c.y - gy * c.r;
+      const E = MODELO === 'v9' ? 2.5 : 1, px = r.left - hr.left + c.x + gx * c.r / E, py = r.top - hr.top + c.y - gy * c.r / E;
       d.style.left = px + 'px'; d.style.top = py + 'px';
     }
     if (!bones.controle_olhos) return;
@@ -1342,7 +1460,7 @@ ${fila}`;
   const dotGeo = new THREE.SphereGeometry(1, 16, 12);
   function buildDots() {
     for (const n of order) {
-      if (n === 'root' || /^(controle_|lingua_|labio_|MCH_|olho\.|corr_|pe_ik\.|joelho\.)/.test(n)) continue;   // ossos mecânicos e do olhar não têm ponto (os losangos do olhar cuidam dos olhos)
+      if (n === 'root' || /^(controle_|lingua_|labio_|MCH_|olho\.|brilho\.|corr_|pe_ik\.|joelho\.|joelho_extra\.)/.test(n)) continue;   // ossos mecânicos e do olhar não têm ponto (os losangos do olhar cuidam dos olhos)
       const mat = new THREE.MeshBasicMaterial({ color: 0xf4b642, depthTest: false, transparent: true, opacity: 0.95 });
       const d = new THREE.Mesh(dotGeo, mat); d.renderOrder = 10; d.userData.bone = n;
       d.scale.setScalar(isFinger(n) ? 0.010 : /^tail_/.test(n) ? 0.014 : 0.020); scene.add(d); dots.push(d);
@@ -1464,7 +1582,7 @@ ${fila}`;
     const e = eulerOf(selected); const v = [e.x / DEG, e.y / DEG, e.z / DEG];
     v[ax] = Math.max(-180, Math.min(180, deg)); setEuler(selected, v[0], v[1], v[2]); limita(selected); ombroAuto(); updateMorphs(); syncSliders();
   }
-  function afterPose() { limitaTudo(); ombroAuto(); aplicaLingua(); corretivos(); updateMorphs(); olharOlhos(); syncSliders(); syncHands(); syncOlhos(); syncBoca(); }
+  function afterPose() { limitaTudo(); ombroAuto(); aplicaLingua(); corretivos(); updateMorphs(); olharOlhos(); olharV9(0); syncSliders(); syncHands(); syncOlhos(); syncBoca(); }
 
   function buildUI() {
     const sel = $('boneSel');
@@ -1520,6 +1638,7 @@ ${fila}`;
     const olhos = (pe, pd, x, y) => { ctrlSet('controle_olhos', [pe, pd]); ctrlSet('controle_olhar', [x, y]); afterPose(); onPoseEdited(); };
     $('olhAbrir').onclick = () => { const g = ctrlGet('controle_olhar'); olhos(0, 0, g[0], g[1]); };
     $('olhPiscar').onclick = () => { const g = ctrlGet('controle_olhar'); olhos(1, 1, g[0], g[1]); };
+    $('olhSeguir').onclick = () => { OLHAR9.seguir = !OLHAR9.seguir; $('olhSeguir').setAttribute('aria-pressed', String(OLHAR9.seguir)); };
     $('olhCentro').onclick = () => { const p = ctrlGet('controle_olhos'); olhos(p[0], p[1], 0, 0); };
     $('limitesCorpo').onchange = () => { LIM.on = $('limitesCorpo').checked; if (LIM.on) { afterPose(); onPoseEdited(); } };
     $('ombroAuto').onchange = () => {
@@ -1558,14 +1677,14 @@ ${fila}`;
   // mãos: valores guardados por mão e reaplicados juntos
   const HAND = { L: { fechar: 0, d1: 0, d2: 0, d3: 0, pol: 0, abrir: 0 }, R: { fechar: 0, d1: 0, d2: 0, d3: 0, pol: 0, abrir: 0 } };
   function applyHand(sd) {
-    const h = HAND[sd], has = (n) => bones[n];
+    const h = HAND[sd], has = (n) => bones[n], lado = MODELO === 'v9' && sd === 'R' ? -1 : 1;   // 30/12: no v9 os dedos da direita são o espelho dos da esquerda; o v8 fica como era
     for (const n of order.filter((n) => isFinger(n) && n.endsWith('.' + sd))) bones[n].quaternion.copy(rest[n]);
     const curl = (k) => Math.min(95, h.fechar * 0.7 + h['d' + k]) - h.abrir * 10;
     if (has(`metacarpo.${sd}`)) addLocal(`metacarpo.${sd}`, 'X', h.fechar * 0.2);
     for (const k of [1, 2, 3]) for (const j of [1, 2]) if (has(`dedo${k}_${j}.${sd}`)) addLocal(`dedo${k}_${j}.${sd}`, 'X', curl(k));
-    if (has(`dedo1_1.${sd}`)) addLocal(`dedo1_1.${sd}`, 'Z', h.abrir * 15);
-    if (has(`dedo3_1.${sd}`)) addLocal(`dedo3_1.${sd}`, 'Z', -h.abrir * 15);
-    if (has(`polegar_1.${sd}`)) { addLocal(`polegar_1.${sd}`, 'Z', h.abrir * 20); addLocal(`polegar_1.${sd}`, 'X', h.pol * 0.8 - h.abrir * 10); }
+    if (has(`dedo1_1.${sd}`)) addLocal(`dedo1_1.${sd}`, 'Z', lado * h.abrir * 15);
+    if (has(`dedo3_1.${sd}`)) addLocal(`dedo3_1.${sd}`, 'Z', -lado * h.abrir * 15);
+    if (has(`polegar_1.${sd}`)) { addLocal(`polegar_1.${sd}`, 'Z', lado * h.abrir * 20); addLocal(`polegar_1.${sd}`, 'X', h.pol * 0.8 - h.abrir * 10); }
     if (has(`polegar_2.${sd}`)) addLocal(`polegar_2.${sd}`, 'X', h.pol - h.abrir * 10);
     updateMorphs(); syncSliders();
   }
@@ -1609,7 +1728,9 @@ ${fila}`;
     'Mãos fechadas': () => { handPreset('L', { fechar: 100 }); handPreset('R', { fechar: 100 }); },
     'Mãos abertas': () => { handPreset('L', { abrir: 1 }); handPreset('R', { abrir: 1 }); }
   };
+  const AGACHADO = {"giros":{"hips":[0.99844,0.03487,0.04322,-0.00585],"spine":[0.99741,0.06975,-0.01728,0.00243],"chest":[0.99722,0.06973,-0.02516,0.00722],"neck":[0.9971,-0.07534,0.00943,0.00415],"head":[0.99948,-0.03151,-0.0,0.00612],"shoulder.L":[1.0,0,0,0],"upper_arm.L":[-0.96456,0.09571,0.22231,-0.10512],"forearm.L":[0.62081,0.52249,0.57067,0.12625],"hand.L":[0.92074,-0.29933,0.15605,0.19566],"dedo3_1.L":[0.99452,0.10453,0.0,-0.0],"dedo3_2.L":[0.99452,0.10453,-0.0,0.0],"dedo1_1.L":[0.99452,0.10453,-0.0,0.0],"dedo1_2.L":[0.99452,0.10453,-0.0,-0.0],"dedo2_1.L":[0.99452,0.10453,0.0,-0.0],"dedo2_2.L":[0.99452,0.10453,-0.0,-0.0],"polegar_1.L":[0.99452,0.10453,-0.0,0.0],"polegar_2.L":[0.99452,0.10453,-0.0,-0.0],"shoulder.R":[0.99998,0.00447,0.00476,0.00084],"upper_arm.R":[0.9078,0.25916,0.31143,0.10839],"forearm.R":[0.78564,0.15393,-0.59811,-0.03644],"hand.R":[0.82826,-0.12734,-0.47007,0.27714],"dedo3_1.R":[0.99452,0.10453,0.0,0.0],"dedo3_2.R":[0.99452,0.10453,0.0,-0.0],"dedo1_1.R":[0.99452,0.10453,-0.0,0.0],"dedo1_2.R":[0.99452,0.10453,0.0,-0.0],"dedo2_1.R":[0.99452,0.10453,0.0,0.0],"dedo2_2.R":[0.99452,0.10453,0.0,0.0],"polegar_1.R":[0.99452,0.10453,0.0,-0.0],"polegar_2.R":[0.99452,0.10453,0.0,0.0],"thigh.L":[0.56558,0.80633,-0.11184,0.13203],"shin.L":[0.55346,-0.77639,-0.0,-0.3015],"foot.L":[0.98383,-0.02792,0.09901,0.1466],"thigh.R":[0.62526,0.72206,0.24292,-0.16929],"shin.R":[0.59965,-0.79986,0.0,0.0253],"foot.R":[0.97596,0.09645,-0.18987,0.04628],"tail_01":[0.99905,0.04353,-0.00107,0.00204],"tail_02":[0.99937,0.0351,-0.00125,-0.0055],"tail_03":[0.99945,0.03063,-0.00136,-0.01292],"tail_04":[0.9993,0.03223,-0.00108,-0.01903],"tail_05":[0.99896,0.03917,-0.0003,-0.02319],"tail_06":[0.99853,0.04816,0.00027,-0.02484],"tail_07":[0.99964,0.0114,-0.00027,-0.02433],"tail_08":[0.99974,0.01285,-0.00024,-0.01875],"tail_09":[0.99991,0.00826,-8e-05,-0.01025],"tail_11":[0.9999,-0.0086,-0.0001,0.01158],"tail_12":[0.99967,-0.01293,-0.00029,0.02227],"tail_13":[0.99946,-0.01118,-0.00035,0.03088],"tail_14":[0.99934,-0.00417,-0.00015,0.03616],"tail_15":[0.9993,0.00479,0.00018,0.03719],"tail_16":[0.99937,0.01151,0.00039,0.03355],"tail_17":[0.99959,0.01281,0.00033,0.02542],"tail_18":[0.99988,0.00807,9e-05,0.01356],"tail_20":[0.99984,-0.00879,0.00012,-0.01574],"tail_21":[0.99948,-0.01299,0.00037,-0.02961],"tail_22":[0.99912,-0.01109,0.00044,-0.04052],"tail_23":[0.99889,-0.00399,0.00019,-0.04692],"tail_24":[0.99885,0.00497,-0.00023,-0.04776],"tail_25":[0.99902,0.01158,-0.00047,-0.04266],"tail_26":[0.99941,0.01273,-0.00038,-0.03195]},"quadril":[-0.03,0.09881,-0.29831]};   // estudo de pose aprovado como referência em 26/12 (joelho/passo3/poses.json), com os braços acertados para o ombro automático da página; não é uma animação do modelo
   function buildPresets() {
+    if (MODELO === 'v9') PRESETS['Agachado'] = () => { resetPose(); handPreset('L', {}); handPreset('R', {}); for (const [n, q] of Object.entries(AGACHADO.giros)) setDelta(n, new THREE.Quaternion(q[1], q[2], q[3], q[0])); quadrilSet(AGACHADO.quadril); };
     const box = $('presets'); box.innerHTML = '';
     for (const [n, f] of Object.entries(PRESETS)) {
       const b = document.createElement('button'); b.className = 'chip'; b.textContent = n;
@@ -1677,7 +1798,8 @@ ${fila}`;
       qa.set(va[1], va[2], va[3], va[0]); qb.set(vb[1], vb[2], vb[3], vb[0]);
       setDelta(n, qa.clone().slerp(qb, u));
     }
-    for (const n of CTRL) { const pa = (a.pose.__pos || {})[n] || [0, 0], pb_ = (b.pose.__pos || {})[n] || [0, 0]; ctrlSet(n, [pa[0] + (pb_[0] - pa[0]) * u, pa[1] + (pb_[1] - pa[1]) * u]); }
+    for (const n of CTRL) { const pa = (a.pose.__pos || {})[n] || [0, 0], pb_ = (b.pose.__pos || {})[n] || [0, 0], w = MODELO === 'v9' && n === 'controle_olhar' ? (u < 1 ? 0 : 1) : u; ctrlSet(n, [pa[0] + (pb_[0] - pa[0]) * w, pa[1] + (pb_[1] - pa[1]) * w]); }
+    { const ha = a.pose.__quadril || [0, 0, 0], hb = b.pose.__quadril || [0, 0, 0]; quadrilSet(ha.map((v, i) => v + (hb[i] - v) * u)); }
     afterPose();
   }
   function updatePlay() { $('play').textContent = playing ? '❚❚ Pausar' : '▶ Tocar'; $('play').setAttribute('aria-label', playing ? 'Pausar' : 'Tocar'); }
@@ -1948,6 +2070,131 @@ ${fila}`;
     const b = botoes.find((x) => x.tecla === k); if (b) usarBotao(b);
   });
 
+  // ---------- v9: contorno de desenho e troca de cor (aprovado em 30/12; contas de v9-novo/src/estilo, dados de exportar_estilo.py).
+  // São camadas por cima do modelo, feitas no primeiro uso: com os botões desligados, o Kumo é o de sempre.
+  const ESTILO = { contorno: false, cor: 'verde', desce: false, t: -1, dados: null, pedido: null };
+  const PALETAS = { cibernetico: [[0, .1, .32], [0, .62, .95], [.35, .95, 1], [.78, .95, 1]], vulcanico: [[.42, .03, .02], [.95, .22, .04], [1, .72, .1], [1, .84, .52]],
+    fantasma: [[.16, .03, .32], [.55, .12, .85], [1, .28, .78], [.93, .8, 1]], cristal: [[.22, .42, .66], [.58, .84, 1], [.95, .98, 1], [1, 1, 1]] };      // escuro, médio, manchas, barriga (linear)
+  const CS_U = { csP: { value: 0 }, csAt: { value: 0 }, csAg: { value: 0 }, csDark: { value: new THREE.Vector3() }, csMid: { value: new THREE.Vector3() }, csAccent: { value: new THREE.Vector3() }, csBelly: { value: new THREE.Vector3() } };
+  const CS_VERT = 'attribute vec4 csA; attribute float csOlho; varying vec4 vCs; varying float vOlho;\n';
+  const CS_FRAG = `uniform float csP, csAt, csAg, csModoOlho; uniform vec3 csDark, csMid, csAccent, csBelly; varying vec4 vCs; varying float vOlho;
+vec3 csBrilho = vec3(0.0);
+float csMr(float v, float a, float b) { return clamp((v - a) / (b - a), 0.0, 1.0); }
+float csSm(float v, float a, float b) { float t = csMr(v, a, b); return t * t * (3.0 - 2.0 * t); }
+vec3 csHsv(vec3 c) { float mx = max(c.r, max(c.g, c.b)), mn = min(c.r, min(c.g, c.b)), d = mx - mn, h = 0.0;
+  if (d > 0.0) { h = mx == c.r ? (c.g - c.b) / d : mx == c.g ? 2.0 + (c.b - c.r) / d : 4.0 + (c.r - c.g) / d; h = fract(h / 6.0); }
+  return vec3(h, mx > 0.0 ? d / mx : 0.0, mx); }
+vec3 csTroca(vec3 base) {
+  vec3 hsv = csHsv(base); float H = hsv.x, S = hsv.y, V = hsv.z, cab = step(0.5, vOlho);
+  float belly = csMr(H, .17, .14) * csMr(V, .45, .65) * (1.0 - cab);
+  vec3 target = mix(mix(csDark, csMid, csMr(V, .15, .65)), csAccent, csSm(H, .29, .25)); target = mix(target, csBelly, belly);
+  float eye = cab * csMr(H, .19, .16) * csMr(S, .30, .45) * csMr(V, .04, .09) * csModoOlho;
+  target = mix(target, mix(csMid, csAccent, csMr(V, .5, 1.0) * .6), eye);
+  const float W = .18, FM = .9; float front = csP * (W + 1.0);
+  float df = vCs.z + (vCs.w - .5) * .5 * W, dv = vCs.x + (vCs.y - .5) * .08, d = dv * (1.0 - FM) + df * FM;
+  float local = csSm(front - d, 0.0, W * (1.0 - FM * .7)), bell = local * (1.0 - local) * 4.0;
+  float skin = csMr(H, .13, .16) * csMr(H, .58, .52) * (1.0 - belly);
+  skin *= 1.0 - cab * csMr(H, .19, .16); skin = max(skin, eye);
+  vec3 cor = mix(base, target, local * skin); cor = mix(cor, vec3(.62, .30, 1.0), bell * .45 * skin);
+  vec3 energia = vec3(.15, 1.0, 1.0); float x = (front - dv) / (W * .18), faixa = exp(-x * x) * csMr(csP, 0.0, .03) * skin;
+  csBrilho = energia * faixa * .8 + mix(energia, target, .45) * bell * .9 * skin;
+  csBrilho += energia * csMr(vCs.z, .12, 0.0) * step(.72, vCs.w) * csAt * .9;
+  csBrilho += csAccent * step(.93, vCs.w) * local * csAg;
+  return cor; }
+`;
+  function csPerto(tab, passo) {            // vizinho mais próximo, com os pontos separados em caixas de 1 cm
+    const g = new Map(), k = (x, y, z) => x + ',' + y + ',' + z, n = tab.length / passo;
+    for (let i = 0; i < n; i++) { const c = k(Math.floor(tab[i * passo] * 100), Math.floor(tab[i * passo + 1] * 100), Math.floor(tab[i * passo + 2] * 100)); if (!g.has(c)) g.set(c, []); g.get(c).push(i); }
+    return (x, y, z) => { let m = 1e9, q = 0;
+      for (let a = -1; a < 2; a++) for (let b = -1; b < 2; b++) for (let c = -1; c < 2; c++) for (const i of g.get(k(Math.floor(x * 100) + a, Math.floor(y * 100) + b, Math.floor(z * 100) + c)) || []) {
+        const d = (tab[i * passo] - x) ** 2 + (tab[i * passo + 1] - y) ** 2 + (tab[i * passo + 2] - z) ** 2; if (d < m) { m = d; q = i; } }
+      return [q * passo, Math.sqrt(m)]; };
+  }
+  function csCamada(o, geo, mat) {          // malha irmã, no mesmo esqueleto e com as mesmas formas; não entra em `meshes` nem responde a toque
+    const c = new THREE.SkinnedMesh(geo, mat); c.bind(o.skeleton, o.bindMatrix); c.position.copy(o.position); c.quaternion.copy(o.quaternion); c.scale.copy(o.scale);
+    if (o.morphTargetInfluences) { c.morphTargetInfluences = o.morphTargetInfluences; c.morphTargetDictionary = o.morphTargetDictionary; }
+    c.frustumCulled = false; c.renderOrder = o.renderOrder; c.visible = false; c.raycast = () => {}; o.parent.add(c); return c;
+  }
+  function csContornoDe(o, V, pertoV, peso) {   // peso: o mesmo em toda a peça (língua), sem procurar na tabela da pele
+    const geo = o.geometry.clone(), P = geo.attributes.position, idx = geo.index, soma = new Map(), chave = (i) => Math.round(P.getX(i) * 1e4) + ',' + Math.round(P.getY(i) * 1e4) + ',' + Math.round(P.getZ(i) * 1e4);
+    const a = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()], n = new THREE.Vector3(), e1 = new THREE.Vector3(), e2 = new THREE.Vector3(), total = idx ? idx.count : P.count;
+    for (let t = 0; t < total; t += 3) {      // normal de cada ponto: média das faces em volta, pesada pelo ângulo (como o Solidify)
+      const I = [0, 1, 2].map((j) => idx ? idx.getX(t + j) : t + j); I.forEach((i, j) => a[j].fromBufferAttribute(P, i));
+      n.crossVectors(e1.subVectors(a[1], a[0]), e2.subVectors(a[2], a[0])).normalize();
+      I.forEach((i, j) => { const w = e1.subVectors(a[(j + 1) % 3], a[j]).angleTo(e2.subVectors(a[(j + 2) % 3], a[j])), c = chave(i); if (!soma.has(c)) soma.set(c, new THREE.Vector3()); soma.get(c).addScaledVector(n, w || 0); });
+    }
+    const N = new Float32Array(P.count * 3), E = new Float32Array(P.count);
+    for (let i = 0; i < P.count; i++) { const v = soma.get(chave(i)); if (v) v.clone().normalize().toArray(N, i * 3); E[i] = peso || V[pertoV(P.getX(i), P.getY(i), P.getZ(i))[0] + 5]; }
+    geo.setAttribute('csN', new THREE.BufferAttribute(N, 3)); geo.setAttribute('csE', new THREE.BufferAttribute(E, 1));
+    const mat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0x5b3a2e).convertSRGBToLinear(), side: THREE.BackSide });
+    mat.onBeforeCompile = (sh) => { sh.vertexShader = 'attribute vec3 csN; attribute float csE;\n' + sh.vertexShader.replace('#include <morphtarget_vertex>', '#include <morphtarget_vertex>\n  transformed += csN * csE * 0.007;'); };
+    mat.customProgramCacheKey = () => 'csContorno';
+    return csCamada(o, geo, mat);
+  }
+  function csCorDe(o, D, pertoV, pertoT) {
+    const geo = o.geometry.toNonIndexed(), P = geo.attributes.position, A = new Float32Array(P.count * 4), olho = new Float32Array(P.count), iris = o.userData.nome === 'Kumo_Iris';
+    let longe = 0;
+    for (let i = 0; i < P.count; i += 3) {
+      let tri = null;
+      if (!iris) { const q = [0, 0, 0]; for (let j = 0; j < 3; j++) { q[0] += P.getX(i + j) / 3; q[1] += P.getY(i + j) / 3; q[2] += P.getZ(i + j) / 3; } const [k, d] = pertoT(q[0], q[1], q[2]); tri = k; longe = Math.max(longe, d); }
+      for (let j = 0; j < 3; j++) {
+        if (iris) { A.set([D.iris, .5, D.iris, 0], (i + j) * 4); olho[i + j] = 1; continue; }
+        const [k, d] = pertoV(P.getX(i + j), P.getY(i + j), P.getZ(i + j)); longe = Math.max(longe, d);
+        A.set([D.v[k + 3], D.v[k + 4], D.t[tri + 3], D.t[tri + 4]], (i + j) * 4); olho[i + j] = D.t[tri + 5];
+      }
+    }
+    ESTILO.longe = Math.max(ESTILO.longe || 0, longe);
+    geo.setAttribute('csA', new THREE.BufferAttribute(A, 4)); geo.setAttribute('csOlho', new THREE.BufferAttribute(olho, 1));
+    const mat = o.userData.matOrig.clone(), modo = { value: iris ? 1 : 0 };
+    mat.onBeforeCompile = (sh) => {
+      Object.assign(sh.uniforms, CS_U, { csModoOlho: modo });
+      sh.vertexShader = CS_VERT + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n  vCs = csA; vOlho = csOlho;');
+      sh.fragmentShader = sh.fragmentShader.replace('void main() {', CS_FRAG + 'void main() {')
+        .replace('#include <map_fragment>', '#include <map_fragment>\n  diffuseColor.rgb = csTroca(diffuseColor.rgb);')
+        .replace('#include <output_fragment>', 'outgoingLight += csBrilho * 1.4;\n  #include <output_fragment>');
+    };
+    mat.customProgramCacheKey = () => 'csCor';
+    return csCamada(o, geo, mat);
+  }
+  async function csPreparar() {
+    if (!ESTILO.dados) { if (!ESTILO.pedido) ESTILO.pedido = fetch('estilo_v9.json').then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+      try { ESTILO.dados = await ESTILO.pedido; } catch (e) { ESTILO.pedido = null; $('csAviso').hidden = false; return false; } }
+    if (MODELO !== 'v9') return false;
+    const D = ESTILO.dados, novas = meshes.filter((o) => o.isSkinnedMesh && /^Kumo(_Iris)?$/.test(o.userData.nome || '') && !o.userData.csCor);
+    if (!novas.length) return true;
+    const pertoV = csPerto(D.v, 6), pertoT = csPerto(D.t, 6);
+    for (const o of novas) { o.userData.csCor = csCorDe(o, D, pertoV, pertoT); if (o.userData.nome === 'Kumo') o.userData.csLinha = csContornoDe(o, D.v, pertoV); }
+    for (const o of meshes) if (o.isSkinnedMesh && o.userData.nome === 'Kumo_Lingua' && !o.userData.csLinha) o.userData.csLinha = csContornoDe(o, D.v, pertoV, 0.6);   // a língua tem contorno, mas não troca de cor
+    return true;
+  }
+  function csQuadro(dt) {
+    if (MODELO !== 'v9') return;
+    const E = ESTILO, liso = (x) => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); };
+    if (E.t >= 0) {                                             // a onda leva 2,5 s: olhos acendem, a cor desce e sobram faíscas
+      E.t += dt; const f = E.t * 24, p = liso((f - 8) / 38);
+      CS_U.csP.value = E.desce ? 1 - p : p;
+      CS_U.csAt.value = E.desce ? 0 : Math.max(0, Math.min(1, f / 8)) * (p < .3 ? 1 : Math.max(0, 1 - (p - .3) * 5));
+      CS_U.csAg.value = !E.desce && f >= 44 ? Math.max(0, 1 - Math.abs(f - 50) / 6) : 0;
+      if (f >= 60) { E.t = -1; if (E.desce) { E.desce = false; E.cor = 'verde'; } }
+    }
+    const material = $('modo').value === 'material', colorido = E.cor !== 'verde' || E.t >= 0;
+    for (const o of meshes) {
+      const c = o.userData.csCor, l = o.userData.csLinha;
+      if (c) { const usa = colorido && material; c.visible = usa && o.visible; o.userData.matOrig.visible = !usa; }
+      if (l) l.visible = E.contorno && material && o.visible;
+    }
+  }
+  async function csEscolher(cor) {
+    for (const b of $('csCores').children) b.setAttribute('aria-pressed', String(b.dataset.cor === cor));
+    const E = ESTILO;
+    if (cor === 'verde') { if (E.cor !== 'verde' && !E.desce) { E.desce = true; E.t = 0; } return; }
+    if (!(await csPreparar())) return;
+    PALETAS[cor].forEach((c, i) => CS_U[['csDark', 'csMid', 'csAccent', 'csBelly'][i]].value.set(...c));
+    E.cor = cor; E.desce = false; E.t = 0; CS_U.csP.value = 0;
+  }
+  $('csCores').onclick = (e) => { const b = e.target.closest('button[data-cor]'); if (b) csEscolher(b.dataset.cor); };
+  $('csContorno').onclick = async () => { const liga = !ESTILO.contorno; $('csContorno').setAttribute('aria-pressed', String(liga)); ESTILO.contorno = liga && await csPreparar(); };
+
   // ---------- laço
   let last = performance.now();
   function frame(now) {
@@ -1958,14 +2205,18 @@ ${fila}`;
       evalAt(time); updateTime();
     }
     if (tocandoArquivo && mixer) { mixer.update(dt); updateMorphs(); }
+    olharV9(dt);
     if (window.__v9tick) window.__v9tick(dt);
-    orbit.update(); updateDots(); renderer.render(scene, camera);
+    const giroCabeca = cabecaPoe();
+    if (bones.head) { bones.head.updateWorldMatrix(true, false); OLHAR9.headM = bones.head.matrixWorld.clone(); }
+    csQuadro(dt);
+    orbit.update(); updateDots(); renderer.render(scene, camera); cabecaTira(giroCabeca);
     requestAnimationFrame(frame);
   }
   resize(); requestAnimationFrame(frame);
   window.__camera = camera;
   window.__kumo = { modelo: () => MODELO, escolherModelo, meshes: () => meshes, scene, orbit, canvas, camera: () => camera, raizV8: () => raizV8, abrirAba, el, OLHOS, olhoRest, restPos, CORRETIVOS, corretivos, aplicaCauda, tocarArquivo, pararArquivo, mixer: () => mixer, clipes: () => clipes, ctrlSet, olharOlhos, bones, rest, select, PRESETS, afterPose, pose: () => pose(), keys, dots: () => dots, mirrorAll, setAxis, histGo, applyPoseExt: (p) => applyPose(p),
-    morphs: () => { const o = {}; for (const [ob, ms] of Object.entries(morphAlvos)) for (const [k, i] of Object.entries(ms[0].morphTargetDictionary)) o[ob + '|' + k] = ms[0].morphTargetInfluences[i]; return o; } };   // usado pelos testes
+    estilo: () => ESTILO, csU: CS_U, csQuadro, olhar9: () => OLHAR9, olharV9, cabecaPoe, cabecaTira, morphs: () => { const o = {}; for (const [ob, ms] of Object.entries(morphAlvos)) for (const [k, i] of Object.entries(ms[0].morphTargetDictionary)) o[ob + '|' + k] = ms[0].morphTargetInfluences[i]; return o; } };   // usado pelos testes
 })();
 </script>
 

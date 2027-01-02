@@ -1,0 +1,170 @@
+{
+ "Chega": {
+  "E": {
+   "perto": [
+    53,
+    8,
+    14,
+    59
+   ],
+   "contato": [
+    0.03,
+    0.53,
+    0.41,
+    0.0,
+    0.0
+   ],
+   "cm2": 38.6,
+   "encostada_mm": 0.0,
+   "braco_entra_mm": 0.0,
+   "entra_mm": 3.2,
+   "punho": 52,
+   "giro_mao": [
+    10,
+    12,
+    -10
+   ],
+   "passa_do_limite": 0,
+   "falta_mm": 0.0
+  },
+  "D": {
+   "perto": [
+    90,
+    47,
+    19,
+    15
+   ],
+   "contato": [
+    0.0,
+    0.0,
+    0.26,
+    0.3,
+    0.0
+   ],
+   "cm2": 18.4,
+   "encostada_mm": 0.9,
+   "braco_entra_mm": 5.0,
+   "entra_mm": 2.3,
+   "punho": 23,
+   "giro_mao": [
+    3,
+    -8,
+    40
+   ],
+   "passa_do_limite": 0.4,
+   "falta_mm": 0.0
+  }
+ },
+ "Fica": {
+  "E": {
+   "perto": [
+    59,
+    11,
+    14,
+    65
+   ],
+   "contato": [
+    0.03,
+    0.48,
+    0.41,
+    0.0,
+    0.0
+   ],
+   "cm2": 36.0,
+   "encostada_mm": 0.1,
+   "braco_entra_mm": 0.0,
+   "entra_mm": 2.7,
+   "punho": 53,
+   "giro_mao": [
+    8,
+    10,
+    -13
+   ],
+   "passa_do_limite": 0,
+   "falta_mm": 0.4
+  },
+  "D": {
+   "perto": [
+    86,
+    48,
+    16,
+    14
+   ],
+   "contato": [
+    0.0,
+    0.0,
+    0.36,
+    0.32,
+    0.0
+   ],
+   "cm2": 22.7,
+   "encostada_mm": 0.1,
+   "braco_entra_mm": 3.5,
+   "entra_mm": 2.1,
+   "punho": 19,
+   "giro_mao": [
+    -6,
+    -5,
+    52
+   ],
+   "passa_do_limite": 11.5,
+   "falta_mm": 0.0
+  }
+ },
+ "Empurra": {
+  "E": {
+   "perto": [
+    73,
+    11,
+    11,
+    71
+   ],
+   "contato": [
+    0.02,
+    0.46,
+    0.55,
+    0.0,
+    0.0
+   ],
+   "cm2": 37.5,
+   "encostada_mm": 0.3,
+   "braco_entra_mm": 0.0,
+   "entra_mm": 4.1,
+   "punho": 57,
+   "giro_mao": [
+    6,
+    6,
+    -19
+   ],
+   "passa_do_limite": 0,
+   "falta_mm": 0.0
+  },
+  "D": {
+   "perto": [
+    94,
+    61,
+    31,
+    24
+   ],
+   "contato": [
+    0.0,
+    0.0,
+    0.01,
+    0.05,
+    0.0
+   ],
+   "cm2": 1.7,
+   "encostada_mm": 7.5,
+   "braco_entra_mm": 4.9,
+   "entra_mm": -3.5,
+   "punho": 19,
+   "giro_mao": [
+    -14,
+    -3,
+    48
+   ],
+   "passa_do_limite": 8.4,
+   "falta_mm": 0.0
+  }
+ }
+}

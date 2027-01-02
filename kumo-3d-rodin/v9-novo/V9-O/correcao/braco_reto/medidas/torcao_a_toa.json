@@ -1,0 +1,446 @@
+{
+ "Apontar": {
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     13,
+     30
+    ]
+   ],
+   "percorrido (graus)": 78,
+   "necessário (graus)": 67,
+   "à toa (graus)": 11,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 3
+  }
+ },
+ "Cair": {
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     24
+    ]
+   ],
+   "percorrido (graus)": 31,
+   "necessário (graus)": 0,
+   "à toa (graus)": 31,
+   "inversões acima de 10 graus": 1,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "Caminhar": {
+  "esquerdo": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     24
+    ]
+   ],
+   "percorrido (graus)": 41,
+   "necessário (graus)": 0,
+   "à toa (graus)": 41,
+   "inversões acima de 10 graus": 1,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "Comemorar": {
+  "esquerdo": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     14,
+     21
+    ],
+    [
+     36,
+     36
+    ]
+   ],
+   "percorrido (graus)": 48,
+   "necessário (graus)": 40,
+   "à toa (graus)": 9,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 1
+  },
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     14,
+     20
+    ],
+    [
+     36,
+     36
+    ]
+   ],
+   "percorrido (graus)": 86,
+   "necessário (graus)": 85,
+   "à toa (graus)": 1,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 2
+  }
+ },
+ "Correr": {
+  "esquerdo": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "percorrido (graus)": 84,
+   "necessário (graus)": 0,
+   "à toa (graus)": 84,
+   "inversões acima de 10 graus": 1,
+   "quadros no teto de 15 graus": 0
+  },
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "percorrido (graus)": 41,
+   "necessário (graus)": 0,
+   "à toa (graus)": 41,
+   "inversões acima de 10 graus": 1,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "KQ_Mexer": {
+  "esquerdo": {
+   "paradas (quadros)": [
+    [
+     0,
+     7
+    ],
+    [
+     41,
+     48
+    ]
+   ],
+   "percorrido (graus)": 35,
+   "necessário (graus)": 0,
+   "à toa (graus)": 35,
+   "inversões acima de 10 graus": 1,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "KQ_Trotar": {
+  "esquerdo": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     17,
+     21
+    ]
+   ],
+   "percorrido (graus)": 45,
+   "necessário (graus)": 44,
+   "à toa (graus)": 1,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 0
+  },
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     17,
+     21
+    ]
+   ],
+   "percorrido (graus)": 35,
+   "necessário (graus)": 34,
+   "à toa (graus)": 1,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "O_Acenar": {
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     48,
+     48
+    ]
+   ],
+   "percorrido (graus)": 93,
+   "necessário (graus)": 0,
+   "à toa (graus)": 93,
+   "inversões acima de 10 graus": 1,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "O_Agachar": {
+  "esquerdo": {
+   "paradas (quadros)": [
+    [
+     0,
+     7
+    ],
+    [
+     14,
+     36
+    ],
+    [
+     48,
+     48
+    ]
+   ],
+   "percorrido (graus)": 187,
+   "necessário (graus)": 173,
+   "à toa (graus)": 14,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 11
+  },
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     7
+    ],
+    [
+     15,
+     34
+    ],
+    [
+     48,
+     48
+    ]
+   ],
+   "percorrido (graus)": 198,
+   "necessário (graus)": 170,
+   "à toa (graus)": 29,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 12
+  }
+ },
+ "O_Andar": {
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     24
+    ]
+   ],
+   "percorrido (graus)": 33,
+   "necessário (graus)": 0,
+   "à toa (graus)": 33,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "O_Apontar": {
+  "esquerdo": {
+   "paradas (quadros)": [
+    [
+     0,
+     7
+    ],
+    [
+     21,
+     36
+    ]
+   ],
+   "percorrido (graus)": 91,
+   "necessário (graus)": 89,
+   "à toa (graus)": 1,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 3
+  },
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     14,
+     36
+    ]
+   ],
+   "percorrido (graus)": 36,
+   "necessário (graus)": 36,
+   "à toa (graus)": 1,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "O_Correr": {
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "percorrido (graus)": 63,
+   "necessário (graus)": 0,
+   "à toa (graus)": 63,
+   "inversões acima de 10 graus": 1,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "O_Duvida": {
+  "esquerdo": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     18,
+     24
+    ],
+    [
+     27,
+     35
+    ],
+    [
+     48,
+     48
+    ]
+   ],
+   "percorrido (graus)": 40,
+   "necessário (graus)": 37,
+   "à toa (graus)": 3,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "O_Mostrar": {
+  "esquerdo": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     15,
+     44
+    ]
+   ],
+   "percorrido (graus)": 31,
+   "necessário (graus)": 31,
+   "à toa (graus)": 0,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 0
+  },
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     3
+    ],
+    [
+     21,
+     44
+    ]
+   ],
+   "percorrido (graus)": 91,
+   "necessário (graus)": 90,
+   "à toa (graus)": 1,
+   "inversões acima de 10 graus": 0,
+   "quadros no teto de 15 graus": 0
+  }
+ },
+ "Pular": {
+  "esquerdo": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     36
+    ]
+   ],
+   "percorrido (graus)": 159,
+   "necessário (graus)": 0,
+   "à toa (graus)": 159,
+   "inversões acima de 10 graus": 1,
+   "quadros no teto de 15 graus": 1
+  },
+  "direito": {
+   "paradas (quadros)": [
+    [
+     0,
+     0
+    ],
+    [
+     33,
+     36
+    ]
+   ],
+   "percorrido (graus)": 76,
+   "necessário (graus)": 1,
+   "à toa (graus)": 76,
+   "inversões acima de 10 graus": 1,
+   "quadros no teto de 15 graus": 1
+  }
+ }
+}

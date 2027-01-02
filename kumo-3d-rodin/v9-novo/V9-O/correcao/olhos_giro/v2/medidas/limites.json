@@ -1,0 +1,22 @@
+{
+ "L": {
+  "direita": 12.1,
+  "direita e cima": 14.2,
+  "cima": 25.9,
+  "esquerda e cima": 44.0,
+  "esquerda": 44.0,
+  "esquerda e baixo": 44.0,
+  "baixo": 26.8,
+  "direita e baixo": 15.2
+ },
+ "R": {
+  "direita": 44.0,
+  "direita e cima": 44.0,
+  "cima": 27.7,
+  "esquerda e cima": 17.3,
+  "esquerda": 15.2,
+  "esquerda e baixo": 19.3,
+  "baixo": 31.1,
+  "direita e baixo": 44.0
+ }
+}

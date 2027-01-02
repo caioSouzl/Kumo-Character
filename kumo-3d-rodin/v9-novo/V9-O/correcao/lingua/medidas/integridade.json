@@ -1,0 +1,35 @@
+{
+ "itens comparados": 21763,
+ "diferenças": [
+  "malha Kumo_Lingua",
+  "material brilho_L",
+  "material brilho_R",
+  "material iris_L",
+  "material iris_R",
+  "material model",
+  "objeto Kumo_Lingua",
+  "objeto Kumo_Rig",
+  "ossos Kumo_Rig",
+  "pesos Kumo_Lingua",
+  "restrições",
+  "uv Kumo_Lingua"
+ ],
+ "detalhe do que não é da língua (sem os números internos do Blender)": {
+  "M model.users": [
+   "1",
+   "2"
+  ],
+  "PB MCH_cabeca_rel.rotation_euler": [
+   "[0.0, 0.0, 0.0]",
+   "[0.0, -0.0, 0.0]"
+  ],
+  "PB MCH_peito_rel.rotation_euler": [
+   "[0.0, 0.0, 0.0]",
+   "[0.0, -0.0, 0.0]"
+  ],
+  "S.objects#": [
+   4,
+   5
+  ]
+ }
+}

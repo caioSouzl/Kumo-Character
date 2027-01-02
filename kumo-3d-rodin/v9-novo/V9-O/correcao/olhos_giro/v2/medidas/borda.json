@@ -1,0 +1,26 @@
+{
+ "L": {
+  "pontos do globo ajustados": 209,
+  "globo: quanto desce no pior ponto (mm)": 9.1,
+  "pele em volta: pontos ajustados": 42,
+  "pele em volta: quanto sobe no pior ponto (mm)": 9.1,
+  "até onde vai o ajuste, fora do olho (mm)": 16.7
+ },
+ "R": {
+  "pontos do globo ajustados": 214,
+  "globo: quanto desce no pior ponto (mm)": 7.7,
+  "pele em volta: pontos ajustados": 24,
+  "pele em volta: quanto sobe no pior ponto (mm)": 7.0,
+  "até onde vai o ajuste, fora do olho (mm)": 5.0
+ },
+ "faces viradas pelo ajuste": 5,
+ "pontos a mais na malha": 632,
+ "faces novas": 1005,
+ "faces da linha da pálpebra": 16,
+ "quadradinho na textura [x, y, lado]": [
+  66,
+  24,
+  16
+ ],
+ "distância até a parte usada mais perto (pixels)": 24
+}

@@ -1,0 +1,1384 @@
+{
+ "trocas": 67,
+ "cortes por troca": 2,
+ "amostras": 6968,
+ "mistura (s)": 0.25,
+ "maior diferença de movimento dos ossos": 0.0,
+ "tudo": {
+  "esticadas": [
+   166318.0,
+   48830.0
+  ],
+  "dobras": [
+   184390.0,
+   86264.0
+  ],
+  "pior esticamento (vezes)": [
+   10.79,
+   5.46
+  ],
+  "amostras em que a cópia estica mais": 0,
+  "amostras em que a cópia dobra mais": 170,
+  "de": 6968
+ },
+ "só durante a mistura": {
+  "esticadas": [
+   41374.0,
+   8926.0
+  ],
+  "dobras": [
+   48362.0,
+   21984.0
+  ],
+  "pior esticamento (vezes)": [
+   10.45,
+   5.46
+  ],
+  "amostras em que a cópia estica mais": 0,
+  "amostras em que a cópia dobra mais": 41,
+  "de": 2010
+ },
+ "por troca, durante a mistura [e1e7, nova]": {
+  "Acenar > Parado @50": {
+   "esticadas": [
+    279,
+    88
+   ],
+   "dobras": [
+    392,
+    161
+   ]
+  },
+  "Acenar > Parado @100": {
+   "esticadas": [
+    279,
+    88
+   ],
+   "dobras": [
+    392,
+    161
+   ]
+  },
+  "Apontar > Parado @50": {
+   "esticadas": [
+    385,
+    85
+   ],
+   "dobras": [
+    411,
+    180
+   ]
+  },
+  "Apontar > Parado @100": {
+   "esticadas": [
+    385,
+    85
+   ],
+   "dobras": [
+    411,
+    180
+   ]
+  },
+  "Cair > Parado @50": {
+   "esticadas": [
+    425,
+    202
+   ],
+   "dobras": [
+    355,
+    216
+   ]
+  },
+  "Cair > Parado @100": {
+   "esticadas": [
+    465,
+    270
+   ],
+   "dobras": [
+    413,
+    268
+   ]
+  },
+  "Caminhar > Parado @50": {
+   "esticadas": [
+    256,
+    33
+   ],
+   "dobras": [
+    346,
+    126
+   ]
+  },
+  "Caminhar > Parado @100": {
+   "esticadas": [
+    241,
+    18
+   ],
+   "dobras": [
+    352,
+    119
+   ]
+  },
+  "Comemorar > Parado @50": {
+   "esticadas": [
+    463,
+    260
+   ],
+   "dobras": [
+    391,
+    258
+   ]
+  },
+  "Comemorar > Parado @100": {
+   "esticadas": [
+    262,
+    18
+   ],
+   "dobras": [
+    360,
+    125
+   ]
+  },
+  "Correr > Parado @50": {
+   "esticadas": [
+    294,
+    57
+   ],
+   "dobras": [
+    345,
+    145
+   ]
+  },
+  "Correr > Parado @100": {
+   "esticadas": [
+    259,
+    26
+   ],
+   "dobras": [
+    345,
+    124
+   ]
+  },
+  "KQ_Andar > Parado @50": {
+   "esticadas": [
+    234,
+    7
+   ],
+   "dobras": [
+    346,
+    99
+   ]
+  },
+  "KQ_Andar > Parado @100": {
+   "esticadas": [
+    285,
+    24
+   ],
+   "dobras": [
+    350,
+    137
+   ]
+  },
+  "KQ_Conversar > Parado @50": {
+   "esticadas": [
+    282,
+    21
+   ],
+   "dobras": [
+    329,
+    151
+   ]
+  },
+  "KQ_Conversar > Parado @100": {
+   "esticadas": [
+    284,
+    30
+   ],
+   "dobras": [
+    323,
+    158
+   ]
+  },
+  "KQ_Dancar > Parado @50": {
+   "esticadas": [
+    240,
+    18
+   ],
+   "dobras": [
+    364,
+    130
+   ]
+  },
+  "KQ_Dancar > Parado @100": {
+   "esticadas": [
+    297,
+    25
+   ],
+   "dobras": [
+    320,
+    119
+   ]
+  },
+  "KQ_Levantar > Parado @50": {
+   "esticadas": [
+    278,
+    28
+   ],
+   "dobras": [
+    325,
+    127
+   ]
+  },
+  "KQ_Levantar > Parado @100": {
+   "esticadas": [
+    248,
+    7
+   ],
+   "dobras": [
+    345,
+    118
+   ]
+  },
+  "KQ_Levar_Golpe > Parado @50": {
+   "esticadas": [
+    248,
+    9
+   ],
+   "dobras": [
+    349,
+    122
+   ]
+  },
+  "KQ_Levar_Golpe > Parado @100": {
+   "esticadas": [
+    255,
+    10
+   ],
+   "dobras": [
+    344,
+    119
+   ]
+  },
+  "KQ_Mexer > Parado @50": {
+   "esticadas": [
+    259,
+    25
+   ],
+   "dobras": [
+    403,
+    182
+   ]
+  },
+  "KQ_Mexer > Parado @100": {
+   "esticadas": [
+    255,
+    10
+   ],
+   "dobras": [
+    347,
+    122
+   ]
+  },
+  "KQ_No_Ar > Parado @50": {
+   "esticadas": [
+    362,
+    115
+   ],
+   "dobras": [
+    329,
+    242
+   ]
+  },
+  "KQ_No_Ar > Parado @100": {
+   "esticadas": [
+    372,
+    120
+   ],
+   "dobras": [
+    330,
+    243
+   ]
+  },
+  "KQ_Parado > Parado @50": {
+   "esticadas": [
+    255,
+    7
+   ],
+   "dobras": [
+    345,
+    119
+   ]
+  },
+  "KQ_Parado > Parado @100": {
+   "esticadas": [
+    255,
+    7
+   ],
+   "dobras": [
+    345,
+    119
+   ]
+  },
+  "KQ_Pousar > Parado @50": {
+   "esticadas": [
+    276,
+    38
+   ],
+   "dobras": [
+    348,
+    182
+   ]
+  },
+  "KQ_Pousar > Parado @100": {
+   "esticadas": [
+    251,
+    8
+   ],
+   "dobras": [
+    334,
+    141
+   ]
+  },
+  "KQ_Sentado > Parado @50": {
+   "esticadas": [
+    255,
+    15
+   ],
+   "dobras": [
+    336,
+    109
+   ]
+  },
+  "KQ_Sentado > Parado @100": {
+   "esticadas": [
+    254,
+    14
+   ],
+   "dobras": [
+    335,
+    103
+   ]
+  },
+  "KQ_Sentar > Parado @50": {
+   "esticadas": [
+    260,
+    23
+   ],
+   "dobras": [
+    314,
+    114
+   ]
+  },
+  "KQ_Sentar > Parado @100": {
+   "esticadas": [
+    255,
+    12
+   ],
+   "dobras": [
+    334,
+    95
+   ]
+  },
+  "KQ_Trotar > Parado @50": {
+   "esticadas": [
+    267,
+    52
+   ],
+   "dobras": [
+    337,
+    219
+   ]
+  },
+  "KQ_Trotar > Parado @100": {
+   "esticadas": [
+    293,
+    78
+   ],
+   "dobras": [
+    352,
+    258
+   ]
+  },
+  "O_Acenar > Parado @50": {
+   "esticadas": [
+    340,
+    95
+   ],
+   "dobras": [
+    431,
+    158
+   ]
+  },
+  "O_Acenar > Parado @100": {
+   "esticadas": [
+    346,
+    99
+   ],
+   "dobras": [
+    438,
+    159
+   ]
+  },
+  "O_Agachar > Parado @50": {
+   "esticadas": [
+    535,
+    168
+   ],
+   "dobras": [
+    375,
+    216
+   ]
+  },
+  "O_Agachar > Parado @100": {
+   "esticadas": [
+    257,
+    17
+   ],
+   "dobras": [
+    358,
+    136
+   ]
+  },
+  "O_Andar > Parado @50": {
+   "esticadas": [
+    254,
+    10
+   ],
+   "dobras": [
+    361,
+    101
+   ]
+  },
+  "O_Andar > Parado @100": {
+   "esticadas": [
+    248,
+    15
+   ],
+   "dobras": [
+    357,
+    112
+   ]
+  },
+  "O_Apontar > Parado @50": {
+   "esticadas": [
+    354,
+    81
+   ],
+   "dobras": [
+    405,
+    179
+   ]
+  },
+  "O_Apontar > Parado @100": {
+   "esticadas": [
+    385,
+    120
+   ],
+   "dobras": [
+    419,
+    202
+   ]
+  },
+  "O_Correr > Parado @50": {
+   "esticadas": [
+    235,
+    8
+   ],
+   "dobras": [
+    356,
+    101
+   ]
+  },
+  "O_Correr > Parado @100": {
+   "esticadas": [
+    243,
+    15
+   ],
+   "dobras": [
+    372,
+    159
+   ]
+  },
+  "O_Duvida > Parado @50": {
+   "esticadas": [
+    326,
+    81
+   ],
+   "dobras": [
+    217,
+    66
+   ]
+  },
+  "O_Duvida > Parado @100": {
+   "esticadas": [
+    271,
+    120
+   ],
+   "dobras": [
+    310,
+    181
+   ]
+  },
+  "O_Mostrar > Parado @50": {
+   "esticadas": [
+    311,
+    106
+   ],
+   "dobras": [
+    306,
+    120
+   ]
+  },
+  "O_Mostrar > Parado @100": {
+   "esticadas": [
+    311,
+    106
+   ],
+   "dobras": [
+    306,
+    120
+   ]
+  },
+  "O_Pensando > Parado @50": {
+   "esticadas": [
+    267,
+    20
+   ],
+   "dobras": [
+    286,
+    95
+   ]
+  },
+  "O_Pensando > Parado @100": {
+   "esticadas": [
+    267,
+    20
+   ],
+   "dobras": [
+    286,
+    95
+   ]
+  },
+  "Pular > Parado @50": {
+   "esticadas": [
+    376,
+    128
+   ],
+   "dobras": [
+    348,
+    184
+   ]
+  },
+  "Pular > Parado @100": {
+   "esticadas": [
+    255,
+    8
+   ],
+   "dobras": [
+    344,
+    118
+   ]
+  },
+  "Parado > Acenar @50": {
+   "esticadas": [
+    299,
+    130
+   ],
+   "dobras": [
+    425,
+    190
+   ]
+  },
+  "Parado > Acenar @100": {
+   "esticadas": [
+    300,
+    131
+   ],
+   "dobras": [
+    428,
+    192
+   ]
+  },
+  "Parado > Apontar @50": {
+   "esticadas": [
+    279,
+    18
+   ],
+   "dobras": [
+    353,
+    148
+   ]
+  },
+  "Parado > Apontar @100": {
+   "esticadas": [
+    279,
+    18
+   ],
+   "dobras": [
+    358,
+    141
+   ]
+  },
+  "Parado > Cair @50": {
+   "esticadas": [
+    568,
+    374
+   ],
+   "dobras": [
+    438,
+    347
+   ]
+  },
+  "Parado > Cair @100": {
+   "esticadas": [
+    571,
+    378
+   ],
+   "dobras": [
+    437,
+    350
+   ]
+  },
+  "Parado > Caminhar @50": {
+   "esticadas": [
+    238,
+    13
+   ],
+   "dobras": [
+    349,
+    134
+   ]
+  },
+  "Parado > Caminhar @100": {
+   "esticadas": [
+    237,
+    13
+   ],
+   "dobras": [
+    350,
+    130
+   ]
+  },
+  "Parado > Comemorar @50": {
+   "esticadas": [
+    230,
+    16
+   ],
+   "dobras": [
+    344,
+    137
+   ]
+  },
+  "Parado > Comemorar @100": {
+   "esticadas": [
+    228,
+    15
+   ],
+   "dobras": [
+    343,
+    135
+   ]
+  },
+  "Parado > Correr @50": {
+   "esticadas": [
+    264,
+    43
+   ],
+   "dobras": [
+    354,
+    157
+   ]
+  },
+  "Parado > Correr @100": {
+   "esticadas": [
+    264,
+    43
+   ],
+   "dobras": [
+    354,
+    151
+   ]
+  },
+  "Parado > KQ_Andar @50": {
+   "esticadas": [
+    276,
+    27
+   ],
+   "dobras": [
+    360,
+    119
+   ]
+  },
+  "Parado > KQ_Andar @100": {
+   "esticadas": [
+    276,
+    24
+   ],
+   "dobras": [
+    361,
+    114
+   ]
+  },
+  "Parado > KQ_Conversar @50": {
+   "esticadas": [
+    291,
+    25
+   ],
+   "dobras": [
+    330,
+    119
+   ]
+  },
+  "Parado > KQ_Conversar @100": {
+   "esticadas": [
+    291,
+    23
+   ],
+   "dobras": [
+    329,
+    115
+   ]
+  },
+  "Parado > KQ_Dancar @50": {
+   "esticadas": [
+    268,
+    20
+   ],
+   "dobras": [
+    338,
+    103
+   ]
+  },
+  "Parado > KQ_Dancar @100": {
+   "esticadas": [
+    267,
+    14
+   ],
+   "dobras": [
+    344,
+    99
+   ]
+  },
+  "Parado > KQ_Levantar @50": {
+   "esticadas": [
+    286,
+    32
+   ],
+   "dobras": [
+    311,
+    156
+   ]
+  },
+  "Parado > KQ_Levantar @100": {
+   "esticadas": [
+    285,
+    32
+   ],
+   "dobras": [
+    312,
+    154
+   ]
+  },
+  "Parado > KQ_Levar_Golpe @50": {
+   "esticadas": [
+    233,
+    7
+   ],
+   "dobras": [
+    349,
+    130
+   ]
+  },
+  "Parado > KQ_Levar_Golpe @100": {
+   "esticadas": [
+    233,
+    7
+   ],
+   "dobras": [
+    350,
+    125
+   ]
+  },
+  "Parado > KQ_Mexer @50": {
+   "esticadas": [
+    236,
+    5
+   ],
+   "dobras": [
+    342,
+    103
+   ]
+  },
+  "Parado > KQ_Mexer @100": {
+   "esticadas": [
+    234,
+    4
+   ],
+   "dobras": [
+    343,
+    100
+   ]
+  },
+  "Parado > KQ_No_Ar @50": {
+   "esticadas": [
+    417,
+    157
+   ],
+   "dobras": [
+    331,
+    260
+   ]
+  },
+  "Parado > KQ_No_Ar @100": {
+   "esticadas": [
+    413,
+    154
+   ],
+   "dobras": [
+    330,
+    261
+   ]
+  },
+  "Parado > KQ_Parado @50": {
+   "esticadas": [
+    249,
+    5
+   ],
+   "dobras": [
+    337,
+    126
+   ]
+  },
+  "Parado > KQ_Parado @100": {
+   "esticadas": [
+    249,
+    4
+   ],
+   "dobras": [
+    341,
+    121
+   ]
+  },
+  "Parado > KQ_Pousar @50": {
+   "esticadas": [
+    286,
+    48
+   ],
+   "dobras": [
+    335,
+    292
+   ]
+  },
+  "Parado > KQ_Pousar @100": {
+   "esticadas": [
+    285,
+    45
+   ],
+   "dobras": [
+    333,
+    289
+   ]
+  },
+  "Parado > KQ_Sentado @50": {
+   "esticadas": [
+    253,
+    12
+   ],
+   "dobras": [
+    339,
+    84
+   ]
+  },
+  "Parado > KQ_Sentado @100": {
+   "esticadas": [
+    252,
+    12
+   ],
+   "dobras": [
+    334,
+    82
+   ]
+  },
+  "Parado > KQ_Sentar @50": {
+   "esticadas": [
+    251,
+    15
+   ],
+   "dobras": [
+    331,
+    109
+   ]
+  },
+  "Parado > KQ_Sentar @100": {
+   "esticadas": [
+    251,
+    15
+   ],
+   "dobras": [
+    335,
+    102
+   ]
+  },
+  "Parado > KQ_Trotar @50": {
+   "esticadas": [
+    261,
+    52
+   ],
+   "dobras": [
+    310,
+    232
+   ]
+  },
+  "Parado > KQ_Trotar @100": {
+   "esticadas": [
+    261,
+    49
+   ],
+   "dobras": [
+    314,
+    225
+   ]
+  },
+  "Parado > O_Acenar @50": {
+   "esticadas": [
+    473,
+    164
+   ],
+   "dobras": [
+    488,
+    214
+   ]
+  },
+  "Parado > O_Acenar @100": {
+   "esticadas": [
+    474,
+    165
+   ],
+   "dobras": [
+    489,
+    211
+   ]
+  },
+  "Parado > O_Agachar @50": {
+   "esticadas": [
+    255,
+    4
+   ],
+   "dobras": [
+    338,
+    130
+   ]
+  },
+  "Parado > O_Agachar @100": {
+   "esticadas": [
+    255,
+    4
+   ],
+   "dobras": [
+    342,
+    126
+   ]
+  },
+  "Parado > O_Andar @50": {
+   "esticadas": [
+    244,
+    15
+   ],
+   "dobras": [
+    340,
+    115
+   ]
+  },
+  "Parado > O_Andar @100": {
+   "esticadas": [
+    244,
+    15
+   ],
+   "dobras": [
+    338,
+    112
+   ]
+  },
+  "Parado > O_Apontar @50": {
+   "esticadas": [
+    290,
+    38
+   ],
+   "dobras": [
+    374,
+    166
+   ]
+  },
+  "Parado > O_Apontar @100": {
+   "esticadas": [
+    290,
+    38
+   ],
+   "dobras": [
+    377,
+    164
+   ]
+  },
+  "Parado > O_Correr @50": {
+   "esticadas": [
+    251,
+    15
+   ],
+   "dobras": [
+    291,
+    152
+   ]
+  },
+  "Parado > O_Correr @100": {
+   "esticadas": [
+    251,
+    15
+   ],
+   "dobras": [
+    290,
+    153
+   ]
+  },
+  "Parado > O_Duvida @50": {
+   "esticadas": [
+    388,
+    71
+   ],
+   "dobras": [
+    404,
+    223
+   ]
+  },
+  "Parado > O_Duvida @100": {
+   "esticadas": [
+    387,
+    71
+   ],
+   "dobras": [
+    401,
+    220
+   ]
+  },
+  "Parado > O_Mostrar @50": {
+   "esticadas": [
+    286,
+    38
+   ],
+   "dobras": [
+    362,
+    172
+   ]
+  },
+  "Parado > O_Mostrar @100": {
+   "esticadas": [
+    284,
+    37
+   ],
+   "dobras": [
+    362,
+    169
+   ]
+  },
+  "Parado > O_Pensando @50": {
+   "esticadas": [
+    240,
+    7
+   ],
+   "dobras": [
+    349,
+    131
+   ]
+  },
+  "Parado > O_Pensando @100": {
+   "esticadas": [
+    240,
+    6
+   ],
+   "dobras": [
+    349,
+    127
+   ]
+  },
+  "Parado > Pular @50": {
+   "esticadas": [
+    236,
+    15
+   ],
+   "dobras": [
+    351,
+    82
+   ]
+  },
+  "Parado > Pular @100": {
+   "esticadas": [
+    237,
+    15
+   ],
+   "dobras": [
+    351,
+    80
+   ]
+  },
+  "Caminhar > Correr @50": {
+   "esticadas": [
+    264,
+    49
+   ],
+   "dobras": [
+    330,
+    171
+   ]
+  },
+  "Caminhar > Correr @100": {
+   "esticadas": [
+    266,
+    47
+   ],
+   "dobras": [
+    342,
+    170
+   ]
+  },
+  "Correr > Pular @50": {
+   "esticadas": [
+    286,
+    58
+   ],
+   "dobras": [
+    341,
+    127
+   ]
+  },
+  "Correr > Pular @100": {
+   "esticadas": [
+    247,
+    27
+   ],
+   "dobras": [
+    347,
+    102
+   ]
+  },
+  "Pular > Cair @50": {
+   "esticadas": [
+    643,
+    477
+   ],
+   "dobras": [
+    537,
+    378
+   ]
+  },
+  "Pular > Cair @100": {
+   "esticadas": [
+    552,
+    358
+   ],
+   "dobras": [
+    431,
+    336
+   ]
+  },
+  "O_Andar > O_Acenar @50": {
+   "esticadas": [
+    452,
+    155
+   ],
+   "dobras": [
+    484,
+    204
+   ]
+  },
+  "O_Andar > O_Acenar @100": {
+   "esticadas": [
+    493,
+    177
+   ],
+   "dobras": [
+    494,
+    205
+   ]
+  },
+  "O_Correr > O_Agachar @50": {
+   "esticadas": [
+    220,
+    7
+   ],
+   "dobras": [
+    354,
+    122
+   ]
+  },
+  "O_Correr > O_Agachar @100": {
+   "esticadas": [
+    237,
+    11
+   ],
+   "dobras": [
+    361,
+    161
+   ]
+  },
+  "O_Acenar > O_Apontar @50": {
+   "esticadas": [
+    387,
+    117
+   ],
+   "dobras": [
+    452,
+    208
+   ]
+  },
+  "O_Acenar > O_Apontar @100": {
+   "esticadas": [
+    393,
+    122
+   ],
+   "dobras": [
+    460,
+    212
+   ]
+  },
+  "O_Apontar > O_Pensando @50": {
+   "esticadas": [
+    356,
+    73
+   ],
+   "dobras": [
+    395,
+    204
+   ]
+  },
+  "O_Apontar > O_Pensando @100": {
+   "esticadas": [
+    385,
+    113
+   ],
+   "dobras": [
+    412,
+    225
+   ]
+  },
+  "Comemorar > O_Acenar @50": {
+   "esticadas": [
+    738,
+    464
+   ],
+   "dobras": [
+    704,
+    383
+   ]
+  },
+  "Comemorar > O_Acenar @100": {
+   "esticadas": [
+    480,
+    159
+   ],
+   "dobras": [
+    489,
+    215
+   ]
+  },
+  "KQ_Parado > KQ_Andar @50": {
+   "esticadas": [
+    260,
+    19
+   ],
+   "dobras": [
+    355,
+    133
+   ]
+  },
+  "KQ_Parado > KQ_Andar @100": {
+   "esticadas": [
+    259,
+    19
+   ],
+   "dobras": [
+    355,
+    133
+   ]
+  },
+  "KQ_Andar > KQ_Trotar @50": {
+   "esticadas": [
+    262,
+    61
+   ],
+   "dobras": [
+    324,
+    235
+   ]
+  },
+  "KQ_Andar > KQ_Trotar @100": {
+   "esticadas": [
+    300,
+    66
+   ],
+   "dobras": [
+    311,
+    250
+   ]
+  },
+  "KQ_No_Ar > KQ_Pousar @50": {
+   "esticadas": [
+    481,
+    182
+   ],
+   "dobras": [
+    397,
+    329
+   ]
+  },
+  "KQ_No_Ar > KQ_Pousar @100": {
+   "esticadas": [
+    499,
+    185
+   ],
+   "dobras": [
+    403,
+    338
+   ]
+  },
+  "KQ_Sentar > KQ_Sentado @50": {
+   "esticadas": [
+    275,
+    26
+   ],
+   "dobras": [
+    283,
+    105
+   ]
+  },
+  "KQ_Sentar > KQ_Sentado @100": {
+   "esticadas": [
+    255,
+    15
+   ],
+   "dobras": [
+    283,
+    83
+   ]
+  },
+  "KQ_Sentado > KQ_Levantar @50": {
+   "esticadas": [
+    304,
+    40
+   ],
+   "dobras": [
+    293,
+    141
+   ]
+  },
+  "KQ_Sentado > KQ_Levantar @100": {
+   "esticadas": [
+    300,
+    36
+   ],
+   "dobras": [
+    285,
+    142
+   ]
+  }
+ },
+ "trocas em que a cópia fica pior": {}
+}

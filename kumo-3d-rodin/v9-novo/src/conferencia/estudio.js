@@ -1,0 +1,16 @@
+// Abre a Central no v9, no computador e num celular simulado, toca as animações e lista erros. Só leitura.
+// node src/conferencia/estudio.js <pasta do three@0.147.0> <animacoes.json> <saida.json>
+const { chromium, devices } = require('playwright'), fs = require('fs'), http = require('http'), path = require('path'); const [, , TRES, LISTA, SAI] = process.argv, R = path.resolve(__dirname, '../../..'), A = JSON.parse(fs.readFileSync(LISTA));
+const TIPO = { '.html': 'text/html', '.json': 'application/json', '.jpg': 'image/jpeg', '.wasm': 'application/wasm' };
+const srv = http.createServer((q, r) => { const f = path.join(R, path.normalize('/' + decodeURIComponent(q.url.split('?')[0]))); fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': TIPO[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); }).listen(0);
+const abrir = async (b, nome, opc) => {
+  const erros = [], c = await b.newContext(opc); await c.route('https://**', (r) => { const m = r.request().url().match(/three@0\.147\.0\/([^?]*)/); return m ? r.fulfill({ path: path.join(TRES, m[1]), contentType: 'text/javascript' }) : r.abort(); });
+  const p = await c.newPage(); p.on('pageerror', (e) => erros.push(e.message)); p.on('console', (m) => { if (m.type() === 'error' && !/ERR_FAILED|Failed to load resource/.test(m.text())) erros.push(m.text().slice(0, 300)); });
+  await p.goto(`http://localhost:${srv.address().port}/v6-dev/kumo-central/index.html`); await p.click('.modelo[data-modelo="v9"]'); await p.waitForFunction(() => document.querySelector('#loading').hidden, null, { timeout: 120000 });
+  await p.click('.tab[data-tab="anim"]'); const grupos = await p.evaluate(() => { const g = []; for (const e of document.querySelector('#animsArquivo').children) { if (e.dataset.nome) g[g.length - 1].acoes.push(e.dataset.nome); else if (e.dataset.grupo) g.push({ id: e.dataset.grupo, acoes: [] }); } return g; });
+  const tocadas = []; for (const n of ['O_Acenar', 'O_Andar', 'Pular', 'KQ_Sentar']) { await p.click(`#animsArquivo [data-nome="${n}"]`); await p.waitForTimeout(400); if (await p.getAttribute(`#animsArquivo [data-nome="${n}"]`, 'aria-pressed') === 'true') tocadas.push(n); }
+  await p.click('#pararArquivo'); if (process.env.FOTO) { await p.waitForTimeout(500); await p.locator('#animsArquivo').scrollIntoViewIfNeeded(); await p.screenshot({ path: `${process.env.FOTO}_${nome}.png` }); } const larga = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); await c.close();
+  const certo = A.grupos.every((g) => { const v = grupos.find((x) => x.id === g.id); return v && v.acoes.slice().sort().join() === Object.keys(g.acoes).sort().join(); });
+  return [nome, { erros, animacoes: grupos.reduce((s, g) => s + g.acoes.length, 0), 'grupos iguais ao animacoes.json': certo, tocadas, 'passa da largura (px)': Math.max(0, larga) }];
+};
+(async () => { const b = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-webgl', '--ignore-gpu-blocklist'] }); const r = Object.fromEntries([await abrir(b, 'computador', { viewport: { width: 1280, height: 800 } }), await abrir(b, 'celular', devices['iPhone 13'])]); await b.close(); srv.close(); fs.writeFileSync(SAI, JSON.stringify(r, null, 1)); console.log(JSON.stringify(r)); })().catch((e) => { console.error(e); process.exit(1); });

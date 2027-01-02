@@ -1,0 +1,2073 @@
+{
+ "Acenar": {
+  "quadros": 49,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   833,
+   833
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   102,
+   102
+  ],
+  "joelho.D": [
+   89,
+   89
+  ],
+  "tornozelo.E": [
+   101,
+   101
+  ],
+  "tornozelo.D": [
+   106,
+   106
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "Apontar": {
+  "quadros": 31,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   208,
+   208
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   93,
+   93
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "Boca_Abrir": {
+  "quadros": 26,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "Cair": {
+  "quadros": 25,
+  "muda na área nova (mm)": 14.95,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   2126,
+   2067
+  ],
+  "estica100": [
+   55,
+   57
+  ],
+  "esmaga": [
+   162,
+   139
+  ],
+  "entra": [
+   0,
+   6
+  ],
+  "joelho.E": [
+   84,
+   101
+  ],
+  "joelho.D": [
+   71,
+   77
+  ],
+  "tornozelo.E": [
+   91,
+   89
+  ],
+  "tornozelo.D": [
+   111,
+   111
+  ],
+  "bacia": [
+   94,
+   93
+  ],
+  "cauda base": [
+   95,
+   95
+  ]
+ },
+ "Caminhar": {
+  "quadros": 25,
+  "muda na área nova (mm)": 8.96,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   1661,
+   1643
+  ],
+  "estica100": [
+   160,
+   160
+  ],
+  "esmaga": [
+   21,
+   24
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   92,
+   99
+  ],
+  "joelho.D": [
+   73,
+   74
+  ],
+  "tornozelo.E": [
+   96,
+   95
+  ],
+  "tornozelo.D": [
+   104,
+   104
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   102,
+   102
+  ]
+ },
+ "Cauda_Alegre": {
+  "quadros": 25,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   19,
+   19
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   98,
+   98
+  ],
+  "cauda base": [
+   95,
+   95
+  ]
+ },
+ "Cauda_Balanco": {
+  "quadros": 49,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "Cauda_Contracao": {
+  "quadros": 13,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "Cauda_Curiosa": {
+  "quadros": 49,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   281,
+   281
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   98,
+   98
+  ],
+  "cauda base": [
+   97,
+   97
+  ]
+ },
+ "Cauda_Curva": {
+  "quadros": 64,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "Cauda_Esticar": {
+  "quadros": 36,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "Cauda_Extensao": {
+  "quadros": 25,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   98,
+   98
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "Cauda_Irritada": {
+  "quadros": 25,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   98,
+   98
+  ],
+  "cauda base": [
+   98,
+   98
+  ]
+ },
+ "Cauda_Medo": {
+  "quadros": 37,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   40,
+   40
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "Cauda_Onda": {
+  "quadros": 48,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "Cauda_Repouso": {
+  "quadros": 49,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "Comemorar": {
+  "quadros": 37,
+  "muda na área nova (mm)": 25.25,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   2313,
+   2209
+  ],
+  "estica100": [
+   79,
+   79
+  ],
+  "esmaga": [
+   117,
+   141
+  ],
+  "entra": [
+   0,
+   20
+  ],
+  "joelho.E": [
+   83,
+   98
+  ],
+  "joelho.D": [
+   64,
+   78
+  ],
+  "tornozelo.E": [
+   92,
+   91
+  ],
+  "tornozelo.D": [
+   97,
+   97
+  ],
+  "bacia": [
+   94,
+   93
+  ],
+  "cauda base": [
+   95,
+   95
+  ]
+ },
+ "Correr": {
+  "quadros": 17,
+  "muda na área nova (mm)": 33.01,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   1738,
+   1673
+  ],
+  "estica100": [
+   183,
+   173
+  ],
+  "esmaga": [
+   122,
+   139
+  ],
+  "entra": [
+   56,
+   55
+  ],
+  "joelho.E": [
+   82,
+   98
+  ],
+  "joelho.D": [
+   64,
+   72
+  ],
+  "tornozelo.E": [
+   88,
+   87
+  ],
+  "tornozelo.D": [
+   105,
+   105
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   102,
+   102
+  ]
+ },
+ "KQ_Andar": {
+  "quadros": 32,
+  "muda na área nova (mm)": 4.92,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   4501,
+   4500
+  ],
+  "estica100": [
+   471,
+   470
+  ],
+  "esmaga": [
+   94,
+   94
+  ],
+  "entra": [
+   68,
+   68
+  ],
+  "joelho.E": [
+   86,
+   86
+  ],
+  "joelho.D": [
+   73,
+   73
+  ],
+  "tornozelo.E": [
+   49,
+   49
+  ],
+  "tornozelo.D": [
+   44,
+   44
+  ],
+  "bacia": [
+   93,
+   93
+  ],
+  "cauda base": [
+   95,
+   95
+  ]
+ },
+ "KQ_Conversar": {
+  "quadros": 71,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   30,
+   30
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   96,
+   96
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   101,
+   101
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "KQ_Dancar": {
+  "quadros": 25,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   1510,
+   1510
+  ],
+  "estica100": [
+   25,
+   25
+  ],
+  "esmaga": [
+   108,
+   108
+  ],
+  "entra": [
+   21,
+   21
+  ],
+  "joelho.E": [
+   93,
+   93
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   89,
+   89
+  ],
+  "tornozelo.D": [
+   71,
+   71
+  ],
+  "bacia": [
+   90,
+   90
+  ],
+  "cauda base": [
+   90,
+   90
+  ]
+ },
+ "KQ_Levantar": {
+  "quadros": 26,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   5988,
+   5988
+  ],
+  "estica100": [
+   95,
+   95
+  ],
+  "esmaga": [
+   213,
+   213
+  ],
+  "entra": [
+   55,
+   55
+  ],
+  "joelho.E": [
+   80,
+   80
+  ],
+  "joelho.D": [
+   84,
+   84
+  ],
+  "tornozelo.E": [
+   46,
+   46
+  ],
+  "tornozelo.D": [
+   61,
+   61
+  ],
+  "bacia": [
+   98,
+   98
+  ],
+  "cauda base": [
+   98,
+   98
+  ]
+ },
+ "KQ_Levar_Golpe": {
+  "quadros": 11,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   99,
+   99
+  ],
+  "bacia": [
+   98,
+   98
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "KQ_Mexer": {
+  "quadros": 49,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   12,
+   12
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   96,
+   96
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   99,
+   99
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "KQ_No_Ar": {
+  "quadros": 61,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   28634,
+   28634
+  ],
+  "estica100": [
+   2222,
+   2222
+  ],
+  "esmaga": [
+   980,
+   980
+  ],
+  "entra": [
+   78,
+   78
+  ],
+  "joelho.E": [
+   63,
+   63
+  ],
+  "joelho.D": [
+   79,
+   79
+  ],
+  "tornozelo.E": [
+   80,
+   80
+  ],
+  "tornozelo.D": [
+   49,
+   49
+  ],
+  "bacia": [
+   92,
+   92
+  ],
+  "cauda base": [
+   107,
+   107
+  ]
+ },
+ "KQ_Parado": {
+  "quadros": 61,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   31,
+   31
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   96,
+   96
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "KQ_Pousar": {
+  "quadros": 31,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   5801,
+   5801
+  ],
+  "estica100": [
+   311,
+   311
+  ],
+  "esmaga": [
+   246,
+   246
+  ],
+  "entra": [
+   57,
+   57
+  ],
+  "joelho.E": [
+   53,
+   53
+  ],
+  "joelho.D": [
+   40,
+   40
+  ],
+  "tornozelo.E": [
+   28,
+   28
+  ],
+  "tornozelo.D": [
+   36,
+   36
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "KQ_Sentado": {
+  "quadros": 41,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   12991,
+   12991
+  ],
+  "estica100": [
+   287,
+   287
+  ],
+  "esmaga": [
+   410,
+   410
+  ],
+  "entra": [
+   51,
+   51
+  ],
+  "joelho.E": [
+   80,
+   80
+  ],
+  "joelho.D": [
+   95,
+   95
+  ],
+  "tornozelo.E": [
+   46,
+   46
+  ],
+  "tornozelo.D": [
+   61,
+   61
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   104,
+   104
+  ]
+ },
+ "KQ_Sentar": {
+  "quadros": 32,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   7234,
+   7234
+  ],
+  "estica100": [
+   165,
+   165
+  ],
+  "esmaga": [
+   215,
+   215
+  ],
+  "entra": [
+   55,
+   55
+  ],
+  "joelho.E": [
+   70,
+   70
+  ],
+  "joelho.D": [
+   93,
+   93
+  ],
+  "tornozelo.E": [
+   41,
+   41
+  ],
+  "tornozelo.D": [
+   56,
+   56
+  ],
+  "bacia": [
+   98,
+   98
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "KQ_Trotar": {
+  "quadros": 22,
+  "muda na área nova (mm)": 5.9,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   7178,
+   7177
+  ],
+  "estica100": [
+   714,
+   713
+  ],
+  "esmaga": [
+   242,
+   242
+  ],
+  "entra": [
+   52,
+   52
+  ],
+  "joelho.E": [
+   65,
+   65
+  ],
+  "joelho.D": [
+   47,
+   47
+  ],
+  "tornozelo.E": [
+   39,
+   39
+  ],
+  "tornozelo.D": [
+   40,
+   40
+  ],
+  "bacia": [
+   90,
+   90
+  ],
+  "cauda base": [
+   94,
+   94
+  ]
+ },
+ "Lingua_Lancar": {
+  "quadros": 28,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "O_Acenar": {
+  "quadros": 49,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   245,
+   245
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   101,
+   101
+  ],
+  "joelho.D": [
+   95,
+   95
+  ],
+  "tornozelo.E": [
+   101,
+   101
+  ],
+  "tornozelo.D": [
+   103,
+   103
+  ],
+  "bacia": [
+   101,
+   101
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "O_Agachar": {
+  "quadros": 49,
+  "muda na área nova (mm)": 52.75,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   6983,
+   6996
+  ],
+  "estica100": [
+   601,
+   557
+  ],
+  "esmaga": [
+   947,
+   1307
+  ],
+  "entra": [
+   62,
+   57
+  ],
+  "joelho.E": [
+   58,
+   96
+  ],
+  "joelho.D": [
+   41,
+   78
+  ],
+  "tornozelo.E": [
+   82,
+   77
+  ],
+  "tornozelo.D": [
+   97,
+   97
+  ],
+  "bacia": [
+   99,
+   97
+  ],
+  "cauda base": [
+   98,
+   98
+  ]
+ },
+ "O_Andar": {
+  "quadros": 25,
+  "muda na área nova (mm)": 13.24,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   1322,
+   1306
+  ],
+  "estica100": [
+   125,
+   126
+  ],
+  "esmaga": [
+   23,
+   27
+  ],
+  "entra": [
+   1,
+   14
+  ],
+  "joelho.E": [
+   92,
+   100
+  ],
+  "joelho.D": [
+   71,
+   78
+  ],
+  "tornozelo.E": [
+   96,
+   95
+  ],
+  "tornozelo.D": [
+   93,
+   93
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   97,
+   97
+  ]
+ },
+ "O_Apontar": {
+  "quadros": 37,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   132,
+   132
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   95,
+   95
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   99,
+   99
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "O_Correr": {
+  "quadros": 17,
+  "muda na área nova (mm)": 44.94,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   1364,
+   1336
+  ],
+  "estica100": [
+   151,
+   143
+  ],
+  "esmaga": [
+   133,
+   154
+  ],
+  "entra": [
+   56,
+   65
+  ],
+  "joelho.E": [
+   78,
+   96
+  ],
+  "joelho.D": [
+   56,
+   76
+  ],
+  "tornozelo.E": [
+   83,
+   80
+  ],
+  "tornozelo.D": [
+   79,
+   79
+  ],
+  "bacia": [
+   100,
+   99
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "O_Duvida": {
+  "quadros": 49,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   280,
+   280
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   91,
+   91
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   99,
+   99
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "O_Mostrar": {
+  "quadros": 45,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   357,
+   357
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   91,
+   91
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   99,
+   99
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "O_Pensando": {
+  "quadros": 61,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   98,
+   98
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "Parado": {
+  "quadros": 49,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   773,
+   773
+  ],
+  "estica100": [
+   34,
+   34
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   101,
+   101
+  ],
+  "joelho.D": [
+   84,
+   84
+  ],
+  "tornozelo.E": [
+   101,
+   101
+  ],
+  "tornozelo.D": [
+   103,
+   103
+  ],
+  "bacia": [
+   99,
+   99
+  ],
+  "cauda base": [
+   101,
+   101
+  ]
+ },
+ "Piscar": {
+  "quadros": 7,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "Pose_Apresentacao": {
+  "quadros": 1,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   0,
+   0
+  ],
+  "estica100": [
+   0,
+   0
+  ],
+  "esmaga": [
+   0,
+   0
+  ],
+  "entra": [
+   -1,
+   -1
+  ],
+  "joelho.E": [
+   100,
+   100
+  ],
+  "joelho.D": [
+   100,
+   100
+  ],
+  "tornozelo.E": [
+   100,
+   100
+  ],
+  "tornozelo.D": [
+   100,
+   100
+  ],
+  "bacia": [
+   100,
+   100
+  ],
+  "cauda base": [
+   100,
+   100
+  ]
+ },
+ "Pular": {
+  "quadros": 37,
+  "muda na área nova (mm)": 31.09,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   2717,
+   2601
+  ],
+  "estica100": [
+   170,
+   173
+  ],
+  "esmaga": [
+   185,
+   235
+  ],
+  "entra": [
+   27,
+   41
+  ],
+  "joelho.E": [
+   80,
+   97
+  ],
+  "joelho.D": [
+   60,
+   78
+  ],
+  "tornozelo.E": [
+   91,
+   89
+  ],
+  "tornozelo.D": [
+   94,
+   94
+  ],
+  "bacia": [
+   98,
+   98
+  ],
+  "cauda base": [
+   99,
+   99
+  ]
+ },
+ "TOTAL sem KQ": {
+  "quadros": 1084,
+  "muda na área nova (mm)": 52.75,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   23392,
+   22999
+  ],
+  "estica100": [
+   1558,
+   1502
+  ],
+  "esmaga": [
+   1710,
+   2166
+  ],
+  "entra": [
+   62,
+   65
+  ],
+  "joelho.E": [
+   58,
+   96
+  ],
+  "joelho.D": [
+   41,
+   72
+  ],
+  "tornozelo.E": [
+   82,
+   77
+  ],
+  "tornozelo.D": [
+   79,
+   79
+  ],
+  "bacia": [
+   94,
+   93
+  ],
+  "cauda base": [
+   95,
+   95
+  ]
+ },
+ "TOTAL KQ": {
+  "quadros": 462,
+  "muda na área nova (mm)": 5.9,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   73910,
+   73908
+  ],
+  "estica100": [
+   4290,
+   4288
+  ],
+  "esmaga": [
+   2508,
+   2508
+  ],
+  "entra": [
+   78,
+   78
+  ],
+  "joelho.E": [
+   53,
+   53
+  ],
+  "joelho.D": [
+   40,
+   40
+  ],
+  "tornozelo.E": [
+   28,
+   28
+  ],
+  "tornozelo.D": [
+   36,
+   36
+  ],
+  "bacia": [
+   90,
+   90
+  ],
+  "cauda base": [
+   90,
+   90
+  ]
+ },
+ "EM PÉ (joelhos até 30°, sem KQ)": {
+  "quadros": 900,
+  "muda na área nova (mm)": 0.0,
+  "muda fora dela (mm)": 0.0,
+  "estica": [
+   3856,
+   3856
+  ],
+  "estica100": [
+   74,
+   74
+  ],
+  "esmaga": [
+   6,
+   6
+  ],
+  "entra": [
+   0,
+   0
+  ],
+  "joelho.E": [
+   96,
+   96
+  ],
+  "joelho.D": [
+   82,
+   82
+  ],
+  "tornozelo.E": [
+   90,
+   90
+  ],
+  "tornozelo.D": [
+   84,
+   84
+  ],
+  "bacia": [
+   97,
+   97
+  ],
+  "cauda base": [
+   95,
+   95
+  ]
+ },
+ "vértices com peso novo": 411
+}

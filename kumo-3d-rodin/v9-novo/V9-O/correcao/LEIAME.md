@@ -1,8 +1,8 @@
 # Correção do V9-O, etapas 1 a 6 (cópia experimental)
 
-**Referência atual: `kumo_v9_O_corrigido_e1e7.blend`** (o e1e6 com o aceno novo, aprovado em 24/12: `piloto_acenar/incorporacao/REGISTRO_E1E7.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
+**Referência atual: `kumo_v9_O_corrigido_e1e16.blend`** (o e1e15 com a língua, aprovado em 01/01: `lingua/incorporacao/REGISTRO_E1E16.md`). As anteriores ficam guardadas. Detalhes no fim deste arquivo.
 
-**Candidata experimental preferida: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (G25, aprovada como candidata em 22/12, **não incorporada**). Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
+**G25: `experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend`** (candidata preferida de 22/12 até 24/12, quando a pele dela entrou no oficial). Fica guardada. Resumo da parte superior: `fechamento_superior/RELATORIO.md`.
 
 **Diagnóstico das pernas** (22/12, só leitura): `pernas/diagnostico/RELATORIO.md`. **Etapa 1 das pernas** (joelhos das KQ, cópia experimental, não incorporada): `pernas/etapa1/RELATORIO.md`. As medições das 43 animações anteriores a ele não zeravam a pose entre as ações; os números corrigidos estão em `fechamento_superior/RELATORIO.md`.
 
@@ -10,7 +10,7 @@ O original `V9-O/kumo_v9_O.blend` não foi alterado. A cópia aprovada é `kumo_
 
 Regras seguidas: geometria idêntica, aparência em repouso idêntica, pesos da cauda idênticos, soma dos pesos = 1, no máximo 4 ossos por vértice. As 29 animações só foram reajustadas na etapa 1, e cada pose continua igual (erro 0,0°).
 
-> **Correção (auditoria do corpo):** o "erro 0,0°" vale para a direção dos ossos, não para a pele. Como o repouso dos ossos dos braços mudou, a pele dos braços ficou com um giro extra constante nas 29 animações com braços, do e1e3c até a G25 (até 28° no braço, 38° no antebraço e 47° na mão). Corrigido só na cópia experimental `kumo_v9_O_exp_G25_giro_bracos.blend`; o oficial e a G25 continuam com ele, menos em `O_Acenar` do e1e7. Ver `giro_bracos/RELATORIO.md`.
+> **Correção (auditoria do corpo):** o "erro 0,0°" vale para a direção dos ossos, não para a pele. Como o repouso dos ossos dos braços mudou, a pele dos braços ficou com um giro extra constante nas 29 animações com braços, do e1e3c até a G25 (até 28° no braço, 38° no antebraço e 47° na mão). Corrigido só na cópia experimental `kumo_v9_O_exp_G25_giro_bracos.blend`; o oficial e a G25 continuam com ele, menos em `O_Acenar` do e1e7 e do e1e8. Ver `giro_bracos/RELATORIO.md`.
 
 ## Etapa 1: ossos dos braços (`src/correcao_e1_ombros.py`)
 - Ombro e braço passam pelo centro da malha do braço.
@@ -460,7 +460,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - A correção do pescoço → peito está encerrada.
 - O nome "etapa 6" também foi usado para a mudança do exportador (acima). As duas foram aprovadas.
 
-**Regra:** o e1e7 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `6eb22982257fb59bd491c80fd5915682` é conferido antes de cada commit. O e1e6 (md5 `9ab48cd424d56030b1ed147b5b597e55`) e o e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continuam conferidos.
+**Regra:** o e1e10 é a referência oficial. Nenhum experimento o altera; toda etapa nova parte de uma cópia dele, e o md5 `ba29a7ba9d5db93b85820846bfa25f55` é conferido antes de cada commit. O e1e9 (md5 `3a3a5c2a5788f7e0ff32855234b162c0`), o e1e8 (md5 `fe19bb85ae2c7acc3795669e5ae68849`), o e1e7 (md5 `6eb22982257fb59bd491c80fd5915682`), o e1e6 (md5 `9ab48cd424d56030b1ed147b5b597e55`) e o e1e5 (md5 `9541e8ea5656e540a45e4884a37c1bb0`) também continuam conferidos.
 
 ## Etapa 7: ombros e braços, diagnóstico (nada alterado)
 - Relatório e imagens: `ombros_bracos/diagnostico/RELATORIO.md`.
@@ -505,6 +505,7 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 ## Fechamento da parte superior
 - Relatório, números e imagens: `fechamento_superior/RELATORIO.md`.
 - A G25 é bem melhor que o e1e6: crônicas 17 → 2, quadros com aresta >100% de 39 381 para 14 249. Nos números ainda fica atrás do original (12 310), que tinha a barbatana.
+- **Correção dos números:** os da linha acima são de antes de zerar a pose entre as ações. Valem crônicas 13 → 0 e aresta >100% de 30 768 para 12 484 (original: 11 557), como em `fechamento_superior/RELATORIO.md`.
 - O foco E, nas costas da axila esquerda, foi resolvido pela correção de B no esticamento. Sobram dobras.
 - Próxima fase proposta, não iniciada: tornozelos, joelhos e quadril. O pior ponto é a borda do pé direito.
 
@@ -531,6 +532,29 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - Revisado pelo Codex; medidas e textos corrigidos em `piloto_acenar/REVISAO-CODEX.md`. O modelo não mudou.
 - O tranco da troca continua. As outras 42 animações não mudaram. O método não foi aplicado a mais nenhuma.
 
+## Pele da G25 no e1e7 (aprovada em 24/12, entrou no oficial como e1e8)
+- Registro e md5: `pele_oficial/incorporacao/REGISTRO_E1E8.md`.
+- Relatório, vídeo e imagens: `pele_oficial/PELE.md`. Cópia, idêntica ao e1e8: `experimental/kumo_v9_O_exp_e1e7_pele_G25.blend` (md5 `fe19bb85ae2c7acc3795669e5ae68849`).
+- Só os pesos de 105 vértices mudam contra o e1e7. Contra a G25, só as 32 curvas do aceno aprovado.
+- Arestas esticadas a mais que o dobro: 30 465 → 11 536. Dobras: 29 830 → 16 330. Mãos, cabeça e movimento dos ossos não mudam, também nas trocas; os quadros com mão ou antebraço dentro do corpo são os mesmos. O contorno muda até 0,4%.
+- Sobram a quina do ombro direito em O_Agachar e defeitos pequenos na axila direita em O_Duvida, KQ_Levantar e Comemorar.
+- O e1e7 fica guardado, sem mudança.
+
+## Estudo de poses do agachar (só leitura, em avaliação)
+- Relatório e imagens: `agachar/AGACHAR.md`. Poses leve, média (duas versões) e profunda, contra o `O_Agachar` de hoje.
+- A leve e a média A cabem na perna de hoje. A média B e a profunda esperam a correção da perna.
+- Nenhum `.blend` mudou. O manual passou para a 1.2: o "peso fora dos pés" do `O_Agachar` era alarme falso.
+
+## Agachar com os pés mais abertos (só leitura, em avaliação)
+- Relatório e imagens: `agachar/abertura/ABERTURA.md`. Médio A com os pés 10%, 20% e 30% mais afastados, a pedido do Caio, e uma extra de 45%.
+- Só com a postura, a descida vai de 12 para 16 cm. Mais que isso pede a correção do joelho.
+- Nenhum `.blend` mudou. O manual passou para a 1.3.
+
+## Agachar fundo e o joelho novo (só simulação, em avaliação)
+- Relatório, imagens e vídeo: `agachar/fundo/FUNDO.md`. A pose segue as referências que o Caio enviou, com as mãos sobre os joelhos.
+- Joelhos: 46 e 41% do volume com a perna de hoje, 82 e 83% com o joelho simulado. Atrás do joelho, a pele ainda entra 62 mm na régua do manual, e o corte é 40.
+- Nenhum `.blend` mudou. O joelho novo não existe no modelo: falta o Caio autorizar a cópia.
+
 ## Pendente
 - Garganta: B escolhida, só na cópia experimental. Não aprovada.
 - Jogo (`projetos/jogo`): quando a integração for aprovada, importar o Kumo a 24 fps e com o otimizador de animação desligado. O projeto do jogo não foi alterado.
@@ -541,3 +565,79 @@ Relatório completo: `pescoco_peito/RELATORIO.md`. Tudo foi feito em cópias do 
 - O e1e5 não inclui a garganta B: juntar as duas só depois de aprovar cada uma.
 - 15 vértices de `thigh.L` na base da cauda: sem resposta, não mexidos.
 - A Central continua com o V9-O original.
+
+## Joelho novo, passo 1 (cópia experimental, aceita como base em 26/12)
+- Relatório, imagens e vídeos: `joelho/JOELHO.md`. Cópia: `experimental/kumo_v9_O_exp_e1e8_joelho_1_osso.blend`, md5 `6b20a2539733378d22e1c8d7c16762d2`.
+- Um osso extra em cada joelho, pesos de 276 vértices e 4 formas que mantêm o Kumo em pé igual ao oficial.
+- No agachar fundo, os joelhos vão de 46 e 41% para 59 e 54%. Melhoram também as ações de andar, correr e pular; nas KQ o resultado é misto.
+- O oficial continua sendo o e1e8. Incorporar não está autorizado.
+
+## Joelho novo, passo 2: o peito do pé (cópia experimental, aceita como base em 26/12)
+- Relatório, imagens e vídeos: `joelho/passo2/PEITO_DO_PE.md`. Cópia: `experimental/kumo_v9_O_exp_e1e8_joelho_2_pe.blend`, md5 `0dded8bd6f58fdaf569669d8e955131d`.
+- O peito do pé segue o pé, e não mais a canela: pesos de 167 vértices. O vinco sumiu, e a pele estica menos da metade do passo 1 fora das KQ.
+- O volume dos joelhos no agachar ereto não mudou (47 e 44%). Nas KQ, o tornozelo afina mais.
+- O oficial continua sendo o e1e8. Incorporar não está autorizado.
+
+## Joelho novo, passo 3: joelho redondo e pose nova (aprovado em 26/12, entrou no oficial como e1e9)
+- Relatório, imagens e vídeos: `joelho/passo3/JOELHO_REDONDO.md`. Cópia: `experimental/kumo_v9_O_exp_e1e8_joelho_3_redondo.blend`, md5 `3a3a5c2a5788f7e0ff32855234b162c0`.
+- 6 formas novas, movidas pela dobra do joelho. No agachar, com a pose nova, os joelhos vão de 47 e 44% para 83 e 72%.
+- A canela esquerda tombava 44° por causa da pose; com o quadril centrado, são 20°. As mãos encostam nos joelhos.
+- Ainda não passa a virilha direita: 62 mm, com corte de 40. As KQ quase não mudam.
+- **Entrou no oficial:** `kumo_v9_O_corrigido_e1e9.blend`, idêntico à cópia. Registro: `joelho/incorporacao/REGISTRO_E1E9.md`. A pose Agachado não virou animação do modelo.
+
+## Virilha direita no agachar (aprovada em 27/12, entrou no oficial como e1e10)
+- Relatório e imagens: `virilha/VIRILHA.md`. Cópia: `experimental/kumo_v9_O_exp_e1e9_virilha.blend`, md5 `ba29a7ba9d5db93b85820846bfa25f55`.
+- Uma forma nova deixa a dobra mais rasa: a pele que entra vai de 62 para 30 mm (corte 40). Só liga com a coxa acima de 83°, e nenhuma das 43 animações muda.
+- **Entrou no oficial:** `kumo_v9_O_corrigido_e1e10.blend`, idêntico à cópia. Registro: `virilha/incorporacao/REGISTRO_E1E10.md`.
+
+## Agachar animado (aprovado em 28/12, entrou no oficial como e1e11)
+
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e10_agachar.blend`, md5 `227e64d64007f1b7341c12524e50d42b`. É o e1e10 com uma ação a mais, `O_Agachar_2`.
+- **Relatório e vídeo:** `agachar/animar/ANIMACAO.md`.
+- **Entrou no oficial:** `kumo_v9_O_corrigido_e1e11.blend`, idêntico à cópia. Registro: `agachar/animar/incorporacao/REGISTRO_E1E11.md`.
+
+## Poses do Comemorar (só leitura, em avaliação)
+- Relatório e imagens: `comemorar/POSES.md`. Seis poses, com um punho no alto em vez dos dois braços iguais.
+- Nenhum `.blend` mudou.
+
+## Comemorar animado (em avaliação)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e11_comemorar.blend`, md5 `eb5b0c900e130f83f46c57c46c667423`. É o e1e11 com uma ação a mais, `Comemorar_2`.
+- **Relatório e vídeos:** `comemorar/ANIMACAO.md`.
+
+## Mão de cinco dedos, montagem visual (em avaliação)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_montagem.blend`, md5 `69d24d30022dfdf66e0b09e1ca4a8903`. É o e1e11 com quatro objetos soltos a mais.
+- **Relatório e imagens:** `mao_montagem/MONTAGEM.md`. O teste de 28/12, em `mao_espelho/`, foi descartado.
+
+## Mão de cinco dedos, costurada e com ossos (descartada)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_integrada.blend`, md5 `67dd8ee759986191fab5ce99bd5ef69b`.
+- **Relatório, imagens e vídeo:** `mao_integrada/MAO.md`.
+
+## Mão de 3 dedos e polegar, igual dos dois lados (aprovada em 29/12, entrou no oficial como e1e12)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_tres.blend`, md5 `619965a9c82818570d38747944a8ba40`.
+- **Relatório, imagens e vídeo:** `mao_tres/MAO.md`.
+
+## Braço esquerdo com o gesto do direito, em Comemorar e Cair (aprovado em 29/12, entrou no oficial como e1e12)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e11_mao_tres_braco.blend`, md5 `ce9a97271215d00563063fc59b770e76`.
+- **Relatório, imagem e vídeo:** `braco_espelho/BRACO.md`.
+- **Entrou no oficial:** `kumo_v9_O_corrigido_e1e12.blend`, idêntico à cópia. Registro: `braco_espelho/incorporacao/REGISTRO_E1E12.md`.
+
+## Cor da emenda na mão esquerda (aprovada em 30/12, entrou no oficial como e1e13)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e12_cor_mao.blend`, md5 `2576ec09f8ea9a7f8c27df78012a42f7`. É o e1e12 com pintura própria na mão esquerda.
+- **Relatório e imagem:** `cor_emenda/COR.md`.
+
+## Olhos que se movem (aprovados em 30/12, entraram no oficial como e1e14)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e13_olhos_giro.blend`, md5 `4fff63289ba697e9efccb171072ebba9`.
+- **Relatório, imagem e vídeo:** `olhos_giro/OLHOS.md`.
+- **Segunda versão, depois da crítica do Codex:** `experimental/kumo_v9_O_exp_e1e13_olhos_giro_2.blend`, md5 `5c1208c54dfe2f7e180f1fe8d1bbd63b`, e a da córnea, `experimental/kumo_v9_O_exp_e1e13_olhos_giro_2_cornea.blend`, md5 `27200da2a798797b1d0f9636f30660a9`. Relatório: `olhos_giro/v2/OLHOS_2.md`.
+
+## A cabeça acompanha os olhos (teste, em avaliação)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e14_olhar_cabeca.blend`, md5 `b2bd1d89a0e4f12e61df75eb3f4e1fb4`.
+- **Relatório e vídeo:** `olhar_vivo/CABECA.md`.
+
+## Cauda sem saltos (aprovada em 31/12, entrou no oficial como e1e15)
+- **Cópias:** `experimental/kumo_v9_O_exp_e1e14_cauda_sem_salto.blend` (três animações), md5 `3e8e5e13a3aaed20ac4f9a54adf0ee7e`, e `experimental/kumo_v9_O_exp_e1e14_cauda_5.blend` (cinco), md5 `0d7dd5117c98a1a1c3565a873ab77d3c`.
+- **Relatório e vídeo:** `cauda_salto/CAUDA_SALTO.md`.
+
+## Língua (aprovada em 01/01, entrou no oficial como e1e16)
+- **Cópia:** `experimental/kumo_v9_O_exp_e1e15_lingua.blend`, md5 `204a2a11f01582d9503b059a08f03f85`.
+- **Relatório e vídeo:** `lingua/LINGUA.md`.

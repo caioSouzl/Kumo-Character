@@ -1,0 +1,72 @@
+{
+ "arquivo": "kumo_v9_O_corrigido_e1e11.blend",
+ "md5": "227e64d64007f1b7341c12524e50d42b",
+ "sha256": "544f2095f714244e755e05624a86f87de250463ef89513fb4de600f21d1dfedc",
+ "sha256 do e1e10": "79d9ed8e3485132cb53990a160740bbe9078524d24430d9d87d04f4b1f8d3cf3",
+ "idêntico à cópia aprovada, byte a byte": true,
+ "itens [e1e10, e1e11]": [
+  20736,
+  21745
+ ],
+ "itens do e1e10 que mudaram": [],
+ "itens que sumiram": [],
+ "itens novos": 1009,
+ "itens novos que não são da O_Agachar_2": [],
+ "curvas das 43 animações [comparadas, diferentes]": [
+  10337,
+  0
+ ],
+ "pesos por vértice": {
+  "e1e10": {
+   "md5": "ba29a7ba9d5db93b85820846bfa25f55",
+   "vértices": 5394,
+   "vértices sem peso": 0,
+   "máximo de ossos com peso acima de 0,0001": 4,
+   "vértices com um 5º osso quase nulo": {
+    "974": 2e-05
+   },
+   "soma dos pesos [menor, maior]": [
+    0.999889,
+    1.000729
+   ],
+   "vértices com soma fora de 1 (mais de 0,0001)": {
+    "643": 1.000452,
+    "2316": 1.000729,
+    "5338": 0.999889
+   }
+  },
+  "e1e11": {
+   "md5": "227e64d64007f1b7341c12524e50d42b",
+   "vértices": 5394,
+   "vértices sem peso": 0,
+   "máximo de ossos com peso acima de 0,0001": 4,
+   "vértices com um 5º osso quase nulo": {
+    "974": 2e-05
+   },
+   "soma dos pesos [menor, maior]": [
+    0.999889,
+    1.000729
+   ],
+   "vértices com soma fora de 1 (mais de 0,0001)": {
+    "643": 1.000452,
+    "2316": 1.000729,
+    "5338": 0.999889
+   }
+  }
+ },
+ "arquivos guardados intactos": {
+  "kumo_v9_O_corrigido_e1e10.blend": true,
+  "experimental/kumo_v9_O_exp_e1e10_agachar.blend": true,
+  "kumo_v9_O_corrigido_e1e9.blend": true,
+  "experimental/kumo_v9_O_exp_e1e9_virilha.blend": true,
+  "kumo_v9_O_corrigido_e1e8.blend": true,
+  "kumo_v9_O_corrigido_e1e7.blend": true,
+  "kumo_v9_O_corrigido_e1e6.blend": true,
+  "kumo_v9_O_corrigido_e1e5.blend": true,
+  "experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend": true,
+  "experimental/kumo_v9_O_exp_e1e7_pele_G25.blend": true,
+  "experimental/kumo_v9_O_exp_e1e8_joelho_1_osso.blend": true,
+  "experimental/kumo_v9_O_exp_e1e8_joelho_2_pe.blend": true,
+  "experimental/kumo_v9_O_exp_e1e8_joelho_3_redondo.blend": true
+ }
+}

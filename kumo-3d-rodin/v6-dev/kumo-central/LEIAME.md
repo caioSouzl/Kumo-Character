@@ -4,6 +4,13 @@ Evolução do Estúdio do Kumo para uma central de desenvolvimento, feita em fas
 
 O modelo é o GLB do Kumo em movimento (`../movimento/central/kumo_central.glb`, publicado como `kumo.wasm`), com os olhos em calota, a cauda nova, os corretivos e as animações. Sem ele, a página usa o do Estúdio (`../kumo-studio/kumo.glb`), com os olhos antigos.
 
+## O v9 oficial (e1e16)
+O e1e16 é o e1e15 com a língua (peça `Kumo_Lingua`). Os controles de língua da aba Rosto agora valem no v9, e o contorno de desenho passa por ela (`../../v9-novo/V9-O/correcao/lingua/incorporacao/REGISTRO_E1E16.md`).
+O e1e15 é o e1e14 com o giro da cauda corrigido em cinco animações (`../../v9-novo/V9-O/correcao/cauda_salto/incorporacao/REGISTRO_E1E15.md`).
+Os olhos giram por dentro e o olhar salta como o humano (`olharV9`, mesmas contas de `v9-novo/src/olhar_vivo/olhar.gd`). Se os limites dos olhos mudarem no `.blend`, atualizar `OLHAR9` na página.
+A cabeça acompanha os olhos (`cabecaPara`, mesmos números de `v9-novo/src/olhar_vivo/cabeca.py`): o giro entra só na hora de desenhar, e o botão "Cabeça acompanha" desliga.
+Contorno e troca de cor (aba Pose, `ESTILO`): camadas por cima do modelo, com `estilo_v9.json`, gerado por `v9-novo/src/estilo/exportar_estilo.py`. Se a malha do v9 mudar, refazer o arquivo.
+
 ## Fase 1 (feita): reorganização visual e navegação
 - **Barra de visualização:**
   - vistas (padrão, frente, lado, costas, cima);
@@ -148,3 +155,35 @@ Navegador automático, em tela de computador e de celular:
 A Central abre numa tela de entrada com as versões do Kumo (v9 novo e v8 em movimento). O modelo escolhido vale para todas as abas. "Trocar modelo", no alto do palco, recarrega a página e volta à entrada.
 
 No v9: o piscar (régua e "Piscar os dois") mistura o repouso das pálpebras com a pose fechada tirada da ação Piscar; a boca usa a mandíbula como no v8; olhar e língua ficam escondidos (as contas são do v8). A aba "Marcar boca" só aparece no v9 e marca sobre o próprio modelo carregado.
+
+## Oficial e1e9 no v9 (26/12)
+
+- **Modelo:** `kumo_v9_O_e1e9.wasm` = `../../v9-novo/central/kumo_v9_O_e1e9.glb`, exportado de `kumo_v9_O_corrigido_e1e9.blend` por `v9-novo/central/exportar_central.py`. Até aqui a página no ar usava o `kumo_v9.wasm`, de 14/12.
+- **Regras do v9 na página (`V9`):** formas, limites e ossos corretivos, gerados por `v9-novo/central/dados_da_pagina.py`. Ao trocar o oficial, exportar o GLB, rodar esse script e substituir o `V9` no `index.html`. As regras do v8 não mudaram.
+- **Joelho:** a página gira o osso `joelho_extra` pela metade da canela e refaz as 18 formas. Nas animações do arquivo, tudo já vem gravado.
+- **Animações:** as 43 aparecem, em grupos. O v8 continua com os mesmos botões de antes.
+- **Botão Agachado (só no v9):** usa a pose do estudo `joelho/passo3/poses.json`. Para isso, as poses agora guardam também o deslocamento do quadril.
+- **Testes:** contra o Blender, até 0,03 mm; detalhes em `v9-novo/V9-O/correcao/joelho/incorporacao/REGISTRO_E1E9.md`.
+
+## Oficial e1e10 no v9 (27/12)
+
+- **Modelo:** `kumo_v9_O_e1e10.wasm` = `../../v9-novo/central/kumo_v9_O_e1e10.glb`. O `V9` do `index.html` ganhou a forma `Corr_virilha.R`; o resto das regras é igual.
+- **Testes:** os mesmos do e1e9, contra o Blender, até 0,03 mm.
+
+## Oficial e1e11 no v9 (28/12)
+
+- **Modelo:** `kumo_v9_O_e1e11.wasm` = `../../v9-novo/central/kumo_v9_O_e1e11.glb`. As regras do `V9` no `index.html` são as mesmas do e1e10.
+- **Animação:** entrou a `O_Agachar_2`, com a marca "novo" no botão. A antiga continua na lista.
+- **Testes:** os mesmos do e1e10, contra o Blender, até 0,03 mm.
+
+## Oficial e1e12 no v9 (29/12)
+
+- **Modelo:** `kumo_v9_O_e1e12.wasm` = `../../v9-novo/central/kumo_v9_O_e1e12.glb`. As regras do `V9` no `index.html` são as mesmas do e1e11.
+- **Animações:** `Comemorar` e `Cair` têm a marca "corrigido" no botão.
+- **Testes:** contra o Blender, até 0,012 mm.
+- **Corrigido em 30/12:** na aba Mãos, "Abrir" juntava os dedos da mão direita. No v9, agora afasta igual nas duas mãos. O v8 continua como era.
+
+## Oficial e1e13 no v9 (30/12)
+
+- **Modelo:** `kumo_v9_O_e1e13.wasm` = `../../v9-novo/central/kumo_v9_O_e1e13.glb`. Só muda a pintura da mão esquerda.
+- **Testes:** contra o Blender, até 0,012 mm.

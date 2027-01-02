@@ -1,0 +1,85 @@
+{
+ "braço antigo (e1e11)": {
+  "Comemorar, braço esquerdo": {
+   "trocas": 384,
+   "a mistura enterra o braço": 59,
+   "pares": [
+    "Acenar → Comemorar",
+    "Apontar → Comemorar",
+    "Caminhar → Comemorar",
+    "Comemorar → Cair",
+    "Comemorar → Pular",
+    "Correr → Comemorar",
+    "O_Acenar → Comemorar",
+    "O_Agachar → Comemorar",
+    "O_Agachar_2 → Comemorar",
+    "O_Andar → Comemorar",
+    "O_Apontar → Comemorar",
+    "O_Correr → Comemorar",
+    "O_Duvida → Comemorar",
+    "O_Pensando → Comemorar",
+    "Parado → Comemorar",
+    "Pular → Comemorar"
+   ],
+   "maior piora (cm²)": 421.7
+  },
+  "Comemorar, braço direito": {
+   "trocas": 384,
+   "a mistura enterra o braço": 0,
+   "pares": [],
+   "maior piora (cm²)": 14.0
+  },
+  "Cair, braço esquerdo": {
+   "trocas": 384,
+   "a mistura enterra o braço": 4,
+   "pares": [
+    "Comemorar → Cair",
+    "Correr → Cair",
+    "O_Apontar → Cair"
+   ],
+   "maior piora (cm²)": 154.9
+  },
+  "Cair, braço direito": {
+   "trocas": 384,
+   "a mistura enterra o braço": 5,
+   "pares": [
+    "O_Acenar → Cair"
+   ],
+   "maior piora (cm²)": 141.5
+  }
+ },
+ "braço novo (e1e14)": {
+  "Comemorar, braço esquerdo": {
+   "trocas": 384,
+   "a mistura enterra o braço": 6,
+   "pares": [
+    "Correr → Comemorar",
+    "O_Apontar → Comemorar"
+   ],
+   "maior piora (cm²)": 86.6
+  },
+  "Comemorar, braço direito": {
+   "trocas": 384,
+   "a mistura enterra o braço": 0,
+   "pares": [],
+   "maior piora (cm²)": 14.0
+  },
+  "Cair, braço esquerdo": {
+   "trocas": 384,
+   "a mistura enterra o braço": 6,
+   "pares": [
+    "Correr → Cair",
+    "O_Apontar → Cair"
+   ],
+   "maior piora (cm²)": 86.6
+  },
+  "Cair, braço direito": {
+   "trocas": 384,
+   "a mistura enterra o braço": 5,
+   "pares": [
+    "O_Acenar → Cair"
+   ],
+   "maior piora (cm²)": 141.5
+  }
+ }
+}

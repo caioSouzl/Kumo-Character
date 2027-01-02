@@ -1,0 +1,194 @@
+{
+ "godot": "4.4.1-stable (official)",
+ "ossos": 113,
+ "formas": [
+  "Corr_cabeca_frente",
+  "Corr_cabeca_tras",
+  "Corr_cabeca_lado_E",
+  "Corr_cabeca_lado_D",
+  "Corr_cabeca_giro_E",
+  "Corr_cabeca_giro_D",
+  "Corr_joelho_em_pe_1.L",
+  "Corr_joelho_em_pe_2.L",
+  "Corr_joelho_em_pe_1.R",
+  "Corr_joelho_em_pe_2.R"
+ ],
+ "ações": 43,
+ "contagem diferente": [],
+ "pior diferença da pele (mm)": 0.077,
+ "pior diferença de forma": 0.0,
+ "por ação": {
+  "Acenar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Apontar": {
+   "pele (mm)": 0.017,
+   "formas": 0.0
+  },
+  "Boca_Abrir": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cair": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Caminhar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Alegre": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Balanco": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Contracao": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Curiosa": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Curva": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Esticar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Extensao": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Irritada": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Medo": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Onda": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Cauda_Repouso": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Comemorar": {
+   "pele (mm)": 0.031,
+   "formas": 0.0
+  },
+  "Correr": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "KQ_Andar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "KQ_Conversar": {
+   "pele (mm)": 0.041,
+   "formas": 0.0
+  },
+  "KQ_Dancar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "KQ_Levantar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "KQ_Levar_Golpe": {
+   "pele (mm)": 0.074,
+   "formas": 0.0
+  },
+  "KQ_Mexer": {
+   "pele (mm)": 0.035,
+   "formas": 0.0
+  },
+  "KQ_No_Ar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "KQ_Parado": {
+   "pele (mm)": 0.077,
+   "formas": 0.0
+  },
+  "KQ_Pousar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "KQ_Sentado": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "KQ_Sentar": {
+   "pele (mm)": 0.004,
+   "formas": 0.0
+  },
+  "KQ_Trotar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Lingua_Lancar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "O_Acenar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "O_Agachar": {
+   "pele (mm)": 0.026,
+   "formas": 0.0
+  },
+  "O_Andar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "O_Apontar": {
+   "pele (mm)": 0.019,
+   "formas": 0.0
+  },
+  "O_Correr": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "O_Duvida": {
+   "pele (mm)": 0.02,
+   "formas": 0.0
+  },
+  "O_Mostrar": {
+   "pele (mm)": 0.018,
+   "formas": 0.0
+  },
+  "O_Pensando": {
+   "pele (mm)": 0.014,
+   "formas": 0.0
+  },
+  "Parado": {
+   "pele (mm)": 0.038,
+   "formas": 0.0
+  },
+  "Piscar": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Pose_Apresentacao": {
+   "pele (mm)": 0.001,
+   "formas": 0.0
+  },
+  "Pular": {
+   "pele (mm)": 0.021,
+   "formas": 0.0
+  }
+ }
+}

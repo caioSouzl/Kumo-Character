@@ -1,0 +1,4513 @@
+{
+ "pontos por bloco": {
+  "bacia": 89,
+  "barriga": 87,
+  "costelas": 135,
+  "crânio": 2018,
+  "braço.L": 92,
+  "antebraço.L": 43,
+  "coxa.L": 16,
+  "canela.L": 34,
+  "braço.R": 95,
+  "antebraço.R": 51,
+  "coxa.R": 14,
+  "canela.R": 45
+ },
+ "acoes": {
+  "Acenar": {
+   "quadros": 49,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     2.0,
+     2.0
+    ],
+    "barriga": [
+     2.7,
+     2.8
+    ],
+    "costelas": [
+     9.3,
+     9.3
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     4.4,
+     4.4
+    ],
+    "antebraço.L": [
+     2.7,
+     2.7
+    ],
+    "coxa.L": [
+     1.1,
+     1.1
+    ],
+    "canela.L": [
+     3.1,
+     3.1
+    ],
+    "braço.R": [
+     7.6,
+     7.7
+    ],
+    "antebraço.R": [
+     4.0,
+     4.5
+    ],
+    "coxa.R": [
+     1.6,
+     1.6
+    ],
+    "canela.R": [
+     4.6,
+     4.6
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -1.5,
+     "maior": -1.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.3,
+     "maior": 0.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -1.5,
+     "maior": -1.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro esquerdo": {
+     "menor": -13.6,
+     "maior": -13.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "cotovelo esquerdo": {
+     "menor": 26.1,
+     "maior": 26.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "quadril esquerdo": {
+     "menor": -0.3,
+     "maior": -0.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho esquerdo": {
+     "menor": -0.4,
+     "maior": -0.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro direito": {
+     "menor": 23.2,
+     "maior": 23.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "cotovelo direito": {
+     "menor": -6.3,
+     "maior": 6.7,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 92,
+     "mais rápido (graus por quadro)": 1.8
+    },
+    "quadril direito": {
+     "menor": -0.6,
+     "maior": -0.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho direito": {
+     "menor": 0.7,
+     "maior": 0.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.1,
+     "maior": -0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "costelas": {
+     "menor": -1.5,
+     "maior": -1.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "crânio": {
+     "menor": -2.9,
+     "maior": -2.8,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  },
+  "Apontar": {
+   "quadros": 31,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     1.3,
+     1.8
+    ],
+    "barriga": [
+     2.7,
+     2.9
+    ],
+    "costelas": [
+     11.9,
+     13.9
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     4.7,
+     4.9
+    ],
+    "antebraço.L": [
+     2.9,
+     3.1
+    ],
+    "coxa.L": [
+     0.9,
+     1.2
+    ],
+    "canela.L": [
+     2.5,
+     3.4
+    ],
+    "braço.R": [
+     9.2,
+     11.3
+    ],
+    "antebraço.R": [
+     3.7,
+     3.7
+    ],
+    "coxa.R": [
+     0.8,
+     1.1
+    ],
+    "canela.R": [
+     2.2,
+     3.0
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -9.8,
+     "maior": 2.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 37,
+     "mais rápido (graus por quadro)": 2.7
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": -0.0,
+     "maior": 0.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -2.5,
+     "maior": 0.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 23,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "ombro esquerdo": {
+     "menor": -15.7,
+     "maior": -3.0,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 37,
+     "mais rápido (graus por quadro)": 2.8
+    },
+    "cotovelo esquerdo": {
+     "menor": 23.2,
+     "maior": 29.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 30,
+     "mais rápido (graus por quadro)": 1.1
+    },
+    "quadril esquerdo": {
+     "menor": -0.0,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho esquerdo": {
+     "menor": -0.3,
+     "maior": -0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "ombro direito": {
+     "menor": 26.7,
+     "maior": 99.2,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 43,
+     "mais rápido (graus por quadro)": 15.6
+    },
+    "cotovelo direito": {
+     "menor": 10.7,
+     "maior": 16.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 27,
+     "mais rápido (graus por quadro)": 1.2
+    },
+    "quadril direito": {
+     "menor": -0.1,
+     "maior": -0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho direito": {
+     "menor": -0.0,
+     "maior": 0.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.3,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "costelas": {
+     "menor": -10.2,
+     "maior": 2.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 37,
+     "mais rápido (graus por quadro)": 2.8
+    },
+    "crânio": {
+     "menor": -9.9,
+     "maior": 0.0,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 37,
+     "mais rápido (graus por quadro)": 2.2
+    }
+   }
+  },
+  "Cair": {
+   "quadros": 25,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     3.8,
+     4.1
+    ],
+    "barriga": [
+     3.6,
+     3.9
+    ],
+    "costelas": [
+     12.9,
+     13.1
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     7.1,
+     7.6
+    ],
+    "antebraço.L": [
+     5.0,
+     5.4
+    ],
+    "coxa.L": [
+     3.4,
+     4.0
+    ],
+    "canela.L": [
+     12.2,
+     14.1
+    ],
+    "braço.R": [
+     9.5,
+     10.2
+    ],
+    "antebraço.R": [
+     3.4,
+     3.7
+    ],
+    "coxa.R": [
+     4.3,
+     5.8
+    ],
+    "canela.R": [
+     8.4,
+     9.2
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 0.4,
+     "maior": 0.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": -0.3,
+     "maior": -0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -1.3,
+     "maior": -1.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro esquerdo": {
+     "menor": -43.6,
+     "maior": -36.9,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 88,
+     "mais rápido (graus por quadro)": 1.5
+    },
+    "cotovelo esquerdo": {
+     "menor": -12.5,
+     "maior": -3.1,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 88,
+     "mais rápido (graus por quadro)": 1.5
+    },
+    "quadril esquerdo": {
+     "menor": -3.6,
+     "maior": -1.0,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 75,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "joelho esquerdo": {
+     "menor": -0.7,
+     "maior": -0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "ombro direito": {
+     "menor": 52.8,
+     "maior": 68.3,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 96,
+     "mais rápido (graus por quadro)": 2.1
+    },
+    "cotovelo direito": {
+     "menor": 0.9,
+     "maior": 10.5,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 92,
+     "mais rápido (graus por quadro)": 1.3
+    },
+    "quadril direito": {
+     "menor": -8.6,
+     "maior": -4.0,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 83,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "joelho direito": {
+     "menor": -0.2,
+     "maior": 0.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": 0.8,
+     "maior": 0.9,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "costelas": {
+     "menor": 1.3,
+     "maior": 1.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "crânio": {
+     "menor": 0.0,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  },
+  "Caminhar": {
+   "quadros": 25,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     2.9,
+     3.6
+    ],
+    "barriga": [
+     3.3,
+     4.8
+    ],
+    "costelas": [
+     8.4,
+     9.0
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     4.3,
+     4.6
+    ],
+    "antebraço.L": [
+     2.6,
+     2.6
+    ],
+    "coxa.L": [
+     2.8,
+     4.9
+    ],
+    "canela.L": [
+     7.7,
+     10.8
+    ],
+    "braço.R": [
+     4.3,
+     4.8
+    ],
+    "antebraço.R": [
+     3.1,
+     3.1
+    ],
+    "coxa.R": [
+     3.6,
+     5.5
+    ],
+    "canela.R": [
+     8.2,
+     10.9
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -0.5,
+     "maior": 5.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 83,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.0,
+     "maior": 1.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 38,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -4.0,
+     "maior": -1.0,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 67,
+     "mais rápido (graus por quadro)": 0.4
+    },
+    "ombro esquerdo": {
+     "menor": -26.1,
+     "maior": -5.6,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 2.6
+    },
+    "cotovelo esquerdo": {
+     "menor": 20.8,
+     "maior": 21.9,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "quadril esquerdo": {
+     "menor": -6.1,
+     "maior": 5.5,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 1.7
+    },
+    "joelho esquerdo": {
+     "menor": -1.8,
+     "maior": 0.6,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 79,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "ombro direito": {
+     "menor": 21.7,
+     "maior": 31.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 1.3
+    },
+    "cotovelo direito": {
+     "menor": 11.9,
+     "maior": 12.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "quadril direito": {
+     "menor": -5.8,
+     "maior": 0.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 79,
+     "mais rápido (graus por quadro)": 1.4
+    },
+    "joelho direito": {
+     "menor": -0.3,
+     "maior": 1.5,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 58,
+     "mais rápido (graus por quadro)": 0.3
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -4.8,
+     "maior": 4.6,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 88,
+     "mais rápido (graus por quadro)": 1.3
+    },
+    "costelas": {
+     "menor": 0.9,
+     "maior": 4.1,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 83,
+     "mais rápido (graus por quadro)": 0.4
+    },
+    "crânio": {
+     "menor": -0.2,
+     "maior": 0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  },
+  "Comemorar": {
+   "quadros": 37,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     2.8,
+     6.2
+    ],
+    "barriga": [
+     3.6,
+     5.6
+    ],
+    "costelas": [
+     11.6,
+     12.6
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     5.7,
+     7.4
+    ],
+    "antebraço.L": [
+     5.2,
+     5.5
+    ],
+    "coxa.L": [
+     2.7,
+     5.0
+    ],
+    "canela.L": [
+     7.9,
+     14.2
+    ],
+    "braço.R": [
+     6.9,
+     9.8
+    ],
+    "antebraço.R": [
+     3.4,
+     3.6
+    ],
+    "coxa.R": [
+     4.0,
+     8.7
+    ],
+    "canela.R": [
+     7.2,
+     13.6
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 0.6,
+     "maior": 2.3,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 25,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": -0.1,
+     "maior": 1.6,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 25,
+     "mais rápido (graus por quadro)": 0.7
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -1.3,
+     "maior": -1.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "ombro esquerdo": {
+     "menor": -38.9,
+     "maior": -17.7,
+     "vai e vem": 6,
+     "quadros mexendo (%)": 75,
+     "mais rápido (graus por quadro)": 13.0
+    },
+    "cotovelo esquerdo": {
+     "menor": -11.6,
+     "maior": -6.1,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 75,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "quadril esquerdo": {
+     "menor": -5.1,
+     "maior": 0.2,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 31,
+     "mais rápido (graus por quadro)": 1.8
+    },
+    "joelho esquerdo": {
+     "menor": -0.9,
+     "maior": 0.6,
+     "vai e vem": 9,
+     "quadros mexendo (%)": 47,
+     "mais rápido (graus por quadro)": 1.3
+    },
+    "ombro direito": {
+     "menor": 17.8,
+     "maior": 60.9,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 78,
+     "mais rápido (graus por quadro)": 16.2
+    },
+    "cotovelo direito": {
+     "menor": 3.6,
+     "maior": 9.3,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 81,
+     "mais rápido (graus por quadro)": 0.7
+    },
+    "quadril direito": {
+     "menor": -9.4,
+     "maior": -0.0,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 39,
+     "mais rápido (graus por quadro)": 2.8
+    },
+    "joelho direito": {
+     "menor": -0.3,
+     "maior": 1.0,
+     "vai e vem": 11,
+     "quadros mexendo (%)": 58,
+     "mais rápido (graus por quadro)": 0.8
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.9,
+     "maior": 0.7,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 22,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "costelas": {
+     "menor": 1.2,
+     "maior": 1.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "crânio": {
+     "menor": 0.0,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  },
+  "Correr": {
+   "quadros": 17,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     4.9,
+     6.0
+    ],
+    "barriga": [
+     4.5,
+     6.7
+    ],
+    "costelas": [
+     8.6,
+     9.6
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     5.7,
+     6.5
+    ],
+    "antebraço.L": [
+     5.3,
+     5.3
+    ],
+    "coxa.L": [
+     4.2,
+     7.0
+    ],
+    "canela.L": [
+     10.6,
+     14.9
+    ],
+    "braço.R": [
+     5.7,
+     6.7
+    ],
+    "antebraço.R": [
+     8.4,
+     8.4
+    ],
+    "coxa.R": [
+     6.0,
+     9.0
+    ],
+    "canela.R": [
+     10.9,
+     17.9
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -1.1,
+     "maior": 7.0,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 1.7
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.2,
+     "maior": 2.0,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 69,
+     "mais rápido (graus por quadro)": 0.4
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -4.6,
+     "maior": -0.4,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "ombro esquerdo": {
+     "menor": -38.0,
+     "maior": 4.1,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 7.9
+    },
+    "cotovelo esquerdo": {
+     "menor": 11.3,
+     "maior": 13.0,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 62,
+     "mais rápido (graus por quadro)": 0.4
+    },
+    "quadril esquerdo": {
+     "menor": -11.6,
+     "maior": 7.0,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 4.6
+    },
+    "joelho esquerdo": {
+     "menor": -2.0,
+     "maior": 0.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 88,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "ombro direito": {
+     "menor": 16.1,
+     "maior": 36.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 3.8
+    },
+    "cotovelo direito": {
+     "menor": 19.1,
+     "maior": 20.0,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 38,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "quadril direito": {
+     "menor": -11.9,
+     "maior": 0.9,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 88,
+     "mais rápido (graus por quadro)": 3.7
+    },
+    "joelho direito": {
+     "menor": -0.8,
+     "maior": 1.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 75,
+     "mais rápido (graus por quadro)": 0.6
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -6.7,
+     "maior": 5.8,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 2.5
+    },
+    "costelas": {
+     "menor": 0.3,
+     "maior": 4.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "crânio": {
+     "menor": -0.1,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  },
+  "KQ_Andar": {
+   "quadros": 32,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     4.4,
+     6.4
+    ],
+    "barriga": [
+     4.5,
+     6.1
+    ],
+    "costelas": [
+     10.5,
+     11.5
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     4.5,
+     5.3
+    ],
+    "antebraço.L": [
+     3.2,
+     3.8
+    ],
+    "coxa.L": [
+     3.4,
+     7.8
+    ],
+    "canela.L": [
+     4.8,
+     17.0
+    ],
+    "braço.R": [
+     4.7,
+     5.3
+    ],
+    "antebraço.R": [
+     3.6,
+     4.1
+    ],
+    "coxa.R": [
+     5.6,
+     10.7
+    ],
+    "canela.R": [
+     8.4,
+     19.7
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -0.4,
+     "maior": 6.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 94,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.1,
+     "maior": 1.1,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 19,
+     "mais rápido (graus por quadro)": 0.4
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -17.8,
+     "maior": -9.5,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 90,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "ombro esquerdo": {
+     "menor": -12.7,
+     "maior": -8.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 84,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "cotovelo esquerdo": {
+     "menor": 21.8,
+     "maior": 25.8,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 68,
+     "mais rápido (graus por quadro)": 1.0
+    },
+    "quadril esquerdo": {
+     "menor": -4.7,
+     "maior": 4.8,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 81,
+     "mais rápido (graus por quadro)": 3.7
+    },
+    "joelho esquerdo": {
+     "menor": -0.3,
+     "maior": 4.0,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 32,
+     "mais rápido (graus por quadro)": 2.4
+    },
+    "ombro direito": {
+     "menor": 25.3,
+     "maior": 26.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 10,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "cotovelo direito": {
+     "menor": 9.2,
+     "maior": 10.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "quadril direito": {
+     "menor": -6.5,
+     "maior": 1.9,
+     "vai e vem": 7,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 3.9
+    },
+    "joelho direito": {
+     "menor": -2.2,
+     "maior": 3.5,
+     "vai e vem": 9,
+     "quadros mexendo (%)": 65,
+     "mais rápido (graus por quadro)": 5.6
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -4.7,
+     "maior": 0.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 74,
+     "mais rápido (graus por quadro)": 0.7
+    },
+    "costelas": {
+     "menor": -5.2,
+     "maior": 7.0,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 94,
+     "mais rápido (graus por quadro)": 1.3
+    },
+    "crânio": {
+     "menor": -14.7,
+     "maior": -10.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 74,
+     "mais rápido (graus por quadro)": 0.6
+    }
+   }
+  },
+  "KQ_Conversar": {
+   "quadros": 71,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     0.7,
+     1.2
+    ],
+    "barriga": [
+     2.6,
+     2.8
+    ],
+    "costelas": [
+     8.5,
+     8.7
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     5.0,
+     6.4
+    ],
+    "antebraço.L": [
+     3.8,
+     5.5
+    ],
+    "coxa.L": [
+     0.4,
+     0.7
+    ],
+    "canela.L": [
+     1.0,
+     1.5
+    ],
+    "braço.R": [
+     6.4,
+     6.6
+    ],
+    "antebraço.R": [
+     6.6,
+     7.8
+    ],
+    "coxa.R": [
+     0.4,
+     0.6
+    ],
+    "canela.R": [
+     1.1,
+     1.7
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 2.3,
+     "maior": 2.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.4,
+     "maior": 0.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -2.6,
+     "maior": -2.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "ombro esquerdo": {
+     "menor": -14.4,
+     "maior": -12.2,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 21,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "cotovelo esquerdo": {
+     "menor": 22.8,
+     "maior": 27.3,
+     "vai e vem": 7,
+     "quadros mexendo (%)": 51,
+     "mais rápido (graus por quadro)": 1.0
+    },
+    "quadril esquerdo": {
+     "menor": -0.1,
+     "maior": 0.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho esquerdo": {
+     "menor": -0.1,
+     "maior": -0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro direito": {
+     "menor": 29.4,
+     "maior": 30.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 1,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "cotovelo direito": {
+     "menor": 13.0,
+     "maior": 16.8,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 41,
+     "mais rápido (graus por quadro)": 0.7
+    },
+    "quadril direito": {
+     "menor": 0.1,
+     "maior": 0.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho direito": {
+     "menor": 0.1,
+     "maior": 0.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.1,
+     "maior": 0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "costelas": {
+     "menor": 2.5,
+     "maior": 2.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "crânio": {
+     "menor": -0.0,
+     "maior": 0.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    }
+   }
+  },
+  "KQ_Dancar": {
+   "quadros": 25,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     11.3,
+     17.0
+    ],
+    "barriga": [
+     6.9,
+     10.9
+    ],
+    "costelas": [
+     10.7,
+     11.9
+    ],
+    "crânio": [
+     0.0,
+     0.1
+    ],
+    "braço.L": [
+     3.9,
+     4.7
+    ],
+    "antebraço.L": [
+     3.0,
+     3.5
+    ],
+    "coxa.L": [
+     2.1,
+     3.4
+    ],
+    "canela.L": [
+     4.1,
+     9.2
+    ],
+    "braço.R": [
+     5.2,
+     5.5
+    ],
+    "antebraço.R": [
+     6.3,
+     8.0
+    ],
+    "coxa.R": [
+     5.4,
+     8.3
+    ],
+    "canela.R": [
+     3.9,
+     6.0
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -5.3,
+     "maior": 9.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 96,
+     "mais rápido (graus por quadro)": 2.0
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": -4.1,
+     "maior": 3.2,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 92,
+     "mais rápido (graus por quadro)": 1.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -17.2,
+     "maior": -9.3,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 92,
+     "mais rápido (graus por quadro)": 1.1
+    },
+    "ombro esquerdo": {
+     "menor": -18.6,
+     "maior": -9.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 92,
+     "mais rápido (graus por quadro)": 1.2
+    },
+    "cotovelo esquerdo": {
+     "menor": 20.2,
+     "maior": 27.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 83,
+     "mais rápido (graus por quadro)": 1.2
+    },
+    "quadril esquerdo": {
+     "menor": -3.2,
+     "maior": 0.6,
+     "vai e vem": 7,
+     "quadros mexendo (%)": 75,
+     "mais rápido (graus por quadro)": 1.4
+    },
+    "joelho esquerdo": {
+     "menor": -0.5,
+     "maior": 5.0,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 83,
+     "mais rápido (graus por quadro)": 3.5
+    },
+    "ombro direito": {
+     "menor": 26.7,
+     "maior": 27.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 4,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "cotovelo direito": {
+     "menor": 13.6,
+     "maior": 15.3,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 42,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "quadril direito": {
+     "menor": -7.4,
+     "maior": 7.8,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 2.3
+    },
+    "joelho direito": {
+     "menor": -2.4,
+     "maior": -0.4,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 62,
+     "mais rápido (graus por quadro)": 0.3
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -29.5,
+     "maior": -4.4,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 3.2
+    },
+    "costelas": {
+     "menor": -21.8,
+     "maior": -9.3,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 1.6
+    },
+    "crânio": {
+     "menor": -40.1,
+     "maior": -18.3,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 2.7
+    }
+   }
+  },
+  "KQ_Levantar": {
+   "quadros": 26,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     6.5,
+     11.3
+    ],
+    "barriga": [
+     4.5,
+     7.8
+    ],
+    "costelas": [
+     9.1,
+     11.7
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     4.7,
+     6.2
+    ],
+    "antebraço.L": [
+     4.4,
+     7.2
+    ],
+    "coxa.L": [
+     3.0,
+     4.5
+    ],
+    "canela.L": [
+     11.7,
+     19.7
+    ],
+    "braço.R": [
+     5.7,
+     7.5
+    ],
+    "antebraço.R": [
+     5.0,
+     7.6
+    ],
+    "coxa.R": [
+     8.7,
+     13.1
+    ],
+    "canela.R": [
+     5.8,
+     8.3
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 2.2,
+     "maior": 4.8,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 64,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.3,
+     "maior": 2.9,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 64,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -2.9,
+     "maior": -2.3,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 12,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "ombro esquerdo": {
+     "menor": -15.4,
+     "maior": -12.2,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 72,
+     "mais rápido (graus por quadro)": 1.0
+    },
+    "cotovelo esquerdo": {
+     "menor": 20.0,
+     "maior": 25.7,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 76,
+     "mais rápido (graus por quadro)": 1.0
+    },
+    "quadril esquerdo": {
+     "menor": -2.9,
+     "maior": 5.8,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 64,
+     "mais rápido (graus por quadro)": 1.4
+    },
+    "joelho esquerdo": {
+     "menor": 0.3,
+     "maior": 8.2,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 44,
+     "mais rápido (graus por quadro)": 1.7
+    },
+    "ombro direito": {
+     "menor": 27.1,
+     "maior": 31.4,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 68,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "cotovelo direito": {
+     "menor": 9.7,
+     "maior": 18.1,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 72,
+     "mais rápido (graus por quadro)": 1.6
+    },
+    "quadril direito": {
+     "menor": -0.0,
+     "maior": 28.2,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 92,
+     "mais rápido (graus por quadro)": 4.4
+    },
+    "joelho direito": {
+     "menor": -0.9,
+     "maior": 3.4,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 36,
+     "mais rápido (graus por quadro)": 2.2
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -13.5,
+     "maior": -0.6,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 68,
+     "mais rápido (graus por quadro)": 2.5
+    },
+    "costelas": {
+     "menor": -10.8,
+     "maior": 2.5,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 72,
+     "mais rápido (graus por quadro)": 2.7
+    },
+    "crânio": {
+     "menor": -13.3,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 32,
+     "mais rápido (graus por quadro)": 2.7
+    }
+   }
+  },
+  "KQ_Levar_Golpe": {
+   "quadros": 11,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     0.8,
+     1.9
+    ],
+    "barriga": [
+     2.7,
+     3.1
+    ],
+    "costelas": [
+     8.4,
+     8.9
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     4.6,
+     4.9
+    ],
+    "antebraço.L": [
+     3.2,
+     3.4
+    ],
+    "coxa.L": [
+     0.1,
+     0.2
+    ],
+    "canela.L": [
+     0.2,
+     0.4
+    ],
+    "braço.R": [
+     4.2,
+     4.3
+    ],
+    "antebraço.R": [
+     3.3,
+     3.6
+    ],
+    "coxa.R": [
+     0.3,
+     0.5
+    ],
+    "canela.R": [
+     0.1,
+     0.2
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 2.2,
+     "maior": 2.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.3,
+     "maior": 0.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -13.8,
+     "maior": 1.9,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 7.8
+    },
+    "ombro esquerdo": {
+     "menor": -15.7,
+     "maior": -14.6,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 70,
+     "mais rápido (graus por quadro)": 0.5
+    },
+    "cotovelo esquerdo": {
+     "menor": 23.2,
+     "maior": 23.9,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 40,
+     "mais rápido (graus por quadro)": 0.4
+    },
+    "quadril esquerdo": {
+     "menor": -0.1,
+     "maior": 0.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho esquerdo": {
+     "menor": -0.1,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro direito": {
+     "menor": 26.5,
+     "maior": 27.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 50,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "cotovelo direito": {
+     "menor": 10.0,
+     "maior": 10.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 60,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "quadril direito": {
+     "menor": -0.0,
+     "maior": 0.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho direito": {
+     "menor": -0.0,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.1,
+     "maior": 0.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "costelas": {
+     "menor": 2.5,
+     "maior": 2.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "crânio": {
+     "menor": -11.6,
+     "maior": 4.4,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 8.0
+    }
+   }
+  },
+  "KQ_Mexer": {
+   "quadros": 49,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     0.4,
+     0.7
+    ],
+    "barriga": [
+     2.5,
+     2.6
+    ],
+    "costelas": [
+     8.3,
+     8.8
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     7.1,
+     10.7
+    ],
+    "antebraço.L": [
+     4.2,
+     5.9
+    ],
+    "coxa.L": [
+     0.2,
+     0.7
+    ],
+    "canela.L": [
+     0.5,
+     1.7
+    ],
+    "braço.R": [
+     4.0,
+     4.1
+    ],
+    "antebraço.R": [
+     3.6,
+     3.6
+    ],
+    "coxa.R": [
+     0.3,
+     0.7
+    ],
+    "canela.R": [
+     0.6,
+     1.7
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 2.3,
+     "maior": 2.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.5,
+     "maior": 0.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -2.8,
+     "maior": -2.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "ombro esquerdo": {
+     "menor": -16.2,
+     "maior": 1.6,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 92,
+     "mais rápido (graus por quadro)": 2.7
+    },
+    "cotovelo esquerdo": {
+     "menor": 20.7,
+     "maior": 36.0,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 94,
+     "mais rápido (graus por quadro)": 2.7
+    },
+    "quadril esquerdo": {
+     "menor": -0.1,
+     "maior": 0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho esquerdo": {
+     "menor": -0.1,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro direito": {
+     "menor": 26.5,
+     "maior": 29.0,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 33,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "cotovelo direito": {
+     "menor": 10.7,
+     "maior": 10.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "quadril direito": {
+     "menor": -0.1,
+     "maior": 0.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho direito": {
+     "menor": -0.0,
+     "maior": 0.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.1,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "costelas": {
+     "menor": 2.2,
+     "maior": 2.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "crânio": {
+     "menor": -0.2,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  },
+  "KQ_No_Ar": {
+   "quadros": 61,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     9.4,
+     10.2
+    ],
+    "barriga": [
+     9.1,
+     9.6
+    ],
+    "costelas": [
+     12.3,
+     12.5
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     7.1,
+     7.3
+    ],
+    "antebraço.L": [
+     3.3,
+     3.7
+    ],
+    "coxa.L": [
+     12.5,
+     13.5
+    ],
+    "canela.L": [
+     20.9,
+     23.6
+    ],
+    "braço.R": [
+     5.5,
+     5.7
+    ],
+    "antebraço.R": [
+     3.2,
+     3.7
+    ],
+    "coxa.R": [
+     7.7,
+     8.2
+    ],
+    "canela.R": [
+     13.0,
+     13.9
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -0.3,
+     "maior": 0.9,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.7,
+     "maior": 1.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -0.5,
+     "maior": -0.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro esquerdo": {
+     "menor": -11.0,
+     "maior": -8.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "cotovelo esquerdo": {
+     "menor": 23.1,
+     "maior": 23.9,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "quadril esquerdo": {
+     "menor": -8.0,
+     "maior": -3.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 58,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "joelho esquerdo": {
+     "menor": 5.0,
+     "maior": 9.5,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 58,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "ombro direito": {
+     "menor": 25.6,
+     "maior": 26.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "cotovelo direito": {
+     "menor": 9.0,
+     "maior": 10.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "quadril direito": {
+     "menor": -1.7,
+     "maior": 0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho direito": {
+     "menor": 0.7,
+     "maior": 1.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -3.0,
+     "maior": 2.2,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 65,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "costelas": {
+     "menor": -2.9,
+     "maior": 2.6,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 68,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "crânio": {
+     "menor": -2.6,
+     "maior": 3.0,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 68,
+     "mais rápido (graus por quadro)": 0.3
+    }
+   }
+  },
+  "KQ_Parado": {
+   "quadros": 61,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     0.5,
+     0.7
+    ],
+    "barriga": [
+     2.4,
+     2.6
+    ],
+    "costelas": [
+     7.7,
+     8.3
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     4.5,
+     4.7
+    ],
+    "antebraço.L": [
+     3.2,
+     3.3
+    ],
+    "coxa.L": [
+     0.4,
+     0.7
+    ],
+    "canela.L": [
+     0.9,
+     1.7
+    ],
+    "braço.R": [
+     4.0,
+     4.0
+    ],
+    "antebraço.R": [
+     3.5,
+     3.6
+    ],
+    "coxa.R": [
+     0.4,
+     0.7
+    ],
+    "canela.R": [
+     1.0,
+     1.7
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 2.2,
+     "maior": 2.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.5,
+     "maior": 0.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -2.6,
+     "maior": -2.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro esquerdo": {
+     "menor": -18.2,
+     "maior": -15.7,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 63,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "cotovelo esquerdo": {
+     "menor": 23.2,
+     "maior": 23.8,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "quadril esquerdo": {
+     "menor": -0.0,
+     "maior": 0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho esquerdo": {
+     "menor": -0.1,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro direito": {
+     "menor": 26.7,
+     "maior": 29.1,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 60,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "cotovelo direito": {
+     "menor": 10.7,
+     "maior": 10.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "quadril direito": {
+     "menor": -0.0,
+     "maior": 0.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho direito": {
+     "menor": -0.0,
+     "maior": 0.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.1,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "costelas": {
+     "menor": 2.3,
+     "maior": 2.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "crânio": {
+     "menor": -0.2,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  },
+  "KQ_Pousar": {
+   "quadros": 31,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     5.6,
+     9.4
+    ],
+    "barriga": [
+     4.9,
+     7.3
+    ],
+    "costelas": [
+     12.0,
+     16.5
+    ],
+    "crânio": [
+     0.0,
+     0.1
+    ],
+    "braço.L": [
+     6.9,
+     9.2
+    ],
+    "antebraço.L": [
+     3.6,
+     4.7
+    ],
+    "coxa.L": [
+     3.0,
+     5.3
+    ],
+    "canela.L": [
+     13.7,
+     35.0
+    ],
+    "braço.R": [
+     5.2,
+     6.4
+    ],
+    "antebraço.R": [
+     3.9,
+     5.2
+    ],
+    "coxa.R": [
+     6.4,
+     13.9
+    ],
+    "canela.R": [
+     10.7,
+     28.6
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -0.0,
+     "maior": 3.3,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 17,
+     "mais rápido (graus por quadro)": 1.4
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.5,
+     "maior": 2.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 17,
+     "mais rápido (graus por quadro)": 0.5
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -3.4,
+     "maior": 0.3,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 20,
+     "mais rápido (graus por quadro)": 2.1
+    },
+    "ombro esquerdo": {
+     "menor": -15.1,
+     "maior": -4.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 93,
+     "mais rápido (graus por quadro)": 2.0
+    },
+    "cotovelo esquerdo": {
+     "menor": 22.0,
+     "maior": 34.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 97,
+     "mais rápido (graus por quadro)": 1.5
+    },
+    "quadril esquerdo": {
+     "menor": -3.7,
+     "maior": 0.4,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 40,
+     "mais rápido (graus por quadro)": 3.1
+    },
+    "joelho esquerdo": {
+     "menor": -1.2,
+     "maior": 21.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 60,
+     "mais rápido (graus por quadro)": 10.1
+    },
+    "ombro direito": {
+     "menor": 26.4,
+     "maior": 33.6,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 77,
+     "mais rápido (graus por quadro)": 3.4
+    },
+    "cotovelo direito": {
+     "menor": 9.7,
+     "maior": 10.8,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "quadril direito": {
+     "menor": -2.1,
+     "maior": 11.3,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 57,
+     "mais rápido (graus por quadro)": 5.3
+    },
+    "joelho direito": {
+     "menor": -0.6,
+     "maior": 12.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 57,
+     "mais rápido (graus por quadro)": 5.4
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -1.2,
+     "maior": 0.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 10,
+     "mais rápido (graus por quadro)": 0.4
+    },
+    "costelas": {
+     "menor": -1.5,
+     "maior": 2.9,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 33,
+     "mais rápido (graus por quadro)": 1.6
+    },
+    "crânio": {
+     "menor": -0.6,
+     "maior": 1.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 7,
+     "mais rápido (graus por quadro)": 0.2
+    }
+   }
+  },
+  "KQ_Sentado": {
+   "quadros": 41,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     6.4,
+     6.5
+    ],
+    "barriga": [
+     3.5,
+     3.5
+    ],
+    "costelas": [
+     8.2,
+     8.2
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     3.4,
+     3.5
+    ],
+    "antebraço.L": [
+     2.1,
+     2.2
+    ],
+    "coxa.L": [
+     4.0,
+     4.0
+    ],
+    "canela.L": [
+     19.7,
+     19.7
+    ],
+    "braço.R": [
+     5.3,
+     5.3
+    ],
+    "antebraço.R": [
+     5.0,
+     5.2
+    ],
+    "coxa.R": [
+     9.8,
+     9.8
+    ],
+    "canela.R": [
+     6.4,
+     6.4
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 3.5,
+     "maior": 3.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 1.5,
+     "maior": 1.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -2.5,
+     "maior": -2.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro esquerdo": {
+     "menor": -14.3,
+     "maior": -14.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "cotovelo esquerdo": {
+     "menor": 24.3,
+     "maior": 24.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "quadril esquerdo": {
+     "menor": 5.0,
+     "maior": 5.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho esquerdo": {
+     "menor": 8.2,
+     "maior": 8.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro direito": {
+     "menor": 28.2,
+     "maior": 28.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "cotovelo direito": {
+     "menor": 13.6,
+     "maior": 14.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "quadril direito": {
+     "menor": 18.2,
+     "maior": 18.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho direito": {
+     "menor": -0.4,
+     "maior": -0.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -1.2,
+     "maior": -1.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "costelas": {
+     "menor": 2.5,
+     "maior": 2.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "crânio": {
+     "menor": -0.0,
+     "maior": -0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  },
+  "KQ_Sentar": {
+   "quadros": 32,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     5.0,
+     7.1
+    ],
+    "barriga": [
+     3.3,
+     4.4
+    ],
+    "costelas": [
+     8.4,
+     8.8
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     4.2,
+     5.7
+    ],
+    "antebraço.L": [
+     3.0,
+     4.4
+    ],
+    "coxa.L": [
+     3.2,
+     4.3
+    ],
+    "canela.L": [
+     14.7,
+     22.9
+    ],
+    "braço.R": [
+     5.2,
+     5.9
+    ],
+    "antebraço.R": [
+     5.1,
+     6.4
+    ],
+    "coxa.R": [
+     7.5,
+     10.5
+    ],
+    "canela.R": [
+     5.4,
+     9.0
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 2.4,
+     "maior": 6.2,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 65,
+     "mais rápido (graus por quadro)": 0.9
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.5,
+     "maior": 3.1,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 52,
+     "mais rápido (graus por quadro)": 0.5
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -3.9,
+     "maior": -2.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 32,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "ombro esquerdo": {
+     "menor": -15.0,
+     "maior": -12.9,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 35,
+     "mais rápido (graus por quadro)": 0.5
+    },
+    "cotovelo esquerdo": {
+     "menor": 23.3,
+     "maior": 27.0,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 52,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "quadril esquerdo": {
+     "menor": -0.6,
+     "maior": 4.3,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 71,
+     "mais rápido (graus por quadro)": 1.7
+    },
+    "joelho esquerdo": {
+     "menor": -0.0,
+     "maior": 11.0,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 48,
+     "mais rápido (graus por quadro)": 3.1
+    },
+    "ombro direito": {
+     "menor": 27.1,
+     "maior": 28.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 19,
+     "mais rápido (graus por quadro)": 0.4
+    },
+    "cotovelo direito": {
+     "menor": 9.7,
+     "maior": 15.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 68,
+     "mais rápido (graus por quadro)": 0.7
+    },
+    "quadril direito": {
+     "menor": -0.0,
+     "maior": 22.6,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 81,
+     "mais rápido (graus por quadro)": 3.8
+    },
+    "joelho direito": {
+     "menor": -0.2,
+     "maior": 1.6,
+     "vai e vem": 7,
+     "quadros mexendo (%)": 42,
+     "mais rápido (graus por quadro)": 1.0
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": 0.0,
+     "maior": 13.4,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 77,
+     "mais rápido (graus por quadro)": 2.2
+    },
+    "costelas": {
+     "menor": 2.5,
+     "maior": 16.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 29,
+     "mais rápido (graus por quadro)": 2.2
+    },
+    "crânio": {
+     "menor": 0.0,
+     "maior": 13.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 29,
+     "mais rápido (graus por quadro)": 2.3
+    }
+   }
+  },
+  "KQ_Trotar": {
+   "quadros": 22,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     9.9,
+     13.3
+    ],
+    "barriga": [
+     9.0,
+     11.1
+    ],
+    "costelas": [
+     19.3,
+     24.8
+    ],
+    "crânio": [
+     0.1,
+     0.1
+    ],
+    "braço.L": [
+     5.5,
+     7.3
+    ],
+    "antebraço.L": [
+     3.9,
+     6.2
+    ],
+    "coxa.L": [
+     6.0,
+     12.2
+    ],
+    "canela.L": [
+     9.8,
+     27.8
+    ],
+    "braço.R": [
+     5.8,
+     7.3
+    ],
+    "antebraço.R": [
+     8.1,
+     11.2
+    ],
+    "coxa.R": [
+     11.4,
+     19.8
+    ],
+    "canela.R": [
+     13.3,
+     28.0
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -20.4,
+     "maior": 27.6,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 90,
+     "mais rápido (graus por quadro)": 11.8
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": -3.2,
+     "maior": 5.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 90,
+     "mais rápido (graus por quadro)": 2.5
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -45.3,
+     "maior": 17.6,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 90,
+     "mais rápido (graus por quadro)": 13.9
+    },
+    "ombro esquerdo": {
+     "menor": -22.8,
+     "maior": -0.6,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 76,
+     "mais rápido (graus por quadro)": 5.5
+    },
+    "cotovelo esquerdo": {
+     "menor": 23.0,
+     "maior": 36.8,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 90,
+     "mais rápido (graus por quadro)": 2.8
+    },
+    "quadril esquerdo": {
+     "menor": -16.5,
+     "maior": 20.6,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 18.9
+    },
+    "joelho esquerdo": {
+     "menor": -0.5,
+     "maior": 10.7,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 62,
+     "mais rápido (graus por quadro)": 6.4
+    },
+    "ombro direito": {
+     "menor": 15.4,
+     "maior": 33.0,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 71,
+     "mais rápido (graus por quadro)": 4.3
+    },
+    "cotovelo direito": {
+     "menor": 14.0,
+     "maior": 15.6,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 48,
+     "mais rápido (graus por quadro)": 0.5
+    },
+    "quadril direito": {
+     "menor": -3.6,
+     "maior": 17.9,
+     "vai e vem": 9,
+     "quadros mexendo (%)": 95,
+     "mais rápido (graus por quadro)": 13.0
+    },
+    "joelho direito": {
+     "menor": -5.9,
+     "maior": 4.3,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 86,
+     "mais rápido (graus por quadro)": 6.4
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -5.1,
+     "maior": 4.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 86,
+     "mais rápido (graus por quadro)": 2.5
+    },
+    "costelas": {
+     "menor": -26.6,
+     "maior": 32.4,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 86,
+     "mais rápido (graus por quadro)": 14.0
+    },
+    "crânio": {
+     "menor": -11.8,
+     "maior": -8.4,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 33,
+     "mais rápido (graus por quadro)": 1.8
+    }
+   }
+  },
+  "O_Acenar": {
+   "quadros": 49,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     2.1,
+     2.1
+    ],
+    "barriga": [
+     1.6,
+     1.9
+    ],
+    "costelas": [
+     6.6,
+     6.9
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     8.2,
+     8.2
+    ],
+    "antebraço.L": [
+     1.2,
+     1.2
+    ],
+    "coxa.L": [
+     0.9,
+     0.9
+    ],
+    "canela.L": [
+     2.7,
+     2.7
+    ],
+    "braço.R": [
+     8.6,
+     9.1
+    ],
+    "antebraço.R": [
+     6.1,
+     7.6
+    ],
+    "coxa.R": [
+     0.7,
+     0.7
+    ],
+    "canela.R": [
+     1.9,
+     1.9
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -3.8,
+     "maior": -3.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": -0.3,
+     "maior": -0.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -3.8,
+     "maior": -3.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro esquerdo": {
+     "menor": 86.4,
+     "maior": 86.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "cotovelo esquerdo": {
+     "menor": 12.4,
+     "maior": 12.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "quadril esquerdo": {
+     "menor": 0.5,
+     "maior": 0.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho esquerdo": {
+     "menor": -0.2,
+     "maior": -0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro direito": {
+     "menor": 31.3,
+     "maior": 47.4,
+     "vai e vem": 6,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 3.4
+    },
+    "cotovelo direito": {
+     "menor": -19.2,
+     "maior": -9.3,
+     "vai e vem": 6,
+     "quadros mexendo (%)": 94,
+     "mais rápido (graus por quadro)": 2.0
+    },
+    "quadril direito": {
+     "menor": 0.4,
+     "maior": 0.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho direito": {
+     "menor": 0.4,
+     "maior": 0.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": 0.1,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "costelas": {
+     "menor": -3.7,
+     "maior": -3.7,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "crânio": {
+     "menor": -7.2,
+     "maior": -7.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  },
+  "O_Agachar": {
+   "quadros": 49,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     6.2,
+     11.6
+    ],
+    "barriga": [
+     6.1,
+     10.0
+    ],
+    "costelas": [
+     10.4,
+     13.0
+    ],
+    "crânio": [
+     0.0,
+     0.1
+    ],
+    "braço.L": [
+     6.0,
+     8.0
+    ],
+    "antebraço.L": [
+     3.2,
+     3.5
+    ],
+    "coxa.L": [
+     5.1,
+     9.0
+    ],
+    "canela.L": [
+     12.8,
+     22.3
+    ],
+    "braço.R": [
+     9.4,
+     12.5
+    ],
+    "antebraço.R": [
+     5.4,
+     7.2
+    ],
+    "coxa.R": [
+     8.7,
+     16.5
+    ],
+    "canela.R": [
+     12.2,
+     21.3
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 2.4,
+     "maior": 4.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 29,
+     "mais rápido (graus por quadro)": 0.4
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.4,
+     "maior": 2.2,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 25,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -2.9,
+     "maior": -2.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "ombro esquerdo": {
+     "menor": -15.7,
+     "maior": 75.4,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 48,
+     "mais rápido (graus por quadro)": 14.7
+    },
+    "cotovelo esquerdo": {
+     "menor": 5.2,
+     "maior": 23.2,
+     "vai e vem": 6,
+     "quadros mexendo (%)": 50,
+     "mais rápido (graus por quadro)": 3.8
+    },
+    "quadril esquerdo": {
+     "menor": -0.3,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho esquerdo": {
+     "menor": -1.0,
+     "maior": 2.1,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 44,
+     "mais rápido (graus por quadro)": 1.0
+    },
+    "ombro direito": {
+     "menor": 25.6,
+     "maior": 120.1,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 54,
+     "mais rápido (graus por quadro)": 15.5
+    },
+    "cotovelo direito": {
+     "menor": 10.7,
+     "maior": 34.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 52,
+     "mais rápido (graus por quadro)": 4.0
+    },
+    "quadril direito": {
+     "menor": -3.3,
+     "maior": 0.0,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 31,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "joelho direito": {
+     "menor": -0.0,
+     "maior": 1.2,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 21,
+     "mais rápido (graus por quadro)": 0.8
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -1.4,
+     "maior": 0.2,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 25,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "costelas": {
+     "menor": 2.5,
+     "maior": 2.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "crânio": {
+     "menor": -0.0,
+     "maior": 0.8,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 6,
+     "mais rápido (graus por quadro)": 0.2
+    }
+   }
+  },
+  "O_Agachar_2": {
+   "quadros": 61,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     9.9,
+     15.4
+    ],
+    "barriga": [
+     7.8,
+     11.4
+    ],
+    "costelas": [
+     8.5,
+     8.8
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     5.8,
+     7.4
+    ],
+    "antebraço.L": [
+     5.7,
+     8.9
+    ],
+    "coxa.L": [
+     10.9,
+     17.1
+    ],
+    "canela.L": [
+     15.5,
+     20.8
+    ],
+    "braço.R": [
+     4.9,
+     5.4
+    ],
+    "antebraço.R": [
+     7.8,
+     12.7
+    ],
+    "coxa.R": [
+     14.6,
+     23.7
+    ],
+    "canela.R": [
+     14.9,
+     20.2
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 0.3,
+     "maior": 2.8,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 20,
+     "mais rápido (graus por quadro)": 0.5
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.6,
+     "maior": 1.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -3.6,
+     "maior": -2.3,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 12,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "ombro esquerdo": {
+     "menor": -20.1,
+     "maior": -13.6,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 50,
+     "mais rápido (graus por quadro)": 1.5
+    },
+    "cotovelo esquerdo": {
+     "menor": 22.8,
+     "maior": 64.9,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 58,
+     "mais rápido (graus por quadro)": 10.3
+    },
+    "quadril esquerdo": {
+     "menor": -13.8,
+     "maior": 0.1,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 58,
+     "mais rápido (graus por quadro)": 2.2
+    },
+    "joelho esquerdo": {
+     "menor": -1.4,
+     "maior": 1.0,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 32,
+     "mais rápido (graus por quadro)": 0.4
+    },
+    "ombro direito": {
+     "menor": 29.5,
+     "maior": 36.3,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 48,
+     "mais rápido (graus por quadro)": 1.5
+    },
+    "cotovelo direito": {
+     "menor": -47.1,
+     "maior": 23.2,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 60,
+     "mais rápido (graus por quadro)": 20.0
+    },
+    "quadril direito": {
+     "menor": -0.1,
+     "maior": 39.1,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 73,
+     "mais rápido (graus por quadro)": 3.4
+    },
+    "joelho direito": {
+     "menor": -1.1,
+     "maior": 2.0,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 25,
+     "mais rápido (graus por quadro)": 1.4
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.4,
+     "maior": 3.5,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 25,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "costelas": {
+     "menor": 1.7,
+     "maior": 3.9,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 17,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "crânio": {
+     "menor": -0.7,
+     "maior": 0.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 10,
+     "mais rápido (graus por quadro)": 0.3
+    }
+   }
+  },
+  "O_Andar": {
+   "quadros": 25,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     2.8,
+     3.4
+    ],
+    "barriga": [
+     3.3,
+     4.4
+    ],
+    "costelas": [
+     8.6,
+     9.6
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     4.8,
+     5.2
+    ],
+    "antebraço.L": [
+     3.7,
+     4.0
+    ],
+    "coxa.L": [
+     2.3,
+     4.0
+    ],
+    "canela.L": [
+     6.5,
+     11.3
+    ],
+    "braço.R": [
+     4.3,
+     4.7
+    ],
+    "antebraço.R": [
+     3.7,
+     4.5
+    ],
+    "coxa.R": [
+     3.2,
+     6.4
+    ],
+    "canela.R": [
+     6.6,
+     11.5
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -3.0,
+     "maior": 8.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 92,
+     "mais rápido (graus por quadro)": 1.5
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": -0.8,
+     "maior": 2.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 71,
+     "mais rápido (graus por quadro)": 0.5
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -3.8,
+     "maior": -1.3,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 67,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "ombro esquerdo": {
+     "menor": -17.5,
+     "maior": -11.6,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 88,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "cotovelo esquerdo": {
+     "menor": 23.2,
+     "maior": 24.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "quadril esquerdo": {
+     "menor": -3.2,
+     "maior": 3.6,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 83,
+     "mais rápido (graus por quadro)": 1.2
+    },
+    "joelho esquerdo": {
+     "menor": -1.4,
+     "maior": 0.3,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 46,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "ombro direito": {
+     "menor": 17.9,
+     "maior": 34.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 2.1
+    },
+    "cotovelo direito": {
+     "menor": 12.3,
+     "maior": 20.2,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 92,
+     "mais rápido (graus por quadro)": 1.1
+    },
+    "quadril direito": {
+     "menor": -3.0,
+     "maior": 1.6,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 79,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "joelho direito": {
+     "menor": -0.7,
+     "maior": 1.5,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 67,
+     "mais rápido (graus por quadro)": 0.6
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -4.8,
+     "maior": 4.4,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 92,
+     "mais rápido (graus por quadro)": 1.3
+    },
+    "costelas": {
+     "menor": 1.5,
+     "maior": 3.5,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 67,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "crânio": {
+     "menor": -2.3,
+     "maior": 2.3,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 83,
+     "mais rápido (graus por quadro)": 0.6
+    }
+   }
+  },
+  "O_Apontar": {
+   "quadros": 37,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     1.3,
+     1.8
+    ],
+    "barriga": [
+     2.5,
+     2.7
+    ],
+    "costelas": [
+     10.2,
+     11.4
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     7.2,
+     9.6
+    ],
+    "antebraço.L": [
+     3.2,
+     4.5
+    ],
+    "coxa.L": [
+     0.7,
+     1.0
+    ],
+    "canela.L": [
+     2.1,
+     2.9
+    ],
+    "braço.R": [
+     8.3,
+     9.9
+    ],
+    "antebraço.R": [
+     2.9,
+     6.5
+    ],
+    "coxa.R": [
+     0.7,
+     0.9
+    ],
+    "canela.R": [
+     1.5,
+     2.1
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -5.7,
+     "maior": 3.9,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 33,
+     "mais rápido (graus por quadro)": 2.3
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.3,
+     "maior": 0.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -12.3,
+     "maior": 1.5,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 42,
+     "mais rápido (graus por quadro)": 3.9
+    },
+    "ombro esquerdo": {
+     "menor": -85.2,
+     "maior": 72.7,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 53,
+     "mais rápido (graus por quadro)": 16.9
+    },
+    "cotovelo esquerdo": {
+     "menor": 22.3,
+     "maior": 37.7,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 44,
+     "mais rápido (graus por quadro)": 3.7
+    },
+    "quadril esquerdo": {
+     "menor": -0.1,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho esquerdo": {
+     "menor": -0.3,
+     "maior": 0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "ombro direito": {
+     "menor": 17.4,
+     "maior": 63.1,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 33,
+     "mais rápido (graus por quadro)": 14.8
+    },
+    "cotovelo direito": {
+     "menor": -2.9,
+     "maior": 12.1,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 31,
+     "mais rápido (graus por quadro)": 6.0
+    },
+    "quadril direito": {
+     "menor": -0.1,
+     "maior": -0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho direito": {
+     "menor": -0.0,
+     "maior": 0.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.3,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "costelas": {
+     "menor": -6.1,
+     "maior": 3.9,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 33,
+     "mais rápido (graus por quadro)": 2.4
+    },
+    "crânio": {
+     "menor": -18.1,
+     "maior": 2.6,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 44,
+     "mais rápido (graus por quadro)": 5.0
+    }
+   }
+  },
+  "O_Correr": {
+   "quadros": 17,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     4.4,
+     5.5
+    ],
+    "barriga": [
+     4.2,
+     6.1
+    ],
+    "costelas": [
+     8.9,
+     9.7
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     8.3,
+     9.6
+    ],
+    "antebraço.L": [
+     7.9,
+     9.5
+    ],
+    "coxa.L": [
+     3.2,
+     5.5
+    ],
+    "canela.L": [
+     7.4,
+     17.9
+    ],
+    "braço.R": [
+     6.3,
+     7.2
+    ],
+    "antebraço.R": [
+     11.3,
+     14.6
+    ],
+    "coxa.R": [
+     4.7,
+     11.2
+    ],
+    "canela.R": [
+     7.8,
+     20.9
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -2.1,
+     "maior": 8.2,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 88,
+     "mais rápido (graus por quadro)": 2.2
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": -0.1,
+     "maior": 2.5,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 81,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -3.6,
+     "maior": -1.3,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 75,
+     "mais rápido (graus por quadro)": 0.5
+    },
+    "ombro esquerdo": {
+     "menor": -19.5,
+     "maior": -11.1,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 94,
+     "mais rápido (graus por quadro)": 1.7
+    },
+    "cotovelo esquerdo": {
+     "menor": 24.7,
+     "maior": 28.1,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 88,
+     "mais rápido (graus por quadro)": 0.7
+    },
+    "quadril esquerdo": {
+     "menor": -3.1,
+     "maior": 3.4,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 1.7
+    },
+    "joelho esquerdo": {
+     "menor": -1.6,
+     "maior": 1.4,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 75,
+     "mais rápido (graus por quadro)": 1.7
+    },
+    "ombro direito": {
+     "menor": 10.3,
+     "maior": 41.7,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 5.9
+    },
+    "cotovelo direito": {
+     "menor": 26.4,
+     "maior": 54.3,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 100,
+     "mais rápido (graus por quadro)": 5.6
+    },
+    "quadril direito": {
+     "menor": -4.1,
+     "maior": 0.5,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 81,
+     "mais rápido (graus por quadro)": 1.5
+    },
+    "joelho direito": {
+     "menor": -0.9,
+     "maior": 1.8,
+     "vai e vem": 6,
+     "quadros mexendo (%)": 75,
+     "mais rápido (graus por quadro)": 1.3
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -4.7,
+     "maior": 3.6,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 88,
+     "mais rápido (graus por quadro)": 1.8
+    },
+    "costelas": {
+     "menor": 1.6,
+     "maior": 3.3,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 62,
+     "mais rápido (graus por quadro)": 0.3
+    },
+    "crânio": {
+     "menor": -2.1,
+     "maior": 2.1,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 88,
+     "mais rápido (graus por quadro)": 0.8
+    }
+   }
+  },
+  "O_Duvida": {
+   "quadros": 49,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     1.6,
+     2.8
+    ],
+    "barriga": [
+     4.4,
+     6.0
+    ],
+    "costelas": [
+     14.0,
+     18.4
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     6.0,
+     9.2
+    ],
+    "antebraço.L": [
+     5.4,
+     7.2
+    ],
+    "coxa.L": [
+     0.5,
+     0.8
+    ],
+    "canela.L": [
+     1.2,
+     2.1
+    ],
+    "braço.R": [
+     5.3,
+     7.6
+    ],
+    "antebraço.R": [
+     7.2,
+     10.1
+    ],
+    "coxa.R": [
+     0.9,
+     1.6
+    ],
+    "canela.R": [
+     2.3,
+     3.8
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 2.0,
+     "maior": 6.8,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 35,
+     "mais rápido (graus por quadro)": 0.9
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.5,
+     "maior": 1.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -3.8,
+     "maior": 1.2,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 44,
+     "mais rápido (graus por quadro)": 1.0
+    },
+    "ombro esquerdo": {
+     "menor": -89.1,
+     "maior": -1.2,
+     "vai e vem": 9,
+     "quadros mexendo (%)": 83,
+     "mais rápido (graus por quadro)": 16.9
+    },
+    "cotovelo esquerdo": {
+     "menor": -21.6,
+     "maior": 37.2,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 65,
+     "mais rápido (graus por quadro)": 11.3
+    },
+    "quadril esquerdo": {
+     "menor": -0.5,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho esquerdo": {
+     "menor": -0.4,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "ombro direito": {
+     "menor": -59.4,
+     "maior": 62.6,
+     "vai e vem": 7,
+     "quadros mexendo (%)": 58,
+     "mais rápido (graus por quadro)": 16.0
+    },
+    "cotovelo direito": {
+     "menor": -44.9,
+     "maior": 17.7,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 60,
+     "mais rápido (graus por quadro)": 13.1
+    },
+    "quadril direito": {
+     "menor": -0.7,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 2,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "joelho direito": {
+     "menor": -0.0,
+     "maior": 0.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 2,
+     "mais rápido (graus por quadro)": 0.2
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.1,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "costelas": {
+     "menor": 2.0,
+     "maior": 6.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 35,
+     "mais rápido (graus por quadro)": 0.9
+    },
+    "crânio": {
+     "menor": -0.8,
+     "maior": 6.8,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 44,
+     "mais rápido (graus por quadro)": 1.4
+    }
+   }
+  },
+  "O_Mostrar": {
+   "quadros": 45,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     1.6,
+     2.1
+    ],
+    "barriga": [
+     3.3,
+     3.7
+    ],
+    "costelas": [
+     11.4,
+     13.0
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     7.7,
+     8.3
+    ],
+    "antebraço.L": [
+     7.9,
+     8.9
+    ],
+    "coxa.L": [
+     0.6,
+     0.8
+    ],
+    "canela.L": [
+     1.6,
+     2.1
+    ],
+    "braço.R": [
+     6.0,
+     7.9
+    ],
+    "antebraço.R": [
+     4.9,
+     6.1
+    ],
+    "coxa.R": [
+     1.1,
+     1.4
+    ],
+    "canela.R": [
+     2.9,
+     3.8
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 1.7,
+     "maior": 9.5,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 27,
+     "mais rápido (graus por quadro)": 1.7
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.5,
+     "maior": 1.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -3.6,
+     "maior": 13.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 34,
+     "mais rápido (graus por quadro)": 4.0
+    },
+    "ombro esquerdo": {
+     "menor": -59.3,
+     "maior": 13.6,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 32,
+     "mais rápido (graus por quadro)": 16.3
+    },
+    "cotovelo esquerdo": {
+     "menor": -6.0,
+     "maior": 27.8,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 36,
+     "mais rápido (graus por quadro)": 10.5
+    },
+    "quadril esquerdo": {
+     "menor": -0.4,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho esquerdo": {
+     "menor": -0.4,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "ombro direito": {
+     "menor": -63.7,
+     "maior": 63.9,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 43,
+     "mais rápido (graus por quadro)": 15.3
+    },
+    "cotovelo direito": {
+     "menor": -0.6,
+     "maior": 12.4,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 41,
+     "mais rápido (graus por quadro)": 2.2
+    },
+    "quadril direito": {
+     "menor": -0.6,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho direito": {
+     "menor": -0.0,
+     "maior": 0.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 2,
+     "mais rápido (graus por quadro)": 0.2
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.1,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "costelas": {
+     "menor": 1.7,
+     "maior": 9.5,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 27,
+     "mais rápido (graus por quadro)": 1.7
+    },
+    "crânio": {
+     "menor": -0.2,
+     "maior": 22.1,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 39,
+     "mais rápido (graus por quadro)": 4.4
+    }
+   }
+  },
+  "O_Pensando": {
+   "quadros": 61,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     2.3,
+     2.8
+    ],
+    "barriga": [
+     2.9,
+     3.1
+    ],
+    "costelas": [
+     8.7,
+     9.0
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     6.8,
+     7.6
+    ],
+    "antebraço.L": [
+     4.9,
+     5.5
+    ],
+    "coxa.L": [
+     0.5,
+     0.6
+    ],
+    "canela.L": [
+     1.3,
+     1.6
+    ],
+    "braço.R": [
+     7.7,
+     8.9
+    ],
+    "antebraço.R": [
+     9.9,
+     14.3
+    ],
+    "coxa.R": [
+     0.6,
+     0.7
+    ],
+    "canela.R": [
+     0.7,
+     0.8
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": -1.0,
+     "maior": 2.8,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 13,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.6,
+     "maior": 0.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -3.2,
+     "maior": 7.9,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 23,
+     "mais rápido (graus por quadro)": 1.7
+    },
+    "ombro esquerdo": {
+     "menor": -66.3,
+     "maior": 16.8,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 30,
+     "mais rápido (graus por quadro)": 15.6
+    },
+    "cotovelo esquerdo": {
+     "menor": 20.4,
+     "maior": 50.7,
+     "vai e vem": 1,
+     "quadros mexendo (%)": 27,
+     "mais rápido (graus por quadro)": 6.5
+    },
+    "quadril esquerdo": {
+     "menor": -0.0,
+     "maior": 0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho esquerdo": {
+     "menor": -0.1,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro direito": {
+     "menor": -4.2,
+     "maior": 28.3,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 27,
+     "mais rápido (graus por quadro)": 17.7
+    },
+    "cotovelo direito": {
+     "menor": -30.4,
+     "maior": 13.9,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 33,
+     "mais rápido (graus por quadro)": 11.6
+    },
+    "quadril direito": {
+     "menor": -0.0,
+     "maior": 0.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "joelho direito": {
+     "menor": -0.0,
+     "maior": 0.1,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.2,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "costelas": {
+     "menor": -1.2,
+     "maior": 2.9,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 13,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "crânio": {
+     "menor": -0.6,
+     "maior": 6.3,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 15,
+     "mais rápido (graus por quadro)": 1.0
+    }
+   }
+  },
+  "Parado": {
+   "quadros": 49,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     1.1,
+     1.6
+    ],
+    "barriga": [
+     2.7,
+     2.9
+    ],
+    "costelas": [
+     8.4,
+     8.5
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     4.2,
+     4.2
+    ],
+    "antebraço.L": [
+     2.8,
+     2.9
+    ],
+    "coxa.L": [
+     1.2,
+     1.7
+    ],
+    "canela.L": [
+     3.6,
+     5.0
+    ],
+    "braço.R": [
+     4.4,
+     4.4
+    ],
+    "antebraço.R": [
+     3.5,
+     3.6
+    ],
+    "coxa.R": [
+     1.2,
+     1.8
+    ],
+    "canela.R": [
+     4.2,
+     6.5
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 2.4,
+     "maior": 2.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.5,
+     "maior": 0.8,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -2.5,
+     "maior": -2.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro esquerdo": {
+     "menor": -16.2,
+     "maior": -15.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "cotovelo esquerdo": {
+     "menor": 24.5,
+     "maior": 25.9,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "quadril esquerdo": {
+     "menor": -0.1,
+     "maior": 0.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho esquerdo": {
+     "menor": -0.5,
+     "maior": -0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro direito": {
+     "menor": 28.7,
+     "maior": 30.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.1
+    },
+    "cotovelo direito": {
+     "menor": 12.8,
+     "maior": 16.2,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 54,
+     "mais rápido (graus por quadro)": 0.2
+    },
+    "quadril direito": {
+     "menor": -0.2,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "joelho direito": {
+     "menor": 0.3,
+     "maior": 0.9,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.1,
+     "maior": 0.2,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "costelas": {
+     "menor": 2.5,
+     "maior": 2.6,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "crânio": {
+     "menor": -0.0,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  },
+  "Pular": {
+   "quadros": 37,
+   "amassa (mm) [média, pior]": {
+    "bacia": [
+     2.9,
+     6.8
+    ],
+    "barriga": [
+     3.6,
+     6.3
+    ],
+    "costelas": [
+     8.6,
+     9.4
+    ],
+    "crânio": [
+     0.0,
+     0.0
+    ],
+    "braço.L": [
+     5.5,
+     8.5
+    ],
+    "antebraço.L": [
+     2.8,
+     3.2
+    ],
+    "coxa.L": [
+     2.8,
+     5.8
+    ],
+    "canela.L": [
+     8.5,
+     15.5
+    ],
+    "braço.R": [
+     5.6,
+     9.4
+    ],
+    "antebraço.R": [
+     3.7,
+     4.7
+    ],
+    "coxa.R": [
+     4.5,
+     9.7
+    ],
+    "canela.R": [
+     8.3,
+     15.1
+    ]
+   },
+   "torção (graus)": {
+    "cintura (bacia → costelas)": {
+     "menor": 2.2,
+     "maior": 3.5,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 31,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "metade de baixo (bacia → barriga)": {
+     "menor": 0.3,
+     "maior": 1.7,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 31,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "pescoço (costelas → crânio)": {
+     "menor": -2.5,
+     "maior": -2.4,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "ombro esquerdo": {
+     "menor": -63.6,
+     "maior": 10.2,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 97,
+     "mais rápido (graus por quadro)": 31.1
+    },
+    "cotovelo esquerdo": {
+     "menor": 16.6,
+     "maior": 23.2,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 72,
+     "mais rápido (graus por quadro)": 0.9
+    },
+    "quadril esquerdo": {
+     "menor": -4.6,
+     "maior": 0.2,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 36,
+     "mais rápido (graus por quadro)": 1.2
+    },
+    "joelho esquerdo": {
+     "menor": -0.9,
+     "maior": 1.0,
+     "vai e vem": 7,
+     "quadros mexendo (%)": 61,
+     "mais rápido (graus por quadro)": 1.4
+    },
+    "ombro direito": {
+     "menor": 12.4,
+     "maior": 46.5,
+     "vai e vem": 3,
+     "quadros mexendo (%)": 94,
+     "mais rápido (graus por quadro)": 13.7
+    },
+    "cotovelo direito": {
+     "menor": 10.7,
+     "maior": 15.5,
+     "vai e vem": 5,
+     "quadros mexendo (%)": 72,
+     "mais rápido (graus por quadro)": 0.8
+    },
+    "quadril direito": {
+     "menor": -5.9,
+     "maior": -0.0,
+     "vai e vem": 4,
+     "quadros mexendo (%)": 44,
+     "mais rápido (graus por quadro)": 1.6
+    },
+    "joelho direito": {
+     "menor": -0.1,
+     "maior": 1.2,
+     "vai e vem": 11,
+     "quadros mexendo (%)": 56,
+     "mais rápido (graus por quadro)": 0.8
+    }
+   },
+   "giro no mundo (graus)": {
+    "bacia": {
+     "menor": -0.9,
+     "maior": 0.3,
+     "vai e vem": 2,
+     "quadros mexendo (%)": 22,
+     "mais rápido (graus por quadro)": 0.6
+    },
+    "costelas": {
+     "menor": 2.4,
+     "maior": 2.5,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    },
+    "crânio": {
+     "menor": 0.0,
+     "maior": 0.0,
+     "vai e vem": 0,
+     "quadros mexendo (%)": 0,
+     "mais rápido (graus por quadro)": 0.0
+    }
+   }
+  }
+ }
+}

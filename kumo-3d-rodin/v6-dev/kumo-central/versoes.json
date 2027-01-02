@@ -427,10 +427,10 @@
    "id": "movimento",
    "nome": "Kumo em movimento",
    "grupo": "Kumo 3D",
-   "situacao": "atual",
+   "situacao": "em uso",
    "pasta": "kumo-3d-rodin/v6-dev/movimento",
    "relatorio": "kumo-3d-rodin/v6-dev/movimento/RELATORIO.md",
-   "descricao": "As pendências antigas resolvidas (26/11): cauda que estica até a ponta, ossos corretivos de pescoço e costas, pés presos ao chão com IK, cabeça estável e as animações de caminhar, correr e pular. É o modelo que esta página mostra.",
+   "descricao": "As pendências antigas resolvidas (26/11): cauda que estica até a ponta, ossos corretivos de pescoço e costas, pés presos ao chão com IK, cabeça estável e as animações de caminhar, correr e pular. É o v8 desta página.",
    "mudancas": [
     "Cauda com 26 ossos seguindo a espiral",
     "8 ossos corretivos (pescoço, ombros, lombar)",
@@ -453,6 +453,211 @@
    "data": "2026-11-26",
    "imagem": "versoes/movimento.jpg",
    "origem_imagem": "kumo-3d-rodin/v6-dev/movimento/folha_animacoes.png"
+  },
+  {
+   "id": "v9-e1e16",
+   "nome": "Kumo v9 oficial (e1e16)",
+   "grupo": "Kumo 3D",
+   "situacao": "oficial",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e16.blend",
+   "data": "2027-01-01",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/lingua/incorporacao/REGISTRO_E1E16.md",
+   "descricao": "O modelo oficial, aprovado pelo Caio em 01/01: o e1e15 com a língua que faltava. É o v9 que esta página mostra.",
+   "mudancas": [
+    "Língua que sai pelo meio da boca, estica cerca de 2,3 m e volta",
+    "Controles de língua na aba Rosto",
+    "Pele, pesos e as 44 animações, sem mudança"
+   ],
+   "testes": [
+    "Língua cortando a pele: zero",
+    "Boca fechada: fotos iguais, pixel a pixel",
+    "Blender, Godot e página comparados quadro a quadro"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e16.blend"
+   ],
+   "imagem": "versoes/v9-e1e16.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/lingua/quadros.jpg"
+  },
+  {
+   "id": "v9-e1e15",
+   "nome": "Kumo v9 (e1e15)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e15.blend",
+   "data": "2026-12-31",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/cauda_salto/incorporacao/REGISTRO_E1E15.md",
+   "descricao": "O oficial de 31/12 a 01/01, guardado: o e1e14 com a cauda sem saltos.",
+   "mudancas": [
+    "A cauda enrola e desenrola sem formar um nó em Contração, Curva e Extensão",
+    "Ponta da cauda sem quebra em Irritada e Alegre",
+    "As outras 39 animações, sem mudança"
+   ],
+   "testes": [
+    "Maior giro de um osso entre dois quadros: 163° → 32°",
+    "21.763 itens comparados: só a cauda dessas cinco mudou"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e15.blend"
+   ],
+   "imagem": "versoes/v9-e1e15.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/cauda_salto/quadros_1.jpg"
+  },
+  {
+   "id": "v9-e1e14",
+   "nome": "Kumo v9 (e1e14)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e14.blend",
+   "data": "2026-12-30",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/incorporacao/REGISTRO_E1E14.md",
+   "descricao": "O oficial de 30 a 31/12, guardado: o e1e13 com os olhos que se mexem, com o olhar na velocidade humana.",
+   "mudancas": [
+    "A íris e a pupila giram por dentro do olho, sem deformar",
+    "Reflexo de luz seguindo 30%",
+    "Limite próprio para cada olho",
+    "Borda da pálpebra refeita"
+   ],
+   "testes": [
+    "44 animações sem mudança",
+    "Pupila parada igual à de antes",
+    "Página e Blender: diferença máxima de 0,007 mm na íris"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e14.blend"
+   ],
+   "imagem": "versoes/v9-e1e14.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/olhos_giro/v2/1_olhar_2.jpg"
+  },
+  {
+   "id": "v9-e1e13",
+   "nome": "Kumo v9 (e1e13)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e13.blend",
+   "data": "2026-12-30",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/cor_emenda/incorporacao/REGISTRO_E1E13.md",
+   "descricao": "O oficial de 30/12, guardado: o e1e12 com a cor da mão esquerda combinando com o braço.",
+   "mudancas": [
+    "Mão esquerda com pintura própria",
+    "A linha entre a mão e o braço sumiu",
+    "Forma, ossos, pesos e as 44 animações, sem mudança"
+   ],
+   "testes": [
+    "Diferença média de cor na emenda: 17,7 → 2,1 (de 255)",
+    "Nenhum pixel do resto do corpo mudou",
+    "50.537 itens comparados: só as três imagens mudaram"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e13.blend"
+   ],
+   "imagem": "versoes/v9-e1e13.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/cor_emenda/1_antes_depois.jpg"
+  },
+  {
+   "id": "v9-e1e12",
+   "nome": "Kumo v9 (e1e12)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e12.blend",
+   "data": "2026-12-29",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/braco_espelho/incorporacao/REGISTRO_E1E12.md",
+   "descricao": "O oficial de 29 a 30/12, guardado: o e1e11 com a mão esquerda nova e o braço esquerdo corrigido.",
+   "mudancas": [
+    "Mão esquerda com 3 dedos e polegar, igual à direita",
+    "Braço esquerdo com o gesto do direito em Comemorar e Cair",
+    "As outras 42 animações, sem mudança nas curvas"
+   ],
+   "testes": [
+    "Cotovelo esquerdo no Comemorar: até 57° → até 20°",
+    "Mão e antebraço no corpo, no Comemorar: 65 → 0 mm",
+    "Blender e Godot iguais, até 0,08 mm",
+    "Ainda incomoda: a emenda de cor na mão esquerda, de perto"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e12.blend"
+   ],
+   "imagem": "versoes/v9-e1e12.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/braco_espelho/1_braco.jpg"
+  },
+  {
+   "id": "v9-e1e11",
+   "nome": "Kumo v9 (e1e11)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e11.blend",
+   "data": "2026-12-28",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/incorporacao/REGISTRO_E1E11.md",
+   "descricao": "O oficial de 28 a 29/12, guardado: o e1e10 com a animação nova de agachar.",
+   "mudancas": [
+    "Animação nova: O_Agachar_2",
+    "As 43 animações de antes, sem mudança",
+    "Corpo igual ao do e1e10"
+   ],
+   "testes": [
+    "Pés plantados: a sola anda até 0,03 mm",
+    "20.736 itens iguais aos do e1e10",
+    "Blender e Godot iguais, até 0,04 mm",
+    "Ainda não passa: a dobra entre as pernas, perto da cauda, 54 mm"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e11.blend"
+   ],
+   "imagem": "versoes/v9-e1e11.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/agachar/animar/3_quadros.jpg"
+  },
+  {
+   "id": "v9-e1e10",
+   "nome": "Kumo v9 (e1e10)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e10.blend",
+   "data": "2026-12-27",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/incorporacao/REGISTRO_E1E10.md",
+   "descricao": "O oficial de 27 a 28/12, guardado: o e1e9 com a virilha direita corrigida no agachar fundo.",
+   "mudancas": [
+    "1 forma que deixa a dobra da virilha direita mais rasa",
+    "Só liga quando ele agacha fundo",
+    "43 animações, sem mudança"
+   ],
+   "testes": [
+    "Pele que entra na virilha direita: 62 → 30 mm (corte 40)",
+    "43 animações iguais às do e1e9 (diferença zero)",
+    "Trocas entre as 43 no Godot: a forma nunca liga",
+    "Ainda não passa: a dobra entre as pernas, perto da cauda, 50 mm"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e10.blend"
+   ],
+   "imagem": "versoes/v9-e1e10.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/virilha/2_corpo_inteiro.jpg"
+  },
+  {
+   "id": "v9-e1e9",
+   "nome": "Kumo v9 (e1e9)",
+   "grupo": "Kumo 3D",
+   "situacao": "substituída",
+   "pasta": "kumo-3d-rodin/v9-novo/V9-O/correcao/kumo_v9_O_corrigido_e1e9.blend",
+   "data": "2026-12-26",
+   "relatorio": "kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/incorporacao/REGISTRO_E1E9.md",
+   "descricao": "O oficial de 26 a 27/12, guardado: malha única, esqueleto refeito e joelho novo, que fica redondo quando ele agacha.",
+   "mudancas": [
+    "Osso extra em cada joelho",
+    "O peito do pé segue o pé",
+    "6 formas que deixam o joelho redondo",
+    "43 animações, sem mudança"
+   ],
+   "testes": [
+    "Kumo parado igual ao oficial anterior (até 0,02 mm)",
+    "Volume dos joelhos no agachar: 47 e 44% → 83 e 72%",
+    "Página igual ao Blender (até 0,03 mm)",
+    "Ainda não passa: pele na virilha direita, 62 mm (corte 40)"
+   ],
+   "arquivos": [
+    "kumo_v9_O_corrigido_e1e9.blend"
+   ],
+   "imagem": "versoes/v9-e1e9.jpg",
+   "origem_imagem": "kumo-3d-rodin/v9-novo/V9-O/correcao/joelho/passo3/1_corpo_inteiro.jpg"
   },
   {
    "id": "p2",

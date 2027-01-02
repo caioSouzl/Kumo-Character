@@ -1,0 +1,103 @@
+{
+ "arquivo": "kumo_v9_O_corrigido_e1e14.blend",
+ "md5": "5c1208c54dfe2f7e180f1fe8d1bbd63b",
+ "sha256": "17c721ed9ac3f9a997602cafcafbe5eb42526c78fc89c3a9d6f397e600b7e838",
+ "idêntico à cópia aprovada, byte a byte": true,
+ "contra o e1e13": {
+  "pontos do e1e13": 5394,
+  "pontos do e1e13 que mudaram de lugar": 124,
+  "maior mudança (mm)": 9.1,
+  "o ponto que mudou mais longe da superfície do olho (mm)": 9.1,
+  "pontos novos": 632,
+  "o ponto novo mais longe da superfície do olho (mm)": 37.7,
+  "pesos do e1e13 que mudaram": 0,
+  "ossos que movem os pontos novos": [
+   "head"
+  ],
+  "formas de correção: maior mudança do efeito, em mm": 0.0,
+  "faces do e1e13": 9287,
+  "faces trocadas por faces menores": 111,
+  "a face trocada mais longe da superfície do olho (mm)": 26.1,
+  "pintura (UV) diferente nas faces iguais": 16,
+  "luz: maior desvio nas faces iguais (graus)": 0.14,
+  "curvas": {
+   "eram": 10841,
+   "mudaram": [],
+   "sumiram": [],
+   "novos": []
+  },
+  "ossos": {
+   "eram": 113,
+   "mudaram": [
+    "MCH_alvo_olho.L",
+    "MCH_alvo_olho.R",
+    "olho.L",
+    "olho.R"
+   ],
+   "sumiram": [],
+   "novos": [
+    "brilho.L",
+    "brilho.R",
+    "controle_olho.L",
+    "controle_olho.R"
+   ]
+  },
+  "restricoes": {
+   "eram": 113,
+   "mudaram": [
+    "MCH_alvo_olho.L",
+    "MCH_alvo_olho.R"
+   ],
+   "sumiram": [],
+   "novos": [
+    "brilho.L",
+    "brilho.R",
+    "controle_olho.L",
+    "controle_olho.R"
+   ]
+  },
+  "drivers": {
+   "eram": 69,
+   "mudaram": [],
+   "sumiram": [],
+   "novos": [
+    "('Kumo_Rig', 'pose.bones[\"MCH_alvo_olho.L\"].location', 0)",
+    "('Kumo_Rig', 'pose.bones[\"MCH_alvo_olho.L\"].location', 2)",
+    "('Kumo_Rig', 'pose.bones[\"MCH_alvo_olho.R\"].location', 0)",
+    "('Kumo_Rig', 'pose.bones[\"MCH_alvo_olho.R\"].location', 2)",
+    "('Kumo_Rig', 'pose.bones[\"controle_olho.L\"][\"alcance\"]', 0)",
+    "('Kumo_Rig', 'pose.bones[\"controle_olho.L\"][\"canto\"]', 0)",
+    "('Kumo_Rig', 'pose.bones[\"controle_olho.R\"][\"alcance\"]', 0)",
+    "('Kumo_Rig', 'pose.bones[\"controle_olho.R\"][\"canto\"]', 0)"
+   ]
+  },
+  "pixels mudados: texture_diffuse": 57983,
+  "pixels mudados: texture_metallic-texture_roughness": 57791,
+  "pixels mudados: texture_normal": 57646
+ },
+ "arquivos guardados intactos": {
+  "V9-O/correcao/kumo_v9_O_corrigido_e1e11.blend": true,
+  "V9-O/correcao/kumo_v9_O_corrigido_e1e10.blend": true,
+  "V9-O/correcao/kumo_v9_O_corrigido_e1e9.blend": true,
+  "V9-O/correcao/kumo_v9_O_corrigido_e1e8.blend": true,
+  "V9-O/correcao/kumo_v9_O_corrigido_e1e7.blend": true,
+  "V9-O/correcao/kumo_v9_O_corrigido_e1e6.blend": true,
+  "V9-O/correcao/kumo_v9_O_corrigido_e1e5.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e11_mao_tres_braco.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e11_mao_tres.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e11_mao_integrada.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e11_mao_espelho.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e11_mao_montagem.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e11_comemorar.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e10_agachar.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e9_virilha.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e7_pele_G25.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e8_joelho_1_osso.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e8_joelho_2_pe.blend": true,
+  "V9-O/correcao/experimental/kumo_v9_O_exp_e1e8_joelho_3_redondo.blend": true,
+  "V9-O/correcao/kumo_v9_O_corrigido_e1e13.blend": true,
+  "V9-O/correcao/kumo_v9_O_corrigido_e1e12.blend": true,
+  "kumo_v9.blend": true
+ }
+}

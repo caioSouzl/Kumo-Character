@@ -1,0 +1,45 @@
+{
+ "altura_m": 1.96,
+ "piscar_referencia": [
+  1,
+  2,
+  3
+ ],
+ "acoes": {
+  "Comemorar_2": {
+   "quadros": 61,
+   "loop": false,
+   "mao_do_gesto": "R",
+   "braco_max_graus": {
+    "L": 90.6,
+    "R": 122.5
+   },
+   "mao_na_cabeca_mm": 0.0,
+   "mao_no_tronco_mm": 0.0,
+   "quadro_pior_cabeca": 0,
+   "quadro_pior_tronco": 0,
+   "silhueta_frente_pct": 100,
+   "silhueta_lado_pct": 4,
+   "pe_escorrega_mm": 11.8,
+   "olhos_antes": 2,
+   "piscadas": [
+    [
+     2,
+     14,
+     3
+    ]
+   ],
+   "quinas": {
+    "quadril": 0,
+    "mao": 0
+   },
+   "gemeos_pct": 23,
+   "limites_corte_graus": {},
+   "alertas": [
+    "braço acima de 120°",
+    "pé escorrega",
+    "piscada diferente da Piscar"
+   ]
+  }
+ }
+}

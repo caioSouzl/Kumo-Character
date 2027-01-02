@@ -1,0 +1,70 @@
+{
+ "arquivo": "kumo_v9_O_corrigido_e1e12.blend",
+ "md5": "ce9a97271215d00563063fc59b770e76",
+ "sha256": "20631ff1daac3a889eaefd0f2ade6d5db729f3f42013b177aaa14e34b12b20a0",
+ "sha256 do e1e11": "544f2095f714244e755e05624a86f87de250463ef89513fb4de600f21d1dfedc",
+ "idêntico à cópia aprovada, byte a byte": true,
+ "itens fora da mão esquerda comparados com o e1e11": 50537,
+ "por tipo": {
+  "acao": 44,
+  "atributo": 20428,
+  "curva": 10841,
+  "driver": 69,
+  "face": 8691,
+  "forma": 20,
+  "imagem": 3,
+  "material": 1,
+  "osso": 113,
+  "pesos": 5107,
+  "ponto": 5107,
+  "restricoes": 113
+ },
+ "mudaram": {
+  "ossos dos dedos esquerdos": 8,
+  "curvas do braço e da mão esquerdos, em Comemorar e Cair": 96,
+  "outros": []
+ },
+ "sumiram": [],
+ "novos": {},
+ "normais mudadas fora da mão": [],
+ "pesos por vértice": {
+  "md5": "ce9a97271215d00563063fc59b770e76",
+  "vértices": 5394,
+  "vértices sem peso": 0,
+  "máximo de ossos com peso acima de 0,0001": 4,
+  "vértices com um 5º osso quase nulo": {
+   "974": 2e-05
+  },
+  "soma dos pesos [menor, maior]": [
+   0.999889,
+   1.000729
+  ],
+  "vértices com soma fora de 1 (mais de 0,0001)": {
+   "643": 1.000452,
+   "2316": 1.000729,
+   "5338": 0.999889
+  }
+ },
+ "arquivos guardados intactos": {
+  "kumo_v9_O_corrigido_e1e11.blend": true,
+  "kumo_v9_O_corrigido_e1e10.blend": true,
+  "kumo_v9_O_corrigido_e1e9.blend": true,
+  "kumo_v9_O_corrigido_e1e8.blend": true,
+  "kumo_v9_O_corrigido_e1e7.blend": true,
+  "kumo_v9_O_corrigido_e1e6.blend": true,
+  "kumo_v9_O_corrigido_e1e5.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_mao_tres_braco.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_mao_tres.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_mao_integrada.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_mao_espelho.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_mao_montagem.blend": true,
+  "experimental/kumo_v9_O_exp_e1e11_comemorar.blend": true,
+  "experimental/kumo_v9_O_exp_e1e10_agachar.blend": true,
+  "experimental/kumo_v9_O_exp_e1e9_virilha.blend": true,
+  "experimental/kumo_v9_O_exp_juncoes_ABCD_Cr20_G25.blend": true,
+  "experimental/kumo_v9_O_exp_e1e7_pele_G25.blend": true,
+  "experimental/kumo_v9_O_exp_e1e8_joelho_1_osso.blend": true,
+  "experimental/kumo_v9_O_exp_e1e8_joelho_2_pe.blend": true,
+  "experimental/kumo_v9_O_exp_e1e8_joelho_3_redondo.blend": true
+ }
+}
